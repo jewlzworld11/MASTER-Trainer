@@ -3,13 +3,26 @@
    - Online: this app's own pages and scripts always come fresh from the server (network first),
      so updates show up the first time you open the app. Offline: the saved copy is used.
    - Bump VERSION whenever the files change. */
-const VERSION = 'mt-2026-11-27g';
+const VERSION = 'mt-2026-11-29a';
 const LOCAL = [
   './', 'index.html', 'hub.html', 'classic.html', 'nav.js', 'mt-world.js', 'theme.css', 'manifest.webmanifest', 'mt-progress.js', 'cc-skin.css', 'cc-skin.js', 'mt-voice.js', 'mt-board.js',
   'fde-lab.html', 'python-output.html', 'math-placement.html', 'ai-business.html', 'ethics-octagon.html', 'english-writing.html',
   'miami-backdrop.svg', 'bg-home.jpg', 'bg-fde.jpg', 'bg-python.jpg', 'bg-math.jpg', 'bg-business.jpg', 'bg-ethics.jpg',
   'card-fde.jpg', 'card-python.jpg', 'card-math.jpg', 'card-business.jpg', 'card-ethics.jpg',
-  'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-48.png'
+  'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-48.png',
+  // the 3D engine now ships with the app (no outside site needed to open the galaxy)
+  'vendor/three/build/three.module.min.js',
+  'vendor/three/examples/jsm/controls/OrbitControls.js',
+  'vendor/three/examples/jsm/postprocessing/EffectComposer.js',
+  'vendor/three/examples/jsm/postprocessing/RenderPass.js',
+  'vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js',
+  'vendor/three/examples/jsm/postprocessing/OutputPass.js',
+  'vendor/three/examples/jsm/postprocessing/Pass.js',
+  'vendor/three/examples/jsm/postprocessing/ShaderPass.js',
+  'vendor/three/examples/jsm/postprocessing/MaskPass.js',
+  'vendor/three/examples/jsm/shaders/CopyShader.js',
+  'vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js',
+  'vendor/three/examples/jsm/shaders/OutputShader.js'
 ];
 const THREE = 'https://cdn.jsdelivr.net/npm/three@0.170.0/';
 const REMOTE = [

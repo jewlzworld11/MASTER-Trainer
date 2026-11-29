@@ -178,23 +178,41 @@ window.JW_CONFIG = {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link id="gfonts" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Exo+2:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" media="print">
 <script>(function () { var l = document.getElementById('gfonts'); function on() { l.media = 'all'; } if (l.sheet) on(); else l.addEventListener('load', on); })();</script>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/controls/OrbitControls.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/EffectComposer.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/RenderPass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/UnrealBloomPass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/OutputPass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/Pass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/ShaderPass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/postprocessing/MaskPass.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/CopyShader.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/LuminosityHighPassShader.js">
-<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/shaders/OutputShader.js">
+<link rel="modulepreload" href="./vendor/three/build/three.module.min.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/controls/OrbitControls.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/EffectComposer.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/RenderPass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/UnrealBloomPass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/OutputPass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/Pass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/ShaderPass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/postprocessing/MaskPass.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/shaders/CopyShader.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/shaders/LuminosityHighPassShader.js">
+<link rel="modulepreload" href="./vendor/three/examples/jsm/shaders/OutputShader.js">
+<script>
+/* startup watchdog: if the galaxy hasn't started, never leave the intro spinning */
+(function () {
+  var shown = false;
+  function help(why) {
+    if (shown || window.__jwUp) return; shown = true;
+    var t = document.getElementById('loadTxt'); if (t) t.textContent = why;
+    var box = document.querySelector('#loader div'); if (!box) return;
+    var d = document.createElement('div');
+    d.style.cssText = 'margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap';
+    d.innerHTML = '<button type="button" onclick="location.reload()" style="font:700 12px Orbitron,sans-serif;letter-spacing:.12em;padding:11px 16px;border-radius:10px;border:1.5px solid #2DE2E6;background:transparent;color:#2DE2E6;cursor:pointer">TRY AGAIN</button>' +
+      '<a href="hub.html" style="font:700 12px Orbitron,sans-serif;letter-spacing:.12em;padding:11px 16px;border-radius:10px;border:1.5px solid #FF4FB0;color:#FF4FB0;text-decoration:none">OPEN COMMAND CENTER</a>';
+    box.appendChild(d);
+  }
+  window.addEventListener('error', function (e) { if (e && e.message && !window.__jwUp) setTimeout(function () { help('THE GALAXY HIT A SNAG'); }, 400); });
+  window.addEventListener('unhandledrejection', function () { if (!window.__jwUp) help('THE GALAXY HIT A SNAG'); });
+  setTimeout(function () { help('TAKING LONGER THAN USUAL'); }, 12000);
+})();
+</script>
 <script type="importmap">
 { "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  "three": "./vendor/three/build/three.module.min.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
 } }
 </script>
 <style>
@@ -1566,7 +1584,7 @@ function loop(now) {
 paintProgress(); ui();
 const resumed = resume();
 if (!resumed) startIntro();
-requestAnimationFrame(t => { last = t; loop(t); $('#loader').classList.add('done'); });
+requestAnimationFrame(t => { last = t; loop(t); window.__jwUp = true; $('#loader').classList.add('done'); });
 buildTextures();
 window.JW = { CLASSES, planets, goSystem, goPlanet, goMoon, goSun, goBusiness, goGalaxy, back, get level() { return level; }, setState };
 }
