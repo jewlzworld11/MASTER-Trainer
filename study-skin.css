@@ -63,8 +63,14 @@ html.cc .cc-hero {
 .mtp-btn { font-family: 'Cinzel', Georgia, serif !important; text-transform: none !important; letter-spacing: .06em !important; font-size: 13px !important; }
 .mtp-btn.alt { border-color: rgba(240, 199, 94, .5) !important; color: #f0c75e !important; }
 @media (prefers-reduced-motion: reduce) { .cc-orb.cc-holo img { animation: none; } }
-@media (max-width: 1100px) { html.cc .cc-hero:not(.cc-noside) > .cc-orb.cc-holo { display: grid; grid-column: 2; grid-row: auto; max-width: 180px; } }
-@media (max-width: 680px) { html.cc .cc-hero > .cc-orb.cc-holo { max-width: 150px; } }
+@media (min-width: 681px) and (max-width: 1100px) { html.cc .cc-hero:not(.cc-noside) > .cc-orb.cc-holo { display: grid; grid-column: 2; grid-row: auto; max-width: 180px; } }
+/* phones (11/30): one full-width column. The hologram sits centered at the top of the card,
+   so the text uses the whole width instead of squeezing into a thin strip on the left. */
+@media (max-width: 680px) {
+  html.cc .cc-hero > .cc-orb.cc-holo { display: grid !important; grid-column: 1 / -1; grid-row: auto; order: -1; justify-self: center; width: min(170px, 46vw); max-width: none; margin: 0 0 4px; }
+  html.cc .cc-hero > * { grid-column: 1 / -1; min-width: 0; }
+  html.cc .cc-hero h1 { overflow-wrap: normal !important; word-break: normal !important; hyphens: manual !important; }
+}
 
 /* let the scene breathe above the first panel */
 html.cc .mtp { margin-top: clamp(80px, 22vh, 240px) !important; }
