@@ -3,7 +3,7 @@
    - Online: this app's own pages and scripts always come fresh from the server (network first),
      so updates show up the first time you open the app. Offline: the saved copy is used.
    - Bump VERSION whenever the files change. */
-const VERSION = 'mt-2026-11-29b';
+const VERSION = 'mt-2026-11-30a';
 const LOCAL = [
   './', 'index.html', 'hub.html', 'classic.html', 'nav.js', 'mt-world.js', 'jw-config.js', 'jw-deadlines.js', 'study-skin.css', 'theme.css', 'manifest.webmanifest', 'mt-progress.js', 'cc-skin.css', 'cc-skin.js', 'mt-voice.js', 'mt-board.js',
   'fde-lab.html', 'python-output.html', 'math-placement.html', 'ai-business.html', 'ethics-octagon.html', 'english-writing.html',
@@ -13,6 +13,9 @@ const LOCAL = [
   'media/desk.jpg', 'media/desk-phone.jpg', 'media/turn-mask.png',
   'media/holo-ai-svc.webp', 'media/holo-business.webp', 'media/holo-cai1001c.webp', 'media/holo-cgs1540c.webp', 'media/holo-cts1145.webp', 'media/holo-david.webp', 'media/holo-english.webp', 'media/holo-ethics.webp', 'media/holo-fde.webp', 'media/holo-locked.webp', 'media/holo-math.webp', 'media/holo-pcm.webp', 'media/holo-pos2041.webp', 'media/holo-pulse.webp', 'media/holo-python.webp',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-48.png',
+  // David Banegas's gallery page (the videos save the first time you watch them)
+  'david/index.html', 'jw-index.js', 'vendor/three/examples/jsm/objects/Reflector.js',
+  'david/img/ballerinas.jpg', 'david/img/bitcoingirl.jpg', 'david/img/bookshelf.jpg', 'david/img/chaplin.jpg', 'david/img/coqui.jpg', 'david/img/dinner.jpg', 'david/img/exhibition.jpg', 'david/img/guadalupe.jpg', 'david/img/hermes.jpg', 'david/img/joker.jpg', 'david/img/lakshmi.jpg', 'david/img/lincoln.jpg', 'david/img/logo.jpg', 'david/img/marilyn.jpg', 'david/img/monalisa.jpg', 'david/img/motherlove.jpg', 'david/img/mustang.jpg', 'david/img/nightrun.jpg', 'david/img/pillow.jpg', 'david/img/shining.jpg', 'david/img/stockholm.jpg', 'david/img/studio.jpg', 'david/img/tshirt.jpg',
   // the 3D engine now ships with the app (no outside site needed to open the galaxy)
   'vendor/three/build/three.module.min.js',
   'vendor/three/examples/jsm/controls/OrbitControls.js',

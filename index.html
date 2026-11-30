@@ -4,11 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Master Trainer</title>
-<meta name="theme-color" content="#0C0806">
-<meta name="mobile-web-app-capable" content="yes">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="favicon-48.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Orbitron:wght@600;800&family=Exo+2:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
@@ -24,6 +19,7 @@
 ====================================================================== -->
 <script src="jw-config.js"></script>
 <script src="jw-deadlines.js"></script>
+<script src="jw-index.js"></script>
 <style>
 /* VOICE: a late-night study, warm lamp and cold circuitry, the student and the machine
    IDEA: the desk itself is the menu: books are wired into the brain they feed
@@ -200,6 +196,41 @@ body.phone #tags{display:none}
 @media (max-width:700px){#actions .btn span{display:none}#hint{display:none}#brand{padding:7px 11px}#brand b{font-size:13px}#brand small{font-size:11px}.meter{width:120px;height:4px}#actions .btn{min-height:36px;padding:0 11px}}
 @media (prefers-reduced-motion:reduce){#drawer{transition:none}}
 
+/* ---- search bar: brass-and-glass plate at the front of the desk, wired into the chip ---- */
+#hint[hidden]{display:none!important}
+#search{left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(520px,calc(100vw - 28px));z-index:6}
+.sbar{position:relative;display:flex;align-items:center;gap:10px;height:46px;padding:0 12px 0 16px;border-radius:999px;cursor:text;
+  background:linear-gradient(180deg,rgba(28,20,13,.88),rgba(12,9,7,.92));box-shadow:0 10px 28px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,236,190,.18)}
+.sbar::before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;pointer-events:none;
+  background:conic-gradient(from var(--sa,0deg),rgba(240,199,94,.25),#F0C75E 12%,rgba(255,240,200,.95) 16%,#F0C75E 20%,rgba(240,199,94,.25) 34%,rgba(240,199,94,.25) 62%,#d9a24a 76%,rgba(255,231,176,.9) 80%,rgba(240,199,94,.25) 92%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:sspin 5s linear infinite}
+@property --sa{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes sspin{to{--sa:360deg}}
+.sbar:focus-within{box-shadow:0 10px 30px rgba(0,0,0,.6),0 0 26px rgba(240,199,94,.35),inset 0 1px 0 rgba(255,236,190,.22)}
+.sbar:focus-within::before{animation-duration:2.2s}
+.sbar svg{width:19px;height:19px;flex:none;fill:none;stroke:#F0C75E;stroke-width:2.2;stroke-linecap:round;filter:drop-shadow(0 0 4px rgba(240,199,94,.6))}
+#sq{all:unset;flex:1;min-width:0;height:100%;font:500 15px 'Exo 2',sans-serif;color:#f4ead8}
+#sq::placeholder{color:rgba(205,185,149,.75)}
+#sq::-webkit-search-cancel-button{-webkit-appearance:none}
+.sbar kbd{font:600 11px 'Exo 2',sans-serif;color:#cdb995;border:1px solid rgba(240,199,94,.35);border-radius:6px;padding:2px 7px}
+#sres{position:absolute;left:0;right:0;bottom:calc(100% + 10px);max-height:min(56vh,440px);overflow-y:auto;display:none;padding:8px;border-radius:16px;
+  background:rgba(14,10,8,.97);border:1px solid rgba(240,199,94,.35);box-shadow:0 18px 40px rgba(0,0,0,.65),0 0 24px rgba(240,199,94,.12);scrollbar-width:thin}
+#search.open #sres{display:block}
+.sr{all:unset;box-sizing:border-box;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;padding:9px 10px;border-radius:10px;cursor:pointer}
+.sr[aria-selected="true"],.sr:hover{background:rgba(240,199,94,.12);box-shadow:inset 0 0 0 1px rgba(240,199,94,.35)}
+.sr i{width:10px;height:10px;border-radius:50%;background:var(--k);box-shadow:0 0 8px var(--k)}
+.sr b{display:block;font:600 14px/1.25 'Exo 2',sans-serif;color:#f4ead8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sr b mark{background:none;color:#F0C75E}
+.sr small{display:block;font-size:12px;color:#a8977a;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sr em{font:700 10px Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;color:#cdb995;font-style:normal;border:1px solid rgba(240,199,94,.3);border-radius:999px;padding:3px 8px}
+.snone{padding:12px;color:#a8977a;font-size:13.5px}
+#flowS path{stroke-width:2.4}
+#flowS path.base{stroke:#F0C75E;stroke-dasharray:none;animation:none;opacity:.32;stroke-width:1.6;filter:drop-shadow(0 0 3px rgba(240,199,94,.8))}
+body.searching #flowS path:not(.base){animation-duration:.7s;opacity:1}
+body.searching #flowS path.base{opacity:.6}
+@media (max-width:700px){#search{bottom:max(10px,env(safe-area-inset-bottom));width:calc(100vw - 20px)}.sbar{height:44px}.sbar kbd{display:none}#sq{font-size:16px}#sres{max-height:52vh}}
+@media (prefers-reduced-motion:reduce){.sbar::before{animation:none}}
+
 /* ---- sticky notes: what's due, pinned to the shelves (desk) or the desk edge (phone) ---- */
 #notes{position:absolute;inset:0;pointer-events:none;font-size:var(--nf,12px);z-index:2}
 .note{all:unset;box-sizing:border-box;position:absolute;pointer-events:auto;cursor:pointer;width:13.2em;min-height:9.4em;padding:1.55em .95em .8em 1em;
@@ -249,6 +280,11 @@ body.phone #tags{display:none}
 .dlink{all:unset;cursor:pointer;color:var(--gold);font-size:13px}
 .dlink:hover{text-decoration:underline}
 </style>
+<meta name="theme-color" content="#0C0806">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon-48.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <div id="view"><div id="ambient" aria-hidden="true"></div><div id="stage">
@@ -259,6 +295,14 @@ body.phone #tags{display:none}
     <path d="M930,362 L922,398 L895,418 L850,428 L805,433" style="--fc:#e2c6ff;animation-delay:-0.47s"/>
     <path d="M275,545 L330,562 L370,557 L400,518 L455,515" style="--fc:#ffd79a;animation-delay:-0.94s"/>
     <path d="M1000,548 L985,573 L880,577 L850,540 L840,520 L800,515" style="--fc:#b8d8ff;animation-delay:-1.41s"/>
+  </svg>
+  <svg id="flowS" class="flow deskonly" viewBox="0 0 1280 723" preserveAspectRatio="none" aria-hidden="true">
+    <path class="base" d="M600,723 L600,692 L584,676 L584,602 L600,586 L600,550"/>
+    <path class="base" d="M640,723 L640,550"/>
+    <path class="base" d="M680,723 L680,692 L696,676 L696,602 L680,586 L680,550"/>
+    <path d="M600,723 L600,692 L584,676 L584,602 L600,586 L600,550" style="--fc:#ffd79a;animation-delay:-0.3s"/>
+    <path d="M640,723 L640,550" style="--fc:#fff1c4;animation-delay:-1.0s"/>
+    <path d="M680,723 L680,692 L696,676 L696,602 L680,586 L680,550" style="--fc:#ffd79a;animation-delay:-1.6s"/>
   </svg>
   <svg id="flowP" class="flow phoneonly" viewBox="0 0 720 1273" preserveAspectRatio="none" aria-hidden="true">
     <path d="M168,690 L178,725 L205,742 L242,748" style="--fc:#9fd0ff;animation-delay:-0.00s"/>
@@ -316,7 +360,13 @@ body.phone #tags{display:none}
   <button class="btn" id="motion" type="button" aria-pressed="true">◉ <span id="motionTxt">MOTION ON</span></button>
   <a class="btn" href="hub.html">▤ <span>COMMAND CENTER</span></a>
 </div>
-<div id="hint" class="hud">Tap a book to open it · tap the brain for the FDE Lab · tap a note for what’s due</div>
+<div id="hint" class="hud" hidden>Tap a book to open it · tap the brain for the FDE Lab · tap a note for what’s due</div>
+<form id="search" class="hud" role="search" autocomplete="off" onsubmit="return false">
+  <div id="sres" role="listbox" aria-label="Search results"></div>
+  <label class="sbar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+    <input id="sq" type="search" placeholder="Search classes, units, deadlines, projects…" aria-label="Search the Master Trainer" aria-controls="sres" aria-autocomplete="list" enterkeyhint="go" spellcheck="false">
+    <kbd>/</kbd></label>
+</form>
 
 
 <aside id="drawer" aria-hidden="true">
@@ -357,6 +407,8 @@ const CLASSES = CFG.classes.map(c => {
   const soon = c.status !== 'active' || !c.trainer;
   let units = (c.units || []).map((u, i) => typeof u === 'string' ? { id: 'u' + (i + 1), name: u } : { id: String(u.id || 'u' + (i + 1)), name: u.name || 'Unit ' + (i + 1) });
   const live = !soon && SYNC[c.id] && Array.isArray(SYNC[c.id].list) ? SYNC[c.id].list.filter(u => u && u.id != null) : null;
+  const IDX = !soon && window.JW_INDEX && Array.isArray(window.JW_INDEX[c.id]) ? window.JW_INDEX[c.id] : null;
+  if ((!live || !live.length) && IDX && IDX.length) units = IDX.map(u => ({ id: String(u.id), name: String(u.name || u.id), frac: 0, go: u.go || null }));
   if (live && live.length) units = live.map(u => ({ id: String(u.id), name: String(u.name || u.id), frac: Math.max(0, Math.min(1, +u.frac || 0)), go: u.go && typeof u.go === 'object' ? u.go : null }));
   if (!soon) units.forEach(u => { if (!u.go && GOMAP[c.id]) u.go = GOMAP[c.id](u.id); if (u.frac == null) u.frac = 0; });
   return { ...c, units, soon };
@@ -603,6 +655,61 @@ addEventListener('storage', e => { if (e.key === 'mt.due.done' || e.key === 'mt.
 /* a new day rolls the notes forward */
 setInterval(refreshDues, 10 * 60 * 1000);
 
+
+/* ---------- search: classes, every unit, deadlines, projects, books — jumps straight there ---------- */
+const S_KIND = { trainer: 'Trainer', unit: 'Unit', due: 'Due', project: 'Project', book: 'Book' };
+function searchItems() {
+  const out = [];
+  const add = (kind, title, sub, color, act, extra) => out.push({ kind, title, sub, color, act, hay: (title + ' ' + sub + ' ' + (extra || '')).toLowerCase() });
+  ['fa26', 'sp27', 'business', 'future'].forEach(k => { const b = bookInfo(k); add('book', b.title, b.sub, BOOK[k].c, () => openBook(k), 'book semester ' + k); });
+  const fdeU = (window.JW_INDEX && window.JW_INDEX.fde) || [], fdeLive = (SYNC.fde && SYNC.fde.list) || [];
+  add('trainer', CFG.sun.name, CFG.sun.code + ' · the master trainer', jewel(CFG.sun.color), () => launch(CFG.sun.trainer, 'fde'), 'fde lab brain forward deployed engineer');
+  (fdeLive.length ? fdeLive : fdeU).forEach(u => add('unit', String(u.name), CFG.sun.name, jewel(CFG.sun.color), () => launch(CFG.sun.trainer, 'fde', u.go), 'fde'));
+  CLASSES.forEach(c => {
+    const col = jewel(c.color), sem = (CFG.semesters.find(x => x.id === c.semester) || {}).name || '';
+    add('trainer', c.name, (c.code || '') + (sem ? ' · ' + sem : '') + (c.soon ? ' · coming soon' : ''), col, () => c.soon ? openBook(c.semester, c.id) : launch(c.trainer, c.id), c.sub || '');
+    if (!c.soon) c.units.forEach(u => add('unit', u.name, c.name + (u.frac >= 1 ? ' · mastered' : u.frac > 0 ? ' · ' + Math.round(u.frac * 100) + '%' : ''), col, () => launch(c.trainer, c.id, u.go), c.code || ''));
+  });
+  CFG.business.projects.forEach(p => add('project', p.name, CFG.business.name + (p.note ? ' · ' + p.note : ''), jewel(p.color || '#F0C75E'), () => p.file ? launch(p.file, p.id) : openBook('business', p.id), 'business client'));
+  allDues().filter(isOpen).forEach(x => add('due', x.t, x.o.name + ' · ' + whenText(x, true), x.o.color, () => openDue(x.id), (x.note || '') + ' deadline assignment due'));
+  return out;
+}
+function scoreOf(it, words) {
+  let sc = 0; const t = it.title.toLowerCase();
+  for (const w of words) { const i = it.hay.indexOf(w); if (i < 0) return -1; const ti = t.indexOf(w); sc += ti === 0 ? 40 : ti > 0 ? (/\W/.test(t[ti - 1]) ? 28 : 16) : 6; }
+  return sc + ({ trainer: 12, due: 9, project: 8, book: 6, unit: 0 })[it.kind] - Math.min(it.title.length, 60) / 20;
+}
+const hl = (t, words) => { let h = esc(t); words.forEach(w => { if (w.length > 1) h = h.replace(new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>'); }); return h; };
+let S_LIST = [], S_SEL = 0;
+function runSearch() {
+  const q = $('#sq').value.trim().toLowerCase(), F = $('#search');
+  document.body.classList.toggle('searching', !!q);
+  if (!q) { F.classList.remove('open'); S_LIST = []; return; }
+  const words = q.split(/\s+/).filter(Boolean);
+  S_LIST = searchItems().map(it => ({ it, s: scoreOf(it, words) })).filter(x => x.s >= 0).sort((a, b) => b.s - a.s).slice(0, 9).map(x => x.it);
+  S_SEL = 0;
+  $('#sres').innerHTML = S_LIST.length ? S_LIST.map((it, i) => '<button type="button" class="sr" role="option" id="sr' + i + '" aria-selected="' + (i === 0) + '" data-i="' + i + '" style="--k:' + esc(it.color) + '"><i></i><span><b>' + hl(it.title, words) + '</b><small>' + esc(it.sub) + '</small></span><em>' + S_KIND[it.kind] + '</em></button>').join('')
+    : '<div class="snone">Nothing matches “' + esc(q) + '”. Try a class, a unit (like “dictionaries”), a deadline or a client.</div>';
+  F.classList.add('open');
+}
+function pickSearch(i) { const it = S_LIST[i]; if (!it) return; $('#sq').value = ''; runSearch(); $('#sq').blur(); it.act(); }
+function moveSel(d) { if (!S_LIST.length) return; S_SEL = (S_SEL + d + S_LIST.length) % S_LIST.length; document.querySelectorAll('.sr').forEach((b, i) => b.setAttribute('aria-selected', i === S_SEL)); const el = $('#sr' + S_SEL); if (el) el.scrollIntoView({ block: 'nearest' }); $('#sq').setAttribute('aria-activedescendant', 'sr' + S_SEL); }
+$('#sq').addEventListener('input', runSearch);
+$('#sq').addEventListener('focus', () => { if ($('#sq').value.trim()) runSearch(); });
+$('#sq').addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown') { e.preventDefault(); moveSel(1); }
+  else if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
+  else if (e.key === 'Enter') { e.preventDefault(); pickSearch(S_SEL); }
+  else if (e.key === 'Escape') { e.stopPropagation(); $('#sq').value = ''; runSearch(); $('#sq').blur(); }
+});
+$('#sres').addEventListener('pointerdown', e => e.preventDefault());   /* keep focus while tapping a result */
+$('#sres').addEventListener('click', e => { const b = e.target.closest('.sr'); if (b) pickSearch(+b.dataset.i); });
+document.addEventListener('pointerdown', e => { if (!e.target.closest('#search')) $('#search').classList.remove('open'); });
+document.addEventListener('keydown', e => {
+  const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+  if ((e.key === '/' || (e.key.toLowerCase() === 'k' && (e.metaKey || e.ctrlKey))) && !$('#reader').classList.contains('show')) { e.preventDefault(); $('#sq').focus(); }
+});
+
 /* ---------- open-book reader: one trainer per spread, flip through ---------- */
 const BOOKCENTER = { fa26: [190, 365], sp27: [1090, 378], business: [165, 570], future: [1125, 575] };
 const BOOKCENTER_P = { fa26: [130, 630], sp27: [585, 625], business: [130, 955], future: [585, 960] };
@@ -685,12 +792,22 @@ function renderPage() {
   $('#rDots').innerHTML = Array.from({ length: n }, (_, i) => '<button type="button" data-go="' + i + '" aria-label="' + (i ? 'Page ' + i : 'Contents') + '"' + (i === page ? ' aria-current="true"' : '') + '></button>').join('');
 }
 function rise() { const h = $('#pgR .holo'); if (!h) return; h.classList.remove('up'); requestAnimationFrame(() => requestAnimationFrame(() => h.classList.add('up'))); }
+/* taps that land while a page is turning or the book is opening are remembered and run right after,
+   instead of being dropped (so "close" or "next" never feels ignored) */
+let pendingClose = false, pendingDir = 0;
+function settle() {
+  if (busy || !$('#reader').classList.contains('show')) { pendingClose = false; pendingDir = 0; return; }
+  if (pendingClose) { pendingClose = false; pendingDir = 0; closeBook(); }
+  else if (pendingDir) { const d = pendingDir; pendingDir = 0; flipTo(page + d); }
+}
 function flipTo(target) {
-  const n = pages(); if (busy || target === page || target < 0 || target >= n) return;
+  const n = pages();
+  if (busy) { if ($('#reader').classList.contains('show') && target !== page) pendingDir = target > page ? 1 : -1; return; }
+  if (target === page || target < 0 || target >= n) return;
   const fwd = target > page; busy = true; showUnits = false;
   const L = $('#pgL'), R = $('#pgR'), leaf = $('#leaf');
   L.classList.add('hide'); R.classList.add('hide');
-  const reveal = () => { L.classList.remove('hide'); R.classList.remove('hide'); rise(); busy = false; };
+  const reveal = () => { L.classList.remove('hide'); R.classList.remove('hide'); rise(); busy = false; setTimeout(settle, 0); };
   if (RED) { page = target; renderPage(); reveal(); return; }
   const v = fwd ? $('#tF') : $('#tB');
   setTimeout(() => {
@@ -727,7 +844,7 @@ function zoomTo(k) {
   st.style.transform = 'translate(-50%,-50%) translate(' + dx + 'px,' + dy + 'px) rotateX(0deg) rotateY(0deg) scale(' + z + ')';
 }
 function openBook(k, startId) {
-  if (busy) return; busy = true; readerKey = k; showUnits = false; close();
+  if (busy) return; busy = true; pendingClose = false; pendingDir = 0; readerKey = k; showUnits = false; close();
   if (vid && !vid.paused) vid.pause();
   document.querySelectorAll('#glow g, #glowP g').forEach(g => g.classList.toggle('on', g.dataset.g === k));
   zoomTo(k);
@@ -744,17 +861,19 @@ function openBook(k, startId) {
     r.classList.add('show'); r.setAttribute('aria-hidden', 'false'); fitReader(); renderPage();
     void r.offsetWidth;            /* flush styles so the fade always plays */
     requestAnimationFrame(() => { r.classList.add('in');
-      setTimeout(() => { busy = false; (viaKeys ? $('#rNext') : $('#rClose')).focus({ preventScroll: true }); }, RED ? 0 : 460); });
+      setTimeout(() => { busy = false; (viaKeys ? $('#rNext') : $('#rClose')).focus({ preventScroll: true }); settle(); }, RED ? 0 : 460); });
   });
 }
 function closeBook() {
-  const r = $('#reader'); if (!r.classList.contains('show') || busy) return; busy = true;
+  const r = $('#reader'); if (!r.classList.contains('show')) return;
+  if (busy) { pendingClose = true; return; }
+  busy = true; pendingDir = 0;
   /* the desk starts zooming out underneath while the book fades, so there's no dark gap */
   r.classList.remove('in'); zooming = false; apply();
   document.querySelectorAll('#glow g, #glowP g').forEach(g => g.classList.remove('on'));
   document.querySelectorAll('.turnv').forEach(v => { v.pause(); v.classList.remove('on'); });
   setTimeout(() => { r.classList.remove('show'); r.setAttribute('aria-hidden', 'true'); }, RED ? 0 : 460);
-  setTimeout(() => { $('#stage').classList.remove('zoom'); busy = false; if (motion && !document.hidden) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } }, RED ? 0 : 760);
+  setTimeout(() => { $('#stage').classList.remove('zoom'); busy = false; pendingClose = false; pendingDir = 0; if (motion && !document.hidden) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } }, RED ? 0 : 760);
 }
 $('#rClose').addEventListener('click', closeBook);
 document.addEventListener('click', e => {

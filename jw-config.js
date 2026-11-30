@@ -141,7 +141,7 @@ window.JW_CONFIG = {
     projects: [
       { id: 'pcm',    name: 'Perez Capital Management', note: 'Placeholder' },
       { id: 'ai-svc', name: 'AI Services · Miami',      note: 'Placeholder' },
-      { id: 'david',  name: 'David Banegas · Art Gallery', note: 'First client · open it on the computer version (claude.ai)', file: '', color: '#E8B949' },
+      { id: 'david',  name: 'David Banegas · Art Gallery', note: 'First client · Banegas Gallery 2050, 3D site + AI David', file: 'david/index.html', color: '#E8B949' },
       { id: 'pulse',  name: 'Pulse app',                note: 'Placeholder' }
     ]
   },
