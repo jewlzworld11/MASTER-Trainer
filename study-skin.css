@@ -1,0 +1,186 @@
+/* Jewlz World · Study skin for the class trainers (11/29/2026).
+   Loaded by cc-skin.js after cc-skin.css. Matches the Study desk: a photoreal night-library
+   backdrop per class (media/study-<id>.jpg), warm leather darks, lamp gold, Cinzel titles,
+   and the class's own hologram in the hero banner. Lesson content keeps its own colours. */
+html.cc {
+  --cc-bg: #0c0907; --cc-panel: #17110c; --cc-panel2: #1f1710; --cc-text: #f6eedf; --cc-muted: #cbb99b; --cc-line: #4a3820;
+  --cc-alt1: #f0c75e; --cc-gold: #f0c75e;
+  --cc-edge: color-mix(in srgb, #f0c75e 40%, transparent);
+  --cc-glow: color-mix(in srgb, var(--cc-main) 30%, transparent);
+  --cc-head: 'Cinzel', Georgia, serif;
+}
+html.cc { background: #0c0907 !important; }
+/* backdrop: the class's own scene in the night library, warm veil on top for reading */
+html.cc::before {
+  background:
+    linear-gradient(180deg, rgba(10, 7, 5, .08) 0%, rgba(10, 7, 5, .22) 38%, rgba(10, 7, 5, .62) 72%, rgba(10, 7, 5, .78) 100%),
+    var(--cc-bgimg, none) center 30% / cover no-repeat,
+    #0c0907 !important;
+}
+/* drop the old neon glow + circuit grid so the library scene shows through */
+html.cc::after { background: radial-gradient(120% 80% at 50% 35%, transparent 45%, rgba(6, 4, 3, .45) 100%) !important; }
+html.cc .cc-hero h1 { font-family: 'Cinzel', Georgia, serif !important; font-weight: 700 !important; text-transform: none !important; letter-spacing: .03em !important;
+  background: none !important; -webkit-text-fill-color: #f6eedf !important; color: #f6eedf !important; text-shadow: 0 2px 14px rgba(0, 0, 0, .7), 0 0 22px color-mix(in srgb, var(--cc-main) 35%, transparent) !important; }
+
+/* top bar + rail: dark leather with a gold hairline */
+.cc-top { background: linear-gradient(180deg, rgba(26, 18, 12, .96), rgba(12, 9, 7, .94)) !important; border-bottom: 1px solid rgba(240, 199, 94, .35) !important; box-shadow: 0 8px 30px rgba(0, 0, 0, .55) !important; }
+.cc-brand b { font-family: 'Cinzel', Georgia, serif !important; letter-spacing: .14em !important; color: #f0c75e !important; text-shadow: none !important; background: none !important; -webkit-text-fill-color: #f0c75e !important; }
+.cc-brand small { color: #cbb99b !important; }
+.cc-clock b { font-family: 'Cinzel', Georgia, serif !important; }
+.cc-tab { font-family: 'Exo 2', system-ui, sans-serif !important; letter-spacing: .08em !important; }
+.cc-tab[aria-current="page"] { background: color-mix(in srgb, var(--cc-main) 22%, rgba(26, 18, 12, .9)) !important; color: #fff !important; }
+html.cc .mt-strip { background: rgba(14, 10, 7, .92) !important; border-bottom: 1px solid rgba(240, 199, 94, .22) !important; }
+html.cc .mt-strip .mt-home { color: #f0c75e !important; border-color: rgba(240, 199, 94, .6) !important; box-shadow: none !important; font-family: 'Cinzel', Georgia, serif !important; }
+
+/* hero banner: leather panel, gold corners, hologram on the right */
+html.cc .cc-hero {
+  border: 1px solid rgba(240, 199, 94, .32) !important;
+  background:
+    linear-gradient(#f0c75e, #f0c75e) left top / 22px 2px no-repeat, linear-gradient(#f0c75e, #f0c75e) left top / 2px 22px no-repeat,
+    linear-gradient(#f0c75e, #f0c75e) right bottom / 22px 2px no-repeat, linear-gradient(#f0c75e, #f0c75e) right bottom / 2px 22px no-repeat,
+    radial-gradient(45% 90% at 70% 55%, color-mix(in srgb, var(--cc-main) 16%, transparent), transparent 70%),
+    linear-gradient(160deg, rgba(30, 21, 14, .72), rgba(14, 10, 7, .66)) !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .4) !important;
+}
+.cc-sub { color: #cbb99b !important; font-family: 'Cinzel', Georgia, serif !important; letter-spacing: .12em !important; }
+.cc-pill { border-color: rgba(240, 199, 94, .45) !important; color: #f6eedf !important; background: rgba(14, 10, 7, .6) !important; }
+.cc-pill.acc { border-color: var(--cc-main) !important; color: #fff !important; }
+.cc-orb.cc-holo { max-width: 300px; aspect-ratio: 1; }
+.cc-orb.cc-holo::before, .cc-orb.cc-holo .r, .cc-orb.cc-holo .r2, .cc-orb.cc-holo .r3, .cc-orb.cc-holo .r4 { display: none !important; }
+.cc-orb.cc-holo img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cc-main) 45%, transparent)); animation: cc-bob 5s ease-in-out infinite; }
+.cc-orb.cc-holo b { position: absolute; bottom: -4px; left: 0; right: 0; font: 700 13px/1 'Cinzel', Georgia, serif !important; letter-spacing: .2em !important; color: #f0c75e !important; text-shadow: 0 1px 6px #000 !important; }
+.cc-orb.cc-holo b small { color: #cbb99b !important; }
+@keyframes cc-bob { 50% { transform: translateY(-6px); } }
+
+/* bottom status bar */
+.cc-bottom { background: linear-gradient(180deg, rgba(20, 14, 10, .95), rgba(10, 7, 5, .98)) !important; border-top: 1px solid rgba(240, 199, 94, .3) !important; }
+.cc-home { font-family: 'Cinzel', Georgia, serif !important; }
+
+/* progress panel from mt-world.js */
+.mtp { background: linear-gradient(160deg, rgba(30, 21, 14, .72), rgba(14, 10, 7, .66)) !important; border-color: rgba(240, 199, 94, .35) !important; box-shadow: 0 14px 34px rgba(0, 0, 0, .4) !important; }
+.mtp-t { font-family: 'Cinzel', Georgia, serif !important; font-weight: 700 !important; letter-spacing: .02em !important; }
+.mtp-k { color: #f0c75e !important; }
+.mtp-btn { font-family: 'Cinzel', Georgia, serif !important; text-transform: none !important; letter-spacing: .06em !important; font-size: 13px !important; }
+.mtp-btn.alt { border-color: rgba(240, 199, 94, .5) !important; color: #f0c75e !important; }
+@media (prefers-reduced-motion: reduce) { .cc-orb.cc-holo img { animation: none; } }
+@media (max-width: 1100px) { html.cc .cc-hero:not(.cc-noside) > .cc-orb.cc-holo { display: grid; grid-column: 2; grid-row: auto; max-width: 180px; } }
+@media (max-width: 680px) { html.cc .cc-hero > .cc-orb.cc-holo { max-width: 150px; } }
+
+/* let the scene breathe above the first panel */
+html.cc .mtp { margin-top: clamp(80px, 22vh, 240px) !important; }
+@media (max-width: 680px) { html.cc .mtp { margin-top: 34vh !important; } }
+
+/* =====================================================================
+   INSIDE THE TRAINERS: every trainer builds its cards from :root colour settings.
+   html.cc outranks :root, so these swap the old neon-on-indigo for leather, gold and jewel tones
+   in all six trainers at once. Lessons, logic and saved progress are untouched.
+   ===================================================================== */
+html.cc:not(#_z) {
+  /* :not(#_z) lifts these above cc-skin.css, which loads later in the page */
+  /* jewel tones (replace the neons) */
+  --j-rose: #E39A7F; --j-amber: #E8A33D; --j-emerald: #4CC9A0; --j-sapphire: #74A9F0; --j-amethyst: #B08AE8; --j-ruby: #E0605A; --j-gold: #F0C75E;
+  /* leather + parchment ink */
+  --l-bg: #0d0907; --l-panel: rgba(27, 19, 13, .9); --l-panel2: rgba(36, 26, 17, .92); --l-sunk: rgba(14, 10, 7, .9);
+  --l-line: #4f3b22; --l-text: #f4ead8; --l-muted: #cdb995; --l-dim: #9c8a6c; --l-dark: #1a1009;
+  --l-serif: 'Cinzel', Georgia, serif;
+
+  /* python, math, fde, ethics share n1..n7 */
+  --n1: var(--j-rose); --n2: var(--j-amber); --n3: var(--j-emerald); --n4: var(--j-sapphire); --n5: var(--j-amethyst); --n6: var(--j-ruby); --n7: var(--j-gold);
+  --on-neon: var(--l-dark); --on-corner: var(--l-dark); --hl-ink: var(--l-dark);
+  /* surfaces */
+  --bg: var(--l-bg); --canvas: var(--l-bg); --dark: var(--l-dark);
+  --panel: var(--l-panel); --panel-2: var(--l-panel2); --surface: var(--l-panel); --card: var(--l-panel); --ledger: var(--l-panel2);
+  --sunk: var(--l-sunk); --code-bg: #0f0b08; --out-bg: #120d09;
+  /* text + lines */
+  --text: var(--l-text); --ink: var(--l-text); --muted: var(--l-muted); --ink-2: var(--l-muted); --ink-3: var(--l-dim); --dim: var(--l-dim);
+  --line: var(--l-line); --rule: var(--l-line); --next: var(--l-dim); --cm: #9c8a6c;
+  /* business palette */
+  --lime: var(--j-gold); --yellow: #F5D98A; --mint: var(--j-emerald); --peri: var(--j-sapphire); --violet: var(--j-amethyst); --pink: var(--j-rose); --orange: var(--j-amber);
+  /* writing room palette */
+  --teal: var(--j-emerald); --sky: var(--j-sapphire); --gold: var(--j-gold); --red: var(--j-ruby);
+  /* headings in the book serif (body text stays easy to read) */
+  --font-head: var(--l-serif); --font-display: var(--l-serif); --head: var(--l-serif);
+  /* the frame's own glass, wells and fonts */
+  --v3-glass: rgba(27, 19, 13, .86); --v3-glass2: rgba(36, 26, 17, .9); --v3-well: #0c0806; --v3-line: #4f3b22;
+  --cc-bg: #0d0907; --cc-panel: #1b130d; --cc-panel2: #241a11; --cc-text: #f4ead8; --cc-muted: #cdb995; --cc-line: #4f3b22; --cc-ok: #4CC9A0;
+  --cc-head: var(--l-serif); --cc-ui: 'Atkinson Hyperlegible', 'Inter', system-ui, -apple-system, sans-serif;
+  --paper: var(--l-bg); --grid: transparent;
+}
+/* the writing room has a few panels with fixed indigo colours */
+html.cc[style*="--cc-main"] body [style*="21,16,51"] { background: var(--l-panel) !important; }
+/* headings: calm cream with a little warmth instead of rainbow neon */
+html.cc main h1, html.cc main h2, html.cc main h3, html.cc .lv strong, html.cc .card h3 { font-family: var(--l-serif); letter-spacing: .02em; }
+html.cc main h1, html.cc main h2 { -webkit-text-fill-color: currentColor; }
+/* soft leather depth on panels that use the shared card colour */
+html.cc ::selection { background: var(--j-gold); color: var(--l-dark); }
+
+/* ---------- leather + gold pass on everything cc-skin.css hard-codes in indigo ---------- */
+html.cc:not(#_z) :is(.block, .card, .panel, .qcard, .card-sec, .case, .nbox, .concept, .chunk, .callout, .box, .tile, .fighter-tile, .era, .step, .world, .remember, .notice, .info, .compare, .matrix, .opt, .choice, .rung, .term, .stat, .flag, .facts, .wex, .results, .mockintro, .tst, .test, .entry, .jrow, .upnext, .phase, .lsum, .goal, .target, .nextbar, .road-step, .road-steps > *, .pj-box, .review, .practice, .write, .side, .row, .level-head, .levels > *, .roster > *, .lv, .start, .q):not(.cc-top *, .cc-bottom *, .cc-hero, .mb-board *, .mtv-ui *, .mt-strip *, button.btn) {
+  background-color: transparent;
+  background-image: linear-gradient(180deg, color-mix(in srgb, var(--v3-k, #F0C75E) 7%, rgba(30, 21, 14, .88)), rgba(20, 14, 9, .86) 75%);
+  border-color: color-mix(in srgb, var(--v3-k, #F0C75E) 45%, #4f3b22);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(240, 199, 94, .14), inset 0 0 22px color-mix(in srgb, var(--v3-k, #F0C75E) 5%, transparent);
+}
+html.cc:not(#_z) :is(.block, .card, .panel, .qcard, .chunk, .card-sec, .concept) :is(.opt, .choice, .term, .tile, .stat, .step, .rung, .flag, .row, .entry, .jrow, .box) {
+  background-image: linear-gradient(180deg, color-mix(in srgb, var(--v3-k, #F0C75E) 5%, rgba(14, 10, 7, .6)), rgba(14, 10, 7, .6));
+  box-shadow: inset 0 0 0 1px rgba(240, 199, 94, .08);
+}
+html.cc:not(#_z) :is(.opt, .choice, .tile, .fighter-tile, .rung, .term, .lv):is(:hover, :focus-visible):not(.cc-top *, .mb-board *) {
+  box-shadow: 0 0 0 1px rgba(240, 199, 94, .55), 0 0 18px rgba(240, 199, 94, .28);
+}
+/* code wells, inputs, pills, chips: dark walnut instead of indigo */
+html.cc:not(#_z) :is(pre, .code, .src, .editor, .console, .dx-code, .dx-out, .code-in, .cdisp, .cscreen):not(td, th, tr, code, .cc-top *, .mb-board *, .mtv-ui *, pre *, .code *, .editor *, .console *, .ln *) {
+  background-color: #0f0b08; box-shadow: inset 0 0 0 1px #4f3b22, 0 6px 16px rgba(0, 0, 0, .5);
+}
+html.cc:not(#_z) :is(input[type="text"], input[type="number"], input[type="search"], input:not([type]), textarea, select):not(.cc-top *, .mb-board *, .mtv-ui *) {
+  background-color: #120d09; color: #f4ead8; border-color: #5a4427;
+}
+html.cc:not(#_z) :is(input, textarea, select):focus-visible:not(.cc-top *, .mb-board *) { border-color: #F0C75E; box-shadow: 0 0 0 1px #F0C75E, 0 0 14px rgba(240, 199, 94, .35); }
+html.cc:not(#_z) .cc-pill { background: rgba(20, 14, 9, .7); border-color: #5a4427; }
+html.cc:not(#_z) .cc-pill.acc { background: color-mix(in srgb, var(--cc-main) 12%, rgba(20, 14, 9, .7)); }
+html.cc:not(#_z) .cc-stat { border-color: rgba(240, 199, 94, .45); background: rgba(240, 199, 94, .08); }
+html.cc:not(#_z) .mt-strip { background: rgba(14, 10, 7, .92); }
+html.cc:not(#_z) [style*="11,8,34"], html.cc:not(#_z) [style*="11, 8, 34"], html.cc:not(#_z) [style*="21,16,51"], html.cc:not(#_z) [style*="21, 16, 51"] { background: rgba(20, 14, 9, .8) !important; }
+/* headings: book serif with a soft warm glow, never a rainbow */
+html.cc:not(#_z) :is(h1, h2, h3):not(.cc-top *, .cc-bottom *, .mb-board *, .mtv-ui *) {
+  font-family: var(--l-serif); font-weight: 700; text-shadow: 0 1px 0 rgba(0, 0, 0, .6), 0 0 12px color-mix(in srgb, currentColor 22%, transparent);
+}
+html.cc:not(#_z) :is(.btn, .gd-btn, .seg-btn, .tab, .utab, .tabs > button, .nav-row > button, th, .eyebrow, .kicker, .card-num, .step-tag):not(.cc-top *, .cc-bottom *, .mb-board *, .mtv-ui *) { font-family: var(--l-serif); }
+html.cc:not(#_z) :is(.btn, .gd-btn, .seg-btn):not(.cc-top *, .cc-bottom *, .mb-board *, .mtv-ui *) { box-shadow: 0 4px 12px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 240, 200, .25); }
+html.cc:not(#_z) :is(.meter-fill, .mbar > *, .sc-bar > *, .dx-bar > *, .done-bar > *, .fresh-bar > *, .loopbar > *, .bar > i, .bar > span, .bar > div) { box-shadow: 0 0 8px color-mix(in srgb, currentColor 40%, transparent); }
+html.cc:not(#_z) table:not(.cc-top *, .mb-board *) td { border-color: #3d2e1b; }
+html.cc:not(#_z) :is(.cc-side .stats > span, .cc-side.stats > span, .cc-side.why > div) { background: rgba(20, 14, 9, .78); color: var(--l-muted); }
+
+/* ---------- floating Menu + Sections buttons and their pop-up boards ---------- */
+html.cc:not(#_z) .mb-fab { color: #1a1009; font-family: var(--l-serif); letter-spacing: .1em;
+  background: linear-gradient(180deg, #f6d987, #c9963a); box-shadow: 0 6px 18px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 246, 214, .7); }
+html.cc:not(#_z) .mb-fab b { background: #1a1009; color: #f0c75e; }
+html.cc:not(#_z) .mt-fab { border-color: rgba(240, 199, 94, .6); color: #f0c75e; background: rgba(20, 14, 9, .9); box-shadow: 0 6px 16px rgba(0, 0, 0, .5); font-family: var(--l-serif); }
+html.cc:not(#_z) .mt-sheet { background: rgba(8, 5, 3, .7); }
+html.cc:not(#_z) .mt-menu { background: #1b130d; border-color: rgba(240, 199, 94, .55); box-shadow: 0 14px 34px rgba(0, 0, 0, .6); }
+html.cc:not(#_z) .mt-menu a { color: #f4ead8; }
+html.cc:not(#_z) .mt-menu a:hover, html.cc:not(#_z) .mt-menu a:focus-visible { background: #2a1e13; }
+html.cc:not(#_z) .mt-menu a small { color: #cdb995; }
+html.cc:not(#_z) .mt-menu .mt-h { color: #f0c75e; font-family: var(--l-serif); }
+html.cc:not(#_z) .mb-board { background: radial-gradient(70% 50% at 50% 0%, rgba(240, 199, 94, .12), transparent 70%), rgba(10, 7, 5, .96); color: #f4ead8; }
+html.cc:not(#_z) .mb-hd h2 { font-family: var(--l-serif); background: linear-gradient(180deg, #fff6dc, #f0c75e 60%, #b8862f); -webkit-background-clip: text; background-clip: text; filter: drop-shadow(0 2px 6px rgba(0, 0, 0, .6)); }
+html.cc:not(#_z) .mb-hd p { color: #cdb995; }
+html.cc:not(#_z) .mb-x { border-color: #5a4427; color: #f0c75e; }
+html.cc:not(#_z) .mb-cmd { background: #120d09; border-color: #4f3b22; color: #f0c75e; }
+html.cc:not(#_z) .mb-cmd i { color: #9c8a6c; }
+html.cc:not(#_z) .mb-sec { color: #cdb995; font-family: var(--l-serif); }
+html.cc:not(#_z) .mb-sec::after { background: linear-gradient(90deg, #5a4427, transparent); }
+html.cc:not(#_z) .mb-t { background: linear-gradient(160deg, color-mix(in srgb, var(--c) 10%, #1e150e), #140e09 70%); border-color: color-mix(in srgb, var(--c) 60%, #4f3b22);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(240, 199, 94, .12); }
+html.cc:not(#_z) .mb-t .n b { color: #1a1009; }
+
+/* Up next button in the progress panel */
+html.cc:not(#_z) .mtp-btn.mtp-next { color: #1a1009 !important; border-color: #d4a24a !important; background: linear-gradient(180deg, #f8e2a0, #d4a24a) !important; box-shadow: 0 4px 12px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 250, 230, .8) !important; }
+html.cc:not(#_z) .mtp-btn.mtp-next:hover, html.cc:not(#_z) .mtp-btn.mtp-next:focus-visible { filter: brightness(1.08); }
+
+/* ---------- smoothness (11/29): no live blur behind cards. Cards are already solid leather, and the blur made
+   the browser redo every card on every animation frame, which is what made scrolling and page changes stutter. ---------- */
+html.cc:not(#_z) :is(.block, .card, .panel, .qcard, .card-sec, .case, .nbox, .concept, .chunk, .callout, .box, .tile, .fighter-tile, .era, .step, .world, .remember, .notice, .info, .compare, .matrix, .opt, .choice, .rung, .term, .stat, .flag, .facts, .wex, .results, .mockintro, .tst, .test, .entry, .jrow, .upnext, .phase, .lsum, .goal, .target, .nextbar, .road-step, .road-steps > *, .pj-box, .review, .practice, .write, .side, .row, .level-head, .levels > *, .roster > *, .lv, .start, .q, .mtp, .cc-hero, .cc-bottom, .cc-top, .mt-strip, .mb-board) {
+  -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+}
+html.cc:not(#_z) .mb-board { background: radial-gradient(70% 50% at 50% 0%, rgba(240, 199, 94, .12), transparent 70%), rgba(10, 7, 5, .985); }

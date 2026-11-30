@@ -3,12 +3,15 @@
    - Online: this app's own pages and scripts always come fresh from the server (network first),
      so updates show up the first time you open the app. Offline: the saved copy is used.
    - Bump VERSION whenever the files change. */
-const VERSION = 'mt-2026-11-29a';
+const VERSION = 'mt-2026-11-29b';
 const LOCAL = [
-  './', 'index.html', 'hub.html', 'classic.html', 'nav.js', 'mt-world.js', 'theme.css', 'manifest.webmanifest', 'mt-progress.js', 'cc-skin.css', 'cc-skin.js', 'mt-voice.js', 'mt-board.js',
+  './', 'index.html', 'hub.html', 'classic.html', 'nav.js', 'mt-world.js', 'jw-config.js', 'jw-deadlines.js', 'study-skin.css', 'theme.css', 'manifest.webmanifest', 'mt-progress.js', 'cc-skin.css', 'cc-skin.js', 'mt-voice.js', 'mt-board.js',
   'fde-lab.html', 'python-output.html', 'math-placement.html', 'ai-business.html', 'ethics-octagon.html', 'english-writing.html',
   'miami-backdrop.svg', 'bg-home.jpg', 'bg-fde.jpg', 'bg-python.jpg', 'bg-math.jpg', 'bg-business.jpg', 'bg-ethics.jpg',
   'card-fde.jpg', 'card-python.jpg', 'card-math.jpg', 'card-business.jpg', 'card-ethics.jpg',
+  // the study desk: desk photos + every class hologram (other photos and the videos save the first time you see them)
+  'media/desk.jpg', 'media/desk-phone.jpg', 'media/turn-mask.png',
+  'media/holo-ai-svc.webp', 'media/holo-business.webp', 'media/holo-cai1001c.webp', 'media/holo-cgs1540c.webp', 'media/holo-cts1145.webp', 'media/holo-david.webp', 'media/holo-english.webp', 'media/holo-ethics.webp', 'media/holo-fde.webp', 'media/holo-locked.webp', 'media/holo-math.webp', 'media/holo-pcm.webp', 'media/holo-pos2041.webp', 'media/holo-pulse.webp', 'media/holo-python.webp',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-48.png',
   // the 3D engine now ships with the app (no outside site needed to open the galaxy)
   'vendor/three/build/three.module.min.js',
@@ -68,12 +71,13 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   const local = url.origin === self.location.origin;
   if (!local && !SAVE_FROM.includes(url.hostname)) return;
+  if (req.headers.has('range')) return;   // videos stream in pieces; the Cache API can't save partial answers, so let the browser handle them
   e.respondWith((async () => {
     const c = await caches.open(VERSION);
     const key = local ? url.pathname.endsWith('/') ? url.pathname + 'index.html' : req.url.split('#')[0].split('?')[0] : req.url;
     const hit = await c.match(key) || await c.match(req, { ignoreSearch: local });
     const fresh = fetch(local ? new Request(req.url, { cache: 'no-cache', credentials: 'same-origin' }) : req)
-      .then(r => { if (r && (r.ok || r.type === 'opaque')) c.put(key, r.clone()); return r; }).catch(() => null);
+      .then(r => { if (r && (r.status === 200 || r.type === 'opaque')) c.put(key, r.clone()).catch(() => {}); return r; }).catch(() => null);
     if (hit && !local) { e.waitUntil(fresh); return hit; }            // fonts and engines: saved copy first
     if (hit) {                                                        // app files: fresh copy first, saved copy if slow or offline
       const r = await Promise.race([fresh, new Promise(ok => setTimeout(() => ok(null), 4000))]);
