@@ -279,11 +279,6 @@ main { padding: 0 22px 120px calc(var(--rail) + 22px); max-width: 1680px; margin
   "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
 } }
 </script>
-<meta name="theme-color" content="#0B0822">
-<meta name="mobile-web-app-capable" content="yes">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="favicon-48.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <div class="bg" aria-hidden="true"></div>
@@ -796,18 +791,6 @@ function draw(t) {
   composer.render();
 }
 if (RM) draw(0); else (function loop(t) { if (vis && !document.hidden) draw(t); requestAnimationFrame(loop); })(0);
-</script>
-<script>
-/* App mode: save everything for offline use. */
-if ('serviceWorker' in navigator) addEventListener('load', function () {
-  // when a new version of the app takes over, reload once so you see it right away
-  var hadSW = !!navigator.serviceWorker.controller, reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', function () { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
-  navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
-    var list = performance.getEntriesByType('resource').map(function (e) { return e.name; });
-    if (reg.active) reg.active.postMessage({ save: list });
-  }).catch(function () {});
-});
 </script>
 </body>
 </html>

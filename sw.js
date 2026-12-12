@@ -3,7 +3,7 @@
    - Online: this app's own pages and scripts always come fresh from the server (network first),
      so updates show up the first time you open the app. Offline: the saved copy is used.
    - Bump VERSION whenever the files change. */
-const VERSION = 'mt-2026-11-30b';
+const VERSION = 'mt-2026-12-12d';
 const LOCAL = [
   './', 'index.html', 'hub.html', 'classic.html', 'nav.js', 'mt-world.js', 'jw-config.js', 'jw-deadlines.js', 'study-skin.css', 'theme.css', 'manifest.webmanifest', 'mt-progress.js', 'cc-skin.css', 'cc-skin.js', 'mt-voice.js', 'mt-board.js',
   'fde-lab.html', 'python-output.html', 'math-placement.html', 'ai-business.html', 'ethics-octagon.html', 'english-writing.html',
@@ -12,6 +12,8 @@ const LOCAL = [
   // the study desk: desk photos + every class hologram (other photos and the videos save the first time you see them)
   'media/desk.jpg', 'media/desk-phone.jpg', 'media/turn-mask.png',
   'media/holo-ai-svc.webp', 'media/holo-business.webp', 'media/holo-cai1001c.webp', 'media/holo-cgs1540c.webp', 'media/holo-cts1145.webp', 'media/holo-david.webp', 'media/holo-english.webp', 'media/holo-ethics.webp', 'media/holo-fde.webp', 'media/holo-locked.webp', 'media/holo-math.webp', 'media/holo-pcm.webp', 'media/holo-pos2041.webp', 'media/holo-pulse.webp', 'media/holo-python.webp',
+  // Spring 2027 to Spring 2028 class trainers
+  'ct.css', 'ct-engine.js', 'media/desk-wide.jpg', 'media/loop-mask-desk.png', 'media/loop-mask-phone.png', 'cai1001c.html', 'cai2100c.html', 'cai2300c.html', 'cai2820c.html', 'cai2840c.html', 'cgs1060c.html', 'cgs1540c.html', 'cts1120.html', 'cts1145.html', 'cts1800.html', 'mac1105.html', 'mad2104.html', 'phi2010.html', 'phy1020.html', 'pos2041.html', 'spc2608.html', 'sta2023.html', 'ct-data/cai1001c.js', 'ct-data/cai2100c.js', 'ct-data/cai2300c.js', 'ct-data/cai2820c.js', 'ct-data/cai2840c.js', 'ct-data/cgs1060c.js', 'ct-data/cgs1540c.js', 'ct-data/cts1120.js', 'ct-data/cts1145.js', 'ct-data/cts1800.js', 'ct-data/mac1105.js', 'ct-data/mad2104.js', 'ct-data/phi2010.js', 'ct-data/phy1020.js', 'ct-data/pos2041.js', 'ct-data/spc2608.js', 'ct-data/sta2023.js', 'media/holo-cai2100c.webp', 'media/holo-cai2300c.webp', 'media/holo-cai2820c.webp', 'media/holo-cai2840c.webp', 'media/holo-cgs1060c.webp', 'media/holo-cts1120.webp', 'media/holo-cts1800.webp', 'media/holo-mac1105.webp', 'media/holo-mad2104.webp', 'media/holo-phi2010.webp', 'media/holo-phy1020.webp', 'media/holo-spc2608.webp', 'media/holo-sta2023.webp', 'media/holo-twin.webp',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-48.png',
   // David Banegas's gallery page (the videos save the first time you watch them)
   'david/index.html', 'jw-index.js', 'vendor/three/examples/jsm/objects/Reflector.js',

@@ -1,7 +1,8 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Master Trainer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,37 +30,52 @@
 :root{color-scheme:dark;--bg:#07060a;--ink:#f3eee4;--dim:#b9ad98;--gold:#f0c75e;--cyan:#57d8ff;--line:rgba(240,199,94,.28)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:15px/1.5 'Exo 2',system-ui,sans-serif;overflow:hidden}
+/* the desk picture is bigger than the screen on purpose; body clips it so phones never widen the page sideways (seen after rotating) */
+body{position:relative;overflow:clip}#reader{overflow:hidden}
 #view{position:fixed;inset:0;overflow:hidden;perspective:1400px;background:radial-gradient(ellipse at 50% 45%,#2a1a10 0%,#0b0709 70%)}
 #stage{position:absolute;left:50%;top:50%;transform-origin:50% 50%;will-change:transform}
-#stage img,#stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+/* the loop was filmed from this exact picture (locked frame by frame); the books themselves stay still */
+#stage video{position:absolute;left:0;width:100%;top:4.412%;height:84.706%;object-fit:fill;display:block;-webkit-mask:url(media/loop-mask-desk.png) 0 0/100% 100% no-repeat;mask:url(media/loop-mask-desk.png) 0 0/100% 100% no-repeat}
+body.phone #stage video{top:8.789%;height:80.566%;-webkit-mask-image:url(media/loop-mask-phone.png);mask-image:url(media/loop-mask-phone.png)}
 #stage video{opacity:0;transition:opacity .8s}
+/* wide screens: the same room continues left and right (same photo, extended), so the view can pull back
+   without dark side bars. The real desk photo sits on top with soft edges that melt into it. */
+#stage #wide{left:-36.523%;right:auto;width:173.047%;top:-31.029%;bottom:auto;height:131.029%;max-width:none;max-height:none;opacity:0;transition:opacity .3s}
+body.phone #stage #wide{display:none}
+/* phones: when the picture is a little narrower than the screen (short screens with browser bars showing), the room continues
+   on each side as a mirror of the picture's own edge, so there are never empty bands. Not tappable, desktop never shows it. */
+#stage img.mir{display:none;pointer-events:none;width:100%;max-width:none}
+body.phone #stage img.mir{display:block;transform:scaleX(-1)}
+#stage #mirL{left:-100%;right:auto}#stage #mirR{left:100%;right:auto}
+body.wideok #stage #wide{opacity:1}
+body.wideok:not(.phone) #still{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent)}
+body.wideok:not(.phone) #stage video{-webkit-mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-composite:source-in;mask-composite:intersect}
 #stage video.on{opacity:1}
 #hot{position:absolute;inset:0;width:100%;height:100%}
 .hs{fill:transparent;stroke:none;cursor:pointer;outline:none}
-#ambient{position:fixed;inset:-6%;background:url(media/desk.jpg) center/cover no-repeat;filter:blur(28px) brightness(.38) saturate(1.1)}
-/* always-on energy: light travels from each book INTO the FDE chip (paths run book -> chip) */
-.flow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
-.flow path{fill:none;stroke:var(--fc);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:10 70;opacity:.85;filter:drop-shadow(0 0 4px var(--fc));animation:flow 1.9s linear infinite}
-@media (prefers-reduced-motion:reduce){.flow path{animation:none;opacity:0}}
+#ambient{position:fixed;inset:-6%;background:url(media/desk.jpg) center/cover no-repeat;filter:blur(24px) brightness(.62) saturate(1.1)}
 #glow,#glowP{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;mix-blend-mode:screen}
 #hotP{position:absolute;inset:0;width:100%;height:100%}
 body:not(.phone) .phoneonly{display:none}body.phone .deskonly{display:none}
 body.phone #tags{display:none}
-#glow g,#glowP g{opacity:0;transition:opacity .35s ease}
-#glow g.on,#glowP g.on{opacity:1}
-#glow .area,#glowP .area{fill:var(--c);opacity:.3;filter:url(#soft)}
+/* hover: the real book (or brain) brightens a touch with a soft bloom in its own colors */
+#glow>g,#glowP>g{opacity:0;transition:opacity .45s ease}
+#glow>g.on,#glowP>g.on{opacity:.8}
+#glow>g.fdeg.on,#glowP>g.fdeg.on{opacity:.4}
 #glow .wire,#glowP .wire{fill:none;stroke:var(--c);stroke-width:9;stroke-linecap:round;stroke-linejoin:round;opacity:.75;filter:url(#halo)}
-#glow .pulse,#glowP .pulse{fill:none;stroke:#fff8e6;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:14 66;opacity:.95;filter:url(#halo)}
-#glow g.on .pulse,#glowP g.on .pulse{animation:flow 1.1s linear infinite}
-@keyframes flow{from{stroke-dashoffset:0}to{stroke-dashoffset:-80}}
+#glow .pulse,#glowP .pulse{fill:none;stroke:#fff8e6;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22 78;stroke-dashoffset:22;opacity:0;filter:url(#halo)}
+
 @media (prefers-reduced-motion:reduce){#glow g.on .pulse,#glowP g.on .pulse{animation:none}}
 .tag{position:absolute;transform:translate(-50%,-100%);pointer-events:none;padding:5px 10px;border-radius:8px;background:rgba(8,6,10,.78);border:1px solid var(--c);color:var(--ink);font:600 12.5px 'Exo 2',sans-serif;white-space:nowrap;opacity:.0;transition:opacity .2s}
 .tag b{font:700 12px Cinzel,serif;letter-spacing:.06em;color:var(--c);margin-right:6px}
-.tag.show,.touch .tag{opacity:1}
+.tag.show{opacity:1}   /* touch screens used to show all six at once; on small or zoomed-out desks they piled up */
 .hud{position:fixed;z-index:5}
 #brand{top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));padding:10px 14px;border-radius:12px;background:rgba(8,6,10,.62);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #brand b{display:block;font:700 16px Cinzel,serif;letter-spacing:.16em;color:var(--gold)}
 #brand small{display:block;margin-top:5px;color:var(--dim);font-size:12.5px}
+/* phone: the two buttons sit under the title panel, so they never cover the sign at the top right */
+body.phone #actions{top:calc(max(12px,env(safe-area-inset-top)) + 62px);left:max(12px,env(safe-area-inset-left));right:auto;justify-content:flex-start}
 .meter{height:5px;border-radius:3px;background:rgba(255,255,255,.14);margin-top:6px;overflow:hidden;width:200px}
 .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--cyan))}
 #actions{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:60vw}
@@ -92,16 +108,16 @@ body.phone #tags{display:none}
 .unit em{margin-left:auto;font-style:normal;color:var(--dim);font-size:11.5px}
 .enter{margin:0 12px 12px;width:calc(100% - 24px);justify-content:center;border-color:var(--k);color:var(--k);min-height:44px}
 /* ---- open-book reader: zoom in, book opens, flip page by page, one trainer per spread ---- */
-#stage.zoom{transition:transform .7s cubic-bezier(.6,0,.3,1)}
-#reader{position:fixed;inset:0;z-index:7;display:none;background:transparent;opacity:0;transition:opacity .45s ease}
+#stage.zoom{transition:transform .55s cubic-bezier(.5,0,.25,1)}
+#reader{position:fixed;inset:0;z-index:7;display:none;background:transparent;opacity:0;transition:opacity .3s ease}
 #reader.show{display:block}
 #reader.in{opacity:1}
 #reader .fade{position:absolute;inset:0}
 #rAmb{position:absolute;inset:-6%;background:center/cover no-repeat;filter:blur(28px) brightness(.55)}
 #rStage{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);perspective:2200px}
-#rBook{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+#rBook{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);transition:transform .55s cubic-bezier(.2,.8,.2,1)}
 #reader.in #rBook{transform:none}
-.pg{position:absolute;transition:opacity .22s ease}
+.pg{position:absolute;transition:opacity .16s ease}
 .pg.hide{opacity:0}
 /* left page: printed on the parchment, no boxes */
 #pgL{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 2%;color:#3a2410;overflow-y:auto;overflow-x:hidden;scrollbar-width:none}
@@ -120,6 +136,7 @@ body.phone #tags{display:none}
 .nxt{margin:3% 0 0;font:italic 500 clamp(11px,1.05vw,16px)/1.4 Georgia,serif;color:#4a2e12;max-width:90%}
 .nxt b{font-style:normal}
 .acts{display:flex;gap:6%;justify-content:center;margin-top:5%;width:100%}
+.acts{flex-wrap:wrap;row-gap:6px}
 .ink{all:unset;cursor:pointer;font:700 clamp(10px,1vw,15px)/1 Cinzel,serif;letter-spacing:.08em;color:#6b3f0e;padding:2% 1%;border-bottom:2px solid #b8914a;white-space:nowrap}
 .ink:hover,.ink:focus-visible{color:#9a5a12;border-bottom-color:#6b3f0e}
 .ulist{margin-top:4%;width:100%;max-height:34%;overflow:auto;display:flex;flex-direction:column;gap:1px;text-align:left;scrollbar-width:thin}
@@ -139,24 +156,26 @@ body.phone #tags{display:none}
 #pgR.tocpage::-webkit-scrollbar{display:none}
 /* right page: the hologram itself, nothing behind it */
 #pgR{overflow:visible}
-.holo{all:unset;cursor:pointer;position:absolute;left:4%;right:4%;bottom:12%;height:122%;display:flex;align-items:flex-end;justify-content:center}
+.holo{all:unset;cursor:pointer;position:absolute;left:-7%;right:-7%;top:-22%;bottom:9%;display:flex;align-items:flex-end;justify-content:center}
 .holo .rise{display:flex;align-items:flex-end;justify-content:center;width:100%;height:100%;transform-origin:50% 100%;transform:translateY(14%) scale(.4);opacity:0;filter:brightness(1.9) saturate(.6);
-  transition:transform .9s cubic-bezier(.2,1.25,.35,1),opacity .35s ease,filter 1.1s ease}
+  transition:transform .5s cubic-bezier(.2,1.2,.35,1),opacity .2s ease,filter .55s ease}
 .holo.up .rise{transform:none;opacity:1;filter:none}
+/* while a book is opening/open, the sticky notes and hover tags step aside instead of flying at the screen */
+#notes,#tags{transition:opacity .2s ease}
+body.reading #notes,body.reading #tags{opacity:0;pointer-events:none}
 .holo .bob{display:flex;align-items:flex-end;justify-content:center;width:100%;height:100%}
 .holo.up .bob{animation:bob 4.5s ease-in-out .9s infinite}
 @keyframes bob{50%{transform:translateY(-2.2%)}}
-.holo img{max-width:100%;max-height:100%;object-fit:contain;transition:transform .25s ease,filter .25s ease}
-.holo:hover img,.holo:focus-visible img{transform:scale(1.04);filter:drop-shadow(0 0 16px var(--k)) brightness(1.06)}
+.holo img{width:100%;height:100%;object-fit:contain;object-position:50% 100%;transition:transform .25s ease,filter .25s ease}
+.holo:hover img,.holo:focus-visible img{transform:scale(1.02);filter:drop-shadow(0 0 10px rgba(255,236,200,.45)) brightness(1.1)}
 .holo:focus-visible{outline:none}
-.tapnote{position:absolute;left:0;right:0;bottom:4%;text-align:center;font:italic 600 clamp(10px,.95vw,14px) Georgia,serif;color:#5e3c14;opacity:0;transition:opacity .4s .8s}
+.tapnote{position:absolute;left:0;right:0;bottom:2%;text-align:center;font:italic 600 clamp(10px,.95vw,14px) Georgia,serif;color:#5e3c14;opacity:0;transition:opacity .4s .8s}
 .holo.up ~ .tapnote{opacity:1}
 /* page turn: a real filmed page turn (one clip for every book), masked to the pages so each book keeps its own cover */
 .turnv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none;
   -webkit-mask-image:url(media/turn-mask.png);mask-image:url(media/turn-mask.png);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 .turnv.on{opacity:1}
 .turnv{transition:opacity .12s linear}
-#reader.portrait .turnv{object-position:71% 50%}
 /* old css page (unused, kept as fallback) */
 #leaf{position:absolute;transform-style:preserve-3d;transform-origin:0 50%;pointer-events:none;display:none}
 #leaf .f,#leaf .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background-repeat:no-repeat}
@@ -175,11 +194,19 @@ body.phone #tags{display:none}
 #toast{position:fixed;left:50%;bottom:70px;transform:translate(-50%,20px);z-index:12;padding:10px 16px;border-radius:10px;background:rgba(8,6,10,.9);border:1px solid var(--line);color:var(--ink);font-size:14px;opacity:0;transition:.25s;pointer-events:none}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 /* phones: one page at a time, hologram on top, words below, swipe to flip */
-#reader.portrait #rBook{object-position:71% 50%}
-#reader.portrait #pgR{left:8%!important;width:84%!important;top:14%!important;height:26%!important}
-#reader.portrait .holo{bottom:0;height:112%}
-#reader.portrait .tapnote{bottom:-8%}
-#reader.portrait #pgL{left:11%!important;width:78%!important;top:44%!important;height:26%!important;padding:0;overflow:auto}
+#reader.portrait #rBook{-webkit-mask-image:linear-gradient(180deg,transparent,#000 13%);mask-image:linear-gradient(180deg,transparent,#000 13%)}
+/* phone page boxes are measured from the book photo in fitReader(), so they always sit inside the gold frame */
+#reader.portrait .holo{top:0;bottom:12%;left:0;right:0}
+#reader.portrait .tapnote{bottom:0;font-size:clamp(11px,1.7vw,19px)}
+#reader.portrait #pgL{padding:0;overflow:auto;justify-content:flex-start}
+#reader.portrait #rAmb{filter:blur(30px) brightness(.26) saturate(.8)}
+#reader.portrait #pgL.over{justify-content:center;color:#f1dfb8;text-shadow:0 2px 10px rgba(0,0,0,.85)}
+#reader.portrait #pgL.over>.pk{margin-bottom:0;color:#d9b25e}
+#reader.portrait #pgL.over>:last-child{margin-bottom:0}
+#reader.portrait #pgL.over h2{color:#f6d98e;text-shadow:0 0 18px rgba(246,200,110,.35),0 2px 8px #000;font-size:30px}
+#reader.portrait #pgL.over .code{color:#e6cf9f;font-size:14px}
+#reader.portrait #pgL.over .nxt{color:#e9d7b2;font-size:15px}
+#reader.portrait #pgL.over .orn{filter:brightness(1.6)}
 #reader.portrait .ulist{max-height:none}
 #reader.portrait #pgL h2{margin-top:4px}#reader.portrait .orn{margin:7px 0 6px}#reader.portrait .acts{margin-top:8px}
 #reader.portrait #pgL h2{font-size:23px}#reader.portrait .pk{font-size:10px}#reader.portrait #pgL .code,#reader.portrait .stat{font-size:12.5px}#reader.portrait .nxt{font-size:13px;margin-top:6px}#reader.portrait .ink{font-size:14px;padding:8px 4px}
@@ -224,10 +251,6 @@ body.phone #tags{display:none}
 .sr small{display:block;font-size:12px;color:#a8977a;margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sr em{font:700 10px Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;color:#cdb995;font-style:normal;border:1px solid rgba(240,199,94,.3);border-radius:999px;padding:3px 8px}
 .snone{padding:12px;color:#a8977a;font-size:13.5px}
-#flowS path{stroke-width:2.4}
-#flowS path.base{stroke:#F0C75E;stroke-dasharray:none;animation:none;opacity:.32;stroke-width:1.6;filter:drop-shadow(0 0 3px rgba(240,199,94,.8))}
-body.searching #flowS path:not(.base){animation-duration:.7s;opacity:1}
-body.searching #flowS path.base{opacity:.6}
 @media (max-width:700px){#search{bottom:max(10px,env(safe-area-inset-bottom));width:calc(100vw - 20px)}.sbar{height:44px}.sbar kbd{display:none}#sq{font-size:16px}#sres{max-height:52vh}}
 @media (prefers-reduced-motion:reduce){.sbar::before{animation:none}}
 
@@ -280,76 +303,67 @@ body.searching #flowS path.base{opacity:.6}
 .dlink{all:unset;cursor:pointer;color:var(--gold);font-size:13px}
 .dlink:hover{text-decoration:underline}
 </style>
-<meta name="theme-color" content="#0C0806">
-<meta name="mobile-web-app-capable" content="yes">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="favicon-48.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <div id="view"><div id="ambient" aria-hidden="true"></div><div id="stage">
-  <img id="still" src="media/desk.jpg" alt="A study desk at night: a half human, half AI brain floats over a chip labeled FDE, wired to four books labeled Semester 1, Semester 2, Business and Undiscovered.">
-  <video id="loop" muted loop playsinline preload="none" poster="media/desk.jpg" aria-hidden="true" src="media/desk-loop-in.mp4"></video>
-  <svg id="flowD" class="flow deskonly" viewBox="0 0 1280 723" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M330,362 L338,392 L360,412 L420,428 L478,433" style="--fc:#9fd0ff;animation-delay:-0.00s"/>
-    <path d="M930,362 L922,398 L895,418 L850,428 L805,433" style="--fc:#e2c6ff;animation-delay:-0.47s"/>
-    <path d="M275,545 L330,562 L370,557 L400,518 L455,515" style="--fc:#ffd79a;animation-delay:-0.94s"/>
-    <path d="M1000,548 L985,573 L880,577 L850,540 L840,520 L800,515" style="--fc:#b8d8ff;animation-delay:-1.41s"/>
-  </svg>
-  <svg id="flowS" class="flow deskonly" viewBox="0 0 1280 723" preserveAspectRatio="none" aria-hidden="true">
-    <path class="base" d="M600,723 L600,692 L584,676 L584,602 L600,586 L600,550"/>
-    <path class="base" d="M640,723 L640,550"/>
-    <path class="base" d="M680,723 L680,692 L696,676 L696,602 L680,586 L680,550"/>
-    <path d="M600,723 L600,692 L584,676 L584,602 L600,586 L600,550" style="--fc:#ffd79a;animation-delay:-0.3s"/>
-    <path d="M640,723 L640,550" style="--fc:#fff1c4;animation-delay:-1.0s"/>
-    <path d="M680,723 L680,692 L696,676 L696,602 L680,586 L680,550" style="--fc:#ffd79a;animation-delay:-1.6s"/>
-  </svg>
-  <svg id="flowP" class="flow phoneonly" viewBox="0 0 720 1273" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M168,690 L178,725 L205,742 L242,748" style="--fc:#9fd0ff;animation-delay:-0.00s"/>
-    <path d="M558,690 L548,722 L520,740 L485,746" style="--fc:#e2c6ff;animation-delay:-0.47s"/>
-    <path d="M248,925 L222,885 L212,845 L242,822" style="--fc:#ffd79a;animation-delay:-0.94s"/>
-    <path d="M468,925 L505,885 L515,845 L485,822" style="--fc:#b8d8ff;animation-delay:-1.41s"/>
-  </svg>
-  <svg id="glowP" class="phoneonly" viewBox="0 0 720 1273" preserveAspectRatio="none" aria-hidden="true">
-    <g data-g="fa26" style="--c:#6FA8FF"><polygon class="area" points="8,575 150,540 245,560 258,625 245,690 95,720 40,705 8,640"/>
-      <path class="wire" d="M168,690 L178,725 L205,742 L242,748"/><path class="pulse" d="M168,690 L178,725 L205,742 L242,748"/></g>
-    <g data-g="sp27" style="--c:#C69BFF"><polygon class="area" points="460,630 465,580 590,540 712,570 712,640 650,720 470,680"/>
-      <path class="wire" d="M558,690 L548,722 L520,740 L485,746"/><path class="pulse" d="M558,690 L548,722 L520,740 L485,746"/></g>
-    <g data-g="business" style="--c:#FFB347"><polygon class="area" points="5,870 150,835 255,905 262,990 235,1015 95,1078 5,1020"/>
-      <path class="wire" d="M248,925 L222,885 L212,845 L242,822"/><path class="pulse" d="M248,925 L222,885 L212,845 L242,822"/></g>
-    <g data-g="future" style="--c:#7FB6FF"><polygon class="area" points="455,965 590,840 712,880 715,1040 650,1085 455,1000"/>
-      <path class="wire" d="M468,925 L505,885 L515,845 L485,822"/><path class="pulse" d="M468,925 L505,885 L515,845 L485,822"/></g>
-    <g data-g="fde" style="--c:#7FE0FF"><ellipse class="area" cx="270" cy="370" rx="120" ry="160" style="--c:#FF8A4A;opacity:.2"/><ellipse class="area" cx="450" cy="370" rx="120" ry="160" style="--c:#3FC8FF;opacity:.22"/><rect class="area" x="245" y="705" width="235" height="135" rx="12" style="--c:#FFC85A"/></g>
-  </svg>
-  <svg id="hotP" class="phoneonly" viewBox="0 0 720 1273" preserveAspectRatio="none" aria-label="Your study desk">
-    <polygon class="hs" data-k="fa26" tabindex="0" role="button" aria-label="Open Semester 1" points="8,575 150,540 245,560 258,625 245,690 95,720 40,705 8,640"/>
-    <polygon class="hs" data-k="sp27" tabindex="0" role="button" aria-label="Open Semester 2" points="460,630 465,580 590,540 712,570 712,640 650,720 470,680"/>
-    <polygon class="hs" data-k="business" tabindex="0" role="button" aria-label="Open Business" points="5,870 150,835 255,905 262,990 235,1015 95,1078 5,1020"/>
-    <polygon class="hs" data-k="future" tabindex="0" role="button" aria-label="Open Undiscovered" points="455,965 590,840 712,880 715,1040 650,1085 455,1000"/>
-    <path class="hs" data-k="fde" tabindex="0" role="button" aria-label="Enter the FDE Lab" d="M150,360 C150,220 250,185 360,185 C470,185 565,220 565,360 C565,470 480,525 420,525 L485,700 L485,845 L240,845 L240,700 L300,525 C240,525 150,470 150,360 Z"/>
-  </svg>
-  <svg id="glow" class="deskonly" viewBox="0 0 1280 723" preserveAspectRatio="none" aria-hidden="true">
+  <img id="mirL" class="mir" alt="" aria-hidden="true"><img id="mirR" class="mir" alt="" aria-hidden="true">
+  <img id="wide" alt="" aria-hidden="true" decoding="async"><img id="still" src="media/desk.jpg" alt="A night study above the city: a half human, half AI brain floats inside a gold ring over a glowing FDE chip set in a circuit-board desk, with six books plugged into dock stations: Semester 1 to Semester 5 and Business. A neon sign reads AI is the future.">
+  <video id="loop" muted loop playsinline preload="none" poster="media/desk.jpg" aria-hidden="true" src="media/desk-loop5.mp4"></video>
+  <svg id="glowP" class="phoneonly" viewBox="0 0 720 1589" preserveAspectRatio="none" aria-hidden="true">
     <defs>
-      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
-      <filter id="halo" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="bloomglowP" x="-25%" y="-25%" width="150%" height="150%"><feComponentTransfer in="SourceGraphic" result="lit"><feFuncR type="linear" slope="1.22"/><feFuncG type="linear" slope="1.2"/><feFuncB type="linear" slope="1.16"/></feComponentTransfer><feGaussianBlur in="lit" stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="lit"/></feMerge></filter>
+      <clipPath id="cpglowPfa26"><polygon points="82.2,509.7 247.5,509.7 249.8,748.7 79.1,748.7"/></clipPath>
+      <clipPath id="cpglowPsp27"><polygon points="286.3,509.7 436,509.7 439.1,748.7 283.2,748.7"/></clipPath>
+      <clipPath id="cpglowPsu27"><polygon points="494.2,515.2 644.7,515.2 647.8,748.7 491.1,748.7"/></clipPath>
+      <clipPath id="cpglowPfa27"><polygon points="58.2,1110.3 223.4,1110.3 226.6,1369.4 54.3,1369.4"/></clipPath>
+      <clipPath id="cpglowPsp28"><polygon points="280.9,1110.3 441.5,1110.3 444.6,1369.4 277.8,1369.4"/></clipPath>
+      <clipPath id="cpglowPbusiness"><polygon points="499.7,1110.3 668.8,1110.3 671.9,1369.4 496.6,1369.4"/></clipPath>
+      <clipPath id="cpglowPfde"><path d="M186.2,350.7 C186.2,256 263.8,185.4 361.6,185.4 C459.3,185.4 538.4,256 538.4,350.7 C538.4,445.3 459.3,512.1 361.6,512.1 C263.8,512.1 186.2,445.3 186.2,350.7 Z M174.6,843.4 L547.8,843.4 L547.8,1013.3 L174.6,1013.3 Z"/></clipPath>
     </defs>
-    <g data-g="fa26" style="--c:#6FA8FF"><polygon class="area" points="10,318 120,298 345,305 352,345 330,425 160,430 10,420"/>
-      <path class="wire" d="M330,362 L338,392 L360,412 L420,428 L478,433"/><path class="pulse" d="M330,362 L338,392 L360,412 L420,428 L478,433"/></g>
-    <g data-g="sp27" style="--c:#C69BFF"><polygon class="area" points="900,335 1045,308 1275,322 1275,436 1130,445 900,428"/>
-      <path class="wire" d="M930,362 L922,398 L895,418 L850,428 L805,433"/><path class="pulse" d="M930,362 L922,398 L895,418 L850,428 L805,433"/></g>
-    <g data-g="business" style="--c:#FFB347"><polygon class="area" points="10,452 245,442 305,482 310,560 285,635 130,698 10,694"/>
-      <path class="wire" d="M275,545 L330,562 L370,557 L400,518 L455,515"/><path class="pulse" d="M275,545 L330,562 L370,557 L400,518 L455,515"/></g>
-    <g data-g="future" style="--c:#7FB6FF"><polygon class="area" points="990,505 1100,448 1275,458 1275,703 1170,700 980,638"/>
-      <path class="wire" d="M1000,548 L985,573 L880,577 L850,540 L840,520 L800,515"/><path class="pulse" d="M1000,548 L985,573 L880,577 L850,540 L840,520 L800,515"/></g>
-    <g data-g="fde" style="--c:#7FE0FF"><ellipse class="area" cx="565" cy="175" rx="120" ry="150" style="--c:#FF8A4A;opacity:.2"/><ellipse class="area" cx="720" cy="175" rx="120" ry="150" style="--c:#3FC8FF;opacity:.22"/><rect class="area" x="490" y="395" width="280" height="105" rx="12" style="--c:#FFC85A"/>
-      <path class="wire" d="M610,388 L610,320 M640,388 L640,315 M670,388 L670,320 M700,388 L700,325" style="--c:#FFD27A"/><path class="pulse" d="M610,388 L610,320 M640,388 L640,315 M670,388 L670,320 M700,388 L700,325" style="stroke-dasharray:10 30"/></g>
+    <g data-g="fa26"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPfa26)"/></g></g>
+    <g data-g="sp27"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPsp27)"/></g></g>
+    <g data-g="su27"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPsu27)"/></g></g>
+    <g data-g="fa27"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPfa27)"/></g></g>
+    <g data-g="sp28"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPsp28)"/></g></g>
+    <g data-g="business"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPbusiness)"/></g></g>
+    <g data-g="fde" class="fdeg"><g filter="url(#bloomglowP)"><image href="media/desk-phone.jpg" width="720" height="1589" preserveAspectRatio="none" clip-path="url(#cpglowPfde)"/></g></g>
   </svg>
-  <svg id="hot" class="deskonly" viewBox="0 0 1280 723" preserveAspectRatio="none" aria-label="Your study desk">
-    <polygon class="hs" data-k="fa26" tabindex="0" role="button" aria-label="Open Semester 1" points="0,312 120,292 355,300 362,345 335,430 160,436 0,425"/>
-    <polygon class="hs" data-k="sp27" tabindex="0" role="button" aria-label="Open Semester 2" points="895,330 1045,302 1280,318 1280,440 1130,450 895,432"/>
-    <polygon class="hs" data-k="business" tabindex="0" role="button" aria-label="Open Business" points="0,448 245,436 312,480 318,560 290,640 130,705 0,700"/>
-    <polygon class="hs" data-k="future" tabindex="0" role="button" aria-label="Open Undiscovered" points="985,500 1100,442 1280,452 1280,708 1170,705 975,640"/>
-    <path class="hs" data-k="fde" tabindex="0" role="button" aria-label="Enter the FDE Lab" d="M450,175 C440,60 520,8 640,10 C770,8 845,70 835,180 C830,280 760,330 700,330 L825,395 L825,560 L455,560 L455,395 L580,330 C510,330 455,280 450,175 Z"/>
+  <svg id="hotP" class="phoneonly" viewBox="0 0 720 1589" preserveAspectRatio="none" aria-label="Your study desk">
+    <polygon class="hs" data-k="fa26" tabindex="0" role="button" aria-label="Open Semester 1" points="82.2,509.7 247.5,509.7 249.8,748.7 79.1,748.7"/>
+    <polygon class="hs" data-k="sp27" tabindex="0" role="button" aria-label="Open Semester 2" points="286.3,509.7 436,509.7 439.1,748.7 283.2,748.7"/>
+    <polygon class="hs" data-k="su27" tabindex="0" role="button" aria-label="Open Semester 3" points="494.2,515.2 644.7,515.2 647.8,748.7 491.1,748.7"/>
+    <polygon class="hs" data-k="fa27" tabindex="0" role="button" aria-label="Open Semester 4" points="58.2,1110.3 223.4,1110.3 226.6,1369.4 54.3,1369.4"/>
+    <polygon class="hs" data-k="sp28" tabindex="0" role="button" aria-label="Open Semester 5" points="280.9,1110.3 441.5,1110.3 444.6,1369.4 277.8,1369.4"/>
+    <polygon class="hs" data-k="business" tabindex="0" role="button" aria-label="Open Business" points="499.7,1110.3 668.8,1110.3 671.9,1369.4 496.6,1369.4"/>
+    <path class="hs" data-k="fde" tabindex="0" role="button" aria-label="Enter the FDE Lab" d="M186.2,350.7 C186.2,256 263.8,185.4 361.6,185.4 C459.3,185.4 538.4,256 538.4,350.7 C538.4,445.3 459.3,512.1 361.6,512.1 C263.8,512.1 186.2,445.3 186.2,350.7 Z M174.6,843.4 L547.8,843.4 L547.8,1013.3 L174.6,1013.3 Z"/>
+  </svg>
+  <svg id="glow" class="deskonly" viewBox="0 0 1536 1020" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <filter id="bloomglow" x="-25%" y="-25%" width="150%" height="150%"><feComponentTransfer in="SourceGraphic" result="lit"><feFuncR type="linear" slope="1.22"/><feFuncG type="linear" slope="1.2"/><feFuncB type="linear" slope="1.16"/></feComponentTransfer><feGaussianBlur in="lit" stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="lit"/></feMerge></filter>
+      <clipPath id="cpglowfa26"><polygon points="82.5,385.5 225,384 225,615 258.8,643.5 255,677.2 73.5,678.8 69,643.5 81,622.5"/></clipPath>
+      <clipPath id="cpglowsp27"><polygon points="255,363 390,361.5 391.5,570 420.8,583.5 418.5,606 246.8,607.5 244.5,585 253.5,570"/></clipPath>
+      <clipPath id="cpglowsu27"><polygon points="421.5,358.5 556.5,357 558,555 582.8,568.5 581.2,590.2 413.2,591.8 411,570 420,555"/></clipPath>
+      <clipPath id="cpglowfa27"><polygon points="982.5,354 1106.2,355.5 1107.8,555 1127.2,568.5 1125.8,590.2 961.5,591.8 961.5,568.5 979.5,555"/></clipPath>
+      <clipPath id="cpglowsp28"><polygon points="1143.8,365.2 1275,366.8 1276.5,577.5 1296.8,588.8 1295.2,610.5 1119.8,612 1119.8,588.8 1140,577.5"/></clipPath>
+      <clipPath id="cpglowbusiness"><polygon points="1312.5,381 1466.2,384 1467.8,645 1482.8,656.2 1481.2,685.5 1285.5,687 1284,656.2 1308.8,645"/></clipPath>
+      <clipPath id="cpglowfde"><path d="M555,270 C555,142.5 652.5,60 769.5,60 C886.5,60 986.2,142.5 986.2,270 C986.2,375 952.5,450 915,480 L941.2,547.5 L941.2,712.5 L618.8,712.5 L618.8,547.5 L622.5,480 C585,450 555,375 555,270 Z"/></clipPath>
+    </defs>
+    <g data-g="fa26"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowfa26)"/></g></g>
+    <g data-g="sp27"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowsp27)"/></g></g>
+    <g data-g="su27"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowsu27)"/></g></g>
+    <g data-g="fa27"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowfa27)"/></g></g>
+    <g data-g="sp28"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowsp28)"/></g></g>
+    <g data-g="business"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowbusiness)"/></g></g>
+    <g data-g="fde" class="fdeg"><g filter="url(#bloomglow)"><image href="media/desk.jpg" width="1536" height="1020" preserveAspectRatio="none" clip-path="url(#cpglowfde)"/></g></g>
+  </svg>
+  <svg id="hot" class="deskonly" viewBox="0 0 1536 1020" preserveAspectRatio="none" aria-label="Your study desk">
+    <polygon class="hs" data-k="fa26" tabindex="0" role="button" aria-label="Open Semester 1" points="82.5,385.5 225,384 225,615 258.8,643.5 255,677.2 73.5,678.8 69,643.5 81,622.5"/>
+    <polygon class="hs" data-k="sp27" tabindex="0" role="button" aria-label="Open Semester 2" points="255,363 390,361.5 391.5,570 420.8,583.5 418.5,606 246.8,607.5 244.5,585 253.5,570"/>
+    <polygon class="hs" data-k="su27" tabindex="0" role="button" aria-label="Open Semester 3" points="421.5,358.5 556.5,357 558,555 582.8,568.5 581.2,590.2 413.2,591.8 411,570 420,555"/>
+    <polygon class="hs" data-k="fa27" tabindex="0" role="button" aria-label="Open Semester 4" points="982.5,354 1106.2,355.5 1107.8,555 1127.2,568.5 1125.8,590.2 961.5,591.8 961.5,568.5 979.5,555"/>
+    <polygon class="hs" data-k="sp28" tabindex="0" role="button" aria-label="Open Semester 5" points="1143.8,365.2 1275,366.8 1276.5,577.5 1296.8,588.8 1295.2,610.5 1119.8,612 1119.8,588.8 1140,577.5"/>
+    <polygon class="hs" data-k="business" tabindex="0" role="button" aria-label="Open Business" points="1312.5,381 1466.2,384 1467.8,645 1482.8,656.2 1481.2,685.5 1285.5,687 1284,656.2 1308.8,645"/>
+    <path class="hs" data-k="fde" tabindex="0" role="button" aria-label="Enter the FDE Lab" d="M555,270 C555,142.5 652.5,60 769.5,60 C886.5,60 986.2,142.5 986.2,270 C986.2,375 952.5,450 915,480 L941.2,547.5 L941.2,712.5 L618.8,712.5 L618.8,547.5 L622.5,480 C585,450 555,375 555,270 Z"/>
   </svg>
   <div id="notes"></div>
 </div></div>
@@ -391,7 +405,13 @@ const CFG = window.JW_CONFIG;
 const POP = { python: 'media/pop-python.jpg', math: 'media/pop-math.jpg', business: 'media/pop-business.jpg', ethics: 'media/pop-ethics.jpg', english: 'media/pop-writing.jpg',
   cai1001c: 'media/pop-ai-thinking.jpg', cgs1540c: 'media/pop-database.jpg', cts1145: 'media/pop-cloud.jpg', pos2041: 'media/pop-government.jpg',
   pcm: 'media/pop-pcm.jpg', 'ai-svc': 'media/pop-ai-services.jpg', david: 'media/pop-david.jpg', pulse: 'media/pop-pulse.jpg' };
-const BOOK = { fa26: { c: '#6FA8FF' }, sp27: { c: '#B48CFF' }, business: { c: '#F0C75E' }, future: { c: '#8FA0C8' }, fde: { c: '#57D8FF' } };
+const BOOK = { fa26: { c: '#6FA8FF' }, sp27: { c: '#B48CFF' }, su27: { c: '#F0995A' }, fa27: { c: '#3FCDB3' }, sp28: { c: '#E8606A' }, business: { c: '#F0C75E' }, future: { c: '#8FA0C8' }, fde: { c: '#57D8FF' } };
+/* 12/6/2026: every semester is its own book on the desk. A new semester needs a book in the desk picture, then an
+   entry here, in TAGPOS / BOOKCENTER / BOOKCENTER_P, and a hotspot + glow in the SVGs above. */
+CFG.semesters.forEach(s => { if (!BOOK[s.id]) BOOK[s.id] = { c: s.color }; });
+CFG.classes.forEach(c => { if (!POP[c.id] && c.engine === 'ct') POP[c.id] = 'media/holo-' + c.id + '.webp'; });
+/* open-book photo per book: media/open-<id>.jpg (Semesters 3-5 are recolors of the Semester 2 photo, same page layout) */
+const BOOKIMG = k => k;
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
@@ -434,7 +454,11 @@ function leave(url) {
 }
 const REDUCED_M = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* coming back with the browser's Back button: never leave the curtain down */
-addEventListener('pageshow', e => { const c = $('#curtain'); if (c) c.classList.remove('on'); if (e.persisted) { busy = false; if (typeof motion !== 'undefined' && motion) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } } });
+const UNITS_AT_LOAD = localStorage.getItem('mt.units');
+addEventListener('pageshow', e => { const c = $('#curtain'); if (c) c.classList.remove('on');
+  /* back from a trainer with the browser's Back button: if you studied there, refresh so the numbers are current */
+  if (e.persisted) { let now = null; try { now = localStorage.getItem('mt.units'); } catch (x) {} if (now !== UNITS_AT_LOAD) { location.reload(); return; } }
+  if (e.persisted) { busy = false; if (typeof motion !== 'undefined' && motion) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } } });
 
 /* ---------- books ---------- */
 function bookInfo(k) {
@@ -446,7 +470,7 @@ function bookInfo(k) {
 }
 
 /* hover tags placed on each book (in image coordinates) */
-const TAGPOS = { fa26: [180, 292], sp27: [1090, 300], business: [150, 432], future: [1130, 440], fde: [640, 392] };
+const TAGPOS = { fa26: [164, 384], sp27: [333, 362], su27: [497, 357], fa27: [1044, 354], sp28: [1208, 365], business: [1383, 381], fde: [772, 580] };
 function renderTags() {
   $('#tags').innerHTML = Object.keys(TAGPOS).map(k => { const b = bookInfo(k); const extra = b.kind === 'sem' ? pct(statsOf(b.list)) : b.kind === 'fde' ? pct(statsOf(CLASSES)) : ''; return '<div class="tag" data-t="' + k + '" style="--c:' + BOOK[k].c + '"><b>' + esc(b.title.toUpperCase()) + '</b>' + esc(extra) + '</div>'; }).join('');
   placeTags();
@@ -468,7 +492,7 @@ function open(k) {
         '<div class="units">' + c.units.map((u, i) => '<button class="unit" type="button" data-u="' + esc(c.id) + ':' + i + '" data-s="' + stateOf(c, u) + '"><i></i><span>' + esc(u.name) + '</span><em>' + stateOf(c, u) + '</em></button>').join('') + '</div></div>';
     }).join('');
   } else if (b.kind === 'biz') {
-    html = CFG.business.projects.map(p => { const img = POP[p.id] || p.planet; return '<div class="card" style="--k:' + esc(p.color || '#F0C75E') + '"><div class="pic' + (img ? '' : ' none') + '"' + (img ? ' style="background-image:url(' + esc(img) + ')"' : '') + '><span>' + esc(p.file ? 'Live build' : 'Placeholder') + '</span></div><div class="txt"><h3>' + esc(p.name) + '</h3><p>' + esc(p.note || '') + '</p></div>' + (p.file ? '<button class="btn enter" type="button" data-open="' + esc(p.file) + '" data-id="' + esc(p.id) + '">OPEN PROJECT ▸</button>' : '') + '</div>'; }).join('');
+    html = CFG.business.projects.map(p => { const img = POP[p.id] || p.planet; return '<div class="card" style="--k:' + esc(p.color || '#F0C75E') + '"><div class="pic' + (img ? '' : ' none') + '"' + (img ? ' style="background-image:url(' + esc(img) + ')"' : '') + '><span>' + esc(p.file ? 'Live build' : p.links ? 'Live app' : 'Placeholder') + '</span></div><div class="txt"><h3>' + esc(p.name) + '</h3><p>' + esc(p.note || '') + '</p></div>' + (p.file ? '<button class="btn enter" type="button" data-open="' + esc(p.file) + '" data-id="' + esc(p.id) + '">OPEN PROJECT ▸</button>' : safeLinks(p).map(l => '<a class="btn enter" href="' + esc(l.u) + '" target="_blank" rel="noopener">' + esc(l.t.toUpperCase()) + ' ▸</a>').join('')) + '</div>'; }).join('');
   } else if (b.kind === 'future') {
     html = (CFG.future || []).map(f => '<div class="card" style="--k:#8FA0C8"><div class="pic none"><span>Locked</span></div><div class="txt"><h3>' + esc(f.name) + '</h3><p>Add it to jw-config.js when you start it and it lights up here.</p></div></div>').join('');
   } else {
@@ -522,8 +546,11 @@ function allDues() {
     return { ...x, note: x.n || '', o, n, nEnd, done: !!DONE[x.id] };
   });
 }
-/* open = not done and not long past (2 days of grace for anything you forgot to tick) */
-const isOpen = x => !x.done && (x.nodate || x.nEnd >= -2);
+/* the class's semester is over (uses the 'ends' date in jw-config.js) */
+const semOver = x => { const k = x.o && x.o.cls, sm = k && (CFG.semesters || []).find(m => m.id === k.semester); return !!(sm && sm.ends && daysTo(sm.ends) < 0); };
+/* Deadlines from the list drop off by themselves once their date passes or their semester ends (even a 'TBA' one).
+   Tasks you add yourself keep a 2-day grace so a forgotten one doesn't vanish. Done ones always leave. */
+const isOpen = x => !x.done && (x.nodate || (x.mine ? x.nEnd >= -2 : x.nEnd >= 0 && !semOver(x)));
 const byDate = (a, b) => (a.nodate ? 1e9 : a.n) - (b.nodate ? 1e9 : b.n) || String(a.t).localeCompare(b.t);
 function whenText(x, long) {
   if (x.nodate) return 'No date yet';
@@ -539,21 +566,21 @@ function whenText(x, long) {
 }
 const leftText = x => x.nodate ? '—' : x.tba ? 'TBA' : x.n < 0 ? (x.end && x.nEnd >= 0 ? 'Now' : 'Late') : x.n === 0 ? 'Today' : x.n === 1 ? '1 day' : x.n + ' days';
 const PAPERS = [['#f6e6a6', '#e6cb7a'], ['#f3d9b8', '#e2b98c'], ['#efe7b0', '#d9cc84'], ['#f2dcc4', '#ddbf9b']];
-/* where the notes stick, in picture coordinates: desk = shelf gaps beside the brain, phone = front of the desk */
+/* where the notes stick, in picture coordinates: desk = on the window glass and the shelf; phone = beside the ring (window by the globe, the lamp side) */
 const NOTE_SLOTS = {
-  desk: [[268, 30, -3.2], [296, 148, 2.4], [856, 62, 2.6], [880, 176, -2]],
-  phone: [[48, 1096, -3], [264, 1104, 2], [480, 1096, -1.5]]
+  desk: [[196, 70, -3.2], [232, 205, 2.4], [1000, 100, 2.6], [1030, 228, -2]],
+  phone: [[10, 210, -3], [556, 240, 2.5], [556, 392, -2]]
 };
 let notesPhone = null;
 function noteHTML(x, slot, i, IWx, IHx) {
   const [px, py] = PAPERS[i % PAPERS.length], hot = !x.nodate && x.n <= 1;
-  return '<button type="button" class="note' + (hot ? ' hot' : '') + '" data-due="' + esc(x.id) + '" style="left:' + (slot[0] / IWx * 100) + '%;top:' + (slot[1] / IHx * 100) + '%;--r:' + slot[2] + 'deg;--k:' + esc(x.o.color) + ';--p1:' + px + ';--p2:' + py + '" aria-label="' + esc(x.t + ', ' + x.o.name + ', due ' + whenText(x, true)) + '">' +
+  return '<button type="button" class="note' + (hot ? ' hot' : '') + '" data-due="' + esc(x.id) + '" data-slot="' + slot.join(',') + '" style="left:' + (slot[0] / IWx * 100) + '%;top:' + (slot[1] / IHx * 100) + '%;--r:' + slot[2] + 'deg;--k:' + esc(x.o.color) + ';--p1:' + px + ';--p2:' + py + '" aria-label="' + esc(x.t + ', ' + x.o.name + ', due ' + whenText(x, true)) + '">' +
     '<span class="nd">' + esc(whenText(x)) + '</span><span class="nt">' + esc(x.t) + '</span><span class="nc"><i></i>' + esc(x.o.name) + '</span></button>';
 }
 function renderNotes() {
   const box = $('#notes'); if (!box) return;
   const phone = document.body.classList.contains('phone'); notesPhone = phone;
-  const W = phone ? 720 : 1280, H = phone ? 1273 : 723, slots = NOTE_SLOTS[phone ? 'phone' : 'desk'];
+  const W = phone ? LAY.phone.w : LAY.desk.w, H = phone ? LAY.phone.h : LAY.desk.h, slots = NOTE_SLOTS[phone ? 'phone' : 'desk'];
   const open = allDues().filter(isOpen).sort(byDate);
   const school = open.filter(x => x.o.kind === 'class'), biz = open.filter(x => x.o.kind === 'biz');
   let pick;
@@ -562,20 +589,64 @@ function renderNotes() {
   const week = open.filter(x => !x.nodate && x.n <= 7).length;
   let html = pick.map((x, i) => noteHTML(x, slots[i], i, W, H)).join('');
   const ps = slots[slots.length - 1];
-  html += '<button type="button" class="note pad" data-board="1" style="left:' + (ps[0] / W * 100) + '%;top:' + (ps[1] / H * 100) + '%;--r:' + ps[2] + 'deg" aria-label="All deadlines: ' + open.length + ' open, ' + week + ' this week">' +
+  html += '<button type="button" class="note pad" data-board="1" data-slot="' + ps.join(',') + '" style="left:' + (ps[0] / W * 100) + '%;top:' + (ps[1] / H * 100) + '%;--r:' + ps[2] + 'deg" aria-label="All deadlines: ' + open.length + ' open, ' + week + ' this week">' +
     '<span class="nd">' + (week ? week + ' due this week' : 'All clear this week') + '</span><span class="nt">All deadlines</span><span class="lines"></span><span class="nc">' + open.length + ' open · tap to see all ›</span></button>';
   box.innerHTML = html;
   placeNotes();
 }
-/* phone: keep the sticky notes above the search bar. On shorter or zoomed screens the front of the desk
-   lands under the bar, so the notes slide up just enough to stay fully visible. */
+/* Sticky notes never cover anything tappable. Each note tries its own spot on the picture first. If that spot would sit on a
+   book, the brain, the chip, a button, the search bar or another note, it slides to the nearest free spot on screen.
+   If nothing is free (a very small window), that note hides instead of covering something. Runs on every resize and rotation. */
+function noteObstacles() {
+  const phone = document.body.classList.contains('phone'), svg = document.getElementById(phone ? 'hotP' : 'hot'), out = [];
+  if (svg) svg.querySelectorAll('.hs').forEach(el => {
+    if (el.tagName.toLowerCase() === 'path') (el.getAttribute('d').match(/M[^M]+/g) || []).forEach(d => {
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d); svg.appendChild(p);
+      out.push(p.getBoundingClientRect()); p.remove();
+    });
+    else out.push(el.getBoundingClientRect());
+  });
+  ['#brand', '#actions', '#search', '#hint'].forEach(q => { const e = $(q); if (e && !e.hidden) { const r = e.getBoundingClientRect(); if (r.width > 0) out.push(r); } });
+  return out;
+}
 function placeNotes() {
-  const nb = $('#notes'), sb = $('#search'); if (!nb || !sb) return;
+  const nb = $('#notes'); if (!nb) return;
+  const notes = [...nb.querySelectorAll('.note')]; if (!notes.length) return;
   nb.style.setProperty('--nshift', '0px');
-  if (!document.body.classList.contains('phone')) return;
-  let low = 0; nb.querySelectorAll('.note').forEach(n => { low = Math.max(low, n.getBoundingClientRect().bottom); });
-  const over = low - (sb.getBoundingClientRect().top - 12);
-  if (over > 0) nb.style.setProperty('--nshift', (-Math.ceil(over)) + 'px');
+  const box = nb.getBoundingClientRect(), k = box.width / (document.body.classList.contains('phone') ? LAY.phone.w : LAY.desk.w);
+  const vw = innerWidth, vh = innerHeight, M = 5, obst = noteObstacles();
+  /* the neon sign on the phone picture isn't tappable, but a note over it hides it, so keep that clear too (picture units) */
+  if (document.body.classList.contains('phone')) obst.push({ left: box.left + 530 * k, right: box.left + 700 * k, top: box.top + 40 * k, bottom: box.top + 222 * k });
+  /* the box a tilted note really covers (it hangs from its top middle), plus the tape above and the pad's lip below */
+  const area = (x, y, w, h, deg) => {
+    const r = deg * Math.PI / 180, c = Math.cos(r), s = Math.sin(r), px = x + w / 2, xs = [], ys = [];
+    [[-w / 2, -h * .06], [w / 2, -h * .06], [w / 2, h * 1.04], [-w / 2, h * 1.04]].forEach(([dx, dy]) => { xs.push(px + dx * c - dy * s); ys.push(y + dx * s + dy * c); });
+    return { l: Math.min(...xs) - M, r: Math.max(...xs) + M, t: Math.min(...ys) - M, b: Math.max(...ys) + M };
+  };
+  const hit = (a, b) => a.l < b.right && a.r > b.left && a.t < b.bottom && a.b > b.top;
+  const placed = [];
+  notes.forEach(n => {
+    n.style.visibility = ''; n.style.pointerEvents = '';
+    const [sx, sy, deg] = n.dataset.slot.split(',').map(Number);
+    const bx = box.left + sx * k, by = box.top + sy * k;
+    let best = null, w = 0, h = 0;
+    /* full size first; if the screen is too crowded, shrink the note a step at a time (down to about 60%) before giving up */
+    for (const sc of [1, .88, .78, .68, .6]) {
+      n.style.fontSize = sc === 1 ? '' : 'calc(var(--nf, 12px) * ' + sc + ')';
+      w = n.offsetWidth; h = n.offsetHeight;
+      const ok = (x, y) => { const a = area(x, y, w, h, deg); return a.l >= 2 && a.r <= vw - 2 && a.t >= 2 && a.b <= vh - 2 && !obst.some(o => hit(a, o)) && !placed.some(o => hit(a, o)); };
+      if (ok(bx, by)) { best = [bx, by]; break; }
+      let d2 = Infinity;
+      for (let y = 4; y < vh - 20; y += 8) for (let x = 4; x < vw - 20; x += 8) {
+        const d = (x - bx) * (x - bx) + (y - by) * (y - by);
+        if (d < d2 && ok(x, y)) { d2 = d; best = [x, y]; }
+      }
+      if (best) break;
+    }
+    if (!best) { n.style.visibility = 'hidden'; n.style.pointerEvents = 'none'; return; }
+    n.style.left = (best[0] - box.left) + 'px'; n.style.top = (best[1] - box.top) + 'px'; n.style.marginTop = '0px';
+    const a = area(best[0], best[1], w, h, deg); placed.push({ left: a.l, right: a.r, top: a.t, bottom: a.b });
+  });
 }
 if (document.fonts) document.fonts.ready.then(() => placeNotes());
 $('#notes').addEventListener('click', e => {
@@ -673,7 +744,7 @@ const S_KIND = { trainer: 'Trainer', unit: 'Unit', due: 'Due', project: 'Project
 function searchItems() {
   const out = [];
   const add = (kind, title, sub, color, act, extra) => out.push({ kind, title, sub, color, act, hay: (title + ' ' + sub + ' ' + (extra || '')).toLowerCase() });
-  ['fa26', 'sp27', 'business', 'future'].forEach(k => { const b = bookInfo(k); add('book', b.title, b.sub, BOOK[k].c, () => openBook(k), 'book semester ' + k); });
+  CFG.semesters.map(s => s.id).concat(['business']).forEach(k => { const b = bookInfo(k); add('book', b.title, b.sub, BOOK[k].c, () => openBook(k), 'book semester ' + k); });
   const fdeU = (window.JW_INDEX && window.JW_INDEX.fde) || [], fdeLive = (SYNC.fde && SYNC.fde.list) || [];
   add('trainer', CFG.sun.name, CFG.sun.code + ' · the master trainer', jewel(CFG.sun.color), () => launch(CFG.sun.trainer, 'fde'), 'fde lab brain forward deployed engineer');
   (fdeLive.length ? fdeLive : fdeU).forEach(u => add('unit', String(u.name), CFG.sun.name, jewel(CFG.sun.color), () => launch(CFG.sun.trainer, 'fde', u.go), 'fde'));
@@ -723,15 +794,18 @@ document.addEventListener('keydown', e => {
 });
 
 /* ---------- open-book reader: one trainer per spread, flip through ---------- */
-const BOOKCENTER = { fa26: [190, 365], sp27: [1090, 378], business: [165, 570], future: [1125, 575] };
-const BOOKCENTER_P = { fa26: [130, 630], sp27: [585, 625], business: [130, 955], future: [585, 960] };
+const BOOKCENTER = { fa26: [164, 531], sp27: [333, 484], su27: [497, 474], fa27: [1044, 473], sp28: [1208, 489], business: [1383, 534] };
+const BOOKCENTER_P = { fa26: [164, 629], sp27: [361, 629], su27: [569, 632], fa27: [140, 1240], sp28: [361, 1240], business: [584, 1240] };
 const PGL = [.075, .12, .495, .80], PGR = [.505, .12, .925, .80], RW = 1280, RH = 723;
 /* the writing area inside each book's gold frame on the left page (fractions of the open-book picture).
    Each book photo is a little different, so each gets its own box; words sit centered inside it. */
 /* the contents list on the right page sits inside that page's gold frame (numbers included) */
-const PGR_TOC = { fa26: [.565, .205, .825, .675], sp27: [.567, .205, .805, .655], business: [.565, .225, .838, .665], future: [.565, .215, .817, .655] };
-const PGL_BY = { fa26: [.155, .21, .455, .675], sp27: [.16, .205, .45, .655], business: [.14, .225, .465, .655], future: [.155, .215, .45, .655] };   /* page areas as fractions of the open-book image */
+const PGR_TOC = { fa26: [.565, .205, .825, .675], sp27: [.567, .205, .805, .655], su27: [.567, .205, .805, .655], fa27: [.567, .205, .805, .655], sp28: [.567, .205, .805, .655], business: [.565, .225, .838, .665], future: [.565, .215, .817, .655] };
+const PGL_BY = { fa26: [.155, .21, .455, .675], sp27: [.16, .205, .45, .655], su27: [.16, .205, .45, .655], fa27: [.16, .205, .45, .655], sp28: [.16, .205, .45, .655], business: [.14, .225, .465, .655], future: [.155, .215, .45, .655] };   /* page areas as fractions of the open-book image */
 const HOLO = id => 'media/holo-' + id + '.webp';
+/* external links on a business project (other apps and sites you built): plain https links that open outside the trainer */
+const safeLinks = p => (Array.isArray(p.links) ? p.links : []).filter(l => l && typeof l.u === 'string' && /^https:\/\//.test(l.u)).map(l => ({ t: String(l.t || 'Open'), u: l.u }));
+const linkBtns = (links, cls) => links.map(l => '<a class="' + cls + '" href="' + esc(l.u) + '" target="_blank" rel="noopener">' + esc(l.t) + ' ›</a>').join('');
 let readerKey = null, page = 0, busy = false, readerItems = [], showUnits = false, zooming = false, viaKeys = false, PORT = false;
 addEventListener('keydown', () => { viaKeys = true; }, true);
 addEventListener('pointerdown', () => { viaKeys = false; }, true);
@@ -745,14 +819,54 @@ function bookItems(k) {
       line: c.soon ? 'Unlocks ' + term : s.m + ' of ' + s.t + ' mastered' + (s.p ? ' · ' + s.p + ' in progress' : ''),
       next: c.soon ? 'Trainer coming ' + term + '. Mark units by hand for now.' : nx ? 'Next up: <b>' + esc(nx.name) + '</b>' : '<b>Every unit mastered.</b>',
       enter: c.soon ? null : () => launch(c.trainer, c.id) }; });
-  if (b.kind === 'biz') return CFG.business.projects.map(p => ({ kind: 'project', id: p.id, name: p.name, code: CFG.business.name, color: p.color || '#F0C75E', img: HOLO(p.id), soon: !p.file,
-    line: p.file ? 'Live build' : 'Coming soon', next: esc(p.note || ''), enter: p.file ? () => launch(p.file, p.id) : null }));
+  if (b.kind === 'biz') return CFG.business.projects.map(p => ({ kind: 'project', id: p.id, name: p.name, code: CFG.business.name, color: p.color || '#F0C75E', img: HOLO(p.id), soon: !(p.file || p.links),
+    line: p.file ? 'Live build' : p.links ? 'Live app' : 'Coming soon', next: esc(p.note || ''), links: safeLinks(p), enter: p.file ? () => launch(p.file, p.id) : null }));
   return (CFG.future || []).map(f => ({ kind: 'future', id: f.id, name: f.name, code: 'Undiscovered', color: '#8FA0C8', img: HOLO('locked'), soon: true,
     line: 'Locked', next: 'Add it to jw-config.js when you start it and this page unlocks.', enter: null }));
 }
+/* tall screens (phones, portrait monitors): the book photo is sized so the WHOLE right page shows, gold trim on
+   both sides included; the photo sits low, the hologram rises above the page's top line into the space over the
+   book, and the words sit inside the page frame below it. Everything here is in #rStage pixels (= the photo). */
+function tallGeo() {
+  const vw = innerWidth, vh = innerHeight, iw = Math.min(vw / .38, vh * 1.8), ih = iw * 904 / 1600;
+  return { vw, vh, iw, ih, L: vw / 2 - .685 * iw, T: vh - .88 * ih };
+}
+function placePort() {
+  const g = tallGeo(), key = BOOKIMG(readerKey), t = PGR_TOC[key] || PGR;
+  /* inside of the gold frame on the right page (a hair inside the trim line) */
+  const fx0 = .548 * g.iw, fx1 = .812 * g.iw, fy0 = t[1] * g.ih, fy1 = (t[3] + .01) * g.ih;
+  const fw = fx1 - fx0, fh = fy1 - fy0, pad = Math.max(6, fh * .025);
+  const z0 = Math.min(2.2, Math.max(1, fw / 285));
+  const L = $('#pgL'), R = $('#pgR');
+  const put = (el, x, y, w, h, z) => { el.style.zoom = z; el.style.left = x / z + 'px'; el.style.top = y / z + 'px'; el.style.width = w / z + 'px'; el.style.height = h / z + 'px'; };
+  const fit = (el, x, y, w, h) => {   /* biggest zoom (up to z0) at which the words fit, never below .62 */
+    put(el, x, y, w, h, z0); const need = el.scrollHeight, have = el.clientHeight;
+    if (need > have + 1) put(el, x, y, w, h, Math.max(.62, z0 * have / need * .97));
+  };
+  const toc = page === 0;
+  R.classList.toggle('tocpage', toc); L.classList.toggle('over', toc);
+  /* the open space above the book, inside the screen (stage pixels) */
+  const zx0 = Math.max(.497 * g.iw, -g.L + 8), zx1 = Math.min(.873 * g.iw, g.vw - g.L - 8), ztop = 64 - g.T;
+  if (toc) {   /* contents page: the book's title floats in the space above the book, the contents fill the page */
+    fit(R, fx0, fy0 + pad, fw, fh - pad * 2);
+    const zh = Math.max(60, fy0 - .075 * g.ih - ztop), zw = Math.min(zx1 - zx0, 560 * z0);
+    put(L, (zx0 + zx1 - zw) / 2, ztop, zw, zh, z0);
+    if (L.scrollHeight > L.clientHeight + 1) put(L, (zx0 + zx1 - zw) / 2, ztop, zw, zh, Math.max(.55, z0 * L.clientHeight / L.scrollHeight * .97));
+    return;
+  }
+  /* words: measure how tall they want to be, then park them at the bottom of the frame */
+  put(L, fx0, fy0, fw, 10, z0); L.style.height = 'auto';
+  const need = L.scrollHeight * z0;
+  let top = fy1 - pad - need;
+  top = Math.min(fy0 + fh * .45, Math.max(fy0 + fh * .2, top));
+  fit(L, fx0, top, fw, fy1 - pad - top);
+  /* hologram: from just under the close button down to the words; it may run above the page's top line */
+  put(R, zx0, ztop, zx1 - zx0, Math.max(80, top - ztop - 8), 1);
+}
 function placeR() {
-  if (PORT) return;
-  const r = page === 0 && PGR_TOC[readerKey] ? PGR_TOC[readerKey] : PGR, el = $('#pgR');
+  if (PORT) { placePort(); return; }
+  /* every right page uses the inside of that book's gold frame, so nothing crosses the frame lines */
+  const r = PGR_TOC[BOOKIMG(readerKey)] || PGR, el = $('#pgR');
   el.style.left = r[0] * 100 + '%'; el.style.top = r[1] * 100 + '%'; el.style.width = (r[2] - r[0]) * 100 + '%'; el.style.height = (r[3] - r[1]) * 100 + '%';
   el.classList.toggle('tocpage', page === 0);
 }
@@ -760,17 +874,14 @@ function fitReader() {
   const vw = innerWidth, vh = innerHeight; PORT = vh / vw > 1.05;
   $('#reader').classList.toggle('portrait', PORT);
   const st = $('#rStage');
-  if (PORT) { st.style.cssText = 'left:0;top:0;transform:none;width:100%;height:100%'; }
-  else { const s = Math.min(vw / RW, vh / RH); st.style.cssText = 'width:' + RW * s + 'px;height:' + RH * s + 'px'; }
+  if (PORT) { const g = tallGeo(); st.style.cssText = 'left:' + g.L + 'px;top:' + g.T + 'px;transform:none;width:' + g.iw + 'px;height:' + g.ih + 'px'; }
+  else { const s = Math.min(Math.max(vw / RW, vh / RH), Math.min(vw / RW, vh / RH) * 1.2); st.style.cssText = 'width:' + RW * s + 'px;height:' + RH * s + 'px'; }
   const pos = (el, r) => { el.style.left = r[0] * 100 + '%'; el.style.top = r[1] * 100 + '%'; el.style.width = (r[2] - r[0]) * 100 + '%'; el.style.height = (r[3] - r[1]) * 100 + '%'; };
-  if (!PORT) { pos($('#pgL'), PGL_BY[readerKey] || PGL); placeR(); } else { ['#pgL', '#pgR'].forEach(q => { $(q).style.cssText = ''; }); }
+  if (!PORT) { $('#pgL').classList.remove('over'); $('#pgL').style.zoom = $('#pgR').style.zoom = ''; pos($('#pgL'), PGL_BY[BOOKIMG(readerKey)] || PGL); placeR(); }
+  else placePort();
   pos($('#leaf'), PGR);
-  document.querySelectorAll('.turnv').forEach(v => {
-    if (!PORT) { v.style.webkitMaskSize = v.style.maskSize = '100% 100%'; v.style.webkitMaskPosition = v.style.maskPosition = '0 0'; return; }
-    const sc = Math.max(vw / 1600, vh / 904), w = 1600 * sc, h = 904 * sc, ox = (vw - w) * .71, oy = (vh - h) * .5;
-    v.style.webkitMaskSize = v.style.maskSize = w + 'px ' + h + 'px'; v.style.webkitMaskPosition = v.style.maskPosition = ox + 'px ' + oy + 'px';
-  });
-  const W = st.clientWidth || RW, H = st.clientHeight || RH, img = 'url(media/open-' + readerKey + '.jpg)';
+  document.querySelectorAll('.turnv').forEach(v => { v.style.webkitMaskSize = v.style.maskSize = '100% 100%'; v.style.webkitMaskPosition = v.style.maskPosition = '0 0'; });
+  const W = st.clientWidth || RW, H = st.clientHeight || RH, img = 'url(media/open-' + BOOKIMG(readerKey) + '.jpg)';
   const f = $('#leaf .f'), b = $('#leaf .b');
   [f, b].forEach(x => { x.style.backgroundImage = img; x.style.backgroundSize = W + 'px ' + H + 'px'; });
   f.style.backgroundPosition = (-PGR[0] * W) + 'px ' + (-PGR[1] * H) + 'px';
@@ -783,7 +894,7 @@ function renderPage() {
   if (page === 0) {
     const sub = b.kind === 'sem' ? b.sub : b.kind === 'biz' ? readerItems.length + ' projects · your client work' : 'Goals you have not started yet';
     L.style.setProperty('--k', BOOK[readerKey].c);
-    L.innerHTML = '<div class="pk">' + (b.kind === 'sem' ? 'Semester book' : b.kind === 'biz' ? 'Client work' : 'Sealed book') + '</div><h2>' + esc(b.title) + '</h2><p class="code">' + esc(sub) + '</p><div class="orn"></div><p class="nxt">Turn the page to meet each ' + (b.kind === 'sem' ? 'class' : b.kind === 'biz' ? 'project' : 'goal') + ', or pick one from the contents.</p>';
+    L.innerHTML = '<div class="pk">' + (b.kind === 'sem' ? 'Semester book' : b.kind === 'biz' ? 'Client work' : 'Sealed book') + '</div><h2>' + esc(b.title) + '</h2><p class="code">' + esc(sub) + '</p><div class="orn"></div><p class="nxt">' + (b.kind === 'sem' && (CFG.semesters.find(x => x.id === readerKey) || {}).note ? esc(CFG.semesters.find(x => x.id === readerKey).note) + '. ' : '') + 'Turn the page to meet each ' + (b.kind === 'sem' ? 'class' : b.kind === 'biz' ? 'project' : 'goal') + ', or pick one from the contents.</p>';
     R.innerHTML = '<div class="tocwrap"><div class="pk">Contents</div><div class="orn"></div><div class="toclist">' +
       readerItems.map((it, i) => '<button class="toc" type="button" data-go="' + (i + 1) + '">' + esc(it.name) + '<span></span>' + (i + 1) + '</button>').join('') + '</div></div>';
   } else {
@@ -793,15 +904,17 @@ function renderPage() {
     if (showUnits && it.cls) units = '<div class="ulist">' + it.cls.units.map((u, i) => { const st = stateOf(it.cls, u); return '<button class="ul" type="button" data-u="' + i + '" data-s="' + st + '"><i></i><span>' + esc(u.name) + '</span><em>' + st + '</em></button>'; }).join('') + '</div>';
     L.innerHTML = '<div class="pk">' + esc(b.title) + ' · page ' + page + ' of ' + (n - 1) + '</div><h2>' + esc(it.name) + '</h2><p class="code">' + esc(it.code) + '</p><div class="orn"></div>' +
       (it.s && !it.soon ? '<div class="prog"><i style="width:' + Math.round(it.s.pct * 100) + '%"></i></div>' : '') + '<p class="stat">' + esc(it.line) + '</p>' + (showUnits ? '' : '<p class="nxt">' + it.next + '</p>') +
-      '<div class="acts">' + (it.enter ? '<button class="ink" type="button" data-act="enter">' + (it.kind === 'class' ? 'Enter trainer' : 'Open project') + ' ›</button>' : '') + (it.cls ? '<button class="ink" type="button" data-act="units">' + (showUnits ? 'Hide units' : 'See units') + '</button>' : '') + '</div>' + units;
-    R.innerHTML = '<button class="holo" type="button" data-act="enter" aria-label="' + esc(it.enter ? 'Enter ' + it.name : it.name + ' (not open yet)') + '"><span class="rise"><span class="bob"><img src="' + it.img + '" alt="" draggable="false"></span></span></button>' +
-      '<div class="tapnote">' + (it.enter ? 'Tap the hologram to enter' : it.kind === 'future' ? 'Sealed for now' : 'Opens soon') + '</div>';
+      '<div class="acts">' + (it.enter ? '<button class="ink" type="button" data-act="enter">' + (it.kind === 'class' ? 'Enter trainer' : 'Open project') + ' ›</button>' : '') + (it.links && it.links.length ? linkBtns(it.links, 'ink') : '') + (it.cls ? '<button class="ink" type="button" data-act="units">' + (showUnits ? 'Hide units' : 'See units') + '</button>' : '') + '</div>' + units;
+    const lk = !it.enter && it.links && it.links.length ? it.links[0] : null;
+    R.innerHTML = (lk ? '<a class="holo" href="' + esc(lk.u) + '" target="_blank" rel="noopener" aria-label="' + esc('Open ' + it.name + ', ' + lk.t) + '">' : '<button class="holo" type="button" data-act="enter" aria-label="' + esc(it.enter ? 'Enter ' + it.name : it.name + ' (not open yet)') + '">') + '<span class="rise"><span class="bob"><img src="' + it.img + '" alt="" draggable="false"></span></span>' + (lk ? '</a>' : '</button>') +
+      '<div class="tapnote">' + (it.enter ? 'Tap the hologram to enter' : lk ? 'Tap the hologram to open' : it.kind === 'future' ? 'Sealed for now' : 'Opens soon') + '</div>';
     const h = R.querySelector('.holo'), img = h.querySelector('img');
     const up = () => { if (!R.classList.contains('hide')) rise(); };
     if (img.complete) up(); else { img.addEventListener('load', up); img.addEventListener('error', up); }
   }
   $('#rPrev').disabled = page === 0; $('#rNext').disabled = page >= n - 1;
   $('#rDots').innerHTML = Array.from({ length: n }, (_, i) => '<button type="button" data-go="' + i + '" aria-label="' + (i ? 'Page ' + i : 'Contents') + '"' + (i === page ? ' aria-current="true"' : '') + '></button>').join('');
+  if (PORT) requestAnimationFrame(placePort);
 }
 function rise() { const h = $('#pgR .holo'); if (!h) return; h.classList.remove('up'); requestAnimationFrame(() => requestAnimationFrame(() => h.classList.add('up'))); }
 /* taps that land while a page is turning or the book is opening are remembered and run right after,
@@ -817,29 +930,35 @@ function flipTo(target) {
   if (busy) { if ($('#reader').classList.contains('show') && target !== page) pendingDir = target > page ? 1 : -1; return; }
   if (target === page || target < 0 || target >= n) return;
   const fwd = target > page; busy = true; showUnits = false;
-  const L = $('#pgL'), R = $('#pgR'), leaf = $('#leaf');
+  const L = $('#pgL'), R = $('#pgR');
   L.classList.add('hide'); R.classList.add('hide');
-  const reveal = () => { L.classList.remove('hide'); R.classList.remove('hide'); rise(); busy = false; setTimeout(settle, 0); };
+  let revealed = false;
+  const reveal = () => { if (revealed) return; revealed = true; L.classList.remove('hide'); R.classList.remove('hide'); rise(); busy = false; setTimeout(settle, 0); };
   if (RED) { page = target; renderPage(); reveal(); return; }
   const v = fwd ? $('#tF') : $('#tB');
-  setTimeout(() => {
-    page = target; renderPage();
-    let done = false, shown = false;
-    const show = () => { if (shown || done) return; shown = true; v.classList.add('on'); };
-    const end = () => { if (done) return; done = true; v.removeEventListener('ended', end); v.removeEventListener('playing', show); reveal(); setTimeout(() => { v.classList.remove('on'); v.pause(); }, 40); };
-    v.addEventListener('playing', show);
-    v.addEventListener('ended', end);
-    try { v.currentTime = 0; } catch (e) {}
-    v.playbackRate = 1.6;
-    const p = v.play(); if (p && p.then) p.then(() => { if (!v.paused) requestAnimationFrame(show); }).catch(end);
-    /* if the clip can't start quickly, just turn the page without it */
-    setTimeout(() => { if (!shown) end(); }, 700); setTimeout(end, 2600);
-  }, 180);
+  const t0 = performance.now(), later = () => setTimeout(reveal, Math.max(0, 170 - (performance.now() - t0)));
+  /* swap the words while they are faded out (pages fade in .16s), not before */
+  setTimeout(() => { page = target; renderPage(); }, 150);
+  let done = false, shown = false;
+  const show = () => { if (shown || done) return; shown = true; v.classList.add('on'); };
+  /* the new page's words and hologram appear as the turning page lands, not after the whole clip */
+  const tick = () => { if (!done && v.duration && v.currentTime >= v.duration * .66) later(); };
+  const end = () => {
+    if (done) return; done = true;
+    v.removeEventListener('ended', end); v.removeEventListener('playing', show); v.removeEventListener('timeupdate', tick);
+    later(); setTimeout(() => { v.classList.remove('on'); v.pause(); }, 60);
+  };
+  v.addEventListener('playing', show); v.addEventListener('ended', end); v.addEventListener('timeupdate', tick);
+  try { v.currentTime = 0; } catch (e) {}
+  v.playbackRate = 3;   /* the 3-second clip plays in about 1 second, like a real page flip */
+  const p = v.play(); if (p && p.then) p.then(() => { if (!v.paused) requestAnimationFrame(show); }).catch(end);
+  /* never wait on a clip that is slow to start */
+  setTimeout(() => { if (!shown) end(); }, 350); setTimeout(end, 1150);
 }
 const RED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function warmTurns() { document.querySelectorAll('.turnv').forEach(v => { if (v.preload !== 'auto') { v.preload = 'auto'; v.load(); } }); }
 function warmBooks() {
-  ['fa26', 'sp27', 'business', 'future'].forEach(k => { const im = new Image(); im.decoding = 'async'; im.src = 'media/open-' + k + '.jpg'; });
+  CFG.semesters.map(s => s.id).concat(['business']).forEach(k => { const im = new Image(); im.decoding = 'async'; im.src = 'media/open-' + k + '.jpg'; });
   warmTurns();
 }
 function zoomTo(k) {
@@ -858,22 +977,25 @@ function zoomTo(k) {
 function openBook(k, startId) {
   if (busy) return; busy = true; pendingClose = false; pendingDir = 0; readerKey = k; showUnits = false; close();
   if (vid && !vid.paused) vid.pause();
-  document.querySelectorAll('#glow g, #glowP g').forEach(g => g.classList.toggle('on', g.dataset.g === k));
+  /* no hover glow during the zoom: redrawing it at 2x every frame was the flash */
+  document.querySelectorAll('#glow g, #glowP g').forEach(g => g.classList.remove('on'));
+  document.querySelectorAll('.tag').forEach(t => t.classList.remove('show'));
+  document.body.classList.add('reading');
   zoomTo(k);
   readerItems = bookItems(k);
   const si = startId ? readerItems.findIndex(x => x.id === startId) : -1; page = si >= 0 ? si + 1 : 0;
-  const r = $('#reader'), bookImg = $('#rBook'), src = 'media/open-' + k + '.jpg';
+  const r = $('#reader'), bookImg = $('#rBook'), src = 'media/open-' + BOOKIMG(k) + '.jpg';
   bookImg.src = src; $('#rAmb').style.backgroundImage = 'url(' + src + ')';
-  readerItems.forEach(it => { const im = new Image(); im.src = it.img; });
+  readerItems.forEach(it => { const im = new Image(); im.src = it.img; if (im.decode) im.decode().catch(() => {}); });
   warmTurns();
   const ready = bookImg.decode ? bookImg.decode().catch(() => {}) : Promise.resolve();
-  const wait = new Promise(res => setTimeout(res, RED ? 0 : 520));
-  const cap = new Promise(res => setTimeout(res, 1800));
+  const wait = new Promise(res => setTimeout(res, RED ? 0 : 340));
+  const cap = new Promise(res => setTimeout(res, 1200));
   Promise.all([wait, Promise.race([ready, cap])]).then(() => {
     r.classList.add('show'); r.setAttribute('aria-hidden', 'false'); fitReader(); renderPage();
     void r.offsetWidth;            /* flush styles so the fade always plays */
     requestAnimationFrame(() => { r.classList.add('in');
-      setTimeout(() => { busy = false; (viaKeys ? $('#rNext') : $('#rClose')).focus({ preventScroll: true }); settle(); }, RED ? 0 : 460); });
+      setTimeout(() => { busy = false; (viaKeys ? $('#rNext') : $('#rClose')).focus({ preventScroll: true }); settle(); }, RED ? 0 : 300); });
   });
 }
 function closeBook() {
@@ -884,8 +1006,9 @@ function closeBook() {
   r.classList.remove('in'); zooming = false; apply();
   document.querySelectorAll('#glow g, #glowP g').forEach(g => g.classList.remove('on'));
   document.querySelectorAll('.turnv').forEach(v => { v.pause(); v.classList.remove('on'); });
-  setTimeout(() => { r.classList.remove('show'); r.setAttribute('aria-hidden', 'true'); }, RED ? 0 : 460);
-  setTimeout(() => { $('#stage').classList.remove('zoom'); busy = false; pendingClose = false; pendingDir = 0; if (motion && !document.hidden) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } }, RED ? 0 : 760);
+  setTimeout(() => { r.classList.remove('show'); r.setAttribute('aria-hidden', 'true'); }, RED ? 0 : 300);
+  setTimeout(() => { document.body.classList.remove('reading'); }, RED ? 0 : 380);
+  setTimeout(() => { $('#stage').classList.remove('zoom'); busy = false; pendingClose = false; pendingDir = 0; if (motion && !document.hidden) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } }, RED ? 0 : 560);
 }
 $('#rClose').addEventListener('click', closeBook);
 document.addEventListener('click', e => {
@@ -936,24 +1059,50 @@ if (matchMedia('(pointer:coarse)').matches) document.body.classList.add('touch')
 
 
 /* ---------- cover-fit the stage (keeps hotspots locked to the picture) + gentle depth tilt ---------- */
-const LAY = { desk: { w: 1280, h: 723, img: 'media/desk.jpg' }, phone: { w: 720, h: 1273, img: 'media/desk-phone.jpg' } };
-let IW = 1280, IH = 723, PHONE = false; let S = 1, ox = 0, oy = 0, tiltX = 0, tiltY = 0, raf = 0;
+const VIS_H = 1318, BOTTOM_Y = 1008, WIDE_X = 748 * .75, WIDE_W = 1536 + 2 * 748 * .75, CEIL_Y = -422 * .75 + 4;   /* layout units: visible height on computers (ceiling light to the front of the desk), view bottom, room added per side, full width of the room */
+const LAY = { desk: { w: 1536, h: 1020, img: 'media/desk.jpg', focus: [768, 473] }, phone: { w: 720, h: 1589, img: 'media/desk-phone.jpg', focus: [360, 790] } };
+let IW = 1536, IH = 1020, PHONE = false; let S = 1, ox = 0, oy = 0, tiltX = 0, tiltY = 0, raf = 0;
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* phone picture (720 x 1589 units): the neon sign starts near y 50, the lower books end near y 1380; the search bar needs PH_BAR px at the bottom */
+const PH_TOP = 50, PH_BOTTOM = 1380, PH_BAR = 70, PH_EDGE = 8;
 function fit() {
   const vw = innerWidth, vh = innerHeight, portrait = vh / vw > 1.05;
   /* phones get the vertical desk; computers get the wide desk */
   if (portrait !== PHONE) {
     PHONE = portrait; const L = PHONE ? LAY.phone : LAY.desk; IW = L.w; IH = L.h;
     document.body.classList.toggle('phone', PHONE); $('#still').src = L.img; $('#ambient').style.backgroundImage = 'url(' + L.img + ')';
-    vid.pause(); vid.classList.remove('on'); vid.poster = L.img; vid.src = PHONE ? 'media/desk-loop-phone-in.mp4' : 'media/desk-loop-in.mp4'; vid.preload = 'none'; setMotion(motion);
+    vid.pause(); vid.classList.remove('on'); vid.poster = L.img; vid.src = PHONE ? 'media/desk-loop5-phone.mp4' : 'media/desk-loop5.mp4'; vid.preload = 'none'; setMotion(motion);
   }
-  /* desk: whole picture fits. phone: fill the screen, trimming at most a sliver off the sides */
-  S = PHONE ? Math.min(Math.max(vw / IW, vh / IH), vw / (IW * .9)) : Math.min(vw / IW, vh / IH) * .97;
+  /* fill the whole screen edge to edge (no dark bars). The pictures have extra ceiling and desk around
+     the books, so whatever gets trimmed is room, not books. A hair of overscan covers the depth tilt. */
+  const L = PHONE ? LAY.phone : LAY.desk;
+  S = Math.max(vw / IW, vh / IH) * (REDUCED ? 1 : 1.03);
+  /* computers: pull back to the whole room, from the circuit ceiling light down to the front of the desk, with the
+     keyboard just above the search bar. Ultrawide screens fill edge to edge and trim some ceiling instead. */
+  if (!PHONE) S = Math.max(vh / VIS_H, vw / (WIDE_W - 4));
+  /* phones: the whole span from the top of the neon sign to the bottom of the lower books must fit on screen, with the
+     bottom books clear of the search bar. Short screens (browser bars showing) shrink the picture a little instead of
+     cropping the sign or the books; the blurred ambient picture fills the thin side gaps. */
+  let phoneTop = null;
+  if (PHONE) {
+    $('#mirL').src = $('#mirR').src = L.img;
+    const need = PH_BOTTOM - PH_TOP, room = vh - PH_BAR - PH_EDGE;
+    S = Math.max(Math.min(S, room / need), vw / IW * .72);
+    const lo = Math.max(PH_EDGE - PH_TOP * S, vh - IH * S), hi = Math.min(vh - PH_BAR - PH_BOTTOM * S, 0);
+    const mid = (vh - IH * S) / 2 + (IH / 2 - L.focus[1]) * S;
+    phoneTop = lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, mid));
+  }
   const st = $('#stage'); st.style.width = IW * S + 'px'; st.style.height = IH * S + 'px';
-  /* on tall phones, keep the brain centered */
-  ox = 0; oy = PHONE ? Math.max(0, (vh - IH * S) / 2) * -.35 : 0;
+  const ext = PHONE ? 0 : WIDE_X * S;   /* extra room on each side, in screen px */
+  if (!PHONE && !$('#wide').getAttribute('src')) {
+    const w = $('#wide'); w.onload = () => document.body.classList.add('wideok'); w.src = 'media/desk-wide.jpg';
+  }
+  const mx = Math.max(0, (IW * S + 2 * ext - vw) / 2), my = Math.max(0, (IH * S - vh) / 2), cl = (v, m) => Math.max(-m, Math.min(m, v));
+  /* desk: the bottom of the view lands at the front edge of the desk (layout y ~1008), so the keyboard clears the search bar */
+  const fy = PHONE ? L.focus[1] : Math.max(CEIL_Y + vh / S / 2, BOTTOM_Y - vh / S / 2);
+  ox = cl((IW / 2 - L.focus[0]) * S, mx); oy = PHONE ? phoneTop - vh / 2 + IH * S / 2 : (IH / 2 - fy) * S;
   apply(); placeTags();
-  const nb = $('#notes'); if (nb) nb.style.setProperty('--nf', (S * (PHONE ? 14.4 : 11.4)).toFixed(2) + 'px');
+  const nb = $('#notes'); if (nb) nb.style.setProperty('--nf', (S * (PHONE ? 11.6 : 11.4)).toFixed(2) + 'px');
   if (notesPhone !== PHONE) renderNotes(); else placeNotes();
 }
 function apply() { if (zooming) return; $('#stage').style.transform = 'translate(-50%,-50%) translate(' + ox + 'px,' + oy + 'px) rotateX(' + tiltY + 'deg) rotateY(' + tiltX + 'deg) scale(1)'; }
@@ -971,9 +1120,12 @@ if (!REDUCED && !matchMedia('(pointer:coarse)').matches) {
 
 /* ---------- motion: the looping video, with an off switch ---------- */
 const vid = $('#loop');
-let motion = store.get('mt.study.motion', !REDUCED);
+const LOOP_READY = true;   /* the loop was made from this exact desk; its mask keeps the six books perfectly still */
+let motion = LOOP_READY && store.get('mt.study.motion', !REDUCED);
+if (!LOOP_READY) { const mb = document.getElementById('motion'); if (mb) mb.hidden = true; }
 function setMotion(on) {
-  motion = on; store.set('mt.study.motion', on);
+  if (!LOOP_READY) on = false;
+  motion = on; store.set('mt.study.motion', on); document.body.classList.toggle('still', !on);
   $('#motionTxt').textContent = on ? 'MOTION ON' : 'MOTION OFF'; $('#motion').setAttribute('aria-pressed', String(on));
   if (on && !document.hidden) { if (vid.preload !== 'auto') { vid.preload = 'auto'; vid.load(); } const p = vid.play(); if (p && p.catch) p.catch(() => {}); }
   else { vid.pause(); vid.classList.remove('on'); }
@@ -981,7 +1133,8 @@ function setMotion(on) {
 vid.addEventListener('playing', () => vid.classList.add('on'));
 vid.addEventListener('error', () => vid.classList.remove('on'));
 $('#motion').addEventListener('click', () => setMotion(!motion));
-document.addEventListener('visibilitychange', () => { if (document.hidden) vid.pause(); else if (motion) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } });
+/* coming back to the tab: resume the loop only if the desk is showing (not behind an open book) */
+document.addEventListener('visibilitychange', () => { if (document.hidden) vid.pause(); else if (motion && !$('#reader').classList.contains('show')) { const p = vid.play(); if (p && p.catch) p.catch(() => {}); } });
 
 /* ---------- HUD ---------- */
 function paintHud() { const t = statsOf(CLASSES); $('#totalBar').style.width = Math.round(t.pct * 100) + '%'; $('#totalTxt').textContent = pct(t) + ' complete · ' + t.m + ' of ' + t.t + ' units mastered'; }
@@ -992,18 +1145,6 @@ if ($('#still').complete) done(); else { $('#still').addEventListener('load', do
 let arrive = null; try { arrive = sessionStorage.getItem('jw.arrive'); sessionStorage.removeItem('jw.arrive'); } catch (e) {}
 if (arrive) { const c = CLASSES.find(x => x.id === arrive); if (c) setTimeout(() => openBook(c.semester, c.id), 400); else if (CFG.business.projects.some(p => p.id === arrive)) setTimeout(() => openBook('business', arrive), 400); }
 }
-</script>
-<script>
-/* App mode: save everything for offline use. */
-if ('serviceWorker' in navigator) addEventListener('load', function () {
-  // when a new version of the app takes over, reload once so you see it right away
-  var hadSW = !!navigator.serviceWorker.controller, reloaded = false;
-  navigator.serviceWorker.addEventListener('controllerchange', function () { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
-  navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
-    var list = performance.getEntriesByType('resource').map(function (e) { return e.name; });
-    if (reg.active) reg.active.postMessage({ save: list });
-  }).catch(function () {});
-});
 </script>
 </body>
 </html>

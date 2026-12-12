@@ -80,8 +80,15 @@
     }
   };
 
+  /* class trainers built on ct-engine.js (Semesters 2–6) */
+  function ct() {
+    if (typeof window.CT_UNITS !== 'function') return null;
+    var L = window.CT_UNITS(), done = 0, next = null;
+    L.forEach(function (u) { if (u.frac >= 1) done++; else if (!next) next = { t: u.label + ': ' + u.title, h: u.go.h }; });
+    return { done: done, total: L.length, unit: 'units mastered', next: next };
+  }
   function report() {
-    var fn = R[id]; if (!fn) return;
+    var fn = R[id] || (window.CT && window.CT.id === id ? ct : null); if (!fn) return;
     var r = null; try { r = fn(); } catch (e) { r = null; }
     if (!r) return;
     r.at = Date.now();

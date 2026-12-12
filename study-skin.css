@@ -11,11 +11,31 @@ html.cc {
 }
 html.cc { background: #0c0907 !important; }
 /* backdrop: the class's own scene in the night library, warm veil on top for reading */
+/* framing (12/07/2026): every class scene has its subject (scale, snake, brain...) right of center. The scene is
+   sized so the whole subject always fits the screen width, and slid so the subject sits in the middle of the
+   screen whenever the picture is wide enough to allow it, without ever leaving a gap at the sides.
+   --cc-focus = where the subject's middle is across the picture (0-1), --cc-span = how much of the picture's width
+   the subject needs (cc-skin.js sets both per scene). */
+html.cc {
+  --cc-focus: .735; --cc-span: .47;
+  --cc-bgw: min(max(100vw, 177.78vh), calc(100vw / var(--cc-span)));
+  --cc-bgx: clamp(calc(100vw - var(--cc-bgw)), calc(50vw - var(--cc-bgw) * var(--cc-focus)), 0px);
+}
 html.cc::before {
   background:
     linear-gradient(180deg, rgba(10, 7, 5, .08) 0%, rgba(10, 7, 5, .22) 38%, rgba(10, 7, 5, .62) 72%, rgba(10, 7, 5, .78) 100%),
-    var(--cc-bgimg, none) center 30% / cover no-repeat,
+    var(--cc-bgimg, none) var(--cc-bgx) 30% / var(--cc-bgw) auto no-repeat,
     #0c0907 !important;
+}
+/* tall screens (phones, portrait tablets): the scene is shorter than the screen, so its top and bottom edges melt into the dark */
+@media (max-aspect-ratio: 5/6) {
+  html.cc::before {
+    background:
+      linear-gradient(180deg, rgba(10, 7, 5, .08) 0%, rgba(10, 7, 5, .22) 38%, rgba(10, 7, 5, .62) 72%, rgba(10, 7, 5, .78) 100%),
+      linear-gradient(180deg, #0c0907 0%, rgba(12, 9, 7, 0) 14%, rgba(12, 9, 7, 0) 62%, #0c0907 97%) var(--cc-bgx) 30% / var(--cc-bgw) calc(var(--cc-bgw) * .5625) no-repeat,
+      var(--cc-bgimg, none) var(--cc-bgx) 30% / var(--cc-bgw) auto no-repeat,
+      #0c0907 !important;
+  }
 }
 /* drop the old neon glow + circuit grid so the library scene shows through */
 html.cc::after { background: radial-gradient(120% 80% at 50% 35%, transparent 45%, rgba(6, 4, 3, .45) 100%) !important; }
@@ -190,3 +210,29 @@ html.cc:not(#_z) :is(.block, .card, .panel, .qcard, .card-sec, .case, .nbox, .co
   -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
 }
 html.cc:not(#_z) .mb-board { background: radial-gradient(70% 50% at 50% 0%, rgba(240, 199, 94, .12), transparent 70%), rgba(10, 7, 5, .985); }
+
+/* ---------- phones (12/06/2026): nothing floats over the lesson. Menu and Sections live in the bottom bar,
+   the bar is solid so the page never shows through it. (Scene framing lives at the top of this file.) ---------- */
+@media (max-width: 680px) {
+  html.cc:not(#_z) .cc-bottom { background: #0d0906 !important; -webkit-backdrop-filter: none; backdrop-filter: none; min-height: 56px; box-sizing: border-box; }
+  html.cc:not(#_z) .cc-bottom { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  html.cc:not(#_z) .cc-bottom > .cc-sb { display: none; }
+  html.cc:not(#_z) .cc-home { padding: 10px 14px; }
+  html.cc:not(#_z) .mt-fab { left: 12px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)); z-index: 43; height: 38px; padding: 0 13px;
+    opacity: 1; transform: none; pointer-events: auto; }
+  html.cc:not(#_z) .mb-fab { right: 12px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)); z-index: 43; height: 38px; padding: 0 11px; gap: 7px; font-size: 0; }
+  html.cc:not(#_z) .mb-fab b { font-size: 11px; }
+  html.cc:not(#_z) .mb-fab::after { content: 'Parts'; font: 700 10.5px/1 var(--l-serif, Georgia, serif); letter-spacing: .08em; text-transform: uppercase; order: 1; }
+  html.cc:not(#_z) .mb-fab b { order: 2; }
+  html.cc body { padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px)); }
+}
+/* ---------- computers (12/06/2026): the Menu and Sections buttons sit inside the bottom bar instead of
+   floating over lesson cards. The bar's decorative brand / network / module labels give up their spots. ---------- */
+@media (min-width: 681px) {
+  html.cc:not(#_z) .cc-bottom > .cc-sb:first-child,
+  html.cc:not(#_z) .cc-bottom > .cc-sb.cc-sm { visibility: hidden; }
+  html.cc:not(#_z) .cc-bottom { min-height: 56px; box-sizing: border-box; }
+  html.cc:not(#_z) .mt-fab { left: 16px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)); z-index: 43; height: 38px; padding: 0 15px;
+    opacity: 1; transform: none; pointer-events: auto; }
+  html.cc:not(#_z) .mb-fab { right: 16px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)); z-index: 43; height: 38px; padding: 0 15px; }
+}

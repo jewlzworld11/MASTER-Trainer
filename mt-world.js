@@ -17,6 +17,11 @@
     ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',     unit: 'philosopher', done: 'mastered' },
     english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'skill',       done: 'mastered (90%+)' }
   };
+  /* class trainers built on ct-engine.js (Semesters 2–6) describe themselves in window.CT */
+  if (!CLASSES[ID] && window.CT && window.CT.id === ID) {
+    var JW = { '#ff4fb0': '#E39A7F', '#ff9e45': '#E8A33D', '#2fe6c8': '#4CC9A0', '#6fc3ff': '#74A9F0', '#b48cff': '#B08AE8', '#ffd25a': '#F0C75E', '#e84bff': '#C98AE0', '#4f7bff': '#7F9CE8', '#9df7ff': '#8FD3CF', '#ff6b6b': '#E0605A' };
+    CLASSES[ID] = { color: JW[String(window.CT.color).toLowerCase()] || window.CT.color, name: window.CT.name, code: window.CT.code + ' · ' + window.CT.term, unit: 'unit', done: 'mastered (100%)', ct: true };
+  }
   var C = CLASSES[ID]; if (!C) return;
   /* deadlines (jw-deadlines.js): the soonest open one pulls Up next toward the units it needs */
   if (!window.JW_DEADLINES) { var ds = document.createElement('script'); ds.src = 'jw-deadlines.js'; ds.onload = function () { if (typeof paint === 'function') paint(); }; document.head.appendChild(ds); }
@@ -38,6 +43,7 @@
   /* ---------- read each trainer's own progress (unchanged logic) ---------- */
   function units() {
     try {
+      if (C.ct && typeof window.CT_UNITS === 'function') return window.CT_UNITS();
       if (ID === 'python') { var D = typeof DATA !== 'undefined' ? DATA : null; if (!D || !D.levels) return [];
         var s = get('pot.solved', {}), w = get('pot.wsolved', {});
         return D.levels.map(function (l) { var d = 0, n = 0; (l.practice || []).forEach(function (p) { n++; if (s[p.id]) d++; }); (l.write || []).forEach(function (x) { n++; if (w[x.id]) d++; });
@@ -72,6 +78,7 @@
     if (!u) return null;
     try {
       var k = String(u.key);
+      if (C.ct) return document.querySelector('#levels .lv[data-id="' + k + '"]');
       if (ID === 'python') return document.querySelector('#levels .chip[data-n="' + k.replace('level-', '') + '"]');
       if (ID === 'math') return document.querySelector('button.tile[aria-label^="' + u.label + ',"]');
       if (ID === 'business') return document.querySelector('.chip[data-level="' + k + '"]');
@@ -105,6 +112,11 @@
   var LANE_NAMES = { S: 'Software', A: 'AI engineering', I: 'Infrastructure', L: 'Liaison' };
   function go(target) {
     if (!target) return;
+    /* class trainers built on ct-engine jump to a unit instantly by hash: no reload, no wait */
+    if (C.ct && target.h) {
+      if (location.hash === target.h) dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = target.h;
+      setTimeout(paint, 60); return;
+    }
     if (target.set) { var o = get(target.set.k, {}) || {}; o[target.set.f] = target.set.v; setLS(target.set.k, o); }
     /* fade out first, then switch, so the jump never flashes */
     var d = document.documentElement, RMq = matchMedia('(prefers-reduced-motion: reduce)').matches, curtain = document.getElementById('cc-curtain');
@@ -183,7 +195,7 @@
     var sum = document.getElementById('mtp-sum'); if (!sum) return;
     if (!n) { sum.textContent = 'Your progress shows here once the trainer loads.'; }
     else {
-      var line = '<b>' + done + ' of ' + n + '</b> ' + C.unit + 's ' + C.done;
+      var line = '<b>' + done + ' of ' + n + '</b> ' + C.unit + 's ' + C.done.replace(/\s*\(.*\)$/, '');   /* the legend shows the bar (e.g. 100%); the sentence stays plain */
       if (ID === 'fde') { var lanes = { S: [0, 0], A: [0, 0], I: [0, 0], L: [0, 0] }; U.forEach(function (u) { (u.lanes || [u.lane]).forEach(function (l) { if (lanes[l]) { lanes[l][1]++; if (u.frac >= 1) lanes[l][0]++; } }); });
         line += ' · ' + 'SAIL'.split('').map(function (k) { return LANE_NAMES[k] + ' ' + lanes[k][0] + '/' + lanes[k][1]; }).join(' · '); }
       sum.innerHTML = line + (nextU ? '<br>Up next: <b>' + esc(nextU.label) + (nextU.title && nextU.title !== nextU.label ? ' · ' + esc(nextU.title) : '') + '</b>' + (nextU.due ? ' <span class="mtp-due">for ' + esc(nextU.due.t) + ', ' + esc(dueWord(nextU.due)) + '</span>' : '') : '<br><b>Every section complete.</b>');
@@ -205,4 +217,8 @@
   /* paint right away (behind the arrival curtain) so nothing pops in after the page shows */
   paint(); setTimeout(paint, 120); setTimeout(paint, 900); setInterval(paint, 6000);
   addEventListener('storage', function (e) { if (e.key === 'mt.due.done') paint(); });
+  /* share the latest scores with the Study desk the moment you leave (a quiz finished right before 'Back to Study' counts) */
+  addEventListener('pagehide', function () { try { paint(); } catch (e) {} });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) { try { paint(); } catch (e) {} } });
+  document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href]'); if (a && !/^#/.test(a.getAttribute('href') || '')) { try { paint(); } catch (x) {} } }, true);
 })();

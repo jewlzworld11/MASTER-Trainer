@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><!-- smooth arrival: the trainer stays behind a dark curtain until its study styling, fonts and backdrop are ready, then fades in --><style id="cc-boot">#cc-curtain{position:fixed;inset:0;z-index:2147483646;background:#0d0907;pointer-events:none;opacity:0;transition:opacity .38s ease}html.cc-boot #cc-curtain{opacity:1;transition:none}html.cc-leave #cc-curtain{opacity:1;pointer-events:auto;transition-duration:.28s}@view-transition{navigation:auto}@media (prefers-reduced-motion:reduce){#cc-curtain{transition:none}}</style><script>(function(){var d=document.documentElement;d.classList.add("cc","cc-boot");var c=document.createElement("div");c.id="cc-curtain";c.setAttribute("aria-hidden","true");d.appendChild(c);setTimeout(function(){d.classList.remove("cc-boot")},2600);addEventListener("pageshow",function(e){if(e.persisted){d.classList.remove("cc-leave","cc-boot")}})})();</script><link rel="preload" as="image" href="media/study-python.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><link rel="stylesheet" href="study-skin.css">
+<!doctype html><html><head><meta charset=utf8><link rel="icon" href="data:,"><!-- smooth arrival: the trainer stays behind a dark curtain until its study styling, fonts and backdrop are ready, then fades in --><style id="cc-boot">#cc-curtain{position:fixed;inset:0;z-index:2147483646;background:#0d0907;pointer-events:none;opacity:0;transition:opacity .38s ease}html.cc-boot #cc-curtain{opacity:1;transition:none}html.cc-leave #cc-curtain{opacity:1;pointer-events:auto;transition-duration:.28s}@view-transition{navigation:auto}@media (prefers-reduced-motion:reduce){#cc-curtain{transition:none}}</style><script>(function(){var d=document.documentElement;d.classList.add("cc","cc-boot");var c=document.createElement("div");c.id="cc-curtain";c.setAttribute("aria-hidden","true");d.appendChild(c);setTimeout(function(){d.classList.remove("cc-boot")},2600);addEventListener("pageshow",function(e){if(e.persisted){d.classList.remove("cc-leave","cc-boot")}})})();</script><link rel="preload" as="image" href="media/study-python.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><link rel="stylesheet" href="study-skin.css">
 <body>
 <title>Python Output Trainer</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -149,6 +149,16 @@ b { font-weight: 700; }
 .lbl tr:last-child td { border-bottom: 0; }
 .lbl td.no { font-family: var(--font-code); color: var(--ink-2); font-size: 14px; width: 3ch; text-align: right; font-variant-numeric: tabular-nums; }
 .lbl td.src { white-space: pre; font-family: var(--font-code); font-size: 14px; min-width: 16ch; }
+/* phones: each code line stacks over its meaning, so nothing is cut off at the right edge */
+@media (max-width: 600px) {
+  .lbl thead { display: none; }
+  .lbl, .lbl tbody { display: block; }
+  .lbl tr { display: grid; grid-template-columns: 3ch minmax(0, 1fr); column-gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+  .lbl tr:last-child { border-bottom: 0; }
+  .lbl td { border: 0; padding: 0; }
+  .lbl td.src { white-space: pre-wrap; word-break: break-word; min-width: 0; }
+  .lbl td:nth-child(3) { grid-column: 2; margin-top: 6px; font-size: 15px; }
+}
 
 /* code block */
 .code { background: var(--code-bg); border: 1px solid var(--rule); border-radius: 10px; padding: 10px 0; overflow-x: auto; font-family: var(--font-code); font-size: 15px; line-height: 1.75; }
