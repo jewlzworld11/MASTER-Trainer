@@ -135,11 +135,6 @@ h1 span { display: inline-block; padding-right: .08em; background: linear-gradie
 }
 @media (prefers-reduced-motion: reduce) { .card, .go svg { transition: none; } .card:hover { transform: none; } }
 </style>
-<meta name="theme-color" content="#0B0822">
-<meta name="mobile-web-app-capable" content="yes">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" href="favicon-48.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 <header class="hero">
@@ -204,26 +199,6 @@ h1 span { display: inline-block; padding-right: .08em; background: linear-gradie
     '<p class="what">' + M.esc(G.blurb) + '</p>' +
     '<div class="lanes">' + G.lanes.map(function (l) { return '<span>' + M.esc(l) + '</span>'; }).join('') + '</div></div>' +
     '<span class="enter">Enter the lab ' + arrow + '</span></a>';
-})();
-</script>
-<script>
-/* App mode: save everything for offline use, and offer an Install button when Chrome allows it. */
-(function () {
-  if (!('serviceWorker' in navigator)) return;
-  addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').then(function () { return navigator.serviceWorker.ready; }).then(function (reg) {
-      var list = performance.getEntriesByType('resource').map(function (e) { return e.name; });
-      if (reg.active) reg.active.postMessage({ save: list });
-    }).catch(function () {});
-  });
-  var later = null, btn = document.getElementById('btn-install');
-  addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); later = e; if (btn) btn.hidden = false; });
-  if (btn) btn.addEventListener('click', function () {
-    if (!later) return;
-    later.prompt();
-    later.userChoice.then(function () { later = null; btn.hidden = true; }, function () { later = null; });
-  });
-  addEventListener('appinstalled', function () { if (btn) btn.hidden = true; });
 })();
 </script>
 </body>

@@ -1,3 +1,6 @@
+/* which study backdrop a page uses: class trainers built on ct-engine name theirs in CT.bg (several share one),
+   older trainers have their own media/study-<id>.jpg */
+function ccBg(id) { var C = window.CT; return C && C.id === id && C.bg ? C.bg : id; }
 /* Jewlz World command-center frame for a class trainer: top bar, hero layout, bottom status bar.
    The frame takes the class's own neon as its main colour and mixes in two other neons.
    Load it at the end of <body> with data attributes:
@@ -30,7 +33,13 @@
     var h = document.head;
     if (!document.querySelector('link[href*="family=Cinzel"]')) { var f = document.createElement('link'); f.rel = 'stylesheet'; f.href = 'https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&display=swap'; h.appendChild(f); }
     if (!document.querySelector('link[href$="study-skin.css"]')) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'study-skin.css'; h.appendChild(l); }
-    if (D.id) document.documentElement.style.setProperty('--cc-bgimg', 'url("media/study-' + D.id + '.jpg")');
+    if (D.id) {
+      var bg = ccBg(D.id), R = document.documentElement.style;
+      R.setProperty('--cc-bgimg', 'url("media/study-' + bg + '.jpg")');
+      /* where each scene's subject sits across the picture, and how wide it is (study-skin.css centres it on the screen) */
+      var FOCUS = { ethics: [.737, .45], python: [.73, .45], math: [.745, .45], fde: [.755, .5], business: [.725, .45], english: [.70, .52] }[bg];
+      if (FOCUS) { R.setProperty('--cc-focus', FOCUS[0]); R.setProperty('--cc-span', FOCUS[1]); }
+    }
   })();
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function prog() { try { var p = JSON.parse(localStorage.getItem('mt.progress') || '{}'); return p && p[D.id]; } catch (e) { return null; } }
@@ -144,7 +153,7 @@
   if (d.classList.contains('cc-boot')) {
     var waits = [];
     if (document.fonts && document.fonts.ready) waits.push(document.fonts.ready);
-    if (me && me.dataset.id) waits.push(new Promise(function (r) { var im = new Image(); im.onload = im.onerror = r; im.src = 'media/study-' + me.dataset.id + '.jpg'; }));
+    if (me && me.dataset.id) waits.push(new Promise(function (r) { var im = new Image(); im.onload = im.onerror = r; im.src = 'media/study-' + ccBg(me.dataset.id) + '.jpg'; }));
     waits.push(new Promise(function (r) { setTimeout(r, 180); }));       /* let the progress panel and Up next marker settle */
     Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 1200); })]).then(show, show);
   }
