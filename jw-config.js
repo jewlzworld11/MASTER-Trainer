@@ -62,7 +62,8 @@ window.JW_CONFIG = {
         { id: "level-31", name: "Level 31 · Lists, tuples, dicts, and sets together" },
         { id: "level-32", name: "Level 32 · Mission: Trade Journal" },
         { id: "level-33", name: "Level 33 · Mission: Session Stats" },
-        { id: "level-34", name: "Level 34 · Test First, Build Deep" }
+        { id: "level-34", name: "Level 34 · Test First, Build Deep" },
+        { id: "level-35", name: "Level 35 · Test an AI Like a Client Would (M2 eval)" }
       ] },
     { id: 'math',     name: 'Math Placement', code: 'Placement test prep',          semester: 'fa26', color: '#FF9E45', status: 'active',
       trainer: 'math-placement.html',
