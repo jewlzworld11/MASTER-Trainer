@@ -60,18 +60,30 @@ window.CT = {
   {
    "t": "Harvard CS50P · Introduction to Programming with Python",
    "u": "https://cs50.harvard.edu/python/",
-   "s": "The full free course: lectures, notes and problem sets. The Go deeper link in each lesson points to the matching week.",
+   "start": {
+    "u": "https://cs50.harvard.edu/python/weeks/0/",
+    "t": "Start the course: Week 0 ›"
+   },
+   "s": "The full free course. Week 0 opens the first lecture with its video. The Go deeper link in each lesson points to the matching week.",
    "tag": "Free"
   },
   {
    "t": "MIT Missing Semester 2026",
    "u": "https://missing.csail.mit.edu/2026/",
-   "s": "The shell, Git, debugging and shipping code, from MIT.",
+   "start": {
+    "u": "https://missing.csail.mit.edu/2026/course-shell/",
+    "t": "Start the course: Lecture 1 ›"
+   },
+   "s": "The shell, Git, debugging and shipping code, from MIT. Lecture 1 opens with its video.",
    "tag": "Free"
   },
   {
    "t": "Python docs · The Python Tutorial",
    "u": "https://docs.python.org/3/tutorial/",
+   "start": {
+    "u": "https://docs.python.org/3/tutorial/introduction.html",
+    "t": "Start the tutorial: Chapter 3 ›"
+   },
    "s": "The official tutorial. Use it as your reference.",
    "tag": "Official docs"
   },
@@ -84,6 +96,10 @@ window.CT = {
   {
    "t": "Pro Git book",
    "u": "https://git-scm.com/book/en/v2",
+   "start": {
+    "u": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+    "t": "Start the book: What is Git? ›"
+   },
    "s": "The official free Git book.",
    "tag": "Free book"
   },
@@ -437,7 +453,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/0/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Harvard CS50P Week 0 covers functions, variables, strings and input."
+      "s": "Harvard CS50P Week 0 covers functions, variables, strings and input.",
+      "yt": {
+       "id": "JP7ITIXGpHk",
+       "t": "CS50P - Lecture 0 - Functions, Variables",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 1 and 2",
@@ -603,7 +624,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/0/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "The Week 0 lecture goes through string methods, casting and f-strings."
+      "s": "The Week 0 lecture goes through string methods, casting and f-strings.",
+      "yt": {
+       "id": "JP7ITIXGpHk",
+       "t": "CS50P - Lecture 0 - Functions, Variables",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 4",
@@ -769,7 +795,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/0/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 0 covers integers, floats, operators and round."
+      "s": "Week 0 covers integers, floats, operators and round.",
+      "yt": {
+       "id": "JP7ITIXGpHk",
+       "t": "CS50P - Lecture 0 - Functions, Variables",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 3",
@@ -927,7 +958,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/0/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 0 shows the habit of building a program in small pieces. Your FDE twist: do it on paper first."
+      "s": "Week 0 shows the habit of building a program in small pieces. Your FDE twist: do it on paper first.",
+      "yt": {
+       "id": "JP7ITIXGpHk",
+       "t": "CS50P - Lecture 0 - Functions, Variables",
+       "by": "CS50 on YouTube"
+      }
      }
     }
    ]
@@ -1280,7 +1316,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/1/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 1 covers if, elif, else, comparisons and Boolean expressions."
+      "s": "Week 1 covers if, elif, else, comparisons and Boolean expressions.",
+      "yt": {
+       "id": "_b6NgY_pMdw",
+       "t": "CS50P - Lecture 1 - Conditionals",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 5 and 6",
@@ -1441,7 +1482,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/2/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 2 covers while loops, for loops and lists."
+      "s": "Week 2 covers while loops, for loops and lists.",
+      "yt": {
+       "id": "-7xg8pGcP6w",
+       "t": "CS50P - Lecture 2 - Loops",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 8 and 9",
@@ -1601,7 +1647,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/2/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 2 covers for loops, range and looping over lists."
+      "s": "Week 2 covers for loops, range and looping over lists.",
+      "yt": {
+       "id": "-7xg8pGcP6w",
+       "t": "CS50P - Lecture 2 - Loops",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 7 and 10",
@@ -1765,7 +1816,12 @@ window.CT = {
       "u": "https://missing.csail.mit.edu/2026/debugging-profiling/",
       "by": "MIT Missing Semester",
       "tag": "Free",
-      "s": "MIT's lecture on print debugging, debuggers and profiling. Read the first half now."
+      "s": "MIT's lecture on print debugging, debuggers and profiling. Read the first half now.",
+      "yt": {
+       "id": "8VYT9TcUmKs",
+       "t": "Lecture 4: Debugging and Profiling",
+       "by": "Missing Semester on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 34, Test First, Build Deep",
@@ -2108,7 +2164,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/0/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 0 builds functions with def, parameters and return. Week 4 revisits them as libraries."
+      "s": "Week 0 builds functions with def, parameters and return. Week 4 revisits them as libraries.",
+      "yt": {
+       "id": "JP7ITIXGpHk",
+       "t": "CS50P - Lecture 0 - Functions, Variables",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 11, 12 and 14",
@@ -2279,7 +2340,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/3/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 3 covers try, except, else, pass and raise with a validation loop."
+      "s": "Week 3 covers try, except, else, pass and raise with a validation loop.",
+      "yt": {
+       "id": "LW7g1169v7w",
+       "t": "CS50P - Lecture 3 - Exceptions",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 34",
@@ -2659,7 +2725,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/2/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 2 covers lists, len, and looping over lists. Slices appear again in Week 4 with sys.argv."
+      "s": "Week 2 covers lists, len, and looping over lists. Slices appear again in Week 4 with sys.argv.",
+      "yt": {
+       "id": "-7xg8pGcP6w",
+       "t": "CS50P - Lecture 2 - Loops",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 15 to 21, then 25",
@@ -2825,7 +2896,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/2/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 2 introduces dictionaries. Week 9 (Et Cetera) covers sets."
+      "s": "Week 2 introduces dictionaries. Week 9 (Et Cetera) covers sets.",
+      "yt": {
+       "id": "-7xg8pGcP6w",
+       "t": "CS50P - Lecture 2 - Loops",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 26 to 31",
@@ -2996,7 +3072,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/9/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 9 covers list comprehensions, filter, dictionary comprehensions and enumerate."
+      "s": "Week 9 covers list comprehensions, filter, dictionary comprehensions and enumerate.",
+      "yt": {
+       "id": "6pgodt1mezg",
+       "t": "CS50P - Lecture 9 - Et Cetera",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Levels 22 to 24",
@@ -3177,7 +3258,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/4/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 4 covers random, statistics, sys.argv, packages, APIs and writing your own libraries."
+      "s": "Week 4 covers random, statistics, sys.argv, packages, APIs and writing your own libraries.",
+      "yt": {
+       "id": "MztLZWibctI",
+       "t": "CS50P - Lecture 4 - Libraries",
+       "by": "CS50 on YouTube"
+      }
      }
     }
    ]
@@ -3258,16 +3344,16 @@ window.CT = {
      "tag": "Free"
     },
     {
-     "t": "Python docs · csv module",
-     "u": "https://docs.python.org/3/library/csv.html",
-     "s": "The official page with reader, DictReader, writer and DictWriter examples.",
-     "tag": "Official docs"
+     "t": "CS50P · Week 4: Libraries",
+     "u": "https://cs50.harvard.edu/python/weeks/4/",
+     "s": "Week 4 covers using APIs and reading their JSON with the json module. For the full reference, see the json page in the Python docs.",
+     "tag": "Free"
     },
     {
-     "t": "Python docs · json module",
-     "u": "https://docs.python.org/3/library/json.html",
-     "s": "The official page for load, loads, dump and dumps.",
-     "tag": "Official docs"
+     "t": "CS50P · Week 7: Regular Expressions",
+     "u": "https://cs50.harvard.edu/python/weeks/7/",
+     "s": "Week 7 covers re.search, patterns, groups and validating text.",
+     "tag": "Free"
     }
    ],
    "quiz": [
@@ -3543,7 +3629,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/6/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 6 covers open, with, write, append and reading files line by line."
+      "s": "Week 6 covers open, with, write, append and reading files line by line.",
+      "yt": {
+       "id": "KD-Yoel6EVQ",
+       "t": "CS50P - Lecture 6 - File I/O",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -3694,11 +3785,16 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Python docs · csv module",
-      "u": "https://docs.python.org/3/library/csv.html",
-      "by": "python.org",
-      "tag": "Official docs",
-      "s": "The official page with reader, DictReader, writer and DictWriter examples."
+      "t": "CS50P · Week 6: File I/O",
+      "u": "https://cs50.harvard.edu/python/weeks/6/",
+      "by": "Harvard CS50P",
+      "tag": "Free",
+      "s": "Week 6 covers reading and writing files, including CSV with DictReader and DictWriter. For the full reference, see the csv page in the Python docs.",
+      "yt": {
+       "id": "KD-Yoel6EVQ",
+       "t": "CS50P - Lecture 6 - File I/O",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -3851,11 +3947,16 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Python docs · json module",
-      "u": "https://docs.python.org/3/library/json.html",
-      "by": "python.org",
-      "tag": "Official docs",
-      "s": "The official page for load, loads, dump and dumps."
+      "t": "CS50P · Week 4: Libraries",
+      "u": "https://cs50.harvard.edu/python/weeks/4/",
+      "by": "Harvard CS50P",
+      "tag": "Free",
+      "s": "Week 4 covers using APIs and reading their JSON with the json module. For the full reference, see the json page in the Python docs.",
+      "yt": {
+       "id": "MztLZWibctI",
+       "t": "CS50P - Lecture 4 - Libraries",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -4013,7 +4114,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/7/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 7 covers re.search, patterns, groups and validating text."
+      "s": "Week 7 covers re.search, patterns, groups and validating text.",
+      "yt": {
+       "id": "hy3sd9MOAcc",
+       "t": "CS50P - Lecture 7 - Regular Expressions",
+       "by": "CS50 on YouTube"
+      }
      }
     }
    ]
@@ -4093,16 +4199,16 @@ window.CT = {
      "tag": "Free"
     },
     {
-     "t": "pytest docs · How to write and report assertions in tests",
-     "u": "https://docs.pytest.org/en/stable/how-to/assert.html",
-     "s": "The official how-to. Find the section on asserting that a certain exception is raised.",
-     "tag": "Official docs"
-    },
-    {
      "t": "MIT Missing Semester 2026 · Course Overview + Introduction to the Shell",
      "u": "https://missing.csail.mit.edu/2026/course-shell/",
      "s": "The first lecture of MIT's Missing Semester: the shell, paths, and pipes.",
      "tag": "Free"
+    },
+    {
+     "t": "Pro Git book · Recording Changes to the Repository",
+     "u": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
+     "s": "The official Git book, free to read online.",
+     "tag": "Free book"
     }
    ],
    "quiz": [
@@ -4375,7 +4481,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/5/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 5 covers assert, pytest, pytest.raises and organizing tests."
+      "s": "Week 5 covers assert, pytest, pytest.raises and organizing tests.",
+      "yt": {
+       "id": "tIrcxwLqzjQ",
+       "t": "CS50P - Lecture 5 - Unit Tests",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 34, Test First, Build Deep",
@@ -4541,11 +4652,16 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "pytest docs · How to write and report assertions in tests",
-      "u": "https://docs.pytest.org/en/stable/how-to/assert.html",
-      "by": "pytest.org",
-      "tag": "Official docs",
-      "s": "The official how-to. Find the section on asserting that a certain exception is raised."
+      "t": "CS50P · Week 5: Unit Tests",
+      "u": "https://cs50.harvard.edu/python/weeks/5/",
+      "by": "Harvard CS50P",
+      "tag": "Free",
+      "s": "Week 5 covers assert, pytest and pytest.raises. Watch the part on testing for exceptions.",
+      "yt": {
+       "id": "tIrcxwLqzjQ",
+       "t": "CS50P - Lecture 5 - Unit Tests",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -4706,7 +4822,12 @@ window.CT = {
       "u": "https://missing.csail.mit.edu/2026/course-shell/",
       "by": "MIT Missing Semester",
       "tag": "Free",
-      "s": "The first lecture of MIT's Missing Semester: the shell, paths, and pipes."
+      "s": "The first lecture of MIT's Missing Semester: the shell, paths, and pipes.",
+      "yt": {
+       "id": "MSgoeuMqUmU",
+       "t": "Lecture 1: Course Overview + Introduction to the Shell",
+       "by": "Missing Semester on YouTube"
+      }
      }
     },
     {
@@ -5118,10 +5239,10 @@ window.CT = {
      "tag": "Free"
     },
     {
-     "t": "requests · Quickstart (official docs)",
-     "u": "https://requests.readthedocs.io/en/latest/user/quickstart/",
-     "s": "The official Quickstart: GET, params, JSON responses, status codes and timeouts.",
-     "tag": "Official docs"
+     "t": "CS50P · Week 4: Libraries",
+     "u": "https://cs50.harvard.edu/python/weeks/4/",
+     "s": "Week 4 shows calling an API with the requests package and reading the JSON that comes back. For the full reference, see the requests Quickstart.",
+     "tag": "Free"
     }
    ],
    "quiz": [
@@ -5397,7 +5518,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/8/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 8 covers classes, __init__, __str__, properties and inheritance."
+      "s": "Week 8 covers classes, __init__, __str__, properties and inheritance.",
+      "yt": {
+       "id": "e4fwY9ZsxPw",
+       "t": "CS50P - Lecture 8 - Object-Oriented Programming",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -5556,7 +5682,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/python/weeks/9/",
       "by": "Harvard CS50P",
       "tag": "Free",
-      "s": "Week 9 covers type hints, docstrings, argparse, unpacking, *args and **kwargs, and more."
+      "s": "Week 9 covers type hints, docstrings, argparse, unpacking, *args and **kwargs, and more.",
+      "yt": {
+       "id": "6pgodt1mezg",
+       "t": "CS50P - Lecture 9 - Et Cetera",
+       "by": "CS50 on YouTube"
+      }
      }
     },
     {
@@ -5716,11 +5847,16 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "requests · Quickstart (official docs)",
-      "u": "https://requests.readthedocs.io/en/latest/user/quickstart/",
-      "by": "requests project",
-      "tag": "Official docs",
-      "s": "The official Quickstart: GET, params, JSON responses, status codes and timeouts."
+      "t": "CS50P · Week 4: Libraries",
+      "u": "https://cs50.harvard.edu/python/weeks/4/",
+      "by": "Harvard CS50P",
+      "tag": "Free",
+      "s": "Week 4 shows calling an API with the requests package and reading the JSON that comes back. For the full reference, see the requests Quickstart.",
+      "yt": {
+       "id": "MztLZWibctI",
+       "t": "CS50P - Lecture 4 - Libraries",
+       "by": "CS50 on YouTube"
+      }
      },
      "lab": {
       "tool": "FDE Lab: HTTP and REST APIs",
