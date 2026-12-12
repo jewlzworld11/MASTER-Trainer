@@ -46,7 +46,7 @@
       });
       return { done: done, total: total, unit: 'questions right', next: next };
     },
-    ethics: function () {
+    ethicsdrill: function () {
       var F = typeof FIGHTERS !== 'undefined' ? FIGHTERS : null; if (!F) return null;
       var a = (get('phi2680-octagon-v1', {}).answers) || {}, done = 0, total = 0, next = null;
       F.forEach(function (f) {

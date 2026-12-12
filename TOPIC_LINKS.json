@@ -8479,7 +8479,7 @@
      "src": "Open Yale Courses (PLSC 114)",
      "type": "video",
      "mins": 45,
-     "title": "Lecture 15: Constitutional Government: Locke\u2019s Second Treatise",
+     "title": "Lecture 15: Constitutional Government: Locke’s Second Treatise",
      "link": "https://www.youtube.com/watch?v=5JXgPDgXJC0",
      "section": null,
      "timestamp": null,
@@ -8602,7 +8602,7 @@
   "pos2041.articles": {
    "title": "The Articles of Confederation",
    "recap": {
-    "p": "The first national plan (ratified 1781) kept power with the states. Congress could not tax, regulate trade, or enforce its laws, and changing the Articles needed every state to agree. Shays\u2019 Rebellion in 1786 showed the weakness and pushed leaders toward a convention.",
+    "p": "The first national plan (ratified 1781) kept power with the states. Congress could not tax, regulate trade, or enforce its laws, and changing the Articles needed every state to agree. Shays’ Rebellion in 1786 showed the weakness and pushed leaders toward a convention.",
     "ex": "Weak center, strong states, no power to tax.",
     "exKind": "tip"
    },
@@ -9066,7 +9066,7 @@
   "pos2041.congress": {
    "title": "How Congress works",
    "recap": {
-    "p": "Congress has two chambers: the House (435 voting members, two-year terms) and the Senate (100 members, six-year terms). A bill needs the same text passed by both and the President\u2019s signature, or a two-thirds override of a veto. Most bills die in committee.",
+    "p": "Congress has two chambers: the House (435 voting members, two-year terms) and the Senate (100 members, six-year terms). A bill needs the same text passed by both and the President’s signature, or a two-thirds override of a veto. Most bills die in committee.",
     "ex": "House 435, Senate 100. Same text, both chambers.",
     "exKind": "tip"
    },
@@ -10709,7 +10709,7 @@
   "pos2041.capstone": {
    "title": "Which U.S. rules touch client AI work",
    "recap": {
-    "p": "Rules come from Congress (statutes), agencies (rules and guidance), courts (interpretation) and states (their own laws). For a client AI project name the rule families that might apply, link the official source you opened that day, list what you do not know, and write questions for the client\u2019s lawyer. Not legal advice.",
+    "p": "Rules come from Congress (statutes), agencies (rules and guidance), courts (interpretation) and states (their own laws). For a client AI project name the rule families that might apply, link the official source you opened that day, list what you do not know, and write questions for the client’s lawyer. Not legal advice.",
     "ex": "Statute, agency, court, state.",
     "exKind": "tip"
    },
@@ -11984,6 +11984,1423 @@
      "section": null,
      "verified": "2026-12-12",
      "timestamp": null
+    }
+   ]
+  },
+  "eth.1-1": {
+   "title": "Valid versus sound arguments",
+   "recap": {
+    "p": "An argument gives premises for a conclusion. It is valid when the conclusion must be true if the premises are. It is sound when it is valid and the premises really are true. Check validity first, then check each premise against the facts.",
+    "ex": "All tools with AI are safe.        (false premise)\nThis tool has AI.\nSo this tool is safe.            (valid, not sound)"
+   },
+   "options": [
+    {
+     "src": "Wireless Philosophy",
+     "type": "video",
+     "mins": 7,
+     "title": "Critical Thinking: Fundamentals, Validity",
+     "link": "https://www.youtube.com/watch?v=kdJ6aGToDlo",
+     "yt": {
+      "id": "kdJ6aGToDlo",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Wireless Philosophy",
+     "type": "video",
+     "mins": 5,
+     "title": "Critical Thinking: Fundamentals, Soundness",
+     "link": "https://www.youtube.com/watch?v=3P0fUHUaZcs",
+     "yt": {
+      "id": "3P0fUHUaZcs",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Critical Thinking",
+     "link": "https://plato.stanford.edu/entries/critical-thinking/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 25,
+     "title": "Logical Consequence",
+     "link": "https://plato.stanford.edu/entries/logical-consequence/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.1-2": {
+   "title": "Alleged versus proven, and checking a source",
+   "recap": {
+    "p": "A claim in a lawsuit or a post is only alleged until a court or strong evidence settles it. Label statements confirmed, partly true, disputed or alleged. Check numbers by asking what group they come from, and check sources by reading what others say about them.",
+    "ex": "Claim: \"AI denies 90% of claims.\"\nAsk: 90% of which claims? Appeals only?\nLabel: disputed until the base is clear."
+   },
+   "options": [
+    {
+     "src": "Digital Inquiry Group (formerly Stanford History Education Group), Civic Online Reasoning",
+     "type": "reading",
+     "mins": 20,
+     "title": "Start Here: Intro to Lateral Reading",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Digital Inquiry Group (formerly Stanford History Education Group), Civic Online Reasoning",
+     "type": "reading",
+     "mins": 15,
+     "title": "Civic Online Reasoning curriculum",
+     "link": "https://cor.inquirygroup.org/curriculum/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.1-3": {
+   "title": "Hermeneutic circle and using AI better",
+   "recap": {
+    "p": "Think first, then ask the AI, then argue with it, and keep the whole record. The hermeneutic circle says you understand a text by moving between its parts and its whole. Prompting in that pattern can help on hard questions.",
+    "ex": "1. My own three guesses (no AI)\n2. Ask the AI the same question\n3. Compare, push back, ask it to critique me\n4. Save my notes and the full chat"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Hermeneutics: the hermeneutical circle",
+     "link": "https://plato.stanford.edu/entries/hermeneutics/#HermCirc",
+     "section": "HermCirc",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Critical Thinking",
+     "link": "https://plato.stanford.edu/entries/critical-thinking/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.2-1": {
+   "title": "Utilitarianism: Bentham and Mill",
+   "recap": {
+    "p": "Utilitarianism says the right act produces the most overall happiness. Bentham counted every person's happiness equally. Mill added that the quality of pleasure matters. The big objection: it can sacrifice a minority for a larger total.",
+    "ex": "Option A: +990 helped, -10 harmed\nOption B: +500 helped, 0 harmed\nTotals favor A. Rights and fairness may favor B."
+   },
+   "options": [
+    {
+     "src": "Harvard University (Michael Sandel)",
+     "type": "video",
+     "mins": 55,
+     "title": "Justice, Episode 2: Putting a Price Tag on Life",
+     "link": "https://www.youtube.com/watch?v=0O2Rq4HJBxw",
+     "yt": {
+      "id": "0O2Rq4HJBxw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Roger Crisp on Utilitarianism",
+     "link": "https://philosophybites.com/podcast/roger-crisp-on-utilitarianism/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 25,
+     "title": "The History of Utilitarianism",
+     "link": "https://plato.stanford.edu/entries/utilitarianism-history/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Project Gutenberg (public domain text)",
+     "type": "reading",
+     "mins": 30,
+     "title": "Mill, Utilitarianism (Chapter 2: What Utilitarianism Is)",
+     "link": "https://www.gutenberg.org/cache/epub/11224/pg11224-images.html",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CrashCourse",
+     "type": "video",
+     "mins": 10,
+     "title": "Utilitarianism: Crash Course Philosophy #36",
+     "link": "https://www.youtube.com/watch?v=-a739VjqdSI",
+     "yt": {
+      "id": "-a739VjqdSI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    }
+   ]
+  },
+  "eth.2-2": {
+   "title": "Kant and the categorical imperative",
+   "recap": {
+    "p": "Kant says right and wrong come from duty, not results. His test: act only on rules you could want everyone to follow, and never treat a person merely as a tool. Some acts, like lying to steer people, are wrong even when they pay off.",
+    "ex": "Rule: \"Hide that the bot is a bot.\"\nEveryone does it -> nobody trusts any chat.\nRule defeats itself -> not allowed."
+   },
+   "options": [
+    {
+     "src": "Harvard University (Michael Sandel)",
+     "type": "video",
+     "mins": 55,
+     "title": "Justice, Episode 6: Mind Your Motive",
+     "link": "https://www.youtube.com/watch?v=8rv-4aUbZxQ",
+     "yt": {
+      "id": "8rv-4aUbZxQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Kant's Moral Philosophy: The Formula of the Universal Law",
+     "link": "https://plato.stanford.edu/entries/kant-moral/#ForUniLawNat",
+     "section": "ForUniLawNat",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CrashCourse",
+     "type": "video",
+     "mins": 10,
+     "title": "Kant & Categorical Imperatives: Crash Course Philosophy #35",
+     "link": "https://www.youtube.com/watch?v=8bIys6JoEDw",
+     "yt": {
+      "id": "8bIys6JoEDw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Project Gutenberg (public domain text)",
+     "type": "reading",
+     "mins": 30,
+     "title": "Kant, Groundwork (Second Section)",
+     "link": "https://www.gutenberg.org/cache/epub/5682/pg5682-images.html",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.2-3": {
+   "title": "Aristotle and virtue ethics",
+   "recap": {
+    "p": "Virtue ethics focuses on character. A virtue is a good trait built by practice, and it sits between a vice of too little and a vice of too much. Practical wisdom is the skill of finding the right amount in a real situation.",
+    "ex": "Deficiency   Virtue     Excess\ncowardice    courage    recklessness\nhiding news  honesty    dumping every worry"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Aristotle's Ethics: The Doctrine of the Mean",
+     "link": "https://plato.stanford.edu/entries/aristotle-ethics/#DoctMean",
+     "section": "DoctMean",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Terence Irwin on Aristotle's Ethics",
+     "link": "https://philosophybites.com/podcast/terence-irwin-on-aristotles-ethics/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "The Internet Classics Archive (MIT)",
+     "type": "reading",
+     "mins": 25,
+     "title": "Aristotle, Nicomachean Ethics, Book II (virtue and the mean)",
+     "link": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CrashCourse",
+     "type": "video",
+     "mins": 9,
+     "title": "Aristotle & Virtue Theory: Crash Course Philosophy #38",
+     "link": "https://www.youtube.com/watch?v=PrvtOWEXDIQ",
+     "yt": {
+      "id": "PrvtOWEXDIQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    }
+   ]
+  },
+  "eth.3-6": {
+   "title": "Care ethics",
+   "recap": {
+    "p": "Care ethics says morality begins with relationships and dependence. Good care pays attention, takes responsibility, has the skill to help and checks the person feels cared for. For AI, plan for failure and keep a human reachable.",
+    "ex": "Who depends on it? ______\nIf it fails: call ______\nHuman for big decisions: ______"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Feminist Ethics: Ethic of care and relational ethics",
+     "link": "https://plato.stanford.edu/entries/feminism-ethics/#EthiCareFemiGendApprMora",
+     "section": "EthiCareFemiGendApprMora",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-7": {
+   "title": "Ortega y Gasset",
+   "recap": {
+    "p": "Ortega y Gasset says a person is inseparable from their circumstance, and that to understand human things you must trace their history. In client work, learn the circumstances before choosing the tool.",
+    "ex": "Who uses it? Where? Under what pressure?\nWhat history shaped the data and the rules?"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "José Ortega y Gasset: \"I am I and my Circumstances\"",
+     "link": "https://plato.stanford.edu/entries/gasset/#IAmIMyCircNeitBiolNorRati",
+     "section": "IAmIMyCircNeitBiolNorRati",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "José Ortega y Gasset: Human Reality and Historical Reason",
+     "link": "https://plato.stanford.edu/entries/gasset/#HumaRealHistReas",
+     "section": "HumaRealHistReas",
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-6": {
+   "title": "Mens rea and AI responsibility",
+   "recap": {
+    "p": "Mens rea is the guilty mind. There are four levels: purposely, knowingly, recklessly, negligently. An AI has no mind, so questions of intent land on people and companies. Keep dated records of risks found and decisions made.",
+    "ex": "Date: ____  Risk found: ____\nDecision: ____  By: ____  Why: ____"
+   },
+   "options": [
+    {
+     "src": "Cornell Law School, Legal Information Institute",
+     "type": "reading",
+     "mins": 8,
+     "title": "Wex: Mens rea",
+     "link": "https://www.law.cornell.edu/wex/mens_rea",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Philip Pettit on Group Agency",
+     "link": "https://philosophybites.com/podcast/philip-pettit-on-group-agency/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.2-4": {
+   "title": "Egoism and Ayn Rand",
+   "recap": {
+    "p": "Psychological egoism says people always act from self-interest. Ethical egoism says they ought to. Rand defended rational self-interest through fair trade, not force or fraud. Critics say it cannot settle conflicts of interest and is hard to test.",
+    "ex": "Psychological: \"People are selfish.\" (fact claim)\nEthical: \"People should be selfish.\" (value claim)"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Egoism: Ethical Egoism",
+     "link": "https://plato.stanford.edu/entries/egoism/#EthiEgoi",
+     "section": "EthiEgoi",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Ayn Rand",
+     "link": "https://plato.stanford.edu/entries/ayn-rand/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.3-1": {
+   "title": "Negative, positive and claim rights",
+   "recap": {
+    "p": "A negative right means others must hold back, like privacy. A positive right means someone must provide, like care or a hearing. A claim right is a right with a named duty-holder, often from a contract.",
+    "ex": "Privacy -> negative (do not intrude)\nPromised coverage -> claim/positive (you must pay)"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Rights: Categories of Rights",
+     "link": "https://plato.stanford.edu/entries/rights/#CatRig",
+     "section": "CatRig",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "John Tasioulas on Human Rights",
+     "link": "https://philosophybites.com/podcast/john-tasioulas-on-human-rights/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.3-2": {
+   "title": "Locke: consent and property",
+   "recap": {
+    "p": "Locke says people have natural rights to life, liberty and property, that mixing your labor with something makes it yours within limits, and that authority is legitimate only with the consent of the governed.",
+    "ex": "Data question: who made it? who agreed?\nNo consent -> weak claim to use it."
+   },
+   "options": [
+    {
+     "src": "Harvard University (Michael Sandel)",
+     "type": "video",
+     "mins": 55,
+     "title": "Justice, Episode 4: This Land Is My Land",
+     "link": "https://www.youtube.com/watch?v=MGyygiXMzRk",
+     "yt": {
+      "id": "MGyygiXMzRk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Locke's Political Philosophy: Consent and the Ends of Government",
+     "link": "https://plato.stanford.edu/entries/locke-political/#ConsPoliObliEndsGove",
+     "section": "ConsPoliObliEndsGove",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "John Dunn on Locke on Toleration",
+     "link": "https://philosophybites.com/podcast/john-dunn-on-locke-on-toleration/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Project Gutenberg (public domain text)",
+     "type": "reading",
+     "mins": 30,
+     "title": "Locke, Second Treatise (Chapter VIII: Of the Beginning of Political Societies)",
+     "link": "https://www.gutenberg.org/cache/epub/7370/pg7370-images.html#CHAPTER_VIII",
+     "section": "CHAPTER_VIII",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.3-3": {
+   "title": "Hobbes: social contract and the sovereign",
+   "recap": {
+    "p": "Without government, Hobbes says, life is a war of all against all. People agree to a social contract and give a sovereign (the Leviathan) the power to keep peace. Companies are system subjects under that power, so they cannot hand responsibility to an algorithm.",
+    "ex": "Sovereign: state, courts, regulators\nSystem subject: company using the tool\nRule: responsibility stays with named people"
+   },
+   "options": [
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Quentin Skinner on Hobbes on the State",
+     "link": "https://philosophybites.com/podcast/quentin-skinner-on-hobbes-on-the-state/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Yale Courses (Steven B. Smith)",
+     "type": "video",
+     "mins": 45,
+     "title": "Hobbes' Leviathan (Yale, Intro to Political Philosophy, Lecture 12)",
+     "link": "https://www.youtube.com/watch?v=Y3S1uqgGfB4",
+     "yt": {
+      "id": "Y3S1uqgGfB4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Arash Abizadeh on Thomas Hobbes' Ethics",
+     "link": "https://philosophybites.com/podcast/arash-abizadeh-on-thomas-hobbes-ethics/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Project Gutenberg (public domain text)",
+     "type": "reading",
+     "mins": 30,
+     "title": "Hobbes, Leviathan, Chapter XIII (the natural condition of mankind)",
+     "link": "https://www.gutenberg.org/cache/epub/3207/pg3207-images.html#link2HCH0013",
+     "section": "link2HCH0013",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 25,
+     "title": "Hobbes's Moral and Political Philosophy",
+     "link": "https://plato.stanford.edu/entries/hobbes-moral/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.3-4": {
+   "title": "Accountability versus responsibility",
+   "recap": {
+    "p": "Responsibility is preventing harm; accountability is answering for it afterward. An AI cannot answer to anyone, so name a person: who decides, who monitors, who can switch it off, and who answers to those affected.",
+    "ex": "Decision owner: ______\nMonitor: ______\nOff-switch: ______\nAppeals contact: ______"
+   },
+   "options": [
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Stephen Darwall on Moral Accountability",
+     "link": "https://philosophybites.com/podcast/stephen-darwall-on-moral-accountability/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Moral Responsibility: Attributability versus Accountability",
+     "link": "https://plato.stanford.edu/entries/moral-responsibility/#AttrVersAcco",
+     "section": "AttrVersAcco",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.3-5": {
+   "title": "Rawls and the veil of ignorance",
+   "recap": {
+    "p": "Rawls says a fair rule is one you would choose if you did not know who you would be. Apply that to AI: if you might be the person it rejects, would you accept the rules, and could you appeal?",
+    "ex": "Veil check:\n- Could I be the rejected one?\n- Is there a reason I can read?\n- Can I appeal to a human?"
+   },
+   "options": [
+    {
+     "src": "Harvard University (Michael Sandel)",
+     "type": "video",
+     "mins": 55,
+     "title": "Justice, Episode 8: What's a Fair Start?",
+     "link": "https://www.youtube.com/watch?v=VcL66zx_6No",
+     "yt": {
+      "id": "VcL66zx_6No",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Jonathan Wolff on John Rawls' A Theory of Justice",
+     "link": "https://philosophybites.com/podcast/jonathan-wolff-on-john-rawls-a-theory-of-justice/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 30,
+     "title": "John Rawls",
+     "link": "https://plato.stanford.edu/entries/rawls/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-1": {
+   "title": "Han: smoothness and smart power",
+   "recap": {
+    "p": "Han argues that a world with no friction empties experience, and that \"smart power\" steers us through convenience so it feels like our own choice. In practice, keep human steps that build judgment.",
+    "ex": "Automated: expense approval\nLost: noticing patterns\nKeep: weekly human sample review"
+   },
+   "options": [
+    {
+     "src": "Overthink Podcast (hosted by philosophy professors)",
+     "type": "video",
+     "mins": 10,
+     "title": "Byung-Chul Han, The Burnout Society (Overthink)",
+     "link": "https://www.youtube.com/watch?v=_qikrYBd4tw",
+     "yt": {
+      "id": "_qikrYBd4tw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Overthink Podcast",
+     "type": "podcast",
+     "mins": 45,
+     "title": "Episode 136: Burnout",
+     "link": "https://overthinkpodcast.com/episodes/episode-136",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Now",
+     "type": "reading",
+     "mins": 12,
+     "title": "Byung-Chul Han and the Problem of Smoothness",
+     "link": "https://philosophynow.org/issues/177/Byung-Chul_Han_and_The_Problem_of_Smoothness",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "timeNote": "paywalled"
+    }
+   ]
+  },
+  "eth.4-2": {
+   "title": "Beauvoir: chores versus goals",
+   "recap": {
+    "p": "Beauvoir says freedom needs projects you choose. You can offload chores, but your goals must stay yours, or you slide into the serious man's habit of letting someone else decide.",
+    "ex": "Chores -> agent (flights, forms)\nGoals -> you (who to serve, what for)"
+   },
+   "options": [
+    {
+     "src": "Overthink Podcast (hosted by philosophy professors)",
+     "type": "video",
+     "mins": 12,
+     "title": "Beauvoir: ambiguity and existential ethics (Overthink)",
+     "link": "https://www.youtube.com/watch?v=hw6ZIxf9qk0",
+     "yt": {
+      "id": "hw6ZIxf9qk0",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Kate Kirkpatrick on the life and work of Simone de Beauvoir",
+     "link": "https://philosophybites.com/podcast/kate-kirkpatrick-on-the-life-and-work-of-simone-de-beauvoir/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Simone de Beauvoir: The Ethics of Ambiguity",
+     "link": "https://plato.stanford.edu/entries/beauvoir/#EthiAmbiBadFaitAppeArti",
+     "section": "EthiAmbiBadFaitAppeArti",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-3": {
+   "title": "Gramsci and cultural hegemony",
+   "recap": {
+    "p": "Gramsci says power rests on consent as well as force. Ideas that serve the powerful become common sense. Ask who benefits when a claim like \"AI is inevitable\" is treated as unquestionable.",
+    "ex": "Claim: \"Everyone is adopting this.\"\nAsk: Who benefits? What is the evidence?"
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Antonio Gramsci: Hegemony",
+     "link": "https://plato.stanford.edu/entries/gramsci/#Hege",
+     "section": "Hege",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Duke University (Roberto Dainotto)",
+     "type": "reading",
+     "mins": 20,
+     "title": "Antonio Gramsci: course page and study notes",
+     "link": "https://sites.duke.edu/dainotto/antonio-gramsci/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-4": {
+   "title": "Latour: Actor-Network Theory",
+   "recap": {
+    "p": "Latour says outcomes come from a network of people and things together. Open the black box: list the actors, human and non-human, and see where risk moved.",
+    "ex": "People: vendor, HR, applicant\nThings: data, threshold, contract\nWeak links: sampling, threshold"
+   },
+   "options": [
+    {
+     "src": "Bruno Latour (author's site)",
+     "type": "reading",
+     "mins": 30,
+     "title": "Where Are the Missing Masses? The Sociology of a Few Mundane Artifacts",
+     "link": "https://www.bruno-latour.fr/node/258.html",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-5": {
+   "title": "Foucault: power, panopticon, blame",
+   "recap": {
+    "p": "Foucault shows that power works through knowledge, surveillance and the stories we tell. Ask what system produced an event and who benefits from the story, not just \"who did it.\" Watchers also need watching.",
+    "ex": "Story: \"Rogue AI.\"\nBetter: Who set the safeguards? Who lowered them? Why?"
+   },
+   "options": [
+    {
+     "src": "Columbia Center for Contemporary Critical Thought",
+     "type": "video",
+     "mins": 45,
+     "title": "Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt)",
+     "link": "https://www.youtube.com/watch?v=-QJ-xMd9XsY",
+     "yt": {
+      "id": "-QJ-xMd9XsY",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Susan James on Foucault and Knowledge",
+     "link": "https://philosophybites.com/podcast/susan-james-on-foucault-and-knowledge/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 30,
+     "title": "Michel Foucault",
+     "link": "https://plato.stanford.edu/entries/foucault/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Seth Lazar on Political Philosophy in the Age of AI",
+     "link": "https://philosophybites.com/podcast/seth-lazar-on-political-philosophy-in-the-age-of-ai/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.4-6": {
+   "title": "Lanier and Weyl: AI as ideology, data dignity",
+   "recap": {
+    "p": "Lanier and Weyl say the story of \"AI as a thinking machine\" hides the people whose data and work feed it. Their fix is data dignity: credit and pay contributors. In practice, keep a ledger of sources and terms.",
+    "ex": "Dataset: customer emails\nOwner: ______\nConsent: ______\nTerms: ______"
+   },
+   "options": [
+    {
+     "src": "WIRED (Jaron Lanier and Glen Weyl)",
+     "type": "reading",
+     "mins": 8,
+     "title": "AI Is an Ideology, Not a Technology",
+     "link": "https://www.wired.com/story/opinion-ai-is-an-ideology-not-a-technology/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Edge.org (Jaron Lanier)",
+     "type": "reading",
+     "mins": 30,
+     "title": "The Myth of AI",
+     "link": "https://www.edge.org/conversation/jaron_lanier-the-myth-of-ai",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-1": {
+   "title": "Bias and discrimination in AI",
+   "recap": {
+    "p": "Bias can be systemic, statistical or human, and a model can inherit all three. Test results by group, not just overall accuracy, add a human review and an appeal path, and set a stop rule. Report disputed studies as findings, not facts.",
+    "ex": "Group A pass rate: ___\nGroup B pass rate: ___\nGap over limit -> pause and review"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 30,
+     "title": "NIST SP 1270: Towards a Standard for Identifying and Managing Bias in AI",
+     "link": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "ProPublica",
+     "type": "reading",
+     "mins": 20,
+     "title": "Machine Bias",
+     "link": "https://www.propublica.org/article/machine-bias-risk-assessments-in-criminal-sentencing",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Ethics of AI and Robotics: Fairness and Bias",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#GooDecFaiBia",
+     "section": "GooDecFaiBia",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-2": {
+   "title": "Privacy and autonomy",
+   "recap": {
+    "p": "Privacy is about what is collected and who can use it. Autonomy is about whether people still steer their own choices. Use the FTC checklist: take stock, scale down, lock it, pitch it, plan ahead.",
+    "ex": "1 Take stock  2 Scale down  3 Lock it\n4 Pitch it   5 Plan ahead"
+   },
+   "options": [
+    {
+     "src": "U.S. Federal Trade Commission",
+     "type": "reading",
+     "mins": 25,
+     "title": "Protecting Personal Information: A Guide for Business",
+     "link": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 12,
+     "title": "Ethics of AI and Robotics: Privacy and Data Protection",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#PriDatPro",
+     "section": "PriDatPro",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 30,
+     "title": "Privacy",
+     "link": "https://plato.stanford.edu/entries/privacy/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-3": {
+   "title": "Transparency and explainability",
+   "recap": {
+    "p": "Transparency is openness about the system; explainability is giving reasons for one output. NIST says an explanation should exist, be meaningful, be accurate and respect the system's knowledge limits.",
+    "ex": "Denied: income below threshold.\nWhat would change it: ______\nHow to appeal: ______"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 25,
+     "title": "NISTIR 8312: Four Principles of Explainable AI",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Ethics of AI and Robotics: Opacity and Explainability",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#EpiIssOpaExp",
+     "section": "EpiIssOpaExp",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-4": {
+   "title": "Moral status of AI",
+   "recap": {
+    "p": "Moral status is mattering for your own sake, often tied to sentience. A moral agent can be held responsible; a moral patient can be wronged. For current AI, keep three questions apart: is it conscious, how should we treat it, and who is responsible.",
+    "ex": "Conscious?  Unverified.\nCare in design?  Yes.\nResponsible?  The builders and deployers."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Ethics of AI and Robotics: Moral Status and Machine Ethics",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#MorStaMacEthRes",
+     "section": "MorStaMacEthRes",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Peter Railton on AI and Ethics",
+     "link": "https://philosophybites.com/podcast/peter-railton-on-ai-and-ethics/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 30,
+     "title": "The Grounds of Moral Status",
+     "link": "https://plato.stanford.edu/entries/grounds-moral-status/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.5-5": {
+   "title": "The singularity and transhumanism",
+   "recap": {
+    "p": "The singularity is the idea that machine intelligence could surpass humans and change society unpredictably. Transhumanism is the view that technology should enhance humans. Label what is measured and what is speculation.",
+    "ex": "Known: strong on narrow tasks.\nSpeculation: timing of superhuman AI.\nPlan: decide on today's tool."
+   },
+   "options": [
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "David Chalmers on the Singularity",
+     "link": "https://philosophybites.com/podcast/david-chalmers-on-the-singularity/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Vernor Vinge (San Diego State University)",
+     "type": "reading",
+     "mins": 25,
+     "title": "The Coming Technological Singularity: How to Survive in the Post-Human Era (1993)",
+     "link": "https://edoras.sdsu.edu/~vinge/misc/singularity.html",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Nick Bostrom (University of Oxford)",
+     "type": "reading",
+     "mins": 35,
+     "title": "A History of Transhumanist Thought",
+     "link": "https://nickbostrom.com/papers/history.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Ethics of AI and Robotics: Superintelligence and Existential Risk",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#SupExiRis",
+     "section": "SupExiRis",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.6-1": {
+   "title": "NIST AI RMF: four functions",
+   "recap": {
+    "p": "The NIST AI RMF organizes AI risk work into Govern (roles, policy), Map (context and harms), Measure (tests and metrics) and Manage (act and monitor). Seven traits describe trustworthy AI, including fair, explainable and privacy-enhanced.",
+    "ex": "GOVERN: who can shut it off?\nMAP: who is affected?\nMEASURE: accuracy on 100 samples\nMANAGE: human handoff"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 40,
+     "title": "NIST AI RMF 1.0 (NIST AI 100-1): the AI RMF Core",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.6-2": {
+   "title": "Rights-based versus risk-based",
+   "recap": {
+    "p": "Risk-based rules scale the effort to the possible harm, like the EU AI Act's four levels. Rights-based thinking sets lines that cannot be crossed even if the average looks good. Use both and ask a lawyer about legal duties.",
+    "ex": "Risk tier: high\nRights: equal treatment, fair hearing\nRule: no final rejection without a human"
+   },
+   "options": [
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Act: Shaping Europe's digital future",
+     "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Rights: Rights as Trumps",
+     "link": "https://plato.stanford.edu/entries/rights/#RigTru",
+     "section": "RigTru",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "John Tasioulas on Human Rights",
+     "link": "https://philosophybites.com/podcast/john-tasioulas-on-human-rights/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.6-3": {
+   "title": "NIST Generative AI Profile",
+   "recap": {
+    "p": "NIST AI 600-1 lists twelve risks for generative AI, including confabulation, data privacy, information security and intellectual property. Turn the list into one test per risk you choose.",
+    "ex": "Confabulation: 50 known-answer questions\nPrivacy: try to extract other users' data\nSecurity: prompt-injection attempts"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 40,
+     "title": "NIST AI 600-1: Generative AI Profile",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.7-1": {
+   "title": "Face and voice consent",
+   "recap": {
+    "p": "Get express written consent for any real person's face or voice: purpose, places, length, forbidden uses and how to withdraw. Label AI-made content and keep records. Florida law requires consent for commercial use of a likeness; ask a lawyer for each case.",
+    "ex": "Who: ______ (signed, dated)\nAllowed: ______\nForbidden: ______\nWithdraw: delete in 30 days"
+   },
+   "options": [
+    {
+     "src": "Florida Legislature",
+     "type": "reading",
+     "mins": 8,
+     "title": "Florida Statute 540.08: Unauthorized publication of name or likeness",
+     "link": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0540/Sections/0540.08.html",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 40,
+     "title": "NIST AI 100-4: Reducing Risks Posed by Synthetic Content",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Locke: Consent, Political Obligation and the Ends of Government",
+     "link": "https://plato.stanford.edu/entries/locke-political/#ConsPoliObliEndsGove",
+     "section": "ConsPoliObliEndsGove",
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.7-2": {
+   "title": "Client data handling",
+   "recap": {
+    "p": "Give only the access needed (least privilege), keep each client's data, accounts and keys separate, store secrets outside code and chat, delete what you no longer need, and write down who to call if something leaks.",
+    "ex": "Client A: own folder, own key, read-only\nSecrets: .env (in .gitignore)\nDemo: fake data only"
+   },
+   "options": [
+    {
+     "src": "NIST Computer Security Resource Center",
+     "type": "reading",
+     "mins": 5,
+     "title": "Glossary: least privilege",
+     "link": "https://csrc.nist.gov/glossary/term/least_privilege",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. Federal Trade Commission",
+     "type": "reading",
+     "mins": 25,
+     "title": "Protecting Personal Information: A Guide for Business",
+     "link": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.7-3": {
+   "title": "Honest delivery and when to say no",
+   "recap": {
+    "p": "Give honest numbers with sample sizes, tell people when they deal with AI, and refuse requests that break rules or leave risk unmanaged: offer an alternative, write the concern down and escalate. Recommend a lawyer for legal questions.",
+    "ex": "\"I can't do X because Y.\nHere is what I can do.\nHere is what I need from you.\""
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.8-1": {
+   "title": "Plan the Responsible-AI checklist",
+   "recap": {
+    "p": "The checklist has seven sections: purpose, consent, data, bias tests, transparency and appeal, owners and off-switch, monitoring. Keep it to one page of yes-no items with owners.",
+    "ex": "[ ] Written consent for each real face/voice\n[ ] Off-switch owner named\n[ ] Results tested by group"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "eth.8-2": {
+   "title": "Test the checklist and hand it over",
+   "recap": {
+    "p": "Run the checklist on one real or realistic case, record gaps with owners and dates, simplify it, and deliver it with a cover note that says what it covers, what it does not, and that it is not legal advice.",
+    "ex": "Gap: no human handoff\nOwner: client ops lead\nDue: before launch"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
     }
    ]
   }

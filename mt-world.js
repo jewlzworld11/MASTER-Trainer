@@ -14,10 +14,10 @@
     python:   { color: '#E39A7F', name: 'Intro to Python', code: 'COP 1047C · Fall 2026',   unit: 'unit',        done: 'mastered (100%)' },
     math:     { color: '#E8A33D', name: 'Math Placement', code: 'Placement test prep',      unit: 'unit',        done: 'test-ready' },
     business: { color: '#4CC9A0', name: 'AI Business',    code: 'GEB 1432',                 unit: 'chapter',     done: 'mastered' },
-    ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',     unit: 'philosopher', done: 'mastered' },
+    ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · Fall 2026',     unit: 'unit',        done: 'mastered (100%)' },
     english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'unit',        done: 'mastered (100%)' }
   };
-  /* a class whose trainer moved onto the ct engine (python, math): use the engine's own unit list and clicks */
+  /* a class whose trainer moved onto the ct engine (python, math, ethics): use the engine's own unit list and clicks */
   if (CLASSES[ID] && window.CT && window.CT.id === ID) CLASSES[ID].ct = true;
   /* class trainers built on ct-engine.js (Semesters 2–6) describe themselves in window.CT */
   if (!CLASSES[ID] && window.CT && window.CT.id === ID) {
@@ -195,7 +195,7 @@
     if (!nextU) nextU = U.filter(function (u) { return u.frac < 1; })[0] || null;
     if (nextU) nextU.due = dueFor;
     /* share progress with the Study desk */
-    if (n) { var all = get('mt.units', {}) || {}; all[ID] = { at: Date.now(), list: U.map(function (u) { return { id: String(u.key), name: ID === 'english' || ID === 'ethics' ? (ID === 'ethics' ? u.label : u.title) : u.label + (u.title && u.title !== u.label ? ' · ' + u.title : ''), frac: Math.round(u.frac * 100) / 100, go: u.go, lanes: u.lanes }; }) }; setLS('mt.units', all); }
+    if (n) { var all = get('mt.units', {}) || {}; if (!C.ct && all[ID] && all[ID].ct) { /* a Drill Lab page must not replace the class trainer's unit list */ } else all[ID] = { at: Date.now(), ct: !!C.ct, list: U.map(function (u) { return { id: String(u.key), name: ID === 'english' || (ID === 'ethics' && !C.ct) ? (ID === 'ethics' ? u.label : u.title) : u.label + (u.title && u.title !== u.label ? ' · ' + u.title : ''), frac: Math.round(u.frac * 100) / 100, go: u.go, lanes: u.lanes }; }) }; setLS('mt.units', all); }
     var sum = document.getElementById('mtp-sum'); if (!sum) return;
     if (!n) { sum.textContent = 'Your progress shows here once the trainer loads.'; }
     else {
@@ -210,7 +210,7 @@
     var box = document.getElementById('mtp-units');
     if (box) box.innerHTML = U.map(function (u, i) {
       var st = u.frac >= 1 ? 'done' : u.frac > 0 ? 'part' : '', now = u === nextU ? ' now' : '';
-      var short = ID === 'ethics' ? u.label.split(' ').slice(-1)[0] : String(i + 1);
+      var short = ID === 'ethics' && !C.ct ? u.label.split(' ').slice(-1)[0] : String(i + 1);
       return '<button type="button" class="mtp-u ' + st + now + '" data-i="' + i + '" title="' + esc(u.label + (u.title && u.title !== u.label ? ' · ' + u.title : '') + ' · ' + Math.round(u.frac * 100) + '%') + '" aria-label="' + esc(u.label + ' ' + (u.title || '') + ', ' + Math.round(u.frac * 100) + ' percent') + '">' + esc(short) + '</button>';
     }).join('');
   }
