@@ -400,3 +400,9 @@ html.cc:not(#_z) .crumbs li:last-child button { color: #1B1008; background: line
   html.cc:not(#_z) .crumbs button { min-height: 44px; font-size: 1rem; padding: 0 12px; }
   html.cc:not(#_z) .crumbs li + li::before { font-size: 1.2rem; }
 }
+
+/* Semester 1 Refresher card on the Course Map */
+.rf-card { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 16px 18px; border-radius: 14px; border: 1.5px solid #f0c75e; background: rgba(23,17,12,.9); text-decoration: none; color: inherit; }
+.rf-card b { display: block; font: 700 17px/1.2 var(--cc-head, Georgia, serif); color: #f0c75e; }
+.rf-card small { color: var(--cc-muted, #cbb99b); font-size: 15px; }
+.rf-card .btn { min-height: 44px; }

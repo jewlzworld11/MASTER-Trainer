@@ -11,7 +11,7 @@ window.JW_CONFIG = {
   /* SEMESTERS: one book per semester */
   semesters: [
     { id: 'fa26', name: 'Semester 1', term: 'Fall 2026',   color: '#6FC3FF', ends: '2026-12-11' },
-    { id: 'sp27', name: 'Semester 2', term: 'Spring 2027', color: '#B48CFF', ends: '2027-05-10' },
+    { id: 'sp27', name: 'Semester 2', term: 'Spring 2027', color: '#B48CFF', ends: '2027-05-10' /* add starts: 'YYYY-MM-DD' from the syllabus: the Semester 1 Refresher counts down to it and pauses after it */ },
     { id: 'su27', name: 'Semester 3', term: 'Summer 2027', color: '#F0995A', ends: '2027-08-06' },
     { id: 'fa27', name: 'Semester 4', term: 'Fall 2027',   color: '#3FCDB3', ends: '2027-12-17' },
     { id: 'sp28', name: 'Semester 5', term: 'Spring 2028', color: '#E8606A', ends: '2028-05-08', note: 'Graduation semester' }

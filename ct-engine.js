@@ -23,6 +23,8 @@
   /* scenes whose subject sits wider or further right than the default framing (.735 across, .47 wide) */
   var FRAME = { pos2041: [.74, .52], cai2820c: [.74, .5], phi2010: [.74, .56] }[D.id];
   if (FRAME) { document.documentElement.style.setProperty('--cc-focus', FRAME[0]); document.documentElement.style.setProperty('--cc-span', FRAME[1]); }
+  /* Semester 1 trainers that show the Refresher card on their Course Map (refresher.js has the route) */
+  var REFRESH_IDS = ['python', 'math', 'english', 'ethics', 'business'];
   var STUDENT = !!window.CT_STUDENT;
   var KEY = (STUDENT ? 'ct.student.' : 'ct.') + D.id + '.v1';
   var LANES = { S: 'Software', A: 'AI engineering', I: 'Infrastructure', L: 'Liaison' };
@@ -167,6 +169,7 @@
     '<section class="examcd" id="examcd" aria-label="Exam countdown"></section>' +
     '<div class="sec-h" id="cmap"><h2>Course <em>Map</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
     '<section class="upnext-wrap" id="upnext" aria-label="Up next"></section>' +
+    (REFRESH_IDS.indexOf(D.id) >= 0 ? '<section class="upnext-wrap" aria-label="Semester 1 Refresher"><a class="rf-card" href="refresher.html"><span><b>Semester 1 Refresher</b><small>Daily 30 minutes across Python, Math, Writing, Ethics and AI Business. Missed questions come back.</small></span><span class="btn">Today\'s route ›</span></a></section>' : '') +
     '<section class="levels" id="levels" aria-label="Units"></section>' +
     '<section class="panel" id="panel" aria-live="polite"></section>' +
     '<section class="box radar-box" id="radar" aria-label="FDE skill radar"></section>' +
