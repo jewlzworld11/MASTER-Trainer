@@ -25,7 +25,7 @@
       });
       return { done: done, total: total, unit: 'problems solved', next: next };
     },
-    math: function () {
+    mathdrill: function () {
       var C = typeof CONTENT !== 'undefined' ? CONTENT : null; if (!C || !C.units) return null;
       var S = get('mpt.v1', {}), u = S.u || {}, done = 0, next = null;
       C.units.forEach(function (x) {
@@ -88,7 +88,7 @@
     return { done: done, total: L.length, unit: 'units mastered', next: next };
   }
   function report() {
-    var fn = R[id] || (window.CT && window.CT.id === id ? ct : null); if (!fn) return;
+    var fn = (window.CT && window.CT.id === id) ? ct : R[id]; if (!fn) return;
     var r = null; try { r = fn(); } catch (e) { r = null; }
     if (!r) return;
     r.at = Date.now();

@@ -309,3 +309,13 @@ html.ct-teacher .opt.key::after { content: 'Answer'; margin-left: auto; font-siz
 .cplan small { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
 .cplan em { font-style: normal; font-size: 11px; color: #F0C75E; border: 1px solid #F0C75E; border-radius: 999px; padding: 1px 7px; margin-left: 6px; }
 @media (max-width: 600px) { .cplan li { grid-template-columns: minmax(0,1fr); gap: 2px; } .ex-main { grid-template-columns: minmax(0,1fr); } .ex-days { display: flex; gap: 8px; align-items: baseline; justify-content: center; } }
+
+/* lesson standard (12/12/2026): tags, per-lesson visual, "Your turn" */
+.ltag { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.ltag-school { color: #6FC3FF; border-color: rgba(111,195,255,.55) !important; }
+.ltag-bachelors { color: #F0C75E; border-color: rgba(240,199,94,.6) !important; }
+.ltag-fde { color: #3FCDB3; border-color: rgba(63,205,179,.55) !important; }
+.lvisual { margin: 12px 0 0; border-radius: 14px; overflow: hidden; border: 1px solid rgba(240,199,94,.35); }
+.lvisual img { display: block; width: 100%; height: auto; max-height: 280px; object-fit: cover; }
+.turn input[type=text] { width: 100%; min-height: 46px; box-sizing: border-box; border-radius: 10px; border: 1.5px solid rgba(240,199,94,.45); background: rgba(8,6,10,.6); color: inherit; font: inherit; font-size: 16px; padding: 0 12px; }
+.turn-fb { min-height: 1.4em; margin: 8px 0 0; }
