@@ -15,7 +15,7 @@
     math:     { color: '#E8A33D', name: 'Math Placement', code: 'Placement test prep',      unit: 'unit',        done: 'test-ready' },
     business: { color: '#4CC9A0', name: 'AI Business',    code: 'GEB 1432',                 unit: 'chapter',     done: 'mastered' },
     ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',     unit: 'philosopher', done: 'mastered' },
-    english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'skill',       done: 'mastered (90%+)' }
+    english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'unit',        done: 'mastered (100%)' }
   };
   /* a class whose trainer moved onto the ct engine (python, math): use the engine's own unit list and clicks */
   if (CLASSES[ID] && window.CT && window.CT.id === ID) CLASSES[ID].ct = true;
