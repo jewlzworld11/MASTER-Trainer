@@ -11,12 +11,14 @@
   var ID = host && host.dataset.id;
   var CLASSES = {
     fde:      { color: '#F0C75E', name: 'FDE Lab',        code: 'Forward Deployed Engineer', unit: 'lesson',      done: 'passed' },
-    python:   { color: '#E39A7F', name: 'Python Output',  code: 'COP 1047C · Intro to Python', unit: 'level',     done: 'cleared' },
+    python:   { color: '#E39A7F', name: 'Intro to Python', code: 'COP 1047C · Fall 2026',   unit: 'unit',        done: 'mastered (100%)' },
     math:     { color: '#E8A33D', name: 'Math Placement', code: 'Placement test prep',      unit: 'unit',        done: 'test-ready' },
     business: { color: '#4CC9A0', name: 'AI Business',    code: 'GEB 1432',                 unit: 'chapter',     done: 'mastered' },
     ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',     unit: 'philosopher', done: 'mastered' },
     english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'skill',       done: 'mastered (90%+)' }
   };
+  /* a class whose trainer moved onto the ct engine (python, math): use the engine's own unit list and clicks */
+  if (CLASSES[ID] && window.CT && window.CT.id === ID) CLASSES[ID].ct = true;
   /* class trainers built on ct-engine.js (Semesters 2–6) describe themselves in window.CT */
   if (!CLASSES[ID] && window.CT && window.CT.id === ID) {
     var JW = { '#ff4fb0': '#E39A7F', '#ff9e45': '#E8A33D', '#2fe6c8': '#4CC9A0', '#6fc3ff': '#74A9F0', '#b48cff': '#B08AE8', '#ffd25a': '#F0C75E', '#e84bff': '#C98AE0', '#4f7bff': '#7F9CE8', '#9df7ff': '#8FD3CF', '#ff6b6b': '#E0605A' };

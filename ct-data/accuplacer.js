@@ -384,7 +384,7 @@ window.CT = {
       "check": "You get 5 in a row right without opening a hint."
      },
      "field": {
-      "client": "Weekly P&amp;L for a trading client",
+      "client": "Weekly P&L for a trading client",
       "ask": "You add up daily wins and losses with decimals and negatives, and the total has to be right to the cent."
      },
      "explain": "In your own words: why do you need a common denominator to add fractions, but not to multiply them?",

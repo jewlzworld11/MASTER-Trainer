@@ -13,7 +13,7 @@
   /* global DATA, CONTENT, FIGHTERS, LESSON_IDS */
 
   var R = {
-    python: function () {
+    pythondrill: function () {
       var D = typeof DATA !== 'undefined' ? DATA : null; if (!D || !D.levels) return null;
       var s = get('pot.solved', {}), w = get('pot.wsolved', {}), done = 0, total = 0, next = null;
       D.levels.forEach(function (l) {
