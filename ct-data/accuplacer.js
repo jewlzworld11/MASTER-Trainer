@@ -498,7 +498,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.fractions"
     },
     {
      "id": "1-2",
@@ -660,7 +661,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.abs"
     },
     {
      "id": "1-3",
@@ -819,7 +821,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.percents"
     },
     {
      "id": "1-4",
@@ -982,7 +985,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.ratios"
     },
     {
      "id": "1-5",
@@ -1144,7 +1148,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.proportions"
     }
    ]
   },
@@ -1479,7 +1484,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.exponents"
     },
     {
      "id": "2-2",
@@ -1641,7 +1647,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.radicals"
     },
     {
      "id": "2-3",
@@ -1797,7 +1804,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.fracexp"
     },
     {
      "id": "2-4",
@@ -1957,7 +1965,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.sci"
     }
    ]
   },
@@ -2297,7 +2306,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Algebraic expressions",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.expressions"
     },
     {
      "id": "3-2",
@@ -2459,7 +2469,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.lineareq"
     },
     {
      "id": "3-3",
@@ -2615,7 +2626,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.ineq"
     },
     {
      "id": "3-4",
@@ -2777,7 +2789,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.systems"
     }
    ]
   },
@@ -3122,7 +3135,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.slope"
     },
     {
      "id": "4-2",
@@ -3284,7 +3298,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.lines"
     },
     {
      "id": "4-3",
@@ -3446,7 +3461,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.linmodels"
     },
     {
      "id": "4-4",
@@ -3604,7 +3620,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.graphineq"
     }
    ]
   },
@@ -3943,7 +3960,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.sets"
     },
     {
      "id": "5-2",
@@ -4105,7 +4123,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.prob"
     },
     {
      "id": "5-3",
@@ -4262,7 +4281,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.stats"
     },
     {
      "id": "5-4",
@@ -4420,7 +4440,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.plots"
     }
    ]
   },
@@ -4722,7 +4743,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.geom"
     },
     {
      "id": "6-2",
@@ -4883,7 +4905,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.pyth"
     },
     {
      "id": "6-3",
@@ -5041,7 +5064,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.transf"
     }
    ]
   },
@@ -5390,7 +5414,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.factor"
     },
     {
      "id": "7-2",
@@ -5554,7 +5579,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.functions"
     },
     {
      "id": "7-3",
@@ -5723,7 +5749,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.expo"
     },
     {
      "id": "7-4",
@@ -5885,7 +5912,8 @@ window.CT = {
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
       "tip": "Check your MAC 1105 syllabus for the exact outcomes. This lesson is a head start, not a promise of what the course covers."
-     }
+     },
+     "refresh": "math.vectors"
     }
    ]
   },
@@ -6111,7 +6139,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.mock"
     }
    ]
   }

@@ -7947,7 +7947,7 @@ window.CT = {
       {
        "h": "Use structure",
        "p": [
-        "Separate parts with labeled tags like <code><ticket>...</ticket></code> so the model can tell your instructions from the data."
+        "Separate parts with labeled tags like <code>&lt;ticket&gt;...&lt;/ticket&gt;</code> so the model can tell your instructions from the data."
        ]
       },
       {
