@@ -10,7 +10,7 @@ window.CT = {
   "Writing",
   "Room"
  ],
- "lede": "<b>31 lessons in 8 units.</b> Everything in ENC 1101, plus Google's free Technical Writing courses and a client-writing unit: scope docs, status updates, handoff READMEs and postmortems. Each lesson has a plain-English hook, a worked example, a type-in turn, a 5-question quiz that brings your misses back, and a link to the exact official page.",
+ "lede": "<b>32 lessons in 8 units.</b> Everything in ENC 1101, plus Google's free Technical Writing courses and a client-writing unit: scope docs, status updates, handoff READMEs and postmortems. Each lesson has a plain-English hook, a worked example, a type-in turn, a 5-question quiz that brings your misses back, and a link to the exact official page.",
  "why": [
   {
    "b": "For class",
@@ -52,7 +52,7 @@ window.CT = {
    ],
    [
     "AI rule",
-    "The ENC 1101 syllabus forbids AI programs for coursework. Spell check and grammar suggestions are fine, and any AI use must be acknowledged. This trainer teaches skills and never writes your graded work. For client work, see Lesson 6-6."
+    "ENC 1101 is finished and its professor limited AI. This trainer is for practice and client writing. It teaches and never writes your graded work. If a class limits AI, follow that class's policy. Your method: questions on the topic, answers in your own words, then assemble (Lesson 2-5). For client work, see Lesson 6-6."
    ]
   ]
  },
@@ -1648,6 +1648,170 @@ window.CT = {
      "refresh": "en.patterns",
      "img": "media/lesson-english-2-4.jpg",
      "imgAlt": "Photoreal scene: three leather-bound books fanned out showing different page layouts with brass bookmarks"
+    },
+    {
+     "id": "2-5",
+     "t": "Your essay method: questions, your own words, assemble",
+     "tags": [
+      "SCHOOL",
+      "FDE"
+     ],
+     "skill": "Writing",
+     "lanes": [
+      "L",
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-english-2-5.jpg",
+     "imgAlt": "Photoreal scene: a leather notebook with a numbered list of questions beside a brass microphone and a stack of index cards on a dark walnut desk",
+     "why": "A client hands you a messy topic and a deadline. The fastest way to a clear document is not to stare at a blank page. You ask the right questions, answer them in your own words, and assemble the answers. It is also how you keep every piece sounding like you.",
+     "learn": [
+      {
+       "h": "Step 1: Turn the topic into questions",
+       "p": [
+        "List the questions a reader would ask about the topic: what is it, why does it matter, what do people disagree on, what is the evidence, what should happen next. Aim for 6 to 10 questions."
+       ]
+      },
+      {
+       "h": "Step 2: Answer them in your own words",
+       "p": [
+        "Answer each question out loud or in short notes, the way you would explain it to a friend. Do not polish yet. Your plain wording is the voice of the final piece."
+       ],
+       "list": [
+        "Short answers are fine. One to three sentences each.",
+        "Mark which answers need a source so you can find and cite one."
+       ]
+      },
+      {
+       "h": "Step 3: Sort the answers",
+       "p": [
+        "Group the answers. The answer that makes a claim becomes your thesis. The answers that give proof become body paragraphs. The answers about the other side become your counterargument."
+       ]
+      },
+      {
+       "h": "Step 4: Assemble and smooth",
+       "p": [
+        "Put the groups in order, add transitions, an introduction and a conclusion, then revise. Read it aloud: if a sentence does not sound like you, say it again in your words."
+       ]
+      },
+      {
+       "h": "Where a tool or a class limits help",
+       "p": [
+        "A tutor or an AI tool can suggest questions or check your reasoning, but the answers and the final wording are yours. If a class limits AI for graded work, follow that class's policy. For client work, verify every fact."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Topic: should small salons use AI booking tools?",
+      "steps": [
+       {
+        "do": "Write the questions.",
+        "why": "What does an AI booking tool do? What does it cost? What goes wrong? What do salon owners say? What should a small salon do first?"
+       },
+       {
+        "do": "Answer one in your own words.",
+        "why": "\"It answers texts and fills open slots while the owner is working.\" That plain sentence is already usable."
+       },
+       {
+        "do": "Sort and assemble.",
+        "why": "\"What should a salon do first?\" becomes the thesis. The cost and results answers become body paragraphs."
+       }
+      ],
+      "result": "A claim, proof and a counterargument, all in your voice, built from your own answers."
+     },
+     "turn": {
+      "q": "In this method, whose words go into the final essay: your own or the tool's? Type your own or the tool.",
+      "a": [
+       "yourown",
+       "your",
+       "own",
+       "mine",
+       "my own",
+       "myown"
+      ],
+      "hint": "You answer the questions yourself.",
+      "sol": "Your own. Questions can come from anywhere, but the answers and the wording are yours."
+     },
+     "field": {
+      "client": "Any client document",
+      "ask": "Interview yourself (or the client) with a list of questions, answer in plain words, then assemble. It is the fastest route to a clear scope doc or report that still sounds like you."
+     },
+     "explain": "Write five questions a reader would ask about a topic you know well, and answer two of them in your own words.",
+     "quiz": [
+      {
+       "q": "What is the first step of the method?",
+       "o": [
+        "Turn the topic into questions",
+        "Write the introduction",
+        "Find a quote",
+        "Polish the conclusion"
+       ],
+       "a": 0,
+       "why": "Questions break a big topic into pieces you can answer."
+      },
+      {
+       "q": "How should you answer the questions?",
+       "o": [
+        "In your own plain words",
+        "In perfect formal sentences",
+        "By copying sources",
+        "Only with quotes"
+       ],
+       "a": 0,
+       "why": "Your plain wording becomes the voice of the final piece."
+      },
+      {
+       "q": "Which answer usually becomes the thesis?",
+       "o": [
+        "The one that makes a claim",
+        "The longest",
+        "The first",
+        "The one with a quote"
+       ],
+       "a": 0,
+       "why": "A thesis is the claim the rest proves."
+      },
+      {
+       "q": "The answers that give proof become...",
+       "o": [
+        "Body paragraphs",
+        "The title",
+        "The works cited",
+        "The conclusion only"
+       ],
+       "a": 0,
+       "why": "Each proof answer supports one body paragraph."
+      },
+      {
+       "q": "If a class limits AI for graded work, you...",
+       "o": [
+        "Follow that class's policy",
+        "Ignore it",
+        "Use AI anyway",
+        "Ask the AI to decide"
+       ],
+       "a": 0,
+       "why": "The class rule wins for graded work."
+      }
+     ],
+     "cards": [
+      [
+       "Question list",
+       "The questions a reader would ask about a topic."
+      ],
+      [
+       "Assemble",
+       "Group your answers and put them in order to build the draft."
+      ]
+     ],
+     "best": {
+      "t": "UNC Writing Center: Brainstorming",
+      "u": "https://writingcenter.unc.edu/tips-and-tools/brainstorming/",
+      "by": "UNC Writing Center",
+      "tag": "Free handout",
+      "s": "Ways to generate questions and ideas before you draft."
+     },
+     "refresh": "en.method"
     }
    ]
   },
@@ -5145,7 +5309,7 @@ window.CT = {
       {
        "h": "Two different rulebooks",
        "p": [
-        "<b>For ENC 1101:</b> the professor forbids AI programs for coursework. Spell check and grammar suggestions are fine, and any AI use must be acknowledged. This trainer teaches skills and never writes your graded work. <b>For client work:</b> you may use AI tools as long as you verify the result and follow the client's data rules."
+        "<b>For a class:</b> each professor sets the rule. ENC 1101 (finished) limited AI, so you built essays from your own answers (Lesson 2-5). Follow the policy of whatever class you are in. <b>For client work:</b> you may use AI tools as long as you verify the result and follow the client's data rules."
        ]
       },
       {
@@ -5207,18 +5371,18 @@ window.CT = {
       "client": "AI-assisted client writing",
       "ask": "Tell clients plainly how you use AI. It builds trust, and it protects you when a number turns out wrong."
      },
-     "explain": "In your own words, how does your approach to AI differ between ENC 1101 coursework and client work?",
+     "explain": "In your own words, how does your approach to AI differ between a class that limits it and client work?",
      "quiz": [
       {
-       "q": "For ENC 1101 coursework, AI programs are...",
+       "q": "For a class that limits AI, you...",
        "o": [
-        "Forbidden (spell check and grammar suggestions are fine; acknowledge any use)",
-        "Required",
-        "Encouraged for essays",
-        "Only banned for quizzes"
+        "Follow that class's policy for graded work",
+        "Ignore it",
+        "Use AI quietly",
+        "Ask the AI to decide"
        ],
        "a": 0,
-       "why": "This is the class policy in the syllabus. Follow it exactly."
+       "why": "The professor's syllabus is the rule."
       },
       {
        "q": "For client work with AI help, who is responsible for the facts?",
@@ -6267,7 +6431,7 @@ window.CT = {
   },
   {
    "q": "How do you use AI in your writing?",
-   "a": "As a helper that critiques structure and checks passive voice. I give it the source text, verify every fact myself, protect client data and edit to my own voice. For school work I follow the class policy and do not use it."
+   "a": "As a helper that critiques structure and checks passive voice. I give it the source text, verify every fact myself, protect client data and edit to my own voice. For school work I follow the class policy and build from my own answers."
   },
   {
    "q": "A client says your update was confusing. What do you do?",

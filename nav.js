@@ -36,7 +36,7 @@
       old: 'ESwqyLzEaLASGgpW4vKMuu' },
     { id: 'english', file: 'enc1101.html', title: 'Writing Room', code: 'ENC 1101 · English Comp',
       color: '#B48CFF', icon: 'pen',
-      blurb: '31 lessons from thesis, sources and MLA to Google technical writing and client documents, each with a type-in turn and a quiz. The drill lab is inside.',
+      blurb: '32 lessons from thesis, sources and MLA to Google technical writing and client documents, each with a type-in turn and a quiz. The drill lab is inside.',
       feeds: 'Liaison lane: writing clients trust' },
     /* Semesters 2–6 (12/6/2026): class trainers built on ct-engine.js */
     { id: "cai1001c", file: "cai1001c.html", title: "AI Thinking", code: "CAI 1001C", term: "Spring 2027",
