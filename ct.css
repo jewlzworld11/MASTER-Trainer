@@ -408,3 +408,5 @@ html.cc:not(#_z) .crumbs li:last-child button { color: #1B1008; background: line
 .rf-card b { display: block; font: 700 17px/1.2 var(--cc-head, Georgia, serif); color: #f0c75e; }
 .rf-card small { color: var(--cc-muted, #cbb99b); font-size: 15px; }
 .rf-card .btn { min-height: 44px; }
+.ai-note { display: block; flex-basis: 100%; font: 500 12px/1.4 var(--sans, inherit); color: var(--dim); margin: 6px 0 0; max-width: 46em; }
+.tutor .ai-note { margin: 0 12px 8px; }
