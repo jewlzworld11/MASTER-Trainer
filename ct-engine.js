@@ -165,6 +165,7 @@
     '<div class="ctbar" id="ctbar" role="toolbar" aria-label="Trainer tools"></div>' +
     '<section class="examcd" id="examcd" aria-label="Exam countdown"></section>' +
     '<div class="sec-h"><h2>Pick your <em>unit</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
+    '<section class="upnext-wrap" id="upnext" aria-label="Up next"></section>' +
     '<section class="levels" id="levels" aria-label="Units"></section>' +
     '<section class="panel" id="panel" aria-live="polite"></section>' +
     '<section class="box radar-box" id="radar" aria-label="FDE skill radar"></section>' +
@@ -206,14 +207,36 @@
         '<span class="row"><span class="n">' + (i + 1) + '</span><strong>' + esc(u.title) + '</strong></span>' +
         '<small>' + rich(u.sum) + '</small>' + lanePills(u.lanes) +
         '<span class="bar"><i style="width:' + Math.round(f * 100) + '%"></i></span>' +
-        '<span class="tag">' + esc(tag) + '</span></button>';
+        '<span class="tag"><span>' + esc(tag) + '</span><span class="go" aria-hidden="true">Open ›</span></span></button>';
     }).join('') +
     '<button type="button" class="lv' + (cur === 'mixed' ? ' on' : '') + '" data-id="mixed" style="--c:#FFD25A"><span class="row"><span class="n">★</span><strong>Mixed test</strong></span><small>10 random questions from every unit. Exam warm-up.</small><span class="tag">' + (typeof S.mixed === 'number' ? 'Best ' + S.mixed + '%' : 'Any time') + '</span></button>' +
     (LESSONS.length ? '<button type="button" class="lv' + (cur === 'final' ? ' on' : '') + '" data-id="final" style="--c:#F0C75E"><span class="row"><span class="n">◆</span><strong>Practice final</strong></span><small>30 questions across the whole class, timed like the real thing.</small><span class="tag">' + (typeof S.final === 'number' ? 'Best ' + S.final + '%' : 'When you\'re ready') + '</span></button>' : '');
+    upnext();
   }
 
+  /* ---------- Up next card: the next lesson to do, with a real button ---------- */
+  function nextLesson(uid) {
+    var pool = (uid && unitOf(uid) && unitOf(uid).lessons || []).filter(ready);
+    var fresh = function (L) { return typeof S.lb[L.id] !== 'number'; };
+    return pool.filter(fresh)[0] || LESSONS.filter(ready).filter(fresh)[0] || LESSONS.filter(ready).filter(function (L) { return lfrac(L) < 1; })[0] || null;
+  }
+  function upnext() {
+    var box = $('#upnext'); if (!box) return;
+    if (!LESSONS.filter(ready).length) { box.innerHTML = ''; box.hidden = true; return; }
+    box.hidden = false;
+    var L = nextLesson();
+    if (!L) { box.innerHTML = '<div class="upnext done"><div class="un-main"><span class="un-k">All lessons done</span><strong>Take the practice final</strong><small>30 questions across the whole class, built from what you missed.</small></div><button type="button" class="btn un-go" data-act="final">Start the final ›</button></div>'; return; }
+    var u = L._u, tried = typeof S.lb[L.id] === 'number';
+    box.innerHTML = '<div class="upnext" data-lesson="' + esc(L.id) + '" style="--c:' + esc(COLORS[D.units.indexOf(u) % COLORS.length]) + '"><div class="un-main"><span class="un-k">' + (tried ? 'Keep going' : 'Up next') + '</span>' +
+      '<strong>' + esc(L._n) + ' · ' + esc(L.t) + '</strong>' +
+      '<small>Unit ' + (D.units.indexOf(u) + 1) + ' · ' + esc(u.title) + (L.mins ? ' · about ' + esc(L.mins) + ' min' : '') + '</small></div>' +
+      '<button type="button" class="btn un-go" data-lesson="' + esc(L.id) + '">' + (tried ? 'Continue lesson' : 'Start lesson') + ' ›</button></div>';
+  }
+  window.CT_NEXT = function (uid) { var L = nextLesson(uid); return L ? L.id : null; };
+  window.CT_OPEN = function (lid) { openLesson(lid); };
+
   /* ---------- navigation ---------- */
-  function scrollPanel() { var p = $('#panel'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  function scrollPanel() { requestAnimationFrame(function () { requestAnimationFrame(function () { var p = $('#panel'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); }); }
   function openUnit(id, t2, noScroll) {
     flushTeach(); stopTutor();
     cur = id; curL = null; tab = t2 || 'learn'; S.last = id; save();

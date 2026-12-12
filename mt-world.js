@@ -92,6 +92,7 @@
   }
   var marked = null, pulsed = false;
   function mark() {
+    if (C.ct) return; /* ct trainers draw their own Up next card with a real button */
     var el = findEl(nextU);
     if (marked && marked !== el) { marked.classList.remove('mt-upnext', 'mt-pulse'); var old = marked.querySelector(':scope > .mt-upnext-tag, :scope > .mt-sr'); while (old) { old.remove(); old = marked.querySelector(':scope > .mt-upnext-tag, :scope > .mt-sr'); } }
     marked = el; if (!el) return;
@@ -104,6 +105,7 @@
     if (!pulsed) { pulsed = true; el.classList.add('mt-pulse'); }
   }
   function openNext() {
+    if (C.ct && window.CT_NEXT) { var nl = window.CT_NEXT(nextU && nextU.key); if (nl) { window.CT_OPEN(nl); return; } }
     var el = findEl(nextU);
     if (!el) { if (nextU) go(nextU.go); return; }
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -202,7 +204,7 @@
         line += ' · ' + 'SAIL'.split('').map(function (k) { return LANE_NAMES[k] + ' ' + lanes[k][0] + '/' + lanes[k][1]; }).join(' · '); }
       sum.innerHTML = line + (nextU ? '<br>Up next: <b>' + esc(nextU.label) + (nextU.title && nextU.title !== nextU.label ? ' · ' + esc(nextU.title) : '') + '</b>' + (nextU.due ? ' <span class="mtp-due">for ' + esc(nextU.due.t) + ', ' + esc(dueWord(nextU.due)) + '</span>' : '') : '<br><b>Every section complete.</b>');
     }
-    var gb = document.getElementById('mtp-go'); if (gb) gb.hidden = !nextU;
+    var gb = document.getElementById('mtp-go'); if (gb) { gb.hidden = !nextU; if (C.ct) gb.textContent = 'Start next lesson ›'; }
     mark();
     var fill = document.getElementById('mtp-fill'); if (fill) fill.style.width = (n ? Math.round(done / n * 100) : 0) + '%';
     var box = document.getElementById('mtp-units');
