@@ -125,13 +125,13 @@ window.JW_CONFIG = {
     { id: 'cgs1540c', name: "Database Concepts & Design", code: 'CGS 1540C', semester: 'sp27', color: '#4F7BFF', status: 'active', engine: 'ct',
       trainer: 'cgs1540c.html',
       units: [
-        { id: "bridge", name: "Unit 1 \u00b7 Bridge: Computer Basics for Databases" },
-        { id: "basics", name: "Unit 2 \u00b7 Database Fundamentals" },
-        { id: "concept", name: "Unit 3 \u00b7 Requirements & Conceptual Design" },
-        { id: "design", name: "Unit 4 \u00b7 ER Diagrams & Normalization" },
-        { id: "sql1", name: "Unit 5 \u00b7 SQL Basics" },
-        { id: "sql2", name: "Unit 6 \u00b7 Joins, Subqueries & Indexes" },
-        { id: "bi", name: "Unit 7 \u00b7 Business Intelligence & Warehouses" }
+        { id: "data", name: "Unit 1 \u00b7 Data basics" },
+        { id: "design", name: "Unit 2 \u00b7 Design: from the client to the diagram" },
+        { id: "sql", name: "Unit 3 \u00b7 SQL from zero" },
+        { id: "speed", name: "Unit 4 \u00b7 Speed, trust and security" },
+        { id: "engine", name: "Unit 5 \u00b7 Bachelor\u0027s+: inside the engine" },
+        { id: "analytics", name: "Unit 6 \u00b7 Analytics, AI data and the cloud" },
+        { id: "cap", name: "Unit 7 \u00b7 Capstone: Mr. Wood\u0027s database and Claude" }
       ] },
     { id: 'cts1145', name: "Cloud Essentials", code: 'CTS 1145', semester: 'sp27', color: '#9DF7FF', status: 'active', engine: 'ct',
       trainer: 'cts1145.html',

@@ -4829,6 +4829,1624 @@
      "verified": "2026-12-12"
     }
    ]
+  },
+  "cgs1540c.datainfo": {
+   "title": "Data, information and why databases",
+   "recap": {
+    "p": "Data is raw facts like 450 or Ana. Information is data that answers a question, like \"Ana owes 450\". A database stores facts in a structured, shared, safe way so many people and programs can ask questions of them.",
+    "ex": "SELECT name, price FROM jobs;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 0 Querying: Databases",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=266s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 266
+     },
+     "timestamp": "4:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: What is a database?",
+     "link": "https://cs50.harvard.edu/sql/notes/0/#what-is-a-database",
+     "section": "what-is-a-database",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 30,
+     "title": "Explore core data concepts",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.spreadsheet": {
+   "title": "Spreadsheet or database, and client-server",
+   "recap": {
+    "p": "A spreadsheet suits one person and small, flat data. A database adds linked tables, rules, many users at once and crash safety. In client-server, your app is the client and sends queries to a database server that sends rows back.",
+    "ex": "app --SELECT--> server --rows--> app"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 0 Querying: Spreadsheets",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=217s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 217
+     },
+     "timestamp": "3:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Architectural fundamentals (client and server)",
+     "link": "https://www.postgresql.org/docs/current/tutorial-arch.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Appropriate uses for SQLite",
+     "link": "https://www.sqlite.org/whentouse.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.models": {
+   "title": "Database models compared",
+   "recap": {
+    "p": "Relational databases store linked tables with strict rules. Document stores keep flexible JSON records, key-value stores look things up by name, graph stores track links between things. Pick by the shape of the data and the rules you need.",
+    "ex": "relational: rows and columns\ndocument: {\"name\": \"Ana\", \"jobs\": [...]}"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Non-relational data offerings",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-non-relational-data-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "JSON types inside PostgreSQL",
+     "link": "https://www.postgresql.org/docs/current/datatype-json.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 1: Relational model and algebra",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/01-relationalmodel.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.transactions1": {
+   "title": "Transactions in plain words",
+   "recap": {
+    "p": "A transaction is a group of changes that succeed together or not at all. Moving 100 dollars means subtract from one account and add to another. If the second step fails, the first is undone.",
+    "ex": "BEGIN;\nUPDATE a SET bal = bal - 100;\nUPDATE b SET bal = bal + 100;\nCOMMIT;"
+   },
+   "options": [
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "SQLite: Transaction (BEGIN, COMMIT, ROLLBACK)",
+     "link": "https://www.sqlite.org/lang_transaction.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Transactions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 16,
+     "title": "Lecture 5 Optimizing: Transactions",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=3589s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 3589
+     },
+     "timestamp": "59:49",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.usecases": {
+   "title": "Use cases and requirements",
+   "recap": {
+    "p": "A use case is one thing a user needs to do. Functional requirements say what the system does. Non-functional requirements say how well: speed, safety, phone use. Write them before drawing tables.",
+    "ex": "\"Mr. Wood views unpaid jobs\" -> jobs need a paid flag"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: MBTA (starting from requirements)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.bizrules": {
+   "title": "Business rules and the data dictionary",
+   "recap": {
+    "p": "A business rule is a plain sentence about how the client works. Each becomes design: a foreign key, a CHECK, NOT NULL. A data dictionary lists every column with meaning, type and rules.",
+    "ex": "CHECK (discount_pct <= 20)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: MBTA (turning the story into a schema)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "PostgreSQL: Constraints",
+     "link": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.entities": {
+   "title": "Entities, attributes and relationships",
+   "recap": {
+    "p": "An entity is a thing you keep facts about, like Customer. Attributes are its facts, like name. A relationship says how things connect: a customer places jobs.",
+    "ex": "Customer(name, phone) --places--> Job(title, price)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 1 Relating: Relating",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=17s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Entity relationship diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.er": {
+   "title": "ER diagrams",
+   "recap": {
+    "p": "An ER diagram draws entities as boxes and relationships as lines, with symbols that show one or many. Draw it first, check it with the client, then turn it into tables.",
+    "ex": "Customer 1 ---- N Job"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 1 Relating: Entity Relationship Diagrams",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Entity relationship diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.levels": {
+   "title": "Conceptual, logical and physical design",
+   "recap": {
+    "p": "Conceptual shows the things and links in plain labels. Logical adds attributes, keys and normalization. Physical is the real CREATE TABLE for one database product.",
+    "ex": "concept: Customer-Job\nlogical: jobs(id, customer_id)\nphysical: CREATE TABLE jobs ..."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: Designing",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=17s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.keys": {
+   "title": "Keys and referential integrity",
+   "recap": {
+    "p": "A primary key uniquely identifies a row. A foreign key is a column that holds another table's primary key, linking the rows. Referential integrity means a link must always point to a row that exists.",
+    "ex": "jobs.customer_id REFERENCES customers(id)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 13,
+     "title": "Lecture 1 Relating: Keys",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=815s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 815
+     },
+     "timestamp": "13:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Foreign keys",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#foreign-keys",
+     "section": "foreign-keys",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "SQLite: Foreign key support",
+     "link": "https://www.sqlite.org/foreignkeys.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.redundancy": {
+   "title": "Redundancy and why it bites",
+   "recap": {
+    "p": "Redundancy means the same fact stored in many places. Change one copy and the others are now wrong. Anomalies are the bugs this causes when you insert, update or delete.",
+    "ex": "phone typed on 40 order rows, then it changes"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Normalizing",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#normalizing",
+     "section": "normalizing",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.normal": {
+   "title": "Normalization to 3NF",
+   "recap": {
+    "p": "Normalizing splits tables so each fact lives once. 1NF: one value per cell. 2NF: every column depends on the whole key. 3NF: columns depend only on the key, not on each other.",
+    "ex": "orders(customer_name) -> customers(id, name) + orders(customer_id)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Normalizing",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#normalizing",
+     "section": "normalizing",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.denorm": {
+   "title": "When to denormalize on purpose",
+   "recap": {
+    "p": "Denormalizing copies a fact on purpose to make reads faster. The cost is copies that drift apart, so normalize first, measure, then copy one thing and plan how to keep it in step.",
+    "ex": "report_table(customer_name, total) rebuilt nightly"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 4 Viewing: Aggregating (a summary view)",
+     "link": "https://www.youtube.com/watch?v=jZwGVuA8PMI&t=1275s",
+     "yt": {
+      "id": "jZwGVuA8PMI",
+      "start": 1275
+     },
+     "timestamp": "21:15",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Aggregating",
+     "link": "https://cs50.harvard.edu/sql/notes/4/#aggregating",
+     "section": "aggregating",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization (what you are undoing)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cardinality": {
+   "title": "Tricky attributes and cardinality",
+   "recap": {
+    "p": "Cardinality says how many on each side: one-to-one, one-to-many or many-to-many. A many-to-many link needs a junction table. Multi-valued attributes become their own table, and derived values are computed, not stored.",
+    "ex": "job_materials(job_id, material_id, qty)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 1 Relating: Entity Relationship Diagrams",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: ER diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Foreign keys",
+     "link": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.create": {
+   "title": "CREATE TABLE and data types",
+   "recap": {
+    "p": "CREATE TABLE names the table, its columns and each column's type. SQLite uses storage classes: INTEGER, REAL, TEXT, BLOB and NULL. Pick the type that matches the real data.",
+    "ex": "CREATE TABLE jobs (id INTEGER PRIMARY KEY, title TEXT, price REAL);"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: CREATE TABLE",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=1224s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 1224
+     },
+     "timestamp": "20:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: CREATE TABLE",
+     "link": "https://www.sqlite.org/lang_createtable.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQLite: Datatypes",
+     "link": "https://www.sqlite.org/datatype3.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.constraints": {
+   "title": "Constraints",
+   "recap": {
+    "p": "Constraints are rules the database enforces: PRIMARY KEY, UNIQUE, NOT NULL, CHECK, DEFAULT and FOREIGN KEY. They stop bad data at the door instead of cleaning it later.",
+    "ex": "price REAL NOT NULL CHECK (price >= 0)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 2 Designing: Table and column constraints",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=2727s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 2727
+     },
+     "timestamp": "45:27",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "PostgreSQL: Constraints",
+     "link": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Column constraints",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#column-constraints",
+     "section": "column-constraints",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.dml": {
+   "title": "INSERT, UPDATE and DELETE",
+   "recap": {
+    "p": "INSERT adds rows, UPDATE changes rows, DELETE removes them. UPDATE and DELETE without a WHERE touch every row, so always write the WHERE first.",
+    "ex": "UPDATE jobs SET status = 'done' WHERE id = 2;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 3 Writing: Inserting",
+     "link": "https://www.youtube.com/watch?v=BD08USRd2M8&t=373s",
+     "yt": {
+      "id": "BD08USRd2M8",
+      "start": 373
+     },
+     "timestamp": "6:13",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 9,
+     "title": "Lecture 3 Writing: Deleting",
+     "link": "https://www.youtube.com/watch?v=BD08USRd2M8&t=2226s",
+     "yt": {
+      "id": "BD08USRd2M8",
+      "start": 2226
+     },
+     "timestamp": "37:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "SQLite: UPDATE",
+     "link": "https://www.sqlite.org/lang_update.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.select": {
+   "title": "SELECT and WHERE",
+   "recap": {
+    "p": "SELECT chooses columns, FROM names the table, WHERE keeps only rows that pass a test. NULL means unknown, so test it with IS NULL, not = NULL.",
+    "ex": "SELECT title FROM jobs WHERE price > 500;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 18,
+     "title": "Lecture 0 Querying: SELECT, LIMIT and WHERE",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=836s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 836
+     },
+     "timestamp": "13:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: WHERE",
+     "link": "https://cs50.harvard.edu/sql/notes/0/#where",
+     "section": "where",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQLite: SELECT",
+     "link": "https://www.sqlite.org/lang_select.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.aggregates": {
+   "title": "Sorting, grouping and aggregates",
+   "recap": {
+    "p": "ORDER BY sorts. Aggregates like COUNT, SUM and AVG squash many rows into one number. GROUP BY makes one number per group, and HAVING filters the groups.",
+    "ex": "SELECT customer_id, SUM(price) FROM jobs GROUP BY customer_id;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 24,
+     "title": "Lecture 0 Querying: ORDER BY and aggregate functions",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=3190s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 3190
+     },
+     "timestamp": "53:10",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 11,
+     "title": "Lecture 1 Relating: Groups",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=5429s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 5429
+     },
+     "timestamp": "1:30:29",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Aggregate functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.joins": {
+   "title": "Joins",
+   "recap": {
+    "p": "A join stitches two tables together on a matching column. INNER JOIN keeps matches only. LEFT JOIN keeps every left row and fills gaps with NULL. Always write the ON line.",
+    "ex": "FROM jobs j JOIN customers c ON c.id = j.customer_id"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 21,
+     "title": "Lecture 1 Relating: Joins",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=3347s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 3347
+     },
+     "timestamp": "55:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Joins between tables",
+     "link": "https://www.postgresql.org/docs/current/tutorial-join.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: JOIN",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#join",
+     "section": "join",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.subqueries": {
+   "title": "Subqueries",
+   "recap": {
+    "p": "A subquery is a query inside another query, in parentheses. It can feed a list to IN or a single number to a comparison. It is a good way to answer a question in two steps.",
+    "ex": "WHERE price > (SELECT AVG(price) FROM jobs)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 29,
+     "title": "Lecture 1 Relating: Subqueries",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=1595s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 1595
+     },
+     "timestamp": "26:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Subqueries",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#subqueries",
+     "section": "subqueries",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: WITH clause (CTEs)",
+     "link": "https://www.sqlite.org/lang_with.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.views": {
+   "title": "Views, ALTER and safe changes",
+   "recap": {
+    "p": "A view is a saved query that acts like a table. ALTER TABLE changes a table's shape. Make changes safely: back up, try on a copy, then run it.",
+    "ex": "CREATE VIEW unpaid AS SELECT * FROM jobs WHERE paid = 0;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 21,
+     "title": "Lecture 4 Viewing: Views and simplifying",
+     "link": "https://www.youtube.com/watch?v=jZwGVuA8PMI&t=17s",
+     "yt": {
+      "id": "jZwGVuA8PMI",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 19,
+     "title": "Lecture 2 Designing: Altering tables",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=3645s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 3645
+     },
+     "timestamp": "1:00:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "SQLite: ALTER TABLE",
+     "link": "https://www.sqlite.org/lang_altertable.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.indexes": {
+   "title": "Indexes: the B-tree and bitmap ideas",
+   "recap": {
+    "p": "An index is a sorted lookup structure that lets the database jump to rows instead of reading all of them. The common kind is a B-tree. It speeds reads and slows writes a little and takes space.",
+    "ex": "CREATE INDEX idx_jobs_customer ON jobs(customer_id);"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 5 Optimizing: Indexes",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=720s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 720
+     },
+     "timestamp": "12:00",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 17,
+     "title": "Lecture 5 Optimizing: B-Trees",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=1912s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 1912
+     },
+     "timestamp": "31:52",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "SQLite: CREATE INDEX",
+     "link": "https://www.sqlite.org/lang_createindex.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.plans": {
+   "title": "Reading a query plan",
+   "recap": {
+    "p": "EXPLAIN QUERY PLAN shows how the database will run a query. SCAN means read every row. SEARCH means use an index. Compare plans before and after adding an index.",
+    "ex": "EXPLAIN QUERY PLAN SELECT * FROM jobs WHERE customer_id = 4;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 11,
+     "title": "Lecture 5 Optimizing: Query plans",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=1019s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 1019
+     },
+     "timestamp": "16:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: EXPLAIN QUERY PLAN",
+     "link": "https://www.sqlite.org/eqp.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "PostgreSQL: Using EXPLAIN",
+     "link": "https://www.postgresql.org/docs/current/using-explain.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.acid": {
+   "title": "Transactions and ACID",
+   "recap": {
+    "p": "ACID is four promises. Atomic: all or nothing. Consistent: rules still hold. Isolated: transactions do not trip over each other. Durable: committed data survives a crash.",
+    "ex": "BEGIN; ... COMMIT;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 16,
+     "title": "Lecture 5 Optimizing: Transactions",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=3589s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 3589
+     },
+     "timestamp": "59:49",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Transactions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "SQLite: Atomic commit",
+     "link": "https://www.sqlite.org/atomiccommit.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.concurrency": {
+   "title": "Concurrency, locks and MVCC",
+   "recap": {
+    "p": "When two people change the same data at once you get race conditions. Locks make one wait. MVCC keeps several versions of a row so readers do not block writers.",
+    "ex": "two buyers, one last seat"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 13,
+     "title": "Lecture 5 Optimizing: Race conditions and locks",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=4567s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 4567
+     },
+     "timestamp": "1:16:07",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "PostgreSQL: Concurrency control intro",
+     "link": "https://www.postgresql.org/docs/current/mvcc-intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "PostgreSQL: Transaction isolation",
+     "link": "https://www.postgresql.org/docs/current/transaction-iso.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.security": {
+   "title": "Security: permissions and SQL injection",
+   "recap": {
+    "p": "Give each account the least access it needs with GRANT and REVOKE. Never glue user text into a query. Use parameterized queries so input is always data, never SQL.",
+    "ex": "SELECT * FROM users WHERE name = ?"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6 Scaling: SQL injection attacks and prepared statements",
+     "link": "https://www.youtube.com/watch?v=jXbXGkgT2Xg&t=6867s",
+     "yt": {
+      "id": "jXbXGkgT2Xg",
+      "start": 6867
+     },
+     "timestamp": "1:54:27",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQL Injection Prevention Cheat Sheet: primary defenses",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#primary-defenses",
+     "section": "primary-defenses",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL: Privileges",
+     "link": "https://www.postgresql.org/docs/current/ddl-priv.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.storage": {
+   "title": "Storage, pages and the buffer pool",
+   "recap": {
+    "p": "Databases store rows in fixed-size pages on disk. A buffer pool keeps hot pages in memory, so most reads never touch the disk. Deciding which page to throw out is a replacement policy.",
+    "ex": "disk page 4 KB -> buffer pool -> your query"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 3: Database storage I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/03-storage1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 4: Memory management",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/04-bufferpool.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 30,
+     "title": "SQLite: Database file format",
+     "link": "https://www.sqlite.org/fileformat2.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.hashindex": {
+   "title": "Hash tables and index structures",
+   "recap": {
+    "p": "A hash table finds a key in about one step but cannot do ranges. A B-tree keeps keys sorted so it handles ranges and order. Databases use both, depending on the question.",
+    "ex": "hash: key -> slot\nB-tree: sorted pages"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 7: Hash tables",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/07-hashtables.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 8: Indexes and filters I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/08-indexes1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL: Index types",
+     "link": "https://www.postgresql.org/docs/current/indexes-types.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.joinsort": {
+   "title": "How joins and sorts really run",
+   "recap": {
+    "p": "Joins run as nested loops, hash joins or sort-merge joins, and the optimizer picks one by cost. Sorting big data uses external merge sort when it does not fit in memory.",
+    "ex": "hash join: build a table of one side, probe with the other"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 11: Sorting and aggregation",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/11-queryI.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 12: Join algorithms",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/12-joins.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 15: Query planning and optimization I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/15-optimization1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.logging": {
+   "title": "Logging, recovery and distributed databases",
+   "recap": {
+    "p": "A write-ahead log records a change before the data page changes, so after a crash the database can redo finished work and undo unfinished work. Distributed databases spread data over machines and must agree on every change.",
+    "ex": "log first, data page later"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 22: Database logging",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/22-logging.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 23: Database recovery",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/23-recovery.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "PostgreSQL: Write-ahead logging",
+     "link": "https://www.postgresql.org/docs/current/wal-intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 24: Distributed databases I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/24-distributed1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.olap": {
+   "title": "OLAP, warehouses, data marts and dimensions",
+   "recap": {
+    "p": "OLTP handles many small updates for daily work. OLAP asks big questions over history. A warehouse stores history from many sources. A data mart is a smaller slice for one team. Dimensions (date, product) describe the numbers (facts).",
+    "ex": "SELECT month, SUM(total) FROM sales GROUP BY month;"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Window functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-window.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.mining": {
+   "title": "Data mining in one lesson",
+   "recap": {
+    "p": "Data mining finds patterns in large data: groups that look alike, items bought together, unusual records. It starts with clean, well-defined data, and any pattern needs checking against real life.",
+    "ex": "customers who buy A also buy B"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.etl": {
+   "title": "ETL, ELT and dashboards",
+   "recap": {
+    "p": "ETL extracts data, transforms it, then loads it. ELT loads raw data first and transforms it inside the warehouse. Dashboards turn clean tables into answers, and every metric needs one agreed definition.",
+    "ex": "raw -> clean -> sales_clean -> dashboard"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 2: Modern SQL (CTEs and window functions)",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/02-modernsql.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Window functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-window.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.nosql": {
+   "title": "NoSQL and vector databases for AI",
+   "recap": {
+    "p": "NoSQL covers document, key-value, column and graph stores. A vector database stores embeddings, lists of numbers for meaning, and returns the nearest ones. pgvector adds this to Postgres.",
+    "ex": "question -> embedding -> nearest chunks -> model"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Non-relational data offerings",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-non-relational-data-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pgvector (official README)",
+     "type": "reading",
+     "mins": 10,
+     "title": "pgvector: Getting started and querying",
+     "link": "https://github.com/pgvector/pgvector#getting-started",
+     "section": "getting-started",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "JSON types inside PostgreSQL",
+     "link": "https://www.postgresql.org/docs/current/datatype-json.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cloud": {
+   "title": "Databases in the cloud, and who works with them",
+   "recap": {
+    "p": "A managed cloud database is run for you: servers, backups and patches belong to the provider. You still own access rules, cost alerts and a tested restore. DBAs, developers and analysts each work with the data differently.",
+    "ex": "GRANT SELECT ON jobs TO reports;"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Data roles and services",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-roles-responsibilities-world-of-data/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Relational database services in Azure",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-provision-deploy-relational-database-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Access controls",
+     "link": "https://cs50.harvard.edu/sql/notes/6/#access-controls",
+     "section": "access-controls",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cap1": {
+   "title": "Capstone: design a client database",
+   "recap": {
+    "p": "Turn requirements into use cases, an ER diagram, normalized tables and constraints before any data goes in. Check it against the client's own examples.",
+    "ex": "customers - jobs - job_materials - materials - payments"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 14,
+     "title": "Lecture 2 Designing: Designing the schema",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 18,
+     "title": "Lecture 1 Relating: ER diagrams and keys",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cap2": {
+   "title": "Capstone: query it and expose it to Claude through MCP",
+   "recap": {
+    "p": "MCP, the Model Context Protocol, is an open standard for connecting AI apps to outside systems. Give Claude named read-only tools that each run one fixed parameterized query, never free SQL.",
+    "ex": "tool list_unpaid_jobs() -> one fixed query"
+   },
+   "options": [
+    {
+     "src": "Model Context Protocol",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is MCP? Introduction",
+     "link": "https://modelcontextprotocol.io/docs/getting-started/intro",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 6 Scaling: Prepared statements",
+     "link": "https://www.youtube.com/watch?v=jXbXGkgT2Xg&t=7319s",
+     "yt": {
+      "id": "jXbXGkgT2Xg",
+      "start": 7319
+     },
+     "timestamp": "2:01:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQL Injection Prevention: primary defenses",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#primary-defenses",
+     "section": "primary-defenses",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
   }
  }
 }
