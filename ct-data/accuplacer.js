@@ -6129,5 +6129,10 @@ window.CT = {
   "deliver": "A short Python script plus your CSV, saved on GitHub, and your 2-sentence plan.",
   "stretch": "Add a second CSV for a retest and print how much each topic improved."
  },
- "learner": "Juelz"
+ "learner": "Juelz",
+ "drill": {
+  "u": "math-placement.html",
+  "t": "Drill Lab"
+ },
+ "crumb": "Math"
 };

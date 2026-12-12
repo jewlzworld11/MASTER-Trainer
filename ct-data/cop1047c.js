@@ -6597,5 +6597,10 @@ window.CT = {
    "a": "I build an eval: a fixed set of test cases with known answers, run the model, and report the pass rate with the failures grouped by cause. I keep the cases fixed so changes are measurable."
   }
  ],
- "learner": "Juelz"
+ "learner": "Juelz",
+ "drill": {
+  "u": "python-output.html",
+  "t": "Drill Lab"
+ },
+ "crumb": "Python"
 };

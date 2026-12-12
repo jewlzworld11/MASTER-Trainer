@@ -377,3 +377,15 @@ html.cc:not(#_z) .stuck > summary:focus-visible { outline: 3px solid #FFE9A8; ou
 .rf-type.rf-reading { background: #C9A15A; }
 .rf-type.rf-practice { background: #E8D08A; }
 .rf-mark { margin-top: 4px; }
+
+/* ---------- breadcrumb bar (leather and gold) ---------- */
+html.cc:not(#_z) .crumbs { position: sticky; top: 0; z-index: 30; margin: 0 0 10px; padding: 4px 6px; background: rgba(18,10,5,.94); border: 1px solid rgba(214,170,80,.55); border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.45); }
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 0; overflow-x: auto; scrollbar-width: none; }
+.crumbs ol::-webkit-scrollbar { display: none; }
+.crumbs li { display: flex; align-items: center; min-width: 0; flex: 0 1 auto; }
+html.cc:not(#_z) .crumbs li + li::before { content: "›"; color: #D6AA50; font-weight: 800; padding: 0 2px; }
+html.cc:not(#_z) .crumbs button { all: unset; box-sizing: border-box; cursor: pointer; min-height: 40px; padding: 0 11px; display: inline-flex; align-items: center; border-radius: 10px; font-weight: 700; font-size: .92rem; color: #F0D48A; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 40vw; }
+html.cc:not(#_z) .crumbs li:last-child button { max-width: 62vw; }
+html.cc:not(#_z) .crumbs button:hover { background: rgba(214,170,80,.16); color: #FFE9A8; }
+html.cc:not(#_z) .crumbs button:focus-visible { outline: 2px solid #FFE9A8; outline-offset: -2px; }
+html.cc:not(#_z) .crumbs li:last-child button { color: #1B1008; background: linear-gradient(180deg, #E4C26F, #B8873A); }

@@ -156,6 +156,7 @@
   var root = document.getElementById('ct'); if (!root) return;
   var tt = D.title || [D.name, ''];
   root.innerHTML =
+    '<nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>' +
     '<header class="hero">' +
       '<div class="kicker">' + esc(D.code) + ' · ' + esc(D.term || '') + '</div>' +
       '<h1>' + esc(tt[0]) + (tt[1] ? ' <span>' + esc(tt[1]) + '</span>' : '') + '</h1>' +
@@ -211,7 +212,7 @@
     }).join('') +
     '<button type="button" class="lv' + (cur === 'mixed' ? ' on' : '') + '" data-id="mixed" style="--c:#FFD25A"><span class="row"><span class="n">★</span><strong>Mixed test</strong></span><small>10 random questions from every unit. Exam warm-up.</small><span class="tag">' + (typeof S.mixed === 'number' ? 'Best ' + S.mixed + '%' : 'Any time') + '</span></button>' +
     (LESSONS.length ? '<button type="button" class="lv' + (cur === 'final' ? ' on' : '') + '" data-id="final" style="--c:#F0C75E"><span class="row"><span class="n">◆</span><strong>Practice final</strong></span><small>30 questions across the whole class, timed like the real thing.</small><span class="tag">' + (typeof S.final === 'number' ? 'Best ' + S.final + '%' : 'When you\'re ready') + '</span></button>' : '');
-    upnext();
+    upnext(); crumbs();
   }
 
   /* ---------- Up next card: the next lesson to do, with a real button ---------- */
@@ -237,21 +238,50 @@
 
   /* ---------- navigation ---------- */
   function scrollPanel() { requestAnimationFrame(function () { requestAnimationFrame(function () { var p = $('#panel'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); }); }
+  /* breadcrumb trail + one-step-at-a-time history (added 2026-12-12; see LESSON_STANDARD.md "Navigation rule") */
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  var RET = null; try { RET = JSON.parse(sessionStorage.getItem('mt.restore')); sessionStorage.removeItem('mt.restore'); } catch (e) {}
+  function setHash(h) {
+    if (!h || location.hash === h) return;
+    try { history.replaceState(Object.assign({}, history.state, { y: Math.round(scrollY) }), ''); history.pushState({ y: 0 }, '', h); } catch (e) { location.hash = h; }
+  }
+  var yTimer = 0;
+  addEventListener('scroll', function () { clearTimeout(yTimer); yTimer = setTimeout(function () { try { history.replaceState(Object.assign({}, history.state, { y: Math.round(scrollY) }), ''); } catch (e) {} }, 150); }, { passive: true });
+  function wantY() {
+    if (RET && RET.h === location.hash && typeof RET.y === 'number' && Date.now() - (RET.at || 0) < 6e5) { var y = RET.y; RET = null; return y; }
+    var st = history.state; return st && typeof st.y === 'number' && st.y > 0 ? st.y : null;
+  }
+  function trail() {
+    var t = [{ t: D.crumb || D.name || 'Trainer', k: 'top' }];
+    if (cur === 'mixed' || cur === 'final') { t.push({ t: cur === 'mixed' ? 'Mixed test' : 'Practice final', h: '#' + cur }); return t; }
+    var u = unitOf(cur); if (!u) return t;
+    t.push({ t: 'Unit ' + (D.units.indexOf(u) + 1), full: u.title, h: '#u-' + u.id });
+    if (curL && LBYID[curL]) t.push({ t: LBYID[curL]._n + ' ' + LBYID[curL].t, h: '#l-' + curL });
+    return t;
+  }
+  function crumbs() {
+    var b = $('#crumbs'); if (!b) return; var tr = trail();
+    b.innerHTML = '<ol>' + tr.map(function (c, i) {
+      return '<li><button type="button" data-crumb="' + esc(c.k || c.h) + '"' + (c.full ? ' title="' + esc(c.full) + '"' : '') + (i === tr.length - 1 ? ' aria-current="location"' : '') + '>' + esc(c.t) + '</button></li>';
+    }).join('') + '</ol>';
+  }
+  function saveReturn() {
+    var tr = trail(); try { sessionStorage.setItem('mt.ret', JSON.stringify({ page: location.pathname.split('/').pop() || '', h: location.hash, y: Math.round(scrollY), trail: tr.filter(function (c) { return !c.k; }), name: tr[0].t, at: Date.now() })); } catch (e) {}
+  }
   function openUnit(id, t2, noScroll) {
     flushTeach(); stopTutor();
     cur = id; curL = null; tab = t2 || 'learn'; S.last = id; save();
-    levels(); panel();
+    levels(); panel(); crumbs();
     if (!noScroll) scrollPanel();
-    var h = (id === 'mixed' || id === 'final') ? '' : '#u-' + id;
-    if (h && location.hash !== h) history.replaceState(null, '', h);
+    setHash((id === 'mixed' || id === 'final') ? '#' + id : '#u-' + id);
   }
   function openLesson(lid, noScroll) {
     var L = LBYID[lid]; if (!ready(L)) return;
     flushTeach();
     cur = L._u.id; curL = lid; S.last = cur; S.lastL = lid; save();
-    levels(); panel();
+    levels(); panel(); crumbs();
     if (!noScroll) scrollPanel();
-    if (location.hash !== '#l-' + lid) history.replaceState(null, '', '#l-' + lid);
+    setHash('#l-' + lid);
   }
   function rerender() { paintBar(); levels(); panel(); boxes(); weak(); radar(); exams(); }
 
@@ -381,7 +411,7 @@
       '<div class="chip-row">' + (L0.tags || []).map(function (t) { return '<span class="ltag ltag-' + esc(String(t).replace(/[^A-Za-z]/g, '').toLowerCase()) + '">' + esc(t) + '</span>'; }).join('') + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
       (esWait ? '<p class="note" id="es-note">' + (CAP.sample ? 'Traduciendo esta lección… (translating, about 20 seconds)' : 'Spanish needs the Claude connection. Open this on claude.ai.') + '</p>' : '') +
       '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ All lessons</button>' +
-      (L0.refresh ? '<button type="button" class="btn" data-act="stuck">Stuck? Refresh it</button>' : '') + (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
+      (L0.refresh ? '<button type="button" class="btn" data-act="stuck">Stuck? Refresh it</button>' : '') + (D.drill ? '<a class="btn ghost" href="' + esc(D.drill.u) + '" data-ret="1">' + esc(D.drill.t || 'Drill Lab') + ' ›</a>' : '') + (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
 
     h += '<div class="lesson">';
     if (L0.links && L0.links.length) h += '<div class="xlinks"><b>Connects to</b>' + L0.links.map(function (x) {
@@ -780,7 +810,7 @@
       (F.lanes ? '<div class="fde-strip">' + Object.keys(F.lanes).map(function (k) { return '<div><b>' + esc(LANES[k] || k) + '</b><span>' + rich(F.lanes[k]) + '</span></div>'; }).join('') + '</div>' : '');
     $('#path').innerHTML = '<h3>Learning path</h3><p>The best free material for this class, in the order to use it. Your professor\'s readings go on top once the syllabus is in.</p><ol class="path">' +
       (D.path || []).map(function (p) {
-        var ln = function (u, label, cls) { var ext = /^https?:/.test(u); return '<a class="btn ' + cls + '" href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener" data-mt-ext' : '') + '>' + esc(label) + '</a>'; };
+        var ln = function (u, label, cls) { var ext = /^https?:/.test(u); return '<a class="btn ' + cls + '" href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener" data-mt-ext' : ' data-ret="1"') + '>' + esc(label) + '</a>'; };
         return '<li><div><b>' + esc(p.t) + '</b><span>' + rich(p.s) + (p.tag ? ' · <i>' + esc(p.tag) + '</i>' : '') + '</span>' +
           '<span class="path-acts">' + (p.start ? ln(p.start.u, p.start.t || 'Start the course ›', '') + ln(p.u, 'Course page', 'ghost') : ln(p.u, p.open || 'Open ›', '')) + '</span></div></li>'; }).join('') + '</ol>';
     var M = D.mission;
@@ -943,6 +973,9 @@
       ifr.title = vp.dataset.vt || 'Official course video'; ifr.setAttribute('allow', 'accelerometer; encrypted-media; picture-in-picture; fullscreen'); ifr.setAttribute('allowfullscreen', ''); ifr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); ifr.loading = 'lazy';
       vb.innerHTML = ''; vb.appendChild(ifr); return;
     }
+    var cb = t.closest('[data-crumb]');
+    if (cb) { var ck = cb.dataset.crumb; if (ck === 'top') { scrollTo({ top: 0, behavior: 'smooth' }); } else if (ck === location.hash) { scrollPanel(); } else if (ck.indexOf('#l-') === 0) openLesson(ck.slice(3)); else if (ck === '#mixed' || ck === '#final') openUnit(ck.slice(1)); else openUnit(ck.slice(3)); return; }
+    if (t.closest('[data-ret]')) saveReturn();
     var ls = t.closest('[data-lesson]'); if (ls) { openLesson(ls.dataset.lesson); return; }
     var uh = t.closest('[data-unit-home]'); if (uh) { stopTutor(); openUnit(uh.dataset.unitHome); return; }
     var lv = t.closest('.lv[data-id]'); if (lv) { openUnit(lv.dataset.id); return; }
@@ -950,11 +983,16 @@
     var ah = t.closest('a[href^="#u-"], a[href^="#l-"]');
     if (ah) { e.preventDefault(); var h = ah.getAttribute('href'); if (h.indexOf('#l-') === 0) openLesson(h.slice(3)); else openUnit(h.slice(3)); }
   });
+  function later() {
+    setTimeout(function () { var y = wantY(); if (y != null) { scrollTo(0, y); setTimeout(function () { scrollTo(0, y); }, 500); } else { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); } }, 250);
+  }
   function fromHash(scroll) {
     var m = /^#l-([\w-]+)$/.exec(location.hash);
-    if (m && ready(LBYID[m[1]])) { openLesson(m[1], true); if (scroll) setTimeout(function () { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); }, 250); return true; }
+    if (m && ready(LBYID[m[1]])) { openLesson(m[1], true); if (scroll) later(); return true; }
     m = /^#u-([\w-]+)$/.exec(location.hash);
-    if (m && unitOf(m[1])) { openUnit(m[1], 'learn', true); if (scroll) setTimeout(function () { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); }, 250); return true; }
+    if (m && unitOf(m[1])) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
+    m = /^#(mixed|final)$/.exec(location.hash);
+    if (m && (m[1] === 'mixed' || LESSONS.length)) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
     return false;
   }
   addEventListener('hashchange', function () { fromHash(true); });
@@ -963,6 +1001,7 @@
   paintBar();
   cur = null;
   if (!fromHash(true)) { cur = S.last && (unitOf(S.last) || S.last === 'final') ? S.last : D.units[0].id; if (S.last === 'final') cur = D.units[0].id; }
-  levels(); panel(); boxes(); weak(); radar(); feeds(); exams(); certPlan();
+  if (!location.hash && cur && unitOf(cur)) { try { history.replaceState(history.state, '', '#u-' + cur); } catch (e) {} }
+  levels(); panel(); crumbs(); boxes(); weak(); radar(); feeds(); exams(); certPlan();
   sync.start();
 })();

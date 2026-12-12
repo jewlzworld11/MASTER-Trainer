@@ -33,3 +33,10 @@ Every lesson of every trainer gets a collapsed gold **Stuck? Refresh it** panel 
 6. Offline: the recap shows and the links carry a "needs internet" note.
 7. Open and confirm every link, anchor and timestamp before it goes into the file. Link health: every link in `TOPIC_LINKS.json` is re-checked each Sunday (see the weekly task) and any broken one is fixed or flagged.
 8. Same look as the rest: leather and gold, readable labels, every tap works, no pink or neon.
+
+## Navigation rule (added 2026-12-12)
+Every trainer has the same navigation. The SECTIONS screen (the unit list, Parts sheet and class bar) stays exactly as it is; this sits on top of it.
+1. **Breadcrumb at the top of every screen**, sticky, each step tappable: `Python › Unit 4 › 4.2 Dictionaries and sets › Drill Lab`. In the engine it is `#crumbs` (built by `crumbs()` from `trail()`); set `crumb:'Python'` in the class data for the first step. The last step is the current screen (gold pill).
+2. **Drill Lab return.** A class with a Drill Lab sets `drill:{u,t}` in its data, which adds a Drill Lab button to each lesson. Tapping it (or any same-tab trainer link marked `data-ret`) saves where you were (`sessionStorage 'mt.ret'`). The Drill Lab page loads `mt-crumbs.js` (`data-home`, `data-name`), which shows the breadcrumb and a **Back to 4.2 Dictionaries and sets** button that returns to the same lesson and scroll spot.
+3. **Back gesture = one step at a time.** Every unit, lesson, mixed test and practice final is its own history entry (`#u-…`, `#l-…`, `#mixed`, `#final`) pushed with `setHash()`, and the scroll spot is stored in `history.state.y`, so the phone back gesture and the browser back button walk back one screen at a time and land where you left. The first screen of a visit is the floor: back from there leaves the trainer as normal, so the gesture can always exit.
+4. New trainers get all of this from the engine. Test it: crumbs at each level, Drill Lab and Back, back/forward through three steps, on S25 portrait and landscape plus desktop.
