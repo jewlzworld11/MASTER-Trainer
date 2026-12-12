@@ -376,6 +376,8 @@ html.cc:not(#_z) .stuck > summary:focus-visible { outline: 3px solid #FFE9A8; ou
 .rf-type { font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; color: #1B1008; background: #D9B766; }
 .rf-type.rf-reading { background: #C9A15A; }
 .rf-type.rf-practice { background: #E8D08A; }
+.rf-type.rf-podcast { background: #B98B3E; }
+.recap-tip { margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid #D9B766; background: rgba(217,183,102,.1); border-radius: 6px; }
 .rf-mark { margin-top: 4px; }
 
 /* ---------- breadcrumb bar (leather and gold) ---------- */

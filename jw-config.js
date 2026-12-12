@@ -147,14 +147,16 @@ window.JW_CONFIG = {
     { id: 'pos2041', name: "American Federal Government", code: 'POS 2041', semester: 'sp27', color: '#FF6B6B', status: 'active', engine: 'ct',
       trainer: 'pos2041.html',
       units: [
-        { id: "founding", name: "Unit 1 \u00b7 Founding & the Constitution" },
-        { id: "federalism", name: "Unit 2 \u00b7 Federalism" },
-        { id: "congress", name: "Unit 3 \u00b7 Congress" },
-        { id: "president", name: "Unit 4 \u00b7 The Presidency & the Bureaucracy" },
-        { id: "courts", name: "Unit 5 \u00b7 The Courts" },
-        { id: "rights", name: "Unit 6 \u00b7 Civil Liberties & Civil Rights" },
-        { id: "politics", name: "Unit 7 \u00b7 Elections, Parties, Media & Policy" },
-        { id: "fcle", name: "Unit 8 \u00b7 Florida Civic Literacy Exam Prep" }
+        { id: "roots", name: "Unit 1 \u00b7 Roots of American government" },
+        { id: "founding", name: "Unit 2 \u00b7 The founding documents" },
+        { id: "constitution", name: "Unit 3 \u00b7 The Constitution and federalism" },
+        { id: "congress", name: "Unit 4 \u00b7 Congress" },
+        { id: "president", name: "Unit 5 \u00b7 The Presidency and the bureaucracy" },
+        { id: "courts", name: "Unit 6 \u00b7 The courts" },
+        { id: "politics", name: "Unit 7 \u00b7 People, parties and elections" },
+        { id: "rights", name: "Unit 8 \u00b7 Rights and public policy" },
+        { id: "fcle", name: "Unit 9 \u00b7 Florida Civic Literacy Exam prep" },
+        { id: "cap", name: "Unit 10 \u00b7 Capstone: AI Rules Brief" }
       ] },
     /* Summer 2027 */
     { id: 'cai2100c', name: "Machine Learning Foundations", code: 'CAI 2100C', semester: 'su27', color: '#FF4FB0', status: 'active', engine: 'ct',

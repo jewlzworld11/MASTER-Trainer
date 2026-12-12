@@ -8420,6 +8420,2343 @@
      "lectureStart": false
     }
    ]
+  },
+  "pos2041.democracy": {
+   "title": "What democracy is",
+   "recap": {
+    "p": "Democracy means the people hold the power. In a direct democracy citizens vote on laws themselves. In a representative democracy they elect people to decide for them, and the U.S. is a constitutional republic: elected leaders limited by a written Constitution. A healthy system has majority rule and protected minority rights.",
+    "ex": "Direct = you vote on the law. Representative = you vote for the person who votes on the law.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "TED-Ed",
+     "type": "video",
+     "mins": 5,
+     "title": "What did democracy really mean in Athens?",
+     "link": "https://www.youtube.com/watch?v=0fivQUlC7-8",
+     "yt": {
+      "id": "0fivQUlC7-8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "1.2 Who Governs? Elitism, Pluralism, and Tradeoffs",
+     "link": "https://openstax.org/books/american-government-3e/pages/1-2-who-governs-elitism-pluralism-and-tradeoffs",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Ideas at the Heart of the Declaration and the Constitution",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-ideas-at-the-heart-of-the-declaration-and-the-constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.ideas": {
+   "title": "Ideas behind American government",
+   "recap": {
+    "p": "The founders borrowed ideas. Greece and Rome gave citizenship and the republic, England gave limits on kings (Magna Carta, a Parliament, a Bill of Rights), and Enlightenment thinkers gave natural rights and the social contract: government gets its power from the consent of the governed. Locke and Montesquieu mattered most.",
+    "ex": "Locke: life, liberty, property. Montesquieu: split the power.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Open Yale Courses (PLSC 114)",
+     "type": "video",
+     "mins": 45,
+     "title": "Lecture 15: Constitutional Government: Locke’s Second Treatise",
+     "link": "https://www.youtube.com/watch?v=5JXgPDgXJC0",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "yt": {
+      "id": "5JXgPDgXJC0",
+      "start": 0
+     }
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "John Locke, Two Treatises of Government (1690)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/john-locke-a-letter-concerning-toleration-1689-and-two-treatises-on-government-1690",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Montesquieu and the Constitution",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/montesquieu-and-the-constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.colonies": {
+   "title": "Colonies to independence",
+   "recap": {
+    "p": "Colonists governed themselves in local assemblies for 150 years. After 1763 Britain taxed them to pay war debts without their consent, which led to protests, boycotts, the Boston Tea Party, punishments, and finally war and independence in 1776.",
+    "ex": "No taxation without representation.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course World History",
+     "type": "video",
+     "mins": 11,
+     "title": "Tea, Taxes, and the American Revolution",
+     "link": "https://www.youtube.com/watch?v=HlUiSBXQHCw",
+     "yt": {
+      "id": "HlUiSBXQHCw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "2.1 The Pre-Revolutionary Period and the Roots of the American Political Tradition",
+     "link": "https://openstax.org/books/american-government-3e/pages/2-1-the-pre-revolutionary-period-and-the-roots-of-the-american-political-tradition",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Women and the American Revolution",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/women-and-the-american-revolution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.declaration": {
+   "title": "The Declaration of Independence",
+   "recap": {
+    "p": "Written mainly by Thomas Jefferson and adopted July 4, 1776. It states that people have natural rights, that governments get power from the consent of the governed, then lists grievances against the king and declares independence. It is a statement of ideas, not a set of laws.",
+    "ex": "Rights come first, government second.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Declaration of Independence: A Transcription",
+     "link": "https://www.archives.gov/founding-docs/declaration-transcript",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 8,
+     "title": "The Declaration of Independence (Interactive Constitution)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/the-declaration-of-independence",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Emily Sneff on when the Declaration of Independence was news",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/emily-sneff-on-when-the-declaration-of-independence-was-news",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.articles": {
+   "title": "The Articles of Confederation",
+   "recap": {
+    "p": "The first national plan (ratified 1781) kept power with the states. Congress could not tax, regulate trade, or enforce its laws, and changing the Articles needed every state to agree. Shays’ Rebellion in 1786 showed the weakness and pushed leaders toward a convention.",
+    "ex": "Weak center, strong states, no power to tax.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course U.S. History",
+     "type": "video",
+     "mins": 13,
+     "title": "The Constitution, the Articles, and Federalism",
+     "link": "https://www.youtube.com/watch?v=bO7FQsCcbD8",
+     "yt": {
+      "id": "bO7FQsCcbD8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Articles of Confederation (1777)",
+     "link": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "2.2 The Articles of Confederation",
+     "link": "https://openstax.org/books/american-government-3e/pages/2-2-the-articles-of-confederation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.convention": {
+   "title": "The Philadelphia Convention",
+   "recap": {
+    "p": "In 1787 delegates met in Philadelphia meaning to fix the Articles and wrote a new Constitution instead. The Great Compromise gave states equal votes in the Senate and population-based seats in the House. The Three-Fifths Compromise and the slave trade deal were the other major bargains.",
+    "ex": "Virginia Plan (big states) + New Jersey Plan (small states) = Great Compromise.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Constitutional Compromises",
+     "link": "https://www.youtube.com/watch?v=kCCmuftyj8A",
+     "yt": {
+      "id": "kCCmuftyj8A",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "2.3 The Development of the Constitution",
+     "link": "https://openstax.org/books/american-government-3e/pages/2-3-the-development-of-the-constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Benjamin Franklin and the Constitution",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/benjamin-franklin-and-the-constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.antifed": {
+   "title": "Federalists and Anti-Federalists",
+   "recap": {
+    "p": "Federalists wanted the new Constitution and a stronger national government (Hamilton, Madison, Jay wrote The Federalist Papers). Anti-Federalists feared distant, powerful government and demanded a bill of rights. That demand is why the first ten amendments exist.",
+    "ex": "Federalists: ratify. Anti-Federalists: add a bill of rights first.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course U.S. History",
+     "type": "video",
+     "mins": 14,
+     "title": "Where US Politics Came From",
+     "link": "https://www.youtube.com/watch?v=r161cLYzuDI",
+     "yt": {
+      "id": "r161cLYzuDI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "Brutus No. 1 (Anti-Federalist)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/brutus-essay-no-1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "Federalist No. 10 (James Madison)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/james-madison-federalist-10-1788",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Federalists vs. the Anti-Federalists",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-federalists-vs-the-anti-federalists",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.readcon": {
+   "title": "Reading the Constitution",
+   "recap": {
+    "p": "The Preamble states the goals. Articles I to III create Congress, the President and the courts. Articles IV to VII cover the states, amendment, supremacy of federal law and ratification. Twenty-seven amendments have changed it.",
+    "ex": "Article I Congress, II President, III courts.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 15,
+     "title": "The Articles of the Constitution, with scholar notes",
+     "link": "https://constitutioncenter.org/the-constitution/articles",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 15,
+     "title": "The Constitution of the United States: A Transcription",
+     "link": "https://www.archives.gov/founding-docs/constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center",
+     "type": "reading",
+     "mins": 20,
+     "title": "Constitution 101 course",
+     "link": "https://constitutioncenter.org/the-constitution/constitution-101-course",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Words That Made Us (Akhil Amar)",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-words-that-made-us",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.structure": {
+   "title": "Separation of powers and checks and balances",
+   "recap": {
+    "p": "Power is split across three branches (separation of powers) and each branch can limit the others (checks and balances). Federalism splits power again between the nation and the states. The goal, argued in Federalist 51, is that ambition checks ambition.",
+    "ex": "A veto, an override, a confirmation, a ruling: each is one branch checking another.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Separation of Powers and Checks and Balances",
+     "link": "https://www.youtube.com/watch?v=0bf3CwYCxXw",
+     "yt": {
+      "id": "0bf3CwYCxXw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Federalism",
+     "link": "https://www.youtube.com/watch?v=J0gosGXSgsI",
+     "yt": {
+      "id": "J0gosGXSgsI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "3.1 The Division of Powers",
+     "link": "https://openstax.org/books/american-government-3e/pages/3-1-the-division-of-powers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Federalist No. 51 (James Madison)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/james-madison-federalist-no-51-1788",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.billrights": {
+   "title": "The Bill of Rights",
+   "recap": {
+    "p": "The first ten amendments, ratified in 1791, limit what the national government can do: speech, religion, press, assembly, arms, searches, fair trials, and powers kept by the people and states. Madison wrote them after the Anti-Federalists insisted.",
+    "ex": "Amendments 1 to 10, ratified 1791.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 5,
+     "title": "The Bill of Rights: A Transcription",
+     "link": "https://www.archives.gov/founding-docs/bill-of-rights",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Blessings of Liberty and Bills of Rights",
+     "link": "https://constitutioncenter.org/the-constitution/the-principles-of-the-constitution/the-bill-of-rights",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "James Madison, speech introducing the amendments (June 8, 1789)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/james-madison-speech-in-support-of-amendments-june-8-1789",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center",
+     "type": "video",
+     "mins": null,
+     "title": "Constitution Hall Pass: The Bill of Rights (video page)",
+     "link": "https://constitutioncenter.org/education/classroom-resource-library/classroom/constitution-hall-pass-the-bill-of-rights",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "pos2041.powers": {
+   "title": "Enumerated, implied and reserved powers",
+   "recap": {
+    "p": "Enumerated powers are the ones the Constitution lists for Congress (Article I, Section 8). Implied powers come from the Necessary and Proper Clause. Reserved powers stay with the states under the Tenth Amendment, and concurrent powers, like taxing, are shared.",
+    "ex": "Listed, implied, reserved, shared.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Federalism",
+     "link": "https://www.youtube.com/watch?v=J0gosGXSgsI",
+     "yt": {
+      "id": "J0gosGXSgsI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "3.1 The Division of Powers",
+     "link": "https://openstax.org/books/american-government-3e/pages/3-1-the-division-of-powers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 15,
+     "title": "Article I: the Legislative Branch",
+     "link": "https://constitutioncenter.org/the-constitution/articles/article-i",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The 10th Amendment",
+     "link": "https://constitutioncenter.org/the-constitution/amendments/amendment-x",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.mcculloch": {
+   "title": "McCulloch v. Maryland and the Commerce Clause",
+   "recap": {
+    "p": "In McCulloch (1819) the Court said Congress has implied powers, so it could create a national bank, and a state cannot tax it. Later cases defined the Commerce Clause broadly (Wickard, 1942) and then drew a limit (Lopez, 1995).",
+    "ex": "McCulloch: implied powers. Lopez: commerce has limits.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "McCulloch v. Maryland (1819)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/mcculloch-v-maryland",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Wickard v. Filburn (1942)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/wickard-v-filburn",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "United States v. Lopez (1995)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/united-states-v-lopez",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Oyez (Supreme Court audio and summary)",
+     "type": "reading",
+     "mins": 10,
+     "title": "McCulloch v. Maryland on Oyez",
+     "link": "https://www.oyez.org/cases/1789-1850/17us316",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.flgov": {
+   "title": "State and local government in Florida",
+   "recap": {
+    "p": "The Florida Constitution creates a legislature (Senate and House), a governor with the Cabinet, a court system, and local governments (counties, cities). The Tenth Amendment is why states run schools, most licenses and elections, and why state rules can differ from federal ones.",
+    "ex": "Same three-branch shape, one level down.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Florida Legislature (Online Sunshine)",
+     "type": "reading",
+     "mins": 20,
+     "title": "The Florida Constitution: Articles III, IV, V and VIII",
+     "link": "https://www.leg.state.fl.us/statutes/index.cfm?Mode=Constitution&Submenu=3&Tab=statutes#A3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "14.1 State Power and Delegation",
+     "link": "https://openstax.org/books/american-government-3e/pages/14-1-state-power-and-delegation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "14.3 Governors and State Legislatures",
+     "link": "https://openstax.org/books/american-government-3e/pages/14-3-governors-and-state-legislatures",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "14.5 County and City Government",
+     "link": "https://openstax.org/books/american-government-3e/pages/14-5-county-and-city-government",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.congress": {
+   "title": "How Congress works",
+   "recap": {
+    "p": "Congress has two chambers: the House (435 voting members, two-year terms) and the Senate (100 members, six-year terms). A bill needs the same text passed by both and the President’s signature, or a two-thirds override of a veto. Most bills die in committee.",
+    "ex": "House 435, Senate 100. Same text, both chambers.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "The Bicameral Congress",
+     "link": "https://www.youtube.com/watch?v=n9defOwVWS8",
+     "yt": {
+      "id": "n9defOwVWS8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "How a Bill Becomes a Law",
+     "link": "https://www.youtube.com/watch?v=66f4-NKEYz4",
+     "yt": {
+      "id": "66f4-NKEYz4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. House of Representatives",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Legislative Process",
+     "link": "https://www.house.gov/the-house-explained/the-legislative-process",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "11.5 The Legislative Process",
+     "link": "https://openstax.org/books/american-government-3e/pages/11-5-the-legislative-process",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.committees": {
+   "title": "Committees and leadership",
+   "recap": {
+    "p": "Committees do the detailed work: hearings, changes and votes. The House picks a Speaker and the Senate is led in practice by the majority leader. Party leaders set the schedule, which decides which bills reach the floor.",
+    "ex": "Committee decides, leaders schedule.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Congressional Committees",
+     "link": "https://www.youtube.com/watch?v=evLR90Dx79M",
+     "yt": {
+      "id": "evLR90Dx79M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Congressional Leadership",
+     "link": "https://www.youtube.com/watch?v=L8urcMLGFyU",
+     "yt": {
+      "id": "L8urcMLGFyU",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. House of Representatives",
+     "type": "reading",
+     "mins": 8,
+     "title": "House committees",
+     "link": "https://www.house.gov/committees",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. Senate",
+     "type": "reading",
+     "mins": 8,
+     "title": "Senate committees",
+     "link": "https://www.senate.gov/committees/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.redistrict": {
+   "title": "Representation and redistricting",
+   "recap": {
+    "p": "Every ten years the Census counts the population and House seats are shifted between states (apportionment). States then redraw district lines (redistricting). Drawing lines to help one party is gerrymandering; courts have limited some kinds, such as racial gerrymanders.",
+    "ex": "Census, apportion, redraw.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Gerrymandering",
+     "link": "https://www.youtube.com/watch?v=MnhFm5QVVTo",
+     "yt": {
+      "id": "MnhFm5QVVTo",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Congressional Elections",
+     "link": "https://www.youtube.com/watch?v=qxiD9AEX4Hc",
+     "yt": {
+      "id": "qxiD9AEX4Hc",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "11.3 Congressional Representation",
+     "link": "https://openstax.org/books/american-government-3e/pages/11-3-congressional-representation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. Census Bureau",
+     "type": "reading",
+     "mins": 6,
+     "title": "Redistricting Data Program",
+     "link": "https://www.census.gov/programs-surveys/decennial-census/about/rdo.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The History and Future of Partisan Gerrymandering in America",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-history-and-future-of-partisan-gerrymandering-in-america",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.congtech": {
+   "title": "Congress and tech regulation",
+   "recap": {
+    "p": "Congress writes laws, but it often hands detailed rule-writing to agencies (delegation). For technology that means federal statutes like the FTC Act set broad rules, agencies fill in details, and there is still no single federal privacy law.",
+    "ex": "Congress sets the goal, agencies fill in the details.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 6,
+     "title": "Congressional Delegation",
+     "link": "https://www.youtube.com/watch?v=UVboes68PkQ",
+     "yt": {
+      "id": "UVboes68PkQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Federal Trade Commission Act",
+     "link": "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Privacy and Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Artificial Intelligence, Defamation, and New Speech Frontiers",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/artificial-intelligence-defamation-and-new-speech-frontiers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.presidency": {
+   "title": "The Presidency and the bureaucracy",
+   "recap": {
+    "p": "The President is head of state, head of the executive branch and commander in chief. Most federal work is done by the bureaucracy: departments and agencies that carry out laws. It is large because Congress passes broad laws and agencies fill in details.",
+    "ex": "The President leads; agencies do.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Presidential Power",
+     "link": "https://www.youtube.com/watch?v=5l02sK5LovI",
+     "yt": {
+      "id": "5l02sK5LovI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Bureaucracy Basics",
+     "link": "https://www.youtube.com/watch?v=I8EQAnKntLs",
+     "yt": {
+      "id": "I8EQAnKntLs",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "12.1 The Design and Evolution of the Presidency",
+     "link": "https://openstax.org/books/american-government-3e/pages/12-1-the-design-and-evolution-of-the-presidency",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "15.1 Bureaucracy and the Evolution of Public Administration",
+     "link": "https://openstax.org/books/american-government-3e/pages/15-1-bureaucracy-and-the-evolution-of-public-administration",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.execorders": {
+   "title": "Executive orders, the cabinet and checks on the President",
+   "recap": {
+    "p": "An executive order is a written directive from the President to the executive branch. It must rest on the Constitution or a law, so Congress and courts can limit it. The cabinet advises the President. Checks include vetoes, Senate confirmation, congressional funding, impeachment and court rulings.",
+    "ex": "Orders bind the executive branch, not the public by themselves.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Presidential Powers 2",
+     "link": "https://www.youtube.com/watch?v=fnHb-zyWh14",
+     "yt": {
+      "id": "fnHb-zyWh14",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "How Presidents Govern",
+     "link": "https://www.youtube.com/watch?v=5vnuFJSMYkY",
+     "yt": {
+      "id": "5vnuFJSMYkY",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "FAQs about executive orders",
+     "link": "https://www.archives.gov/federal-register/executive-orders/about.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. Senate",
+     "type": "reading",
+     "mins": 8,
+     "title": "About impeachment",
+     "link": "https://www.senate.gov/about/powers-procedures/impeachment.htm",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Constitutional Bounds of Executive Action",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-constitutional-bounds-of-executive-action",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.agencies": {
+   "title": "Agencies and rulemaking (FTC, FCC)",
+   "recap": {
+    "p": "Agencies make rules (regulations) under power Congress gave them. The FTC protects consumers and competition, and the FCC regulates radio, TV, wire, satellite and cable communications. Rulemaking is public: an agency proposes a rule, takes comments, then issues it. Courts and Congress can check it.",
+    "ex": "Law, then regulation, then enforcement.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Types of Bureaucracies",
+     "link": "https://www.youtube.com/watch?v=tIvUo3bP4Eo",
+     "yt": {
+      "id": "tIvUo3bP4Eo",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Controlling Bureaucracies",
+     "link": "https://www.youtube.com/watch?v=12MCVhfo4j4",
+     "yt": {
+      "id": "12MCVhfo4j4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 6,
+     "title": "About the FTC: Mission",
+     "link": "https://www.ftc.gov/about-ftc/mission",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Communications Commission",
+     "type": "reading",
+     "mins": 6,
+     "title": "What the FCC does",
+     "link": "https://www.fcc.gov/about-fcc/what-we-do",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "15.4 Controlling the Bureaucracy",
+     "link": "https://openstax.org/books/american-government-3e/pages/15-4-controlling-the-bureaucracy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.courts": {
+   "title": "Courts and judicial review",
+   "recap": {
+    "p": "Judicial review is the power of courts to strike down laws and actions that violate the Constitution. The Court claimed it in Marbury v. Madison (1803). Article III does not say it in so many words; Federalist 78 argued for it.",
+    "ex": "Marbury, 1803.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Judicial Review",
+     "link": "https://www.youtube.com/watch?v=mWYFwl93uCM",
+     "yt": {
+      "id": "mWYFwl93uCM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Marbury v. Madison (1803)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/marbury-v-madison",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "Federalist No. 78 (Alexander Hamilton)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/alexander-hamilton-federalist-no-78-1788",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center",
+     "type": "video",
+     "mins": null,
+     "title": "Video: Marbury v. Madison",
+     "link": "https://constitutioncenter.org/education/videos/marbury-v-madison",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "pos2041.scotus": {
+   "title": "The federal courts and how the Supreme Court decides",
+   "recap": {
+    "p": "Federal courts have three levels: district courts try cases, circuit courts of appeals review them, and the Supreme Court is the last stop. The Court chooses which cases to take (usually by the rule of four), hears arguments, then votes at conference. A majority opinion sets precedent.",
+    "ex": "District, circuit, Supreme Court.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Structure of the Court System",
+     "link": "https://www.youtube.com/watch?v=IGyx5UEwgtA",
+     "yt": {
+      "id": "IGyx5UEwgtA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Supreme Court of the United States Procedures",
+     "link": "https://www.youtube.com/watch?v=7sualy8OiKk",
+     "yt": {
+      "id": "7sualy8OiKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Supreme Court of the United States",
+     "type": "reading",
+     "mins": 12,
+     "title": "The Court and Its Procedures",
+     "link": "https://www.supremecourt.gov/about/procedures.aspx",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "U.S. Courts",
+     "type": "reading",
+     "mins": 10,
+     "title": "Court Role and Structure",
+     "link": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.landmark": {
+   "title": "Landmark Supreme Court cases",
+   "recap": {
+    "p": "A landmark case changes how the law works. Learn each as case name, year, question, ruling and why it matters: Marbury (review), McCulloch (implied powers), Brown (schools), Gideon (lawyer), Miranda (warnings), Tinker (student speech).",
+    "ex": "Name, year, ruling, impact.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Civil Rights & Liberties",
+     "link": "https://www.youtube.com/watch?v=kbwsF-A2sTg",
+     "yt": {
+      "id": "kbwsF-A2sTg",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Supreme Court Case Library",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Oyez (Supreme Court audio and summary)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Baker v. Carr on Oyez",
+     "link": "https://www.oyez.org/cases/1960/6",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Landmark Cases Lightning Round",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/landmark-cases-lightning-round",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.fourth": {
+   "title": "Courts, technology and the Fourth Amendment",
+   "recap": {
+    "p": "The Fourth Amendment protects against unreasonable searches and generally requires a warrant based on probable cause. Courts apply it to new technology. Katz (1967) protects a reasonable expectation of privacy, and Carpenter (2018) held that police generally need a warrant for months of cell-site location records.",
+    "ex": "Katz: expectation of privacy. Carpenter: location history.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Search and Seizure",
+     "link": "https://www.youtube.com/watch?v=_4O1OlGyTuU",
+     "yt": {
+      "id": "_4O1OlGyTuU",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The 4th Amendment",
+     "link": "https://constitutioncenter.org/the-constitution/amendments/amendment-iv",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Katz v. United States (1967)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/katz-v-united-states",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Carpenter v. United States (2018)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/carpenter-v-united-states",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Future of Digital Privacy",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-future-of-digital-privacy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.opinion": {
+   "title": "Public opinion and polling",
+   "recap": {
+    "p": "Public opinion is what people think about issues and leaders. Polls estimate it by asking a random sample; the margin of error says how far off the estimate could be. Question wording, sample and timing all change the result.",
+    "ex": "Random sample, margin of error.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 10,
+     "title": "Public Opinion",
+     "link": "https://www.youtube.com/watch?v=WJLDgb8m3K0",
+     "yt": {
+      "id": "WJLDgb8m3K0",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Shaping Public Opinion",
+     "link": "https://www.youtube.com/watch?v=NflULVECAFQ",
+     "yt": {
+      "id": "NflULVECAFQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Pew Research Center",
+     "type": "reading",
+     "mins": 20,
+     "title": "Public Opinion Polling Basics (course)",
+     "link": "https://www.pewresearch.org/course/public-opinion-polling-basics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "6.2 How Is Public Opinion Measured?",
+     "link": "https://openstax.org/books/american-government-3e/pages/6-2-how-is-public-opinion-measured",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.parties": {
+   "title": "Parties, interest groups and voting",
+   "recap": {
+    "p": "Parties recruit candidates, run campaigns and organize government. The U.S. has a two-party system, partly because of single-member districts and winner-take-all rules. Voting depends on registration, turnout and how voters weigh party, candidate and issues.",
+    "ex": "Winner-take-all favors two parties.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Political Parties",
+     "link": "https://www.youtube.com/watch?v=VEmOUHxessE",
+     "yt": {
+      "id": "VEmOUHxessE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 11,
+     "title": "Party Systems",
+     "link": "https://www.youtube.com/watch?v=PkltAl_cO5Y",
+     "yt": {
+      "id": "PkltAl_cO5Y",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "9.1 What Are Parties and How Did They Form?",
+     "link": "https://openstax.org/books/american-government-3e/pages/9-1-what-are-parties-and-how-did-they-form",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "9.2 The Two-Party System",
+     "link": "https://openstax.org/books/american-government-3e/pages/9-2-the-two-party-system",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.elections": {
+   "title": "How federal elections work",
+   "recap": {
+    "p": "Federal elections choose the House, Senate and President. Candidates usually win a party nomination in primaries or caucuses, then run in the general election. The President is chosen by the Electoral College: 538 electors, 270 needed.",
+    "ex": "538 electors, 270 to win.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Election Basics",
+     "link": "https://www.youtube.com/watch?v=48EZKXweGDo",
+     "yt": {
+      "id": "48EZKXweGDo",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 10,
+     "title": "Political Campaigns",
+     "link": "https://www.youtube.com/watch?v=2A5QlpAyKSQ",
+     "yt": {
+      "id": "2A5QlpAyKSQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Election Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introduction to campaign finance and elections",
+     "link": "https://www.fec.gov/introduction-campaign-finance/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "USAGov",
+     "type": "reading",
+     "mins": 8,
+     "title": "Voting and elections",
+     "link": "https://www.usa.gov/voting-and-elections",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.lobbying": {
+   "title": "Interest groups and lobbying",
+   "recap": {
+    "p": "Interest groups organize people with a shared goal and try to influence government through lobbying, campaign support and public pressure. The First Amendment protects the right to petition. Federal law requires lobbyists to register and disclose.",
+    "ex": "Organize, lobby, disclose.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Interest Groups",
+     "link": "https://www.youtube.com/watch?v=bOvBA7oIIgc",
+     "yt": {
+      "id": "bOvBA7oIIgc",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Interest Group Formation",
+     "link": "https://www.youtube.com/watch?v=BGo9Asfwric",
+     "yt": {
+      "id": "BGo9Asfwric",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "10.4 Pathways of Interest Group Influence",
+     "link": "https://openstax.org/books/american-government-3e/pages/10-4-pathways-of-interest-group-influence",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Are Nonprofit Donor Disclosure Laws Constitutional?",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/are-nonprofit-donor-disclosure-laws-constitutional",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.misinfo": {
+   "title": "Media, social media and misinformation",
+   "recap": {
+    "p": "News and social media shape what people know. Government generally cannot censor the press (First Amendment), but it does regulate broadcast licenses and some content rules. Check claims by leaving the page and reading what other sources say about the source (lateral reading).",
+    "ex": "Leave the page, check the source.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Media Institution",
+     "link": "https://www.youtube.com/watch?v=6F0g4N415uw",
+     "yt": {
+      "id": "6F0g4N415uw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Media Regulation",
+     "link": "https://www.youtube.com/watch?v=f6LKl4RKIew",
+     "yt": {
+      "id": "f6LKl4RKIew",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Digital Inquiry Group",
+     "type": "reading",
+     "mins": 15,
+     "title": "Civic Online Reasoning: Intro to Lateral Reading",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "8.3 Regulating the Media",
+     "link": "https://openstax.org/books/american-government-3e/pages/8-3-regulating-the-media",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Can the First Amendment Save Social Media from Itself?",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/can-the-first-amendment-save-social-media-from-itself",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.liberties": {
+   "title": "Civil liberties and civil rights",
+   "recap": {
+    "p": "Civil liberties limit what government can do to you (speech, religion, fair trial). Civil rights are about equal treatment by government and others (the 14th Amendment, the Civil Rights Act). The Bill of Rights began as limits on the national government and was applied to the states through the 14th Amendment.",
+    "ex": "Liberties = freedom from. Rights = equal treatment.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Civil Rights & Liberties",
+     "link": "https://www.youtube.com/watch?v=kbwsF-A2sTg",
+     "yt": {
+      "id": "kbwsF-A2sTg",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "4.1 What Are Civil Liberties?",
+     "link": "https://openstax.org/books/american-government-3e/pages/4-1-what-are-civil-liberties",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "5.1 What Are Civil Rights and How Do We Identify Them?",
+     "link": "https://openstax.org/books/american-government-3e/pages/5-1-what-are-civil-rights-and-how-do-we-identify-them",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 5,
+     "title": "The Bill of Rights: A Transcription",
+     "link": "https://www.archives.gov/founding-docs/bill-of-rights",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.firstam": {
+   "title": "The First Amendment",
+   "recap": {
+    "p": "The First Amendment protects religion (no establishment, free exercise), speech, press, assembly and petition. Speech has limits: the Court has allowed limits on things like true threats and incitement to imminent lawless action. Tinker protects student speech that does not disrupt school.",
+    "ex": "Five freedoms in one sentence.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Freedom of Speech",
+     "link": "https://www.youtube.com/watch?v=Zeeq0qaEaLw",
+     "yt": {
+      "id": "Zeeq0qaEaLw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Freedom of Religion",
+     "link": "https://www.youtube.com/watch?v=Y8dI1GTWCk4",
+     "yt": {
+      "id": "Y8dI1GTWCk4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 7,
+     "title": "Freedom of the Press",
+     "link": "https://www.youtube.com/watch?v=Vtpd0EbaFoQ",
+     "yt": {
+      "id": "Vtpd0EbaFoQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (Interactive Constitution)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The 1st Amendment",
+     "link": "https://constitutioncenter.org/the-constitution/amendments/amendment-i",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Tinker v. Des Moines (1969)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/tinker-v-des-moines-independent-community-school-district",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The First Amendment on Campus and Online",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-first-amendment-on-campus-and-online",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.dueprocess": {
+   "title": "Due process and the rights of the accused",
+   "recap": {
+    "p": "Due process means fair legal procedure before government takes life, liberty or property. For the accused: a warrant for searches (4th), no self-incrimination and double jeopardy (5th), a speedy public trial and a lawyer (6th), no cruel and unusual punishment (8th).",
+    "ex": "Gideon: lawyer. Miranda: warnings.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Due Process of Law",
+     "link": "https://www.youtube.com/watch?v=UyHWRXAAgmQ",
+     "yt": {
+      "id": "UyHWRXAAgmQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Search and Seizure",
+     "link": "https://www.youtube.com/watch?v=_4O1OlGyTuU",
+     "yt": {
+      "id": "_4O1OlGyTuU",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "4.3 The Rights of Suspects",
+     "link": "https://openstax.org/books/american-government-3e/pages/4-3-the-rights-of-suspects",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Gideon v. Wainwright (1963)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/gideon-v-wainwright",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Miranda v. Arizona (1966)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/miranda-v-arizona",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.equalprot": {
+   "title": "Equal protection and the civil rights movement",
+   "recap": {
+    "p": "The 14th Amendment (1868) guarantees equal protection of the laws. Plessy (1896) allowed separate-but-equal; Brown (1954) rejected it in schools. The Civil Rights Act of 1964 banned discrimination in public places and employment, and the Voting Rights Act of 1965 protected voting.",
+    "ex": "Plessy 1896, Brown 1954, Civil Rights Act 1964.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 8,
+     "title": "Equal Protection",
+     "link": "https://www.youtube.com/watch?v=qKK5KVI9_Q8",
+     "yt": {
+      "id": "qKK5KVI9_Q8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course U.S. History",
+     "type": "video",
+     "mins": 12,
+     "title": "Civil Rights and the 1950s",
+     "link": "https://www.youtube.com/watch?v=S64zRnnn4Po",
+     "yt": {
+      "id": "S64zRnnn4Po",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Brown v. Board of Education (1954)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/brown-v-board-of-education",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Civil Rights Act (1964)",
+     "link": "https://www.archives.gov/milestone-documents/civil-rights-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Story of the 14th Amendment",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-story-of-the-14th-amendment",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.privacy": {
+   "title": "Privacy and data rights",
+   "recap": {
+    "p": "The Constitution never uses the word privacy, but the Court has found privacy protections in several amendments (Griswold, 1965). Data privacy for businesses today comes mostly from statutes and the FTC, plus state laws, so what applies to a client depends on the data and the state.",
+    "ex": "Constitution limits government; statutes limit businesses.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Privacy and Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 8,
+     "title": "Data Security",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST Privacy Framework",
+     "link": "https://www.nist.gov/privacy-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (case library)",
+     "type": "reading",
+     "mins": 8,
+     "title": "Griswold v. Connecticut (1965)",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library/griswold-v-connecticut",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Future of Digital Privacy",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-future-of-digital-privacy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.policy": {
+   "title": "How policy is made and the range of views",
+   "recap": {
+    "p": "Public policy goes through steps: an issue gets on the agenda, officials formulate options, one is adopted, agencies implement it, and results are evaluated. Americans hold a range of views from conservative to liberal and more; describe each position fairly and attribute it.",
+    "ex": "Agenda, adopt, implement, evaluate.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 9,
+     "title": "Political Ideology",
+     "link": "https://www.youtube.com/watch?v=j_k_k-bHigM",
+     "yt": {
+      "id": "j_k_k-bHigM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Crash Course Government and Politics",
+     "type": "video",
+     "mins": 10,
+     "title": "Government Regulation",
+     "link": "https://www.youtube.com/watch?v=sDqGzMdhL1M",
+     "yt": {
+      "id": "sDqGzMdhL1M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "16.1 What Is Public Policy?",
+     "link": "https://openstax.org/books/american-government-3e/pages/16-1-what-is-public-policy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OpenStax American Government 3e (free textbook)",
+     "type": "reading",
+     "mins": 10,
+     "title": "16.2 Categorizing Public Policy",
+     "link": "https://openstax.org/books/american-government-3e/pages/16-2-categorizing-public-policy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.aipolicy": {
+   "title": "AI policy in the U.S.",
+   "recap": {
+    "p": "There is no single U.S. AI law. Existing rules (FTC Act, civil rights law, sector laws) apply, states pass their own, and NIST publishes a voluntary AI Risk Management Framework. Details change quickly, so always open the official source on the day you write about it.",
+    "ex": "Many rule-makers, one question: who is the source?",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "note": "Read the page heading before quoting; the tab title looked garbled on 2026-12-12."
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 15,
+     "title": "NIST AI RMF Playbook",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework/ai-rmf-playbook",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Federal Trade Commission Act",
+     "link": "https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "Artificial Intelligence, Defamation, and New Speech Frontiers",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/artificial-intelligence-defamation-and-new-speech-frontiers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.fcle1": {
+   "title": "The Florida Civic Literacy Exam",
+   "recap": {
+    "p": "The FCLE has 80 multiple-choice questions in four areas: American Democracy, the U.S. Constitution, Founding Documents, and Landmark Impact on Law and Society. It is untimed (about an hour) and a score of 48 of 80, or 60 percent, passes. At MDC you must be enrolled in POS 2041, AMH 2010, or AMH 2020 (or have a letter grade) to test the first time.",
+    "ex": "80 questions, 48 to pass, 4 areas.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC: FCLE (format, domains, eligibility)",
+     "link": "https://www.mdc.edu/testing/tests/fcle",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC: Civic Literacy Competency (rules and requirements)",
+     "link": "https://mdc.edu/testing/testing-criteria/civic-literacy-competency-",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC Library: FCLE Resources Guide",
+     "link": "https://libraryguides.mdc.edu/FCLE",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.fcle2": {
+   "title": "FCLE: founding documents",
+   "recap": {
+    "p": "Know each founding document by year and idea: Declaration (1776, natural rights), Massachusetts Constitution (1780, oldest still in use, separation of powers), Articles (1781, weak center), Northwest Ordinance (1787, how territories become states), Constitution (1787), Bill of Rights (1791).",
+    "ex": "Year plus one idea per document.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC Library: FCLE Competency Three (founding documents)",
+     "link": "https://libraryguides.mdc.edu/FCLE/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center (primary source)",
+     "type": "reading",
+     "mins": 15,
+     "title": "Massachusetts Constitution (1780)",
+     "link": "https://constitutioncenter.org/the-constitution/historic-document-library/detail/massachusetts-constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Northwest Ordinance (1787)",
+     "link": "https://www.archives.gov/milestone-documents/northwest-ordinance",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 15,
+     "title": "The Constitution of the United States",
+     "link": "https://www.archives.gov/founding-docs/constitution",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.fcle3": {
+   "title": "FCLE: landmark cases",
+   "recap": {
+    "p": "Every case on the FCLE list reduces to: year, who, the question and the ruling. Practice by sorting each case by the clause it is about (commerce, speech, equal protection, due process, voting).",
+    "ex": "Sort cases by clause.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC Library: FCLE Competency Four (landmark cases, laws and actions)",
+     "link": "https://libraryguides.mdc.edu/FCLE/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Constitution Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Supreme Court Case Library",
+     "link": "https://constitutioncenter.org/the-constitution/supreme-court-case-library",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Oyez (Supreme Court audio and summary)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Shaw v. Reno on Oyez",
+     "link": "https://www.oyez.org/cases/1992/92-357",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Oyez (Supreme Court audio and summary)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Baker v. Carr on Oyez",
+     "link": "https://www.oyez.org/cases/1960/6",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.fcle4": {
+   "title": "FCLE: landmark laws and executive actions, practice test",
+   "recap": {
+    "p": "Landmark laws and actions from the study guide include the Louisiana Purchase (1803), the Missouri Compromise, the Compromise of 1850, the Kansas-Nebraska Act (1854), the Homestead Act (1862), the Pendleton Act (1883), the Gulf of Tonkin Resolution, the Clean Air Act (1970), the USA PATRIOT Act (2001) and the Affordable Care Act (2010). Take the library practice test, then review misses.",
+    "ex": "Date, who it affected, why it matters.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 8,
+     "title": "MDC Library: FCLE practice test",
+     "link": "https://libraryguides.mdc.edu/FCLE/Questions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Kansas-Nebraska Act (1854)",
+     "link": "https://www.archives.gov/milestone-documents/kansas-nebraska-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Homestead Act (1862)",
+     "link": "https://www.archives.gov/milestone-documents/homestead-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "National Archives",
+     "type": "reading",
+     "mins": 10,
+     "title": "Pendleton Act (1883)",
+     "link": "https://www.archives.gov/milestone-documents/pendleton-act",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "pos2041.capstone": {
+   "title": "Which U.S. rules touch client AI work",
+   "recap": {
+    "p": "Rules come from Congress (statutes), agencies (rules and guidance), courts (interpretation) and states (their own laws). For a client AI project name the rule families that might apply, link the official source you opened that day, list what you do not know, and write questions for the client’s lawyer. Not legal advice.",
+    "ex": "Statute, agency, court, state.",
+    "exKind": "tip"
+   },
+   "options": [
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Privacy and Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 8,
+     "title": "Data Security",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "note": "Read the heading first."
+    },
+    {
+     "src": "National Constitution Center: We the People podcast",
+     "type": "podcast",
+     "mins": null,
+     "timeNote": "episode length varies",
+     "title": "The Future of Digital Privacy",
+     "link": "https://constitutioncenter.org/news-debate/podcasts/the-future-of-digital-privacy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
   }
  }
 }
