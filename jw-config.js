@@ -125,24 +125,24 @@ window.JW_CONFIG = {
     { id: 'cgs1540c', name: "Database Concepts & Design", code: 'CGS 1540C', semester: 'sp27', color: '#4F7BFF', status: 'active', engine: 'ct',
       trainer: 'cgs1540c.html',
       units: [
-        { id: "bridge", name: "Unit 1 \u00b7 Bridge: Computer Basics for Databases" },
-        { id: "basics", name: "Unit 2 \u00b7 Database Fundamentals" },
-        { id: "concept", name: "Unit 3 \u00b7 Requirements & Conceptual Design" },
-        { id: "design", name: "Unit 4 \u00b7 ER Diagrams & Normalization" },
-        { id: "sql1", name: "Unit 5 \u00b7 SQL Basics" },
-        { id: "sql2", name: "Unit 6 \u00b7 Joins, Subqueries & Indexes" },
-        { id: "bi", name: "Unit 7 \u00b7 Business Intelligence & Warehouses" }
+        { id: "data", name: "Unit 1 \u00b7 Data basics" },
+        { id: "design", name: "Unit 2 \u00b7 Design: from the client to the diagram" },
+        { id: "sql", name: "Unit 3 \u00b7 SQL from zero" },
+        { id: "speed", name: "Unit 4 \u00b7 Speed, trust and security" },
+        { id: "engine", name: "Unit 5 \u00b7 Bachelor\u0027s+: inside the engine" },
+        { id: "analytics", name: "Unit 6 \u00b7 Analytics, AI data and the cloud" },
+        { id: "cap", name: "Unit 7 \u00b7 Capstone: Mr. Wood\u0027s database and Claude" }
       ] },
     { id: 'cts1145', name: "Cloud Essentials", code: 'CTS 1145', semester: 'sp27', color: '#9DF7FF', status: 'active', engine: 'ct',
       trainer: 'cts1145.html',
       units: [
-        { id: "concepts", name: "Unit 1 \u00b7 Cloud Fundamentals" },
-        { id: "business", name: "Unit 2 \u00b7 The Business Case" },
-        { id: "vendors", name: "Unit 3 \u00b7 Vendors & Shared Responsibility" },
-        { id: "datacenter", name: "Unit 4 \u00b7 Data Center Fundamentals" },
-        { id: "arch", name: "Unit 5 \u00b7 Cloud Architecture & Migration" },
-        { id: "itsm", name: "Unit 6 \u00b7 IT Service Management & Ops" },
-        { id: "workplace", name: "Unit 7 \u00b7 Workplace Skills" }
+        { id: "cloud", name: "Unit 1 \u00b7 Cloud basics" },
+        { id: "business", name: "Unit 2 \u00b7 The business case and getting there" },
+        { id: "vendors", name: "Unit 3 \u00b7 Vendors, core services, SLAs and AI" },
+        { id: "security", name: "Unit 4 \u00b7 Security and shared responsibility" },
+        { id: "ops", name: "Unit 5 \u00b7 Data centers, networks and operations" },
+        { id: "pro", name: "Unit 6 \u00b7 Professional skills" },
+        { id: "cap", name: "Unit 7 \u00b7 Capstone: deploy one real app, safely" }
       ] },
     { id: 'pos2041', name: "American Federal Government", code: 'POS 2041', semester: 'sp27', color: '#FF6B6B', status: 'active', engine: 'ct',
       trainer: 'pos2041.html',

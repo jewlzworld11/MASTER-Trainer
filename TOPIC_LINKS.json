@@ -4829,6 +4829,3597 @@
      "verified": "2026-12-12"
     }
    ]
+  },
+  "cgs1540c.datainfo": {
+   "title": "Data, information and why databases",
+   "recap": {
+    "p": "Data is raw facts like 450 or Ana. Information is data that answers a question, like \"Ana owes 450\". A database stores facts in a structured, shared, safe way so many people and programs can ask questions of them.",
+    "ex": "SELECT name, price FROM jobs;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 0 Querying: Databases",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=266s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 266
+     },
+     "timestamp": "4:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: What is a database?",
+     "link": "https://cs50.harvard.edu/sql/notes/0/#what-is-a-database",
+     "section": "what-is-a-database",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 30,
+     "title": "Explore core data concepts",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-core-data-concepts/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.spreadsheet": {
+   "title": "Spreadsheet or database, and client-server",
+   "recap": {
+    "p": "A spreadsheet suits one person and small, flat data. A database adds linked tables, rules, many users at once and crash safety. In client-server, your app is the client and sends queries to a database server that sends rows back.",
+    "ex": "app --SELECT--> server --rows--> app"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 0 Querying: Spreadsheets",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=217s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 217
+     },
+     "timestamp": "3:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Architectural fundamentals (client and server)",
+     "link": "https://www.postgresql.org/docs/current/tutorial-arch.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Appropriate uses for SQLite",
+     "link": "https://www.sqlite.org/whentouse.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.models": {
+   "title": "Database models compared",
+   "recap": {
+    "p": "Relational databases store linked tables with strict rules. Document stores keep flexible JSON records, key-value stores look things up by name, graph stores track links between things. Pick by the shape of the data and the rules you need.",
+    "ex": "relational: rows and columns\ndocument: {\"name\": \"Ana\", \"jobs\": [...]}"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Non-relational data offerings",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-non-relational-data-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "JSON types inside PostgreSQL",
+     "link": "https://www.postgresql.org/docs/current/datatype-json.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 1: Relational model and algebra",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/01-relationalmodel.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.transactions1": {
+   "title": "Transactions in plain words",
+   "recap": {
+    "p": "A transaction is a group of changes that succeed together or not at all. Moving 100 dollars means subtract from one account and add to another. If the second step fails, the first is undone.",
+    "ex": "BEGIN;\nUPDATE a SET bal = bal - 100;\nUPDATE b SET bal = bal + 100;\nCOMMIT;"
+   },
+   "options": [
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "SQLite: Transaction (BEGIN, COMMIT, ROLLBACK)",
+     "link": "https://www.sqlite.org/lang_transaction.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Transactions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 16,
+     "title": "Lecture 5 Optimizing: Transactions",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=3589s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 3589
+     },
+     "timestamp": "59:49",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.usecases": {
+   "title": "Use cases and requirements",
+   "recap": {
+    "p": "A use case is one thing a user needs to do. Functional requirements say what the system does. Non-functional requirements say how well: speed, safety, phone use. Write them before drawing tables.",
+    "ex": "\"Mr. Wood views unpaid jobs\" -> jobs need a paid flag"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: MBTA (starting from requirements)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.bizrules": {
+   "title": "Business rules and the data dictionary",
+   "recap": {
+    "p": "A business rule is a plain sentence about how the client works. Each becomes design: a foreign key, a CHECK, NOT NULL. A data dictionary lists every column with meaning, type and rules.",
+    "ex": "CHECK (discount_pct <= 20)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: MBTA (turning the story into a schema)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "PostgreSQL: Constraints",
+     "link": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.entities": {
+   "title": "Entities, attributes and relationships",
+   "recap": {
+    "p": "An entity is a thing you keep facts about, like Customer. Attributes are its facts, like name. A relationship says how things connect: a customer places jobs.",
+    "ex": "Customer(name, phone) --places--> Job(title, price)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 1 Relating: Relating",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=17s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Entity relationship diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.er": {
+   "title": "ER diagrams",
+   "recap": {
+    "p": "An ER diagram draws entities as boxes and relationships as lines, with symbols that show one or many. Draw it first, check it with the client, then turn it into tables.",
+    "ex": "Customer 1 ---- N Job"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 1 Relating: Entity Relationship Diagrams",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Entity relationship diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.levels": {
+   "title": "Conceptual, logical and physical design",
+   "recap": {
+    "p": "Conceptual shows the things and links in plain labels. Logical adds attributes, keys and normalization. Physical is the real CREATE TABLE for one database product.",
+    "ex": "concept: Customer-Job\nlogical: jobs(id, customer_id)\nphysical: CREATE TABLE jobs ..."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: Designing",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=17s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.keys": {
+   "title": "Keys and referential integrity",
+   "recap": {
+    "p": "A primary key uniquely identifies a row. A foreign key is a column that holds another table's primary key, linking the rows. Referential integrity means a link must always point to a row that exists.",
+    "ex": "jobs.customer_id REFERENCES customers(id)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 13,
+     "title": "Lecture 1 Relating: Keys",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=815s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 815
+     },
+     "timestamp": "13:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Foreign keys",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#foreign-keys",
+     "section": "foreign-keys",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "SQLite: Foreign key support",
+     "link": "https://www.sqlite.org/foreignkeys.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.redundancy": {
+   "title": "Redundancy and why it bites",
+   "recap": {
+    "p": "Redundancy means the same fact stored in many places. Change one copy and the others are now wrong. Anomalies are the bugs this causes when you insert, update or delete.",
+    "ex": "phone typed on 40 order rows, then it changes"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Normalizing",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#normalizing",
+     "section": "normalizing",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.normal": {
+   "title": "Normalization to 3NF",
+   "recap": {
+    "p": "Normalizing splits tables so each fact lives once. 1NF: one value per cell. 2NF: every column depends on the whole key. 3NF: columns depend only on the key, not on each other.",
+    "ex": "orders(customer_name) -> customers(id, name) + orders(customer_id)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Normalizing",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#normalizing",
+     "section": "normalizing",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.denorm": {
+   "title": "When to denormalize on purpose",
+   "recap": {
+    "p": "Denormalizing copies a fact on purpose to make reads faster. The cost is copies that drift apart, so normalize first, measure, then copy one thing and plan how to keep it in step.",
+    "ex": "report_table(customer_name, total) rebuilt nightly"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 4 Viewing: Aggregating (a summary view)",
+     "link": "https://www.youtube.com/watch?v=jZwGVuA8PMI&t=1275s",
+     "yt": {
+      "id": "jZwGVuA8PMI",
+      "start": 1275
+     },
+     "timestamp": "21:15",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Aggregating",
+     "link": "https://cs50.harvard.edu/sql/notes/4/#aggregating",
+     "section": "aggregating",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 2 Designing: Normalization (what you are undoing)",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=844s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cardinality": {
+   "title": "Tricky attributes and cardinality",
+   "recap": {
+    "p": "Cardinality says how many on each side: one-to-one, one-to-many or many-to-many. A many-to-many link needs a junction table. Multi-valued attributes become their own table, and derived values are computed, not stored.",
+    "ex": "job_materials(job_id, material_id, qty)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 1 Relating: Entity Relationship Diagrams",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: ER diagrams",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#entity-relationship-diagrams",
+     "section": "entity-relationship-diagrams",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Foreign keys",
+     "link": "https://www.postgresql.org/docs/current/tutorial-fk.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.create": {
+   "title": "CREATE TABLE and data types",
+   "recap": {
+    "p": "CREATE TABLE names the table, its columns and each column's type. SQLite uses storage classes: INTEGER, REAL, TEXT, BLOB and NULL. Pick the type that matches the real data.",
+    "ex": "CREATE TABLE jobs (id INTEGER PRIMARY KEY, title TEXT, price REAL);"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 2 Designing: CREATE TABLE",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=1224s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 1224
+     },
+     "timestamp": "20:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: CREATE TABLE",
+     "link": "https://www.sqlite.org/lang_createtable.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQLite: Datatypes",
+     "link": "https://www.sqlite.org/datatype3.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.constraints": {
+   "title": "Constraints",
+   "recap": {
+    "p": "Constraints are rules the database enforces: PRIMARY KEY, UNIQUE, NOT NULL, CHECK, DEFAULT and FOREIGN KEY. They stop bad data at the door instead of cleaning it later.",
+    "ex": "price REAL NOT NULL CHECK (price >= 0)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 2 Designing: Table and column constraints",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=2727s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 2727
+     },
+     "timestamp": "45:27",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "PostgreSQL: Constraints",
+     "link": "https://www.postgresql.org/docs/current/ddl-constraints.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Column constraints",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#column-constraints",
+     "section": "column-constraints",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.dml": {
+   "title": "INSERT, UPDATE and DELETE",
+   "recap": {
+    "p": "INSERT adds rows, UPDATE changes rows, DELETE removes them. UPDATE and DELETE without a WHERE touch every row, so always write the WHERE first.",
+    "ex": "UPDATE jobs SET status = 'done' WHERE id = 2;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 3 Writing: Inserting",
+     "link": "https://www.youtube.com/watch?v=BD08USRd2M8&t=373s",
+     "yt": {
+      "id": "BD08USRd2M8",
+      "start": 373
+     },
+     "timestamp": "6:13",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 9,
+     "title": "Lecture 3 Writing: Deleting",
+     "link": "https://www.youtube.com/watch?v=BD08USRd2M8&t=2226s",
+     "yt": {
+      "id": "BD08USRd2M8",
+      "start": 2226
+     },
+     "timestamp": "37:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "SQLite: UPDATE",
+     "link": "https://www.sqlite.org/lang_update.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.select": {
+   "title": "SELECT and WHERE",
+   "recap": {
+    "p": "SELECT chooses columns, FROM names the table, WHERE keeps only rows that pass a test. NULL means unknown, so test it with IS NULL, not = NULL.",
+    "ex": "SELECT title FROM jobs WHERE price > 500;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 18,
+     "title": "Lecture 0 Querying: SELECT, LIMIT and WHERE",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=836s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 836
+     },
+     "timestamp": "13:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: WHERE",
+     "link": "https://cs50.harvard.edu/sql/notes/0/#where",
+     "section": "where",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQLite: SELECT",
+     "link": "https://www.sqlite.org/lang_select.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.aggregates": {
+   "title": "Sorting, grouping and aggregates",
+   "recap": {
+    "p": "ORDER BY sorts. Aggregates like COUNT, SUM and AVG squash many rows into one number. GROUP BY makes one number per group, and HAVING filters the groups.",
+    "ex": "SELECT customer_id, SUM(price) FROM jobs GROUP BY customer_id;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 24,
+     "title": "Lecture 0 Querying: ORDER BY and aggregate functions",
+     "link": "https://www.youtube.com/watch?v=vHYeChEf2lA&t=3190s",
+     "yt": {
+      "id": "vHYeChEf2lA",
+      "start": 3190
+     },
+     "timestamp": "53:10",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 11,
+     "title": "Lecture 1 Relating: Groups",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=5429s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 5429
+     },
+     "timestamp": "1:30:29",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Aggregate functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-agg.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.joins": {
+   "title": "Joins",
+   "recap": {
+    "p": "A join stitches two tables together on a matching column. INNER JOIN keeps matches only. LEFT JOIN keeps every left row and fills gaps with NULL. Always write the ON line.",
+    "ex": "FROM jobs j JOIN customers c ON c.id = j.customer_id"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 21,
+     "title": "Lecture 1 Relating: Joins",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=3347s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 3347
+     },
+     "timestamp": "55:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Joins between tables",
+     "link": "https://www.postgresql.org/docs/current/tutorial-join.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: JOIN",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#join",
+     "section": "join",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.subqueries": {
+   "title": "Subqueries",
+   "recap": {
+    "p": "A subquery is a query inside another query, in parentheses. It can feed a list to IN or a single number to a comparison. It is a good way to answer a question in two steps.",
+    "ex": "WHERE price > (SELECT AVG(price) FROM jobs)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 29,
+     "title": "Lecture 1 Relating: Subqueries",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=1595s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 1595
+     },
+     "timestamp": "26:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Subqueries",
+     "link": "https://cs50.harvard.edu/sql/notes/1/#subqueries",
+     "section": "subqueries",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: WITH clause (CTEs)",
+     "link": "https://www.sqlite.org/lang_with.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.views": {
+   "title": "Views, ALTER and safe changes",
+   "recap": {
+    "p": "A view is a saved query that acts like a table. ALTER TABLE changes a table's shape. Make changes safely: back up, try on a copy, then run it.",
+    "ex": "CREATE VIEW unpaid AS SELECT * FROM jobs WHERE paid = 0;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 21,
+     "title": "Lecture 4 Viewing: Views and simplifying",
+     "link": "https://www.youtube.com/watch?v=jZwGVuA8PMI&t=17s",
+     "yt": {
+      "id": "jZwGVuA8PMI",
+      "start": 17
+     },
+     "timestamp": "0:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 19,
+     "title": "Lecture 2 Designing: Altering tables",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=3645s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 3645
+     },
+     "timestamp": "1:00:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "SQLite: ALTER TABLE",
+     "link": "https://www.sqlite.org/lang_altertable.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.indexes": {
+   "title": "Indexes: the B-tree and bitmap ideas",
+   "recap": {
+    "p": "An index is a sorted lookup structure that lets the database jump to rows instead of reading all of them. The common kind is a B-tree. It speeds reads and slows writes a little and takes space.",
+    "ex": "CREATE INDEX idx_jobs_customer ON jobs(customer_id);"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 5,
+     "title": "Lecture 5 Optimizing: Indexes",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=720s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 720
+     },
+     "timestamp": "12:00",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 17,
+     "title": "Lecture 5 Optimizing: B-Trees",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=1912s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 1912
+     },
+     "timestamp": "31:52",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "SQLite: CREATE INDEX",
+     "link": "https://www.sqlite.org/lang_createindex.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.plans": {
+   "title": "Reading a query plan",
+   "recap": {
+    "p": "EXPLAIN QUERY PLAN shows how the database will run a query. SCAN means read every row. SEARCH means use an index. Compare plans before and after adding an index.",
+    "ex": "EXPLAIN QUERY PLAN SELECT * FROM jobs WHERE customer_id = 4;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 11,
+     "title": "Lecture 5 Optimizing: Query plans",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=1019s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 1019
+     },
+     "timestamp": "16:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SQLite: EXPLAIN QUERY PLAN",
+     "link": "https://www.sqlite.org/eqp.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "PostgreSQL: Using EXPLAIN",
+     "link": "https://www.postgresql.org/docs/current/using-explain.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.acid": {
+   "title": "Transactions and ACID",
+   "recap": {
+    "p": "ACID is four promises. Atomic: all or nothing. Consistent: rules still hold. Isolated: transactions do not trip over each other. Durable: committed data survives a crash.",
+    "ex": "BEGIN; ... COMMIT;"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 16,
+     "title": "Lecture 5 Optimizing: Transactions",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=3589s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 3589
+     },
+     "timestamp": "59:49",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "PostgreSQL tutorial: Transactions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "SQLite: Atomic commit",
+     "link": "https://www.sqlite.org/atomiccommit.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.concurrency": {
+   "title": "Concurrency, locks and MVCC",
+   "recap": {
+    "p": "When two people change the same data at once you get race conditions. Locks make one wait. MVCC keeps several versions of a row so readers do not block writers.",
+    "ex": "two buyers, one last seat"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 13,
+     "title": "Lecture 5 Optimizing: Race conditions and locks",
+     "link": "https://www.youtube.com/watch?v=qa5-mKVSQHQ&t=4567s",
+     "yt": {
+      "id": "qa5-mKVSQHQ",
+      "start": 4567
+     },
+     "timestamp": "1:16:07",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "PostgreSQL: Concurrency control intro",
+     "link": "https://www.postgresql.org/docs/current/mvcc-intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 12,
+     "title": "PostgreSQL: Transaction isolation",
+     "link": "https://www.postgresql.org/docs/current/transaction-iso.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.security": {
+   "title": "Security: permissions and SQL injection",
+   "recap": {
+    "p": "Give each account the least access it needs with GRANT and REVOKE. Never glue user text into a query. Use parameterized queries so input is always data, never SQL.",
+    "ex": "SELECT * FROM users WHERE name = ?"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6 Scaling: SQL injection attacks and prepared statements",
+     "link": "https://www.youtube.com/watch?v=jXbXGkgT2Xg&t=6867s",
+     "yt": {
+      "id": "jXbXGkgT2Xg",
+      "start": 6867
+     },
+     "timestamp": "1:54:27",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQL Injection Prevention Cheat Sheet: primary defenses",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#primary-defenses",
+     "section": "primary-defenses",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL: Privileges",
+     "link": "https://www.postgresql.org/docs/current/ddl-priv.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.storage": {
+   "title": "Storage, pages and the buffer pool",
+   "recap": {
+    "p": "Databases store rows in fixed-size pages on disk. A buffer pool keeps hot pages in memory, so most reads never touch the disk. Deciding which page to throw out is a replacement policy.",
+    "ex": "disk page 4 KB -> buffer pool -> your query"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 3: Database storage I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/03-storage1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 4: Memory management",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/04-bufferpool.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "SQLite docs",
+     "type": "reading",
+     "mins": 30,
+     "title": "SQLite: Database file format",
+     "link": "https://www.sqlite.org/fileformat2.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.hashindex": {
+   "title": "Hash tables and index structures",
+   "recap": {
+    "p": "A hash table finds a key in about one step but cannot do ranges. A B-tree keeps keys sorted so it handles ranges and order. Databases use both, depending on the question.",
+    "ex": "hash: key -> slot\nB-tree: sorted pages"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 7: Hash tables",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/07-hashtables.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 8: Indexes and filters I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/08-indexes1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL: Index types",
+     "link": "https://www.postgresql.org/docs/current/indexes-types.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.joinsort": {
+   "title": "How joins and sorts really run",
+   "recap": {
+    "p": "Joins run as nested loops, hash joins or sort-merge joins, and the optimizer picks one by cost. Sorting big data uses external merge sort when it does not fit in memory.",
+    "ex": "hash join: build a table of one side, probe with the other"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 11: Sorting and aggregation",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/11-queryI.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 12: Join algorithms",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/12-joins.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 15: Query planning and optimization I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/15-optimization1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.logging": {
+   "title": "Logging, recovery and distributed databases",
+   "recap": {
+    "p": "A write-ahead log records a change before the data page changes, so after a crash the database can redo finished work and undo unfinished work. Distributed databases spread data over machines and must agree on every change.",
+    "ex": "log first, data page later"
+   },
+   "options": [
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 22: Database logging",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/22-logging.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 23: Database recovery",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/23-recovery.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 6,
+     "title": "PostgreSQL: Write-ahead logging",
+     "link": "https://www.postgresql.org/docs/current/wal-intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 24: Distributed databases I",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/24-distributed1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.olap": {
+   "title": "OLAP, warehouses, data marts and dimensions",
+   "recap": {
+    "p": "OLTP handles many small updates for daily work. OLAP asks big questions over history. A warehouse stores history from many sources. A data mart is a smaller slice for one team. Dimensions (date, product) describe the numbers (facts).",
+    "ex": "SELECT month, SUM(total) FROM sales GROUP BY month;"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Window functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-window.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.mining": {
+   "title": "Data mining in one lesson",
+   "recap": {
+    "p": "Data mining finds patterns in large data: groups that look alike, items bought together, unusual records. It starts with clean, well-defined data, and any pattern needs checking against real life.",
+    "ex": "customers who buy A also buy B"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.etl": {
+   "title": "ETL, ELT and dashboards",
+   "recap": {
+    "p": "ETL extracts data, transforms it, then loads it. ELT loads raw data first and transforms it inside the warehouse. Dashboards turn clean tables into answers, and every metric needs one agreed definition.",
+    "ex": "raw -> clean -> sales_clean -> dashboard"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "CMU 15-445 (Spring 2026)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lecture notes PDF, about 15 pages",
+     "title": "Lecture 2: Modern SQL (CTEs and window functions)",
+     "link": "https://15445.courses.cs.cmu.edu/spring2026/notes/02-modernsql.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "PostgreSQL tutorial: Window functions",
+     "link": "https://www.postgresql.org/docs/current/tutorial-window.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.nosql": {
+   "title": "NoSQL and vector databases for AI",
+   "recap": {
+    "p": "NoSQL covers document, key-value, column and graph stores. A vector database stores embeddings, lists of numbers for meaning, and returns the nearest ones. pgvector adds this to Postgres.",
+    "ex": "question -> embedding -> nearest chunks -> model"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Non-relational data offerings",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-non-relational-data-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pgvector (official README)",
+     "type": "reading",
+     "mins": 10,
+     "title": "pgvector: Getting started and querying",
+     "link": "https://github.com/pgvector/pgvector#getting-started",
+     "section": "getting-started",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "PostgreSQL docs",
+     "type": "reading",
+     "mins": 8,
+     "title": "JSON types inside PostgreSQL",
+     "link": "https://www.postgresql.org/docs/current/datatype-json.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cloud": {
+   "title": "Databases in the cloud, and who works with them",
+   "recap": {
+    "p": "A managed cloud database is run for you: servers, backups and patches belong to the provider. You still own access rules, cost alerts and a tested restore. DBAs, developers and analysts each work with the data differently.",
+    "ex": "GRANT SELECT ON jobs TO reports;"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Data roles and services",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-roles-responsibilities-world-of-data/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "Relational database services in Azure",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-provision-deploy-relational-database-offerings-azure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Access controls",
+     "link": "https://cs50.harvard.edu/sql/notes/6/#access-controls",
+     "section": "access-controls",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cap1": {
+   "title": "Capstone: design a client database",
+   "recap": {
+    "p": "Turn requirements into use cases, an ER diagram, normalized tables and constraints before any data goes in. Check it against the client's own examples.",
+    "ex": "customers - jobs - job_materials - materials - payments"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 14,
+     "title": "Lecture 2 Designing: Designing the schema",
+     "link": "https://www.youtube.com/watch?v=QzRW6bfv3Fo&t=408s",
+     "yt": {
+      "id": "QzRW6bfv3Fo",
+      "start": 408
+     },
+     "timestamp": "6:48",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: Creating a database schema",
+     "link": "https://cs50.harvard.edu/sql/notes/2/#creating-a-database-schema",
+     "section": "creating-a-database-schema",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 18,
+     "title": "Lecture 1 Relating: ER diagrams and keys",
+     "link": "https://www.youtube.com/watch?v=_2t18Hy9Z0Y&t=503s",
+     "yt": {
+      "id": "_2t18Hy9Z0Y",
+      "start": 503
+     },
+     "timestamp": "8:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1540c.cap2": {
+   "title": "Capstone: query it and expose it to Claude through MCP",
+   "recap": {
+    "p": "MCP, the Model Context Protocol, is an open standard for connecting AI apps to outside systems. Give Claude named read-only tools that each run one fixed parameterized query, never free SQL.",
+    "ex": "tool list_unpaid_jobs() -> one fixed query"
+   },
+   "options": [
+    {
+     "src": "Model Context Protocol",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is MCP? Introduction",
+     "link": "https://modelcontextprotocol.io/docs/getting-started/intro",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "video",
+     "mins": 8,
+     "title": "Lecture 6 Scaling: Prepared statements",
+     "link": "https://www.youtube.com/watch?v=jXbXGkgT2Xg&t=7319s",
+     "yt": {
+      "id": "jXbXGkgT2Xg",
+      "start": 7319
+     },
+     "timestamp": "2:01:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 12,
+     "title": "SQL Injection Prevention: primary defenses",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html#primary-defenses",
+     "section": "primary-defenses",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cts1145.whatiscloud": {
+   "title": "What the cloud means",
+   "recap": {
+    "p": "Cloud computing is renting computing power over the internet and getting more or less of it on request, paying for what you use. NIST describes it with five characteristics, three service models and four deployment models.",
+    "ex": "own the machine, fixed size, fixed cost -> not cloud\nrented, resizable in minutes, pay for use -> cloud"
+   },
+   "options": [
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.fivechars": {
+   "title": "The five essential characteristics",
+   "recap": {
+    "p": "On-demand self-service, broad network access, resource pooling, rapid elasticity and measured service. Together they mean you can get capacity yourself, from anywhere, shared with others, that grows and shrinks quickly, and is metered.",
+    "ex": "need 10x capacity for a sale -> rapid elasticity\nbill by hour of use -> measured service"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 36,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Concepts",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=530s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 530
+     },
+     "timestamp": "08:50",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    }
+   ]
+  },
+  "cts1145.iaaspaassaas": {
+   "title": "IaaS, PaaS and SaaS",
+   "recap": {
+    "p": "IaaS rents you raw servers, storage and networks (you manage the most). PaaS gives you a platform to run your code (the provider manages the servers). SaaS is a finished application you just use (the provider manages almost everything).",
+    "ex": "virtual server -> IaaS\napp hosting platform -> PaaS\nhosted email -> SaaS"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 4,
+     "title": "SaaS Explained: the IaaS, PaaS and SaaS stack on the lightboard",
+     "link": "https://www.youtube.com/watch?v=20QUNgFIrK0&t=94s",
+     "yt": {
+      "id": "20QUNgFIrK0",
+      "start": 94
+     },
+     "timestamp": "1:34",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "PaaS vs IaaS vs SaaS: what's the difference?",
+     "link": "https://cloud.google.com/learn/paas-vs-iaas-vs-saas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.deploymodels": {
+   "title": "Public, private, hybrid and community clouds",
+   "recap": {
+    "p": "Public cloud is shared infrastructure run by a provider. Private cloud is for one organization. Hybrid mixes private and public. Community cloud is shared by a group with common needs.",
+    "ex": "regulated records stay private; the public website runs in public cloud -> hybrid"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 36,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Concepts",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=530s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 530
+     },
+     "timestamp": "08:50",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vmcontainers": {
+   "title": "Virtual machines and containers",
+   "recap": {
+    "p": "A virtual machine is a whole pretend computer with its own operating system. A container packages an app and its needs but shares the host's operating system, so it is smaller and starts faster.",
+    "ex": "VM: heavy, strong separation\ncontainer: light, fast to start"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 8,
+     "title": "Containers vs VMs: What's the difference?",
+     "link": "https://www.youtube.com/watch?v=cjXI-yxqGTI",
+     "yt": {
+      "id": "cjXI-yxqGTI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "Docker",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is a container?",
+     "link": "https://docs.docker.com/learn/content/what-is-a-container/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is virtualization?",
+     "link": "https://aws.amazon.com/what-is/virtualization/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.benefitscosts": {
+   "title": "Benefits and costs of the cloud",
+   "recap": {
+    "p": "Benefits: fast start, scale up and down, pay for use, global reach, less hardware work. Costs and risks: bills that grow when unwatched, skills to learn, lock-in, rules about where data may live.",
+    "ex": "benefit: launch in a day\nrisk: forgotten test servers keep billing"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 4,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: The Benefits of Cloud",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5001s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5001
+     },
+     "timestamp": "1:23:21",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cost optimization pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html",
+     "section": "expenditure-and-usage-awareness",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Azure Well-Architected Framework",
+     "link": "https://learn.microsoft.com/en-us/azure/well-architected/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.capextco": {
+   "title": "CapEx, OpEx and total cost of ownership",
+   "recap": {
+    "p": "CapEx is a big up-front purchase of something long-lived. OpEx is paying as you go. Total cost of ownership counts every cost over the whole life, including power, space, staff time and replacement.",
+    "ex": "TCO = purchase + running costs + staff time over N months"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cost optimization pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html",
+     "section": "expenditure-and-usage-awareness",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Pricing overview (pay as you go, savings, calculator)",
+     "link": "https://aws.amazon.com/pricing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.pricing": {
+   "title": "Pricing models and billing basics",
+   "recap": {
+    "p": "Most cloud services bill by use: compute by time, storage by amount, data leaving the provider by volume. Discounts exist for commitments. Set a budget alert before creating anything that bills.",
+    "ex": "monthly bill = compute hours x rate + storage GB x rate + data out GB x rate"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 55,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Billing, Pricing and Support",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=42476s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 42476
+     },
+     "timestamp": "11:47:56",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Pricing overview (pay as you go, savings, calculator)",
+     "link": "https://aws.amazon.com/pricing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "AWS Free Tier (read the current terms)",
+     "link": "https://aws.amazon.com/free/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.migration": {
+   "title": "Migration: why, how and risks",
+   "recap": {
+    "p": "Moving to the cloud starts with an inventory, then a plan in a sensible order. Two risks to check every time: rules about data (compliance) and delays between users and the data (latency).",
+    "ex": "inventory -> sort -> pilot move -> measure -> next batch"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 5,
+     "title": "What is Cloud Migration?",
+     "link": "https://www.youtube.com/watch?v=yWByEVB0VJE",
+     "yt": {
+      "id": "yWByEVB0VJE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is cloud migration?",
+     "link": "https://aws.amazon.com/what-is/cloud-migration/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Cloud Adoption Framework: migration readiness and discovery",
+     "link": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.sevenrs": {
+   "title": "The 7 Rs of migration",
+   "recap": {
+    "p": "Retain, retire, rehost, relocate, repurchase, replatform and refactor. Each system gets one of them. Cheap safe moves go first.",
+    "ex": "unused system -> retire\nemail server -> repurchase (SaaS)"
+   },
+   "options": [
+    {
+     "src": "AWS Prescriptive Guidance",
+     "type": "reading",
+     "mins": 12,
+     "title": "About the migration strategies (7 Rs)",
+     "link": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html#rehost",
+     "section": "rehost",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 5,
+     "title": "What is Cloud Migration?",
+     "link": "https://www.youtube.com/watch?v=yWByEVB0VJE",
+     "yt": {
+      "id": "yWByEVB0VJE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.drplan": {
+   "title": "Business continuity and disaster recovery",
+   "recap": {
+    "p": "RTO is how long you can be down, RPO is how much data you can lose. The cheapest-to-fastest patterns are backup and restore, pilot light, warm standby and multi-site active/active. Test your restores.",
+    "ex": "RPO 1 hour -> back up at least hourly"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 10,
+     "title": "Disaster Recovery vs. Backup: What's the difference?",
+     "link": "https://www.youtube.com/watch?v=07EHsPuKXc0",
+     "yt": {
+      "id": "07EHsPuKXc0",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS Whitepaper",
+     "type": "reading",
+     "mins": 15,
+     "title": "Disaster recovery options in the cloud",
+     "link": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html#backup-and-restore",
+     "section": "backup-and-restore",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Architecture strategies for disaster recovery",
+     "link": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.lockin": {
+   "title": "Vendor lock-in and exit plans",
+   "recap": {
+    "p": "Lock-in means leaving would cost too much. It is a trade-off to accept on purpose. Keep data in open formats, keep provider-specific code in one place, and write an exit plan with steps, time and cost.",
+    "ex": "nightly export to CSV or JSON + one module for provider calls"
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Embracing risk",
+     "link": "https://sre.google/sre-book/embracing-risk/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Reliability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.proposal": {
+   "title": "Writing a one-page migration proposal",
+   "recap": {
+    "p": "Lead with the recommendation. Then why, cost range, main risk with your plan, timeline and the decision you need. One page, plain words.",
+    "ex": "Recommendation / Why / Cost / Risk / Timeline / Decision needed"
+   },
+   "options": [
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "The framework overview (all pillars)",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Cloud Adoption Framework: migration readiness and discovery",
+     "link": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vendors": {
+   "title": "Who the big vendors are",
+   "recap": {
+    "p": "The three largest general providers are Amazon Web Services, Microsoft Azure and Google Cloud. All offer compute, storage, networking, databases and AI. Choose on fit, price, skills and rules, not on a single feature.",
+    "ex": "same need, three names: virtual server = EC2 / Azure VM / Compute Engine"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: AWS Global Infrastructure",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5214s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5214
+     },
+     "timestamp": "1:26:54",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.coreservices": {
+   "title": "Compute, storage, networking and databases",
+   "recap": {
+    "p": "Four building blocks: compute runs code, storage keeps files and data, networking connects things safely, databases organize data for queries. Serverless runs code without you managing servers.",
+    "ex": "web app = compute + database + storage for images + network rules"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon EC2?",
+     "link": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon S3?",
+     "link": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 52,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Compute",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=15629s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 15629
+     },
+     "timestamp": "4:20:29",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 41,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Storage",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=18736s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 18736
+     },
+     "timestamp": "5:12:16",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.regionsazs": {
+   "title": "Regions and availability zones",
+   "recap": {
+    "p": "A region is a geographic area with several isolated availability zones. Run across two or more zones to survive one location failing. Choose a region for distance, rules and service availability.",
+    "ex": "Miami customers -> a nearby region, app in two zones"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: AWS Global Infrastructure",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5214s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5214
+     },
+     "timestamp": "1:26:54",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Global infrastructure (regions, zones, edge)",
+     "link": "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "Global locations: regions and zones",
+     "link": "https://cloud.google.com/about/locations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.choosevendor": {
+   "title": "Choosing a vendor",
+   "recap": {
+    "p": "Compare vendors in a table of the things that matter to this client: price for their workload, services they need, skills on the team, compliance, support and exit cost. Write the reasons down.",
+    "ex": "score 1-5 per criterion, then discuss the biggest gaps"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Shared responsibility in the cloud (Azure)",
+     "link": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.supportbilling": {
+   "title": "Support plans and billing tools",
+   "recap": {
+    "p": "Providers sell support plans with different response times and prices, and give billing tools: cost explorers, budgets and alerts. Read the current plan page before recommending one.",
+    "ex": "budget alert at 80% of the monthly limit"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Compare AWS Support plans (check the current page)",
+     "link": "https://aws.amazon.com/premiumsupport/plans/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Analyzing costs with AWS Cost Explorer",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overview of Microsoft Cost Management",
+     "link": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.slas": {
+   "title": "SLAs: what an uptime promise means",
+   "recap": {
+    "p": "An SLA is the provider's written uptime promise for one service and the credit you get if it misses. 99.9% allows about 44 minutes of downtime a month. Read the exclusions and design for failures yourself.",
+    "ex": "downtime allowed = (100% - promise) x minutes in the month"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is an SLA?",
+     "link": "https://aws.amazon.com/what-is/sla/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Amazon Compute Service Level Agreement",
+     "link": "https://aws.amazon.com/compute/sla/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 20,
+     "title": "Service level objectives",
+     "link": "https://sre.google/sre-book/service-level-objectives/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "Google Cloud Platform Service Level Agreements",
+     "link": "https://cloud.google.com/terms/sla",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.aiservices": {
+   "title": "AI services in the cloud",
+   "recap": {
+    "p": "Three ways to get AI from a cloud: call a hosted model through a managed service, build and host your own, or use SaaS with AI built in. Ask about data handling, cost per use and region first.",
+    "ex": "managed model API + secrets manager for the key + budget alert"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon Bedrock?",
+     "link": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Foundry Models sold directly by Azure",
+     "link": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 42,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: ML and AI and Big Data",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=37870s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 37870
+     },
+     "timestamp": "10:31:10",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.sharedresp": {
+   "title": "The shared responsibility model",
+   "recap": {
+    "p": "The provider secures the cloud itself (buildings, hardware, core services). You secure what you put in it (accounts, settings, data). The line moves with the service model.",
+    "ex": "provider: data center locks; you: who can open the storage bucket"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 19,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Shared Responsibility Model",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=14492s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 14492
+     },
+     "timestamp": "4:01:32",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Shared Responsibility Model",
+     "link": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Shared responsibility in the cloud (Azure)",
+     "link": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.iam": {
+   "title": "Identity and least privilege",
+   "recap": {
+    "p": "Give each person or program only the permissions it needs. Turn on multi-factor authentication, do not use the root account for daily work, and prefer roles over long-lived keys.",
+    "ex": "allow: read one bucket; deny everything else"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Identity",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=28860s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 28860
+     },
+     "timestamp": "8:01:00",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Grant least privilege",
+     "link": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege",
+     "section": "grant-least-privilege",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Require MFA",
+     "link": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#enable-mfa-for-privileged-users",
+     "section": "enable-mfa-for-privileged-users",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.secretsmgmt": {
+   "title": "Secrets and keys: never in code",
+   "recap": {
+    "p": "A secret is a password, key or token. Keep it in a secrets service or environment setting, never in code or Git. If one leaks, rotate it (make a new one and disable the old).",
+    "ex": "key = read from environment variable, not typed into the file"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Secrets Manager?",
+     "link": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "The Twelve-Factor App",
+     "type": "reading",
+     "mins": 5,
+     "title": "III. Config: store config in the environment",
+     "link": "https://12factor.net/config",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 8,
+     "title": "Secrets Management Cheat Sheet: automate secrets management",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html#24-automate-secrets-management",
+     "section": "24-automate-secrets-management",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.compliance": {
+   "title": "Compliance and data protection basics",
+   "recap": {
+    "p": "Compliance means following rules about data, such as privacy laws or industry standards. Basics: know what data you hold, collect less, encrypt it, limit access, log access and have a breach plan. Providers publish compliance reports you can request.",
+    "ex": "list data types -> rule that applies -> control that proves it"
+   },
+   "options": [
+    {
+     "src": "US Federal Trade Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Cloud compliance programs",
+     "link": "https://aws.amazon.com/compliance/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "AWS Artifact (compliance reports on demand)",
+     "link": "https://aws.amazon.com/artifact/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.datacenter": {
+   "title": "Data center parts and design",
+   "recap": {
+    "p": "A data center holds servers, storage and network gear, with power (grid, batteries, generators), cooling, security and monitoring. Design aims for no single point of failure.",
+    "ex": "two power feeds + two network paths + backup generator"
+   },
+   "options": [
+    {
+     "src": "Google Cloud Tech",
+     "type": "video",
+     "mins": 2,
+     "title": "What is a Data Center? (opens at 'What Exactly is a Data Center?')",
+     "link": "https://www.youtube.com/watch?v=Amow8BJm5Go&t=38s",
+     "yt": {
+      "id": "Amow8BJm5Go",
+      "start": 38
+     },
+     "timestamp": "0:38",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Global infrastructure (regions, zones, edge)",
+     "link": "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Reliability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.powercooling": {
+   "title": "Power, cooling and the energy cost of AI",
+   "recap": {
+    "p": "Computers turn nearly all power into heat, so cooling is a major cost. PUE is total facility energy divided by computing energy; closer to 1.0 is better. AI hardware raises power and cooling needs.",
+    "ex": "PUE = 1,300 kWh / 1,000 kWh = 1.3"
+   },
+   "options": [
+    {
+     "src": "International Energy Agency",
+     "type": "reading",
+     "mins": 15,
+     "title": "Energy and AI (data centre electricity demand)",
+     "link": "https://www.iea.org/reports/energy-and-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Sustainable cloud computing",
+     "link": "https://aws.amazon.com/sustainability/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "Sustainability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 6,
+     "title": "Carbon free energy for Google Cloud regions",
+     "link": "https://cloud.google.com/sustainability/region-carbon",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vnet": {
+   "title": "Virtual networking and storage",
+   "recap": {
+    "p": "A virtual private cloud is your own private network section with subnets, route tables and firewalls (security groups). Storage comes as block (disks), file (shared folders) and object (buckets).",
+    "ex": "public subnet: web server; private subnet: database"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon VPC?",
+     "link": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 22,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Networking",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=23311s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 23311
+     },
+     "timestamp": "6:28:31",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 41,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Storage",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=18736s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 18736
+     },
+     "timestamp": "5:12:16",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 7,
+     "title": "What is cloud storage?",
+     "link": "https://aws.amazon.com/what-is/cloud-storage/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.dnslb": {
+   "title": "DNS and load balancers",
+   "recap": {
+    "p": "DNS turns names into IP addresses. A load balancer spreads requests across healthy servers and stops sending to failed ones. Lower the DNS TTL before a move.",
+    "ex": "name -> DNS -> load balancer -> server 1 / server 2"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 8,
+     "title": "What is a Load Balancer?",
+     "link": "https://www.youtube.com/watch?v=sCR3SAVdyCc",
+     "yt": {
+      "id": "sCR3SAVdyCc",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon Route 53?",
+     "link": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Elastic Load Balancing?",
+     "link": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Azure Load Balancer?",
+     "link": "https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.haautoscale": {
+   "title": "High availability and auto-scaling",
+   "recap": {
+    "p": "High availability means no single point of failure, usually servers in two zones behind a load balancer. Auto-scaling adds and removes servers by rule; set a minimum and a maximum.",
+    "ex": "min 2 servers, max 12, add one when CPU stays above 60%"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is high availability?",
+     "link": "https://aws.amazon.com/what-is/high-availability/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon EC2 Auto Scaling?",
+     "link": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Azure Virtual Machine Scale Sets overview",
+     "link": "https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 23,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Architecture",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=7930s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 7930
+     },
+     "timestamp": "2:12:10",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.serverless": {
+   "title": "Serverless",
+   "recap": {
+    "p": "Serverless runs your small functions only when triggered and bills for run time. Great for light, bursty work; watch time limits and cold starts.",
+    "ex": "form submitted -> function runs -> answer returned -> function stops"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 7,
+     "title": "What is Serverless?",
+     "link": "https://www.youtube.com/watch?v=vxJobGtqKVM",
+     "yt": {
+      "id": "vxJobGtqKVM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Lambda?",
+     "link": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is serverless computing?",
+     "link": "https://aws.amazon.com/what-is/serverless-computing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "Azure Functions overview",
+     "link": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.monitoring": {
+   "title": "Monitoring, scripting, ITIL and troubleshooting",
+   "recap": {
+    "p": "Monitoring collects metrics, logs and alarms so you hear about problems first. Scripts and configuration tools make routine work repeatable. A troubleshooting routine: define the problem, check what changed, test one thing at a time, document.",
+    "ex": "alarm: error rate above 5% for 5 minutes -> notify on-call"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon CloudWatch?",
+     "link": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 25,
+     "title": "Monitoring distributed systems",
+     "link": "https://sre.google/sre-book/monitoring-distributed-systems/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Logging",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=37037s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 37037
+     },
+     "timestamp": "10:17:17",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.devopsiac": {
+   "title": "DevOps, CI/CD and infrastructure as code",
+   "recap": {
+    "p": "DevOps joins building and running software with shared automation. CI/CD tests and releases changes through a pipeline. Infrastructure as code describes servers and networks in files so setups are repeatable.",
+    "ex": "commit -> tests pass -> pipeline deploys -> files rebuild the same setup"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 9,
+     "title": "What is Infrastructure as Code?",
+     "link": "https://www.youtube.com/watch?v=zWw2wuiKd5o",
+     "yt": {
+      "id": "zWw2wuiKd5o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 6,
+     "title": "What is DevOps?",
+     "link": "https://www.youtube.com/watch?v=UbtB4sMaaNM",
+     "yt": {
+      "id": "UbtB4sMaaNM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is CloudFormation?",
+     "link": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is CI/CD?",
+     "link": "https://aws.amazon.com/what-is/ci-cd/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.incidentlog": {
+   "title": "Incident logging and documentation",
+   "recap": {
+    "p": "Record what happened, when, who noticed, the impact, what you tried, what fixed it and what will prevent it next time. Write blameless, factual and in plain words.",
+    "ex": "10:42 alarm / 10:50 rollback / 11:05 recovered / cause: bad config"
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Postmortem culture: learning from failure",
+     "link": "https://sre.google/sre-book/postmortem-culture/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Managing incidents",
+     "link": "https://sre.google/sre-book/managing-incidents/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.licensing": {
+   "title": "Licensing, IP and codes of conduct",
+   "recap": {
+    "p": "Software and content come with licenses that say what you may do. Copyright protects original work automatically. Professional codes of conduct set expectations on honesty, privacy and avoiding harm.",
+    "ex": "before reusing code: find the license, check it allows your use, keep the notice"
+   },
+   "options": [
+    {
+     "src": "GitHub (Choose a License)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Choose an open source license",
+     "link": "https://choosealicense.com/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "US Copyright Office",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is copyright?",
+     "link": "https://www.copyright.gov/what-is-copyright/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "ACM",
+     "type": "reading",
+     "mins": 15,
+     "title": "ACM Code of Ethics and Professional Conduct",
+     "link": "https://www.acm.org/code-of-ethics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.explainplain": {
+   "title": "Explaining cloud to non-technical people",
+   "recap": {
+    "p": "Answer first, then why in their terms, then cost and main risk, then the one decision you need. Use everyday pictures and skip jargon.",
+    "ex": "I recommend X. Because Y. It costs Z and the main risk is R. May I proceed?"
+   },
+   "options": [
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 4,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: The Benefits of Cloud",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5001s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5001
+     },
+     "timestamp": "1:23:21",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    }
+   ]
+  },
+  "cts1145.deployplan": {
+   "title": "Plan the deploy",
+   "recap": {
+    "p": "Before building, write a one-page plan: the app, the service, the region, who gets access, where secrets live, estimated cost with a budget alert, and how to roll back.",
+    "ex": "service / region / access / secrets / cost / rollback"
+   },
+   "options": [
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "The framework overview (all pillars)",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "AWS Free Tier (read the current terms)",
+     "link": "https://aws.amazon.com/free/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.deployapp": {
+   "title": "Deploy one real app with secrets stored safely",
+   "recap": {
+    "p": "Create the account safely with MFA, set a budget alert, make a limited deployment role, deploy the simplest option, keep secrets out of code, test live, price it and tear down what you do not need.",
+    "ex": "aws --version, then deploy, then search the repo for any key"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Installing or updating the AWS CLI",
+     "link": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Secrets Manager?",
+     "link": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.examprep": {
+   "title": "CLF-C02 practice by domain",
+   "recap": {
+    "p": "The AWS Cloud Practitioner exam covers four domains: cloud concepts, security and compliance, cloud technology and services, billing, pricing and support. Read the current exam guide before booking.",
+    "ex": "weak domain -> re-read its lessons -> practice questions again"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 15,
+     "title": "AWS Certified Cloud Practitioner (CLF-C02) exam guide",
+     "link": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "AWS Certified Cloud Practitioner (certification page)",
+     "link": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "CompTIA",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Essentials (course and exam page)",
+     "link": "https://www.comptia.org/certifications/cloud-essentials",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
   }
  }
 }
