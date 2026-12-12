@@ -1,7 +1,6 @@
-/* CAI 1001C · AI Thinking · Spring 2027 · engine v2 data (12/12/2026).
-   9 units, 50 lessons from the approved lesson map. Units 1-4 are fully written; the rest show as "being written".
-   Lesson template: why, learn, analogy, worked, lab, best, field, explain, quiz (bank, 5 per attempt), cards, exam, teacher, links.
-   When the syllabus comes in: set syllabus.loaded = true and fill syllabus.info. */
+/* CAI 1001C · AI Thinking · Spring 2027 · built to LESSON_STANDARD.md (12/12/2026).
+   50 lessons in 8 units: 34 new lessons drafted from the topic map, 6 kept from the old outline (history II, regression, gradient descent, data sources and licenses, judging a classifier, comparing models), 10 written for topics only the old outline named.
+   Go deeper and Stuck? Refresh it links live in TOPIC_LINKS.json (keys cai1001c.*). When the syllabus arrives: set syllabus.loaded = true and fill syllabus.info. */
 window.CT = {
  "id": "cai1001c",
  "name": "AI Thinking",
@@ -9,11 +8,12 @@ window.CT = {
  "term": "Spring 2027",
  "color": "#E84BFF",
  "bg": "fde",
+ "crumb": "AI Thinking",
  "title": [
   "AI",
   "Thinking"
  ],
- "lede": "Your first real AI class, and the first link in the CAI chain: pass it and Machine Learning opens in the summer. <b>50 lessons in 9 units</b>, built from the best AI teaching anywhere and mapped to all 7 MDC competencies. An FDE has to <b>explain AI to people who don't code</b> and <b>spot where it fits in a business</b>. This trainer builds both.",
+ "lede": "Your first real AI class, and the first link in the CAI chain: pass it and Machine Learning opens in the summer. <b>50 lessons in 8 units</b>, covering all 7 MDC competencies, then a Bachelor's+ unit on building with Claude and an M3 capstone. An FDE has to <b>explain AI to people who do not code</b> and <b>spot where it fits in a business</b>. This trainer builds both.",
  "why": [
   {
    "b": "For class",
@@ -58,1383 +58,490 @@ window.CT = {
   {
    "t": "Elements of AI",
    "u": "https://www.elementsofai.com/",
-   "s": "Free University of Helsinki course. The friendliest \"what is AI\" intro there is. Do Part 1 the week before class starts.",
+   "start": {
+    "u": "https://course.elementsofai.com/1/1",
+    "t": "Start Chapter 1 ›"
+   },
+   "s": "Free University of Helsinki course. The friendliest \"what is AI\" intro. Chapter 1 starts at \"How should we define AI?\".",
    "tag": "Free · ~30 hrs"
   },
   {
-   "t": "AI For Everyone (Andrew Ng)",
-   "u": "https://www.coursera.org/learn/ai-for-everyone",
-   "s": "The business side: what AI can and can't do, and how companies pick AI projects. Pure FDE thinking.",
-   "tag": "Free to audit"
+   "t": "Harvard CS50 AI with Python",
+   "u": "https://cs50.harvard.edu/ai/",
+   "start": {
+    "u": "https://cs50.harvard.edu/ai/weeks/0/",
+    "t": "Start Week 0 ›"
+   },
+   "s": "Search, learning, neural networks and language, with video lectures. Weeks 0, 4, 5 and 6 match this class.",
+   "tag": "Free"
   },
   {
    "t": "Google Machine Learning Crash Course",
    "u": "https://developers.google.com/machine-learning/crash-course",
+   "start": {
+    "u": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+    "t": "Start the first module ›"
+   },
    "s": "Short visual lessons on how models learn. Use it alongside the classification unit.",
    "tag": "Free"
   },
   {
-   "t": "3Blue1Brown · Neural networks",
+   "t": "3Blue1Brown: Neural networks",
    "u": "https://www.3blue1brown.com/topics/neural-networks",
-   "s": "The best animated explanation of neural networks. Watch chapters 1–2.",
+   "start": {
+    "u": "https://www.youtube.com/watch?v=aircAruvnKk",
+    "t": "Watch Chapter 1 ›"
+   },
+   "s": "The best animated explanation of neural networks. Watch chapters 1 and 2.",
    "tag": "Free video"
   },
   {
-   "t": "Kaggle Learn · Intro to Machine Learning",
+   "t": "Kaggle Learn: Intro to Machine Learning",
    "u": "https://www.kaggle.com/learn/intro-to-machine-learning",
-   "s": "Build your first decision tree in Python in a browser notebook. Bridges straight into CAI 2100C.",
+   "start": {
+    "u": "https://www.kaggle.com/code/dansbecker/how-models-work",
+    "t": "Start lesson 1 ›"
+   },
+   "s": "Build your first decision tree in Python in a browser notebook. Free account needed.",
    "tag": "Free · certificate"
+  },
+  {
+   "t": "Claude Academy: Building with the Claude API",
+   "u": "https://academy.claude.com/courses/building-with-the-claude-api",
+   "start": {
+    "u": "https://academy.claude.com/courses/building-with-the-claude-api/accessing-the-api",
+    "t": "Start lesson 1 ›"
+   },
+   "s": "Pairs with Unit 7. 67 lessons; this class uses the API, prompting, evals, tools, RAG, MCP and agents modules.",
+   "tag": "Free"
   }
  ],
  "units": [
   {
-   "id": "found",
-   "title": "What AI Is & Where It Came From",
+   "id": "what",
+   "title": "What AI is and where it came from",
    "lanes": [
     "L",
     "A"
    ],
-   "sum": "AI vs. ML vs. deep learning vs. generative AI, digital skills, checking AI output, IoT data, and AI history from Turing to agents.",
+   "sum": "AI, machine learning and deep learning, the history of AI up to agents, the project cycle, the three kinds of learning, and judging sources and AI output.",
    "learn": [
     {
-     "h": "AI in one line",
+     "h": "The map",
      "p": [
-      "<b>Artificial intelligence</b> is software that does tasks we used to think needed a human brain: recognizing faces, understanding speech, making predictions.",
-      "Most AI today is <b>narrow AI</b>: great at one task, useless outside it. A chess AI can't write an email."
-     ]
-    },
-    {
-     "h": "AI, ML, deep learning",
-     "list": [
-      "<b>AI</b> is the big umbrella.",
-      "<b>Machine learning (ML)</b> is AI that learns patterns from data instead of following hand-written rules.",
-      "<b>Deep learning</b> is ML that uses big neural networks (layers of simple math units loosely inspired by brain cells)."
-     ],
-     "ex": "A spam filter that learned from millions of emails is ML. A rule that says \"block anything with FREE MONEY\" is not."
-    },
-    {
-     "h": "The AI project cycle",
-     "list": [
-      "1. Scope the problem",
-      "2. Get the data",
-      "3. Explore it",
-      "4. Build a model",
-      "5. Evaluate it",
-      "6. Deploy it"
-     ],
-     "p": [
-      "You'll see this cycle again in every CAI class, and it's the capstone in CAI 2820C."
+      "AI is the big circle, machine learning sits inside it, deep learning inside that. Most AI you will deploy is narrow: one trained job.",
+      "A project runs problem, data, train, test, deploy, monitor, and loops back. Judge every source and every AI answer before you rely on it."
      ]
     }
    ],
    "terms": [
     [
-     "Narrow AI",
-     "AI built for one task."
+     "Artificial intelligence (AI)",
+     "Artificial intelligence (AI) means software that does a task we normally say needs human judgment, like spotting spam or reading a photo."
     ],
     [
-     "Machine learning",
-     "Software that learns patterns from examples."
+     "Machine learning (ML)",
+     "Machine learning (ML) is the part of AI where the computer finds its own rules from example data instead of a person writing every rule."
     ],
     [
-     "Model",
-     "The thing that gets trained. Data goes in, a prediction comes out."
+     "AI winters",
+     "Progress came in waves."
     ],
     [
-     "Training data",
-     "The examples a model learns from."
+     "data",
+     "huge amounts of data, powerful chips for the math (compute), and better algorithms, meaning the step-by-step methods models use to learn."
     ],
     [
-     "AI readiness",
-     "Whether a business has the data, people and goals to use AI well."
+     "GPU",
+     "A graphics chip that turned out to be perfect for neural network math."
+    ],
+    [
+     "AlexNet (2012)",
+     "The deep network whose ImageNet win kicked off the deep learning era."
+    ],
+    [
+     "Problem.",
+     "Problem."
+    ],
+    [
+     "Data.",
+     "Data."
     ]
    ],
-   "fde": "On a client call, step 1 of the cycle is your job: turn \"we want AI\" into one clear problem with data behind it. Most failed AI projects die at scoping, not at the model.",
+   "fde": "Discovery calls start here: \"is this business ready for AI, and what kind?\"",
    "res": [
     {
-     "t": "Elements of AI · Chapter 1",
-     "u": "https://www.elementsofai.com/",
-     "s": "What is AI? Definitions and history.",
+     "t": "Lecture 0: What is AI (intro)",
+     "u": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=15s",
+     "s": "Harvard CS50 AI",
      "tag": "Free"
     },
     {
-     "t": "AI For Everyone · Week 1",
-     "u": "https://www.coursera.org/learn/ai-for-everyone",
-     "s": "What AI can and can't do for a business.",
-     "tag": "Free to audit"
+     "t": "Philosophy of AI (Turing test, general vs narrow AI)",
+     "u": "https://course.elementsofai.com/1/3",
+     "s": "Elements of AI (Univ. of Helsinki)",
+     "tag": "Free"
+    },
+    {
+     "t": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+     "u": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "s": "3Blue1Brown",
+     "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "Which is the best example of <b>machine learning</b>?",
+     "q": "Which statement is correct?",
      "o": [
-      "A spam filter trained on millions of labeled emails",
-      "A calculator app",
-      "A rule that blocks emails containing \"FREE MONEY\"",
-      "A spreadsheet formula"
+      "Machine learning is a kind of deep learning",
+      "Deep learning is a kind of machine learning",
+      "AI and ML are always different things",
+      "Deep learning does not use data"
      ],
-     "a": 0,
-     "why": "ML learns patterns from examples. A hand-written rule is not learning."
+     "a": 1,
+     "why": "Deep learning sits inside ML, which sits inside AI."
     },
     {
-     "q": "Most AI in use today is…",
+     "q": "What is an \"AI winter\"?",
      "o": [
-      "Narrow AI, built for one task",
-      "General AI that can do anything a human can",
-      "Conscious",
-      "Only used in robots"
+      "A cold-weather data center",
+      "A new kind of chip",
+      "A law about AI",
+      "A period of cooled interest and funding after unmet hopes"
      ],
-     "a": 0,
-     "why": "Today's AI is narrow: very good at one job."
+     "a": 3,
+     "why": "It names the quiet periods after hype ran ahead of results."
     },
     {
-     "q": "What is the <b>first</b> step of the AI project cycle?",
+     "q": "Which three ingredients made modern deep learning take off?",
      "o": [
-      "Scope the problem",
-      "Train a neural network",
-      "Deploy the app",
-      "Buy GPUs"
+      "Huge data, GPU computing power, and better methods",
+      "Faster Wi-Fi, more programmers, and smaller phones",
+      "Rules, experts, and spreadsheets",
+      "Cheaper laptops, social media, and email"
      ],
      "a": 0,
-     "why": "You define the problem before touching data or models."
+     "why": "Data plus compute plus new methods turned an old idea into a powerful one."
     }
    ],
-   "teach": "Explain the difference between AI, machine learning and deep learning to a restaurant owner who asks \"should I use AI?\"",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
      "id": "1-1",
-     "t": "What AI is and isn't",
-     "skill": "Client communication",
+     "t": "AI, machine learning and deep learning in plain terms",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
       "L",
       "A"
      ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "cai2100c",
-       "u": "paradigms",
-       "code": "CAI 2100C",
-       "t": "Learning paradigms (Summer)"
-      }
-     ],
-     "why": "Almost every client conversation starts with \"we want AI.\" If you can't say <b>which kind</b> of AI they mean, you can't scope the job, price it, or tell them no. This lesson gives you the map you'll use on every discovery call, and it's the first thing the AWS AI Practitioner exam tests.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-1-1.jpg",
+     "imgAlt": "Three nested brass picture frames on a dark walnut desk",
+     "why": "A shop owner says, \"We need AI.\" Before you can price or scope anything, you have to know which kind they mean: a fixed rule, a model that learned from examples, or a chatbot. This lesson gives you that sorting skill.",
      "learn": [
       {
-       "h": "AI in one line",
+       "h": "Three nested ideas",
        "p": [
-        "<b>Artificial intelligence (AI)</b> is software that does tasks that normally need human judgment: recognizing things, predicting what comes next, making a decision, or creating something new.",
-        "Everything you'll build for clients is <b>narrow AI</b>: built and tested for specific jobs. A model that reads invoices can't drive a car. Whether a truly general AI exists yet is a hot debate, but it doesn't change your work: you deploy tools for specific jobs."
+        "<b>Artificial intelligence (AI)</b> means software that does a task we normally say needs human judgment, like spotting spam or reading a photo.",
+        "<b>Machine learning (ML)</b> is the part of AI where the computer finds its own rules from example data instead of a person writing every rule.",
+        "<b>Deep learning</b> is the part of ML that uses neural networks with many layers. It shines on messy inputs like pictures, sound and text."
        ]
       },
       {
-       "h": "The four rings",
+       "h": "Rules versus learning",
        "p": [
-        "Picture four circles, each inside the last:"
-       ],
-       "list": [
-        "<b>AI</b>, the big circle: any software that acts smart. That includes old-school <b>rules-based systems</b>, where a human writes every rule (\"if the invoice is over $10,000, flag it\").",
-        "<b>Machine learning (ML)</b>, inside AI: software that learns its own rules from examples (<b>data</b>) instead of a human writing them.",
-        "<b>Deep learning</b>, inside ML: machine learning that uses big <b>neural networks</b>, many layers of simple math units stacked on top of each other. It's great with messy inputs like photos, audio and text.",
-        "<b>Generative AI</b>, inside deep learning: models that <b>create</b> new content (text, images, voice, code) instead of only labeling or predicting. Claude and ChatGPT live here."
+        "A <b>rule-based</b> system follows rules a person typed, for example \"if the order is over $500, flag it.\" A <b>learning</b> system gets thousands of past orders marked \"fraud\" or \"fine\" and works out the pattern itself.",
+        "Rules are cheap, clear and easy to explain. Learning wins when the pattern is too tangled to write down."
        ]
       },
       {
-       "h": "What AI is not",
-       "list": [
-        "<b>Not magic.</b> ML finds patterns in data. If the pattern isn't in the data, the model can't find it.",
-        "<b>Not always right.</b> Every model makes mistakes. Your job is knowing how often, and what a mistake costs.",
-        "<b>Not the same as automation.</b> A Zapier rule that emails you when a form comes in is automation. Useful, but no learning is happening."
-       ],
-       "ex": "A spam filter trained on millions of emails people marked \"spam\" is machine learning. A rule that blocks every email with \"FREE MONEY\" in it is a rules-based system. Both are AI, but only one learns."
+       "h": "Narrow AI",
+       "p": [
+        "Every AI you will build for a client is <b>narrow AI</b>: it does one job it was trained for. A model that reads invoices cannot drive a car."
+       ]
       }
      ],
-     "analogy": "Trading. A bot that buys when RSI drops under 30 is a <b>rules-based system</b>: you wrote the rule. Feed a model five years of your trades and let it find its own entry rules: that's <b>machine learning</b>. Let a big neural network learn straight from raw price and volume ticks: <b>deep learning</b>. Ask Claude to write your end-of-week trade recap: <b>generative AI</b>.",
      "worked": {
-      "setup": "A Miami property manager lists four tools they use and asks, \"Which of these are AI?\" Sort each one into the rings.",
+      "setup": "A client lists four tools. Which are machine learning?",
       "steps": [
        {
-        "do": "Excel formula that flags rent payments over 5 days late → <b>not AI</b>, plain automation.",
-        "why": "A human wrote the exact rule. Nothing is learned and no judgment is involved."
+        "do": "Spreadsheet formula that highlights unpaid bills older than 30 days.",
+        "why": "A person wrote the rule. No learning, so it is not ML."
        },
        {
-        "do": "Email spam filter → <b>machine learning</b>.",
-        "why": "It learned what spam looks like from millions of labeled examples, and it keeps updating."
+        "do": "Email spam filter trained on messages users marked as spam.",
+        "why": "It learned from labeled examples, so it is ML."
        },
        {
-        "do": "Face ID on the manager's phone → <b>deep learning</b>.",
-        "why": "Recognizing a face from pixels takes a many-layered neural network: too messy for hand-written rules."
+        "do": "Phone face unlock.",
+        "why": "It reads pixels with a deep neural network, so it is deep learning, a kind of ML."
        },
        {
-        "do": "ChatGPT drafting listing descriptions → <b>generative AI</b>.",
-        "why": "It creates new text instead of sorting or predicting a label."
+        "do": "A calculator app.",
+        "why": "Fixed math, nothing learned."
        }
-      ],
-      "result": "Now you can tell the client: \"One of these isn't AI, and that's fine. The cheapest fix is often a rule, not a model.\""
+      ]
      },
-     "lab": {
-      "tool": "Google Teachable Machine",
-      "u": "https://teachablemachine.withgoogle.com/",
-      "mins": 15,
-      "steps": [
-       "Open Teachable Machine on your Mac in Chrome and choose <b>Image Project → Standard</b>.",
-       "Rename Class 1 to \"Thumbs up\" and Class 2 to \"Thumbs down\". Hold the webcam button and record about 40 photos of each.",
-       "Click <b>Train Model</b>. Wait for it to finish (about 30 seconds).",
-       "Test it in the preview: thumbs up, thumbs down, then something it never saw (an open hand, a coffee cup).",
-       "Now break it on purpose: turn off the lights or move far from the camera. Write down what happens."
+     "turn": {
+      "q": "A bank flags any transfer over $10,000 using a rule a clerk typed. Is this machine learning? Answer yes or no.",
+      "a": [
+       "no"
       ],
-      "check": "It gets thumbs up and down right most of the time, and you can explain why it gets confused by the cup or the dark room: it only knows the patterns in the 80 photos you gave it."
-     },
-     "best": {
-      "t": "Elements of AI · Chapter 1: What is AI?",
-      "u": "https://www.elementsofai.com/",
-      "by": "University of Helsinki & MinnaLearn",
-      "date": "checked Dec 2026",
-      "mins": 60,
-      "tag": "Free",
-      "s": "The friendliest intro to what AI is, with short exercises. Do chapter 1 after this lesson."
+      "hint": "Who wrote the rule, a person or the data?",
+      "sol": "No. A person wrote the rule, so it is rule-based software, not ML."
      },
      "field": {
-      "client": "Biscayne Bay Realty (your practice client)",
-      "ask": "The owner says: \"Everybody's putting AI on their website. We need AI too.\"",
-      "you": [
-       "Ask which task eats the most agent hours each week. Write their exact words down.",
-       "Sort their idea into the four rings, or into \"not AI, just automation.\"",
-       "Propose the smallest ring that solves it. Smaller usually means cheaper, faster and easier to trust."
-      ],
-      "say": "Before we pick a tool, tell me the one task that eats your agents' time. Then I'll tell you which kind of AI fits it, and if a simple rule would do the job for less, I'll tell you that too."
+      "client": "In client work",
+      "ask": "On a discovery call, the first useful question is \"Is this a rule problem or a pattern problem?\" Many requests for AI are really rules, and saying so earns trust."
      },
-     "explain": "A restaurant owner asks: \"What's the difference between AI, machine learning, deep learning and generative AI, and which one do I need?\" Answer in 5 to 7 sentences, with one real example for each.",
      "quiz": [
       {
-       "q": "Which is the best example of <b>machine learning</b>?",
+       "q": "Which statement is correct?",
        "o": [
-        "A spam filter that learned from millions of labeled emails",
-        "A rule that blocks emails containing \"FREE MONEY\"",
-        "A calculator app",
-        "A spreadsheet formula that adds a column"
+        "Machine learning is a kind of deep learning",
+        "Deep learning is a kind of machine learning",
+        "AI and ML are always different things",
+        "Deep learning does not use data"
        ],
-       "a": 0,
-       "why": "ML learns its rules from examples. A hand-written rule is AI at most, not ML."
+       "a": 1,
+       "why": "Deep learning sits inside ML, which sits inside AI."
       },
       {
-       "q": "Generative AI sits inside which ring?",
+       "q": "What makes a system \"machine learning\"?",
+       "o": [
+        "It finds rules from example data",
+        "It runs on a fast computer",
+        "It uses a lot of if statements",
+        "It was built by a big company"
+       ],
+       "a": 0,
+       "why": "Learning rules from examples is the defining idea."
+      },
+      {
+       "q": "A spreadsheet rule that colors cells red when sales drop below 100 is:",
        "o": [
         "Deep learning",
-        "Rules-based systems",
-        "Automation",
-        "Spreadsheets"
+        "Narrow ML",
+        "A neural network",
+        "Rule-based, not ML"
        ],
-       "a": 0,
-       "why": "Modern generative models are deep neural networks, so the ring sits inside deep learning, which sits inside ML and AI."
+       "a": 3,
+       "why": "A person typed the exact threshold; nothing was learned."
       },
       {
-       "q": "A Zapier workflow emails you whenever a new lead fills out a form. This is…",
+       "q": "Narrow AI means:",
        "o": [
-        "Automation, not learning",
-        "Deep learning",
-        "Generative AI",
-        "Reinforcement learning"
+        "It can do any human task",
+        "It uses little data",
+        "It does one trained job",
+        "It is only for small companies"
        ],
-       "a": 0,
-       "why": "It follows a fixed trigger and action. No pattern is learned."
+       "a": 2,
+       "why": "Narrow AI is specialized for one task."
       },
       {
-       "q": "Why does deep learning work well on photos while hand-written rules don't?",
+       "q": "Deep learning is usually the best fit for:",
        "o": [
-        "Photos are messy pixel grids, and many-layered networks can learn those patterns from examples",
-        "Photos are smaller files than text",
-        "Rules can't run on phones",
-        "Deep learning doesn't need any data"
+        "A tax rate lookup table",
+        "Photos, audio and free text",
+        "Adding two columns",
+        "Sorting names A to Z"
        ],
-       "a": 0,
-       "why": "Nobody can write rules for every lighting, angle and face. A deep network learns them from lots of examples."
-      },
-      {
-       "q": "A client wants an app that writes Instagram captions for their listings. Which kind of AI is that?",
-       "o": [
-        "Generative AI",
-        "A rules-based system",
-        "Plain automation",
-        "Robotics"
-       ],
-       "a": 0,
-       "why": "Creating new text is generative AI's job."
-      },
-      {
-       "q": "Which statement is TRUE?",
-       "o": [
-        "All machine learning is AI, but not all AI is machine learning",
-        "All AI is machine learning",
-        "Deep learning and AI mean exactly the same thing",
-        "Generative AI doesn't use data"
-       ],
-       "a": 0,
-       "why": "ML is one ring inside AI. Rules-based systems are AI without learning."
-      },
-      {
-       "q": "Your Teachable Machine model fails in a dark room. The most likely reason is…",
-       "o": [
-        "It never saw dark examples in its training data",
-        "The model is broken and needs reinstalling",
-        "Neural networks can't see at all",
-        "The internet connection is slow"
-       ],
-       "a": 0,
-       "why": "A model only knows the patterns in its data. No dark photos in training means no idea what dark looks like."
-      },
-      {
-       "q": "An owner asks for \"AI\" to flag invoices over $10,000. As an FDE, the best first answer is…",
-       "o": [
-        "A simple rule does this. Save the AI budget for something rules can't do",
-        "Build a deep learning model",
-        "Train a generative model on the invoices",
-        "Tell them AI can't read numbers"
-       ],
-       "a": 0,
-       "why": "Use the smallest tool that works. A one-line rule beats a model here."
-      },
-      {
-       "q": "\"Narrow AI\" means…",
-       "o": [
-        "AI built and tested for specific tasks",
-        "AI that only works on small screens",
-        "AI with a small amount of code",
-        "AI that is not allowed online"
-       ],
-       "a": 0,
-       "why": "Narrow AI is good at its specific jobs and not outside them."
-      },
-      {
-       "q": "Which is a <b>rules-based system</b>?",
-       "o": [
-        "A trading bot that buys whenever RSI drops below 30",
-        "A model trained on five years of trades to find entries",
-        "Face ID",
-        "Claude writing a trade recap"
-       ],
-       "a": 0,
-       "why": "A human wrote the exact rule (RSI below 30 means buy). Nothing was learned."
+       "a": 1,
+       "why": "Messy, high-detail inputs are where deep networks beat hand-written rules."
       }
      ],
      "cards": [
       [
        "Artificial intelligence (AI)",
-       "Software that does tasks that normally need human judgment."
-      ],
-      [
-       "Narrow AI",
-       "AI built for specific tasks. Everything clients use today."
-      ],
-      [
-       "Rules-based system",
-       "AI where a human writes every rule. Nothing is learned."
+       "Artificial intelligence (AI) means software that does a task we normally say needs human judgment, like spotting spam or reading a photo."
       ],
       [
        "Machine learning (ML)",
-       "Software that learns its own rules from examples (data)."
+       "Machine learning (ML) is the part of AI where the computer finds its own rules from example data instead of a person writing every rule."
       ],
       [
        "Deep learning",
-       "ML that uses many-layered neural networks. Great with photos, audio and text."
+       "Deep learning is the part of ML that uses neural networks with many layers."
       ],
       [
-       "Generative AI",
-       "Models that create new content: text, images, voice, code."
+       "rule-based",
+       "A rule-based system follows rules a person typed, for example \"if the order is over $500, flag it.\" A learning system gets thousands of past orders marked \"fraud\" or \"fine\" and works out the pattern itself."
+      ],
+      [
+       "narrow AI",
+       "it does one job it was trained for."
       ]
      ],
-     "exam": {
-      "comp": "Competency 1: describe the field of AI and its relationship to machine learning",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1, Fundamentals of AI and ML (20% of the exam): basic AI concepts and terms",
-      "tip": "The exam loves \"which is the best example of…\" questions. Look for the word that shows learning from data."
+     "best": {
+      "t": "Lecture 0: What is AI (intro)",
+      "u": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=15s",
+      "by": "Harvard CS50 AI",
+      "tag": "Free",
+      "s": "Official video, opens at 0:15. Linked and credited, never copied.",
+      "mins": 3,
+      "yt": {
+       "id": "WbzNRTTrX0g",
+       "t": "Lecture 0: What is AI (intro)",
+       "by": "Harvard CS50 AI",
+       "start": 15
+      }
      },
-     "teacher": {
-      "notes": [
-       "Open with the \"we want AI\" story. Ask the room what they think AI means and write their answers in the four rings.",
-       "Run the property-manager sort live and let students argue about the Excel formula.",
-       "Lab in pairs: one person trains, the other tries to break the model."
-      ]
-     }
+     "refresh": "cai1001c.defs"
     },
     {
      "id": "1-2",
-     "t": "Digital literacy and practical digital skills",
-     "skill": "Tools",
+     "t": "A short history of AI",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
-      "S",
-      "L"
+      "L",
+      "A"
      ],
-     "mins": 30,
-     "links": [
-      {
-       "c": "cgs1060c",
-       "u": "hw",
-       "code": "CGS 1060C",
-       "t": "Hardware, software & the web (Summer)"
-      }
-     ],
-     "why": "An FDE's first week at a client is mostly about files, accounts and access: \"Where is your data? What format is it in? Who can see it?\" If you know your way around formats and permissions, you look like a pro on day one and avoid the classic mistake of pasting a customer list into a public chatbot.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-1-2.jpg",
+     "imgAlt": "An old brass pocket watch and a worn timeline map on a leather desk",
+     "why": "Clients hear that AI is brand new, or that it will take over everything. Knowing that AI has had waves of hype and disappointment before lets you set calm, honest expectations.",
      "learn": [
       {
-       "h": "File formats you'll see every week",
-       "list": [
-        "<b>CSV</b> (comma-separated values): a plain-text table. One row per line, commas between columns. Every tool can open it, so it's the universal handoff format.",
-        "<b>XLSX</b>: an Excel workbook. It holds tables plus formulas, colors and multiple sheets. Great for people, messy for code.",
-        "<b>JSON</b>: data written as labeled pairs, like <code>\"price\": 450000</code>. Websites and APIs speak JSON.",
-        "<b>PDF</b>: made for printing and reading, hard for computers to pull data out of. Ask for the original instead.",
-        "<b>Images and audio</b> (JPG, PNG, MP3, M4A): data that vision and speech models can use."
-       ]
-      },
-      {
-       "h": "Accounts, access and safety",
-       "list": [
-        "<b>Permissions</b>: who can view, comment or edit a file. Give the least access that does the job.",
-        "<b>Two-factor authentication (2FA)</b>: a second check after your password, like your Microsoft Authenticator code for MDConnect.",
-        "<b>Password manager</b>: an app that stores strong passwords so you never reuse one.",
-        "<b>PII</b> (personally identifiable information): names, phone numbers, emails, addresses. Never paste client PII into a public AI tool without permission."
-       ]
-      },
-      {
-       "h": "An API in one sentence",
+       "h": "The idea is old",
        "p": [
-        "An <b>API</b> (application programming interface) is a menu one program offers another: \"send me this request, I'll send back that data,\" usually as JSON. When a client says \"our CRM has an API,\" that means you can pull their data with code instead of copy-paste."
+        "The name \"artificial intelligence\" was used for a 1956 summer research workshop at Dartmouth College. Researchers then believed human-level machines were only a few decades away. They were wrong about the timing."
+       ]
+      },
+      {
+       "h": "Waves of hype",
+       "p": [
+        "Progress came in waves. Excitement rose, results fell short, and funding dried up. These quiet stretches are called <b>AI winters</b>. Each new wave brought better ideas, more data and faster computers."
+       ]
+      },
+      {
+       "h": "Why now",
+       "p": [
+        "Today's progress rests on three things arriving together: huge amounts of <b>data</b>, powerful chips for the math (<b>compute</b>), and better <b>algorithms</b>, meaning the step-by-step methods models use to learn."
+       ]
+      },
+      {
+       "h": "What to remember",
+       "p": [
+        "Do not memorize every date. Remember the pattern: big promises, limits discovered, quiet period, new ingredient, new wave. That pattern is useful when a client asks, \"Is this hype?\""
        ]
       }
      ],
-     "analogy": "Cooking: <b>mise en place</b>, everything chopped and in its place before the heat goes on. A chef who knows where every knife and spice is moves fast. An FDE who knows formats, folders and permissions moves fast too. The AI is the stove; the prep work decides how good the meal is.",
      "worked": {
-      "setup": "A client emails you \"our data\": 40 phone screenshots of a spreadsheet, plus one PDF report. You need it in a form a model can use.",
+      "setup": "A client says, \"AI will be able to do everything by next year.\" Reply using history.",
       "steps": [
        {
-        "do": "Ask: \"Where does this spreadsheet live?\" They find it in Google Sheets.",
-        "why": "Screenshots are pictures of data, not data. The original file always beats a copy."
+        "do": "Name the pattern: early researchers in 1956 also predicted fast progress.",
+        "why": "It shows overconfident timelines have happened before."
        },
        {
-        "do": "Ask for <b>view</b> access, not edit, or a CSV export.",
-        "why": "Least access: you can't accidentally break their working file, and they stay in control."
+        "do": "Name the ingredients: data, compute, algorithms.",
+        "why": "Today's gains are real because all three improved."
        },
        {
-        "do": "Open the CSV and check row count, column names and blanks.",
-        "why": "You confirm you got everything before building on it."
-       },
-       {
-        "do": "Remove or mask the PII columns (names, phones) before using any AI tool on it.",
-        "why": "Protects their customers and keeps you out of legal trouble."
+        "do": "Bring it back to their job: \"What one task could we test this month?\"",
+        "why": "A small test beats a big forecast."
        }
-      ],
-      "result": "One clean CSV instead of 40 screenshots. That's a day of work saved and a client who sees you know what you're doing."
+      ]
      },
-     "lab": {
-      "tool": "TextEdit + Google Sheets + your browser",
-      "u": "https://jsonplaceholder.typicode.com/users",
-      "mins": 15,
-      "steps": [
-       "In TextEdit, choose <b>Format → Make Plain Text</b>. Type a header line <code>address,beds,price</code> and 4 made-up listings below it, one per line, commas between values.",
-       "Save it as <code>listings.csv</code>. Open Google Sheets and use <b>File → Import</b> to load it. Each comma became a column.",
-       "Now open the JSONPlaceholder users link in your browser. This is a free practice API that returns fake users as JSON.",
-       "Find one user's name, email and city. Notice the same kind of data, written as labeled pairs instead of columns.",
-       "Write one sentence: when would you want CSV, and when JSON?"
+     "turn": {
+      "q": "Name the three ingredients behind today's AI progress (data, compute and one more word).",
+      "a": [
+       "algorithms",
+       "algorithm"
       ],
-      "check": "Your CSV opens as a clean 3-column table, and you can point to a key and its value in the JSON (for example <code>\"city\": \"Gwenborough\"</code>)."
-     },
-     "best": {
-      "t": "Applied Digital Skills",
-      "u": "https://applieddigitalskills.withgoogle.com/",
-      "by": "Google",
-      "date": "checked Dec 2026",
-      "mins": 45,
-      "tag": "Free",
-      "s": "Short, practical video lessons on Sheets, Docs and everyday digital work. Pick any data or spreadsheet lesson."
+      "hint": "Step-by-step methods models use to learn.",
+      "sol": "Data, compute and algorithms."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "They want help with their lead data. They send photos of a whiteboard, a 2015 Access database and a shared Google Drive where everyone has edit access.",
-      "you": [
-       "List every place their data lives and what format it's in.",
-       "Ask for a CSV export from the Access database, and view-only access to the Drive.",
-       "Flag the \"everyone can edit\" Drive as a risk and suggest tighter permissions.",
-       "Agree in writing on what customer data you may use and where it's stored."
-      ],
-      "say": "I'll need view access and a CSV export, not edit rights. I'll keep your client names out of any AI tools unless you approve it in writing."
+      "client": "In client work",
+      "ask": "FDEs get asked \"Is this hype?\" constantly. A calm one-minute history plus a proposed small pilot is a strong answer."
      },
-     "explain": "Explain to a client who isn't technical why you want a CSV export instead of screenshots, and why you're asking for view-only access.",
      "quiz": [
       {
-       "q": "A client sends 40 screenshots of a spreadsheet. The best next step is…",
+       "q": "What is an \"AI winter\"?",
        "o": [
-        "Ask for the original file or a CSV export",
-        "Retype every screenshot by hand",
-        "Feed the screenshots straight into a model",
-        "Tell them AI can't use their data"
+        "A cold-weather data center",
+        "A new kind of chip",
+        "A law about AI",
+        "A period of cooled interest and funding after unmet hopes"
        ],
-       "a": 0,
-       "why": "Screenshots are pictures of data. The original file is faster and has no typos."
+       "a": 3,
+       "why": "It names the quiet periods after hype ran ahead of results."
       },
       {
-       "q": "Which format is a plain-text table with commas between columns?",
+       "q": "The 1956 Dartmouth workshop is remembered for:",
        "o": [
-        "CSV",
-        "PDF",
-        "JPG",
-        "MP3"
+        "Releasing the first chatbot app",
+        "Inventing the internet",
+        "Using the name \"artificial intelligence\"",
+        "Banning AI research"
        ],
-       "a": 0,
-       "why": "CSV = comma-separated values."
+       "a": 2,
+       "why": "It is the event tied to the name for the field."
       },
       {
-       "q": "<code>{\"beds\": 3, \"price\": 450000}</code> is an example of…",
+       "q": "Which is NOT one of the three ingredients named in this lesson?",
        "o": [
-        "JSON",
-        "CSV",
-        "XLSX",
-        "PDF"
+        "Data",
+        "Free electricity",
+        "Compute",
+        "Algorithms"
        ],
-       "a": 0,
-       "why": "Labeled key-value pairs in curly braces are JSON."
+       "a": 1,
+       "why": "The three were data, compute and algorithms."
       },
       {
-       "q": "What does \"least access\" mean?",
+       "q": "Past AI waves teach us to:",
        "o": [
-        "Give only the access needed for the job, like view instead of edit",
-        "Give everyone access so nobody gets blocked",
-        "Never share files at all",
-        "Use the shortest password allowed"
+        "Be careful with big timeline promises",
+        "Ignore AI completely",
+        "Assume AI cannot improve",
+        "Trust any forecast"
        ],
        "a": 0,
-       "why": "Less access means less chance of accidents or leaks."
+       "why": "Hype has outrun results before, so test small first."
       },
       {
-       "q": "Which of these is PII?",
+       "q": "Why is a small test a good answer to hype?",
        "o": [
-        "A buyer's phone number",
-        "The average home price in Miami",
-        "The number of bedrooms in a listing",
-        "A city name on its own"
+        "It costs nothing ever",
+        "It guarantees success",
+        "It avoids all data",
+        "It shows real results on the client's own task"
        ],
-       "a": 0,
-       "why": "PII identifies a specific person."
-      },
-      {
-       "q": "A client says, \"Our CRM has an API.\" That means…",
-       "o": [
-        "You can pull their data with code instead of copy-paste",
-        "Their CRM is broken",
-        "They already use AI",
-        "You need to buy a new CRM"
-       ],
-       "a": 0,
-       "why": "An API is a menu of requests one program can make to another."
-      },
-      {
-       "q": "Why is PDF a poor format for training data?",
-       "o": [
-        "It's built for reading and printing, so pulling data out is hard",
-        "PDFs can't hold numbers",
-        "PDFs are illegal to share",
-        "Models can only read JPGs"
-       ],
-       "a": 0,
-       "why": "PDFs lock the layout. Ask for the source file instead."
-      },
-      {
-       "q": "Before pasting a customer list into a public chatbot, you should…",
-       "o": [
-        "Remove or mask the personal details, and get the client's permission",
-        "Paste it as is, since chatbots forget everything",
-        "Convert it to PDF first",
-        "Only paste half of it"
-       ],
-       "a": 0,
-       "why": "Protect their customers' privacy and stay inside your agreement."
-      },
-      {
-       "q": "2FA protects an account by…",
-       "o": [
-        "Asking for a second check, like an authenticator code, after the password",
-        "Doubling the password length",
-        "Blocking all logins from phones",
-        "Sending your password by email"
-       ],
-       "a": 0,
-       "why": "Even if someone steals your password, they still need the second factor."
+       "a": 3,
+       "why": "A small test answers the real question: does it work here?"
       }
      ],
      "cards": [
       [
-       "CSV",
-       "A plain-text table: rows on lines, commas between columns."
+       "AI winters",
+       "Progress came in waves."
       ],
       [
-       "JSON",
-       "Data written as labeled pairs. What websites and APIs speak."
-      ],
-      [
-       "API",
-       "A menu of requests one program can make to another."
-      ],
-      [
-       "PII",
-       "Personal information that identifies someone: name, phone, email, address."
-      ],
-      [
-       "Least access",
-       "Give only the permissions the job needs."
-      ],
-      [
-       "2FA",
-       "A second check after your password."
+       "data",
+       "huge amounts of data, powerful chips for the math (compute), and better algorithms, meaning the step-by-step methods models use to learn."
       ]
      ],
-     "exam": {
-      "comp": "Competency 1: practical digital literacy for working with AI tools",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 5, Security, Compliance and Governance (14%): protecting data used with AI",
-      "tip": "When a question mentions customer data and a public tool, the safe answer protects privacy first."
+     "best": {
+      "t": "Philosophy of AI (Turing test, general vs narrow AI)",
+      "u": "https://course.elementsofai.com/1/3",
+      "by": "Elements of AI (Univ. of Helsinki)",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "teacher": {
-      "notes": [
-       "Hand out a messy \"client data dump\" (screenshots plus a PDF) and have groups plan how to get clean data.",
-       "Show a CSV and the same data as JSON side by side.",
-       "Role-play the access conversation with a nervous business owner."
-      ]
-     }
+     "refresh": "cai1001c.history"
     },
     {
      "id": "1-3",
-     "t": "Checking AI output: hallucinations and good sources",
-     "skill": "Quality control",
-     "lanes": [
-      "A",
-      "L"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "cai2300c",
-       "u": "llm",
-       "code": "CAI 2300C",
-       "t": "Transformers, BERT & GPT (Fall)"
-      }
-     ],
-     "why": "When an AI tool you set up tells a client's customer something false, it's <b>your</b> name on the project. Spotting and preventing made-up answers is one of the most valuable things an FDE does, and clients trust the engineer who brings it up first.",
-     "learn": [
-      {
-       "h": "What a hallucination is",
-       "p": [
-        "A <b>hallucination</b> is when an AI states something false with total confidence: a fake fact, a made-up quote, a link that goes nowhere.",
-        "Why it happens: a <b>large language model (LLM)</b>, the kind of model behind Claude and ChatGPT, writes by predicting the most likely next words. \"Likely\" isn't the same as \"true.\" When it doesn't know, it can still produce something that sounds right."
-       ]
-      },
-      {
-       "h": "The usual suspects",
-       "list": [
-        "<b>Made-up facts and numbers</b>, especially oddly specific stats (\"87% of buyers…\").",
-        "<b>Fake sources</b>: real-sounding studies, books or links that don't exist.",
-        "<b>Outdated info</b>: the model learned up to a cutoff date and may not know what changed since.",
-        "<b>Math slips</b>: long calculations done \"in its head.\""
-       ]
-      },
-      {
-       "h": "How to check",
-       "list": [
-        "<b>Open the source.</b> If it gives a link, click it and find the claim on the page.",
-        "<b>Prefer primary sources</b>: the original, like the government site, the company's own page or the actual study, over someone repeating it.",
-        "<b>Check the date.</b> Fresh beats stale for anything that changes.",
-        "<b>Recompute numbers</b> with a calculator or a spreadsheet.",
-        "<b>Ground it</b>: give the AI the real documents and tell it to answer only from them. This is called <b>grounding</b>, and it's the main fix in client builds."
-       ]
-      }
-     ],
-     "analogy": "A trading guru on social media posts a chart with total confidence: \"This is going to 500.\" Confidence isn't evidence. You pull up the chart yourself and check the levels before you risk a dollar. Treat AI output the same way: confident tone, still verify.",
-     "worked": {
-      "setup": "You ask an AI tool to write a market blurb for a client's newsletter. It says: \"A 2023 MIT study found 87% of Miami buyers prefer agents who use AI.\"",
-      "steps": [
-       {
-        "do": "Notice the red flag: a very specific stat plus a famous name.",
-        "why": "Hallucinations love precise numbers and big-name sources, because those make text sound credible."
-       },
-       {
-        "do": "Ask the tool for the exact link, then search the study title yourself.",
-        "why": "If it's real, it will be easy to find on MIT's own site or in news coverage."
-       },
-       {
-        "do": "You can't find it anywhere. Treat it as made up and delete it.",
-        "why": "Unverifiable means unusable, especially with a client's name on it."
-       },
-       {
-        "do": "Swap in a claim you can verify, from a primary source you can link.",
-        "why": "Now the newsletter is accurate and you can show where every number came from."
-       }
-      ],
-      "result": "You caught a fake stat before it went out with the client's logo on it. That's the job."
-     },
-     "lab": {
-      "tool": "Claude (or any chatbot)",
-      "u": "https://claude.ai/",
-      "mins": 20,
-      "steps": [
-       "Ask: \"Give me 3 sources with links about the history of Brickell in Miami.\"",
-       "Open every link. Score each one: real and correct, real but doesn't say that, or broken / doesn't exist.",
-       "Ask it to calculate: \"A $650,000 condo with 20% down and a 6.5% 30-year mortgage. What's the monthly principal and interest?\" Check the answer with an online mortgage calculator.",
-       "Now try grounding: paste a short paragraph you wrote yourself and ask a question it can only answer from that paragraph. Compare how careful the answer is.",
-       "Write two sentences: what you caught, and what you'd do to stop it in a client build."
-      ],
-      "check": "You found at least one claim or link you couldn't verify (or you confirmed all three, which also counts), and you can explain why grounding made the answer safer."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Large language models",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 45,
-      "tag": "Free",
-      "s": "Visual lessons on how LLMs predict text, which is exactly why they can sound right while being wrong."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "They want a chatbot on their website that answers buyer questions 24/7. Your worry: it could invent HOA fees or school zones.",
-      "you": [
-       "Ground it: the bot answers only from their listing data and approved FAQs.",
-       "Add a fallback: \"I'm not sure. Want me to connect you with an agent?\"",
-       "Log every answer and review a sample each week.",
-       "Write a short \"risks and safeguards\" section in your proposal."
-      ],
-      "say": "The bot will only answer from your listings and FAQs. If it doesn't know, it hands off to an agent instead of guessing, and we'll check its answers every week."
-     },
-     "explain": "A client asks, \"Why would an AI just make things up?\" Explain hallucinations in plain English, and give two things you'd do to stop it in their chatbot.",
-     "quiz": [
-      {
-       "q": "A <b>hallucination</b> is when an AI…",
-       "o": [
-        "States something false with confidence",
-        "Refuses to answer",
-        "Runs out of memory",
-        "Answers in another language"
-       ],
-       "a": 0,
-       "why": "Confident and wrong: that's a hallucination."
-      },
-      {
-       "q": "Why do LLMs hallucinate?",
-       "o": [
-        "They predict likely next words, and likely isn't always true",
-        "They are programmed to lie",
-        "Their internet connection drops",
-        "They only read PDFs"
-       ],
-       "a": 0,
-       "why": "The model optimizes for plausible text, not checked facts."
-      },
-      {
-       "q": "Which is the strongest source for a Florida licensing rule?",
-       "o": [
-        "The Florida state agency's own website",
-        "A forum post",
-        "An AI chatbot's answer",
-        "A screenshot on social media"
-       ],
-       "a": 0,
-       "why": "Primary sources (the original authority) beat anyone repeating them."
-      },
-      {
-       "q": "An AI cites \"a 2023 MIT study\" you can't find anywhere. You should…",
-       "o": [
-        "Treat it as made up and remove it",
-        "Keep it, since MIT is trustworthy",
-        "Change the year and keep it",
-        "Ask the AI if it's sure and accept a yes"
-       ],
-       "a": 0,
-       "why": "Unverifiable claims don't go in client work. Asking the AI \"are you sure?\" proves nothing."
-      },
-      {
-       "q": "<b>Grounding</b> a chatbot means…",
-       "o": [
-        "Making it answer only from documents you give it",
-        "Unplugging it at night",
-        "Training it from scratch",
-        "Making it answer faster"
-       ],
-       "a": 0,
-       "why": "Grounding ties answers to real source material. It's the main hallucination fix in client builds."
-      },
-      {
-       "q": "Which red flag most often signals a hallucination?",
-       "o": [
-        "A very specific statistic tied to a famous name, with no link",
-        "A short answer",
-        "An answer with bullet points",
-        "An answer that says \"I'm not sure\""
-       ],
-       "a": 0,
-       "why": "Precise numbers and big names make made-up text sound credible."
-      },
-      {
-       "q": "The best fallback for a client chatbot that doesn't know an answer is…",
-       "o": [
-        "Hand off: \"Want me to connect you with an agent?\"",
-        "Guess the most likely answer",
-        "Stay silent",
-        "Answer a different question"
-       ],
-       "a": 0,
-       "why": "A clean handoff protects the client and the customer."
-      },
-      {
-       "q": "You ask an AI for a mortgage payment. What's the right move?",
-       "o": [
-        "Check it with a calculator or spreadsheet",
-        "Trust it, since computers are good at math",
-        "Round it and send it",
-        "Ask a second chatbot and average the answers"
-       ],
-       "a": 0,
-       "why": "LLMs can slip on multi-step math. Recompute with a real tool."
-      },
-      {
-       "q": "Why does a source's date matter?",
-       "o": [
-        "Things change, and models can be behind on anything after their cutoff",
-        "Older sources are always wrong",
-        "Newer sources are always right",
-        "Dates don't matter for facts"
-       ],
-       "a": 0,
-       "why": "For anything that changes (prices, laws, who holds a role), fresh and dated beats stale."
-      }
-     ],
-     "cards": [
-      [
-       "Hallucination",
-       "An AI stating something false with confidence."
-      ],
-      [
-       "LLM",
-       "Large language model: predicts the next words. The engine behind Claude and ChatGPT."
-      ],
-      [
-       "Primary source",
-       "The original: the agency, the company, the actual study."
-      ],
-      [
-       "Grounding",
-       "Making the AI answer only from documents you give it."
-      ],
-      [
-       "Knowledge cutoff",
-       "The date a model's training data stops."
-      ],
-      [
-       "Human-in-the-loop",
-       "A person reviews AI output before it counts."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1: curate information and evaluate AI output",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 2, Fundamentals of GenAI (24%): limitations of generative AI, including hallucinations",
-      "tip": "If an answer choice says \"ground the model in company documents\" (often called RAG), it's usually the hallucination fix they want."
-     },
-     "teacher": {
-      "notes": [
-       "Show a real-looking AI answer with one planted fake citation and race the class to find it.",
-       "Explain next-word prediction with a fill-in-the-blank game.",
-       "Have pairs design the fallback message for a business chatbot."
-      ]
-     }
-    },
-    {
-     "id": "1-4",
-     "t": "Where data comes from: the Internet of Things and sensors",
-     "skill": "Data",
-     "lanes": [
-      "I",
-      "A"
-     ],
-     "mins": 30,
-     "links": [
-      {
-       "c": "cts1145",
-       "u": "concepts",
-       "code": "CTS 1145",
-       "t": "Cloud fundamentals (this semester)"
-      },
-      {
-       "c": "cgs1060c",
-       "u": "cloudmobile",
-       "code": "CGS 1060C",
-       "t": "Cloud, mobile & networks (Summer)"
-      }
-     ],
-     "why": "Models eat data, and more and more of that data comes from devices, not people typing. Buildings, cars, watches and cash registers all report numbers every second. Knowing how that data flows lets you spot AI opportunities clients don't even know they have.",
-     "learn": [
-      {
-       "h": "IoT in plain English",
-       "p": [
-        "The <b>Internet of Things (IoT)</b> means everyday physical things with <b>sensors</b> (parts that measure something: heat, motion, light, sound) and an internet connection, so they can send what they measure.",
-        "Examples: smart thermostats, doorbell cameras, fitness watches, smart locks, card readers, electric meters, and modern cars."
-       ]
-      },
-      {
-       "h": "How the data travels",
-       "list": [
-        "<b>Sensor</b> measures (temperature: 78°F).",
-        "<b>Device</b> packages the reading with a time stamp.",
-        "<b>Network</b> sends it (Wi-Fi, cellular).",
-        "<b>Cloud</b> stores it on rented servers so it's available anywhere.",
-        "<b>Dashboard or model</b> uses it: a chart, an alert, or a prediction."
-       ],
-       "ex": "Your watch counts steps (sensor) → sends to your phone (device) → syncs to the cloud → the app shows a weekly trend and nudges you to move."
-      },
-      {
-       "h": "What makes sensor data tricky",
-       "list": [
-        "<b>Time series</b>: readings in time order, so you learn from patterns over time, not one-off rows.",
-        "<b>Noise and gaps</b>: sensors glitch and Wi-Fi drops, so some readings are wrong or missing.",
-        "<b>Privacy</b>: a smart lock knows when someone is home. That's sensitive.",
-        "<b>Security</b>: cheap devices often ship with default passwords. That's a classic way in for hackers."
-       ]
-      }
-     ],
-     "analogy": "Music production. Each sensor is a microphone recording its own track: drums, bass, vocals. The cloud is your session in Logic Pro holding every track in sync. The model is you listening to the full mix and hearing when something's off, like a snare that's late, before the crowd does.",
-     "worked": {
-      "setup": "A Brickell condo building keeps having AC units die in August. The board asks if AI can help.",
-      "steps": [
-       {
-        "do": "Add sensors to each AC unit: temperature, vibration and power draw, one reading per minute.",
-        "why": "Failures usually show warning signs, like rising vibration or extra power draw, days before the unit dies."
-       },
-       {
-        "do": "Send readings to the cloud and chart them per unit.",
-        "why": "You can't spot a pattern you can't see. Every unit lives in one place."
-       },
-       {
-        "do": "Start with a simple rule: alert when vibration is 30% above that unit's normal.",
-        "why": "Rules first. Only move to ML if the rule misses failures or cries wolf."
-       },
-       {
-        "do": "Later, train a model on past failures to predict which unit fails next.",
-        "why": "This is <b>predictive maintenance</b>: fix it cheap before it breaks expensive."
-       }
-      ],
-      "result": "Repairs get scheduled in May instead of emergency calls in August. That's a pitch any building board understands."
-     },
-     "lab": {
-      "tool": "phyphox (free sensor app, RWTH Aachen University)",
-      "u": "https://phyphox.org/",
-      "mins": 15,
-      "steps": [
-       "Install phyphox on your Samsung S25 from the Play Store.",
-       "Open <b>Acceleration (without g)</b> and press play.",
-       "Sit still for 20 seconds, then walk for 20 seconds, then sit again. Press stop.",
-       "Look at the graph. Point to where you walked.",
-       "Write down: if a model saw only this graph, what pattern would tell it \"walking\"?"
-      ],
-      "check": "You can see the walking section clearly: big regular waves versus flat lines. That pattern is exactly what a fitness watch's model learns."
-     },
-     "best": {
-      "t": "What is IoT (Internet of Things)?",
-      "u": "https://aws.amazon.com/what-is/iot/",
-      "by": "Amazon Web Services",
-      "date": "checked Dec 2026",
-      "mins": 15,
-      "tag": "Free",
-      "s": "A clear overview of how IoT devices, networks and the cloud fit together. It also lines up with your Cloud Essentials class."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty (property management side)",
-      "ask": "Their rentals have smart thermostats and locks. The owner asks: \"Can AI tell us which empty units are wasting AC?\"",
-      "you": [
-       "List which devices are installed and whether their data can be exported or reached by API.",
-       "Check the tenant leases and privacy rules: who agreed to what data collection?",
-       "Start with a rule: unit marked vacant + AC running under 74°F = alert.",
-       "Measure the money saved for a month before proposing anything fancier."
-      ],
-      "say": "You already have the sensors. Let's start with a simple vacant-unit alert, measure the savings for a month, and only add AI if the rule isn't enough."
-     },
-     "explain": "Explain how data gets from a smart thermostat to an AI model, step by step, to someone who has never heard of IoT. Name one privacy risk.",
-     "quiz": [
-      {
-       "q": "IoT stands for…",
-       "o": [
-        "Internet of Things",
-        "Input of Technology",
-        "Integration of Tools",
-        "Internet of Teams"
-       ],
-       "a": 0,
-       "why": "Everyday things with sensors and an internet connection."
-      },
-      {
-       "q": "What does a <b>sensor</b> do?",
-       "o": [
-        "Measures something in the world, like heat or motion",
-        "Stores data in the cloud",
-        "Trains the model",
-        "Draws the dashboard"
-       ],
-       "a": 0,
-       "why": "Sensors measure. Everything else in the chain moves or uses the measurement."
-      },
-      {
-       "q": "Put the data path in order:",
-       "o": [
-        "Sensor → device → network → cloud → model",
-        "Cloud → sensor → model → network",
-        "Model → cloud → sensor → device",
-        "Network → model → sensor → cloud"
-       ],
-       "a": 0,
-       "why": "Measure, package, send, store, use."
-      },
-      {
-       "q": "Readings taken every minute, in time order, are called…",
-       "o": [
-        "Time series data",
-        "A label",
-        "A PDF",
-        "Generative data"
-       ],
-       "a": 0,
-       "why": "Time series = values in time order."
-      },
-      {
-       "q": "Fixing machines before they break, based on sensor warning signs, is called…",
-       "o": [
-        "Predictive maintenance",
-        "Sentiment analysis",
-        "Hallucination",
-        "Object detection"
-       ],
-       "a": 0,
-       "why": "Predict the failure, then maintain before it happens."
-      },
-      {
-       "q": "A smart lock's data can reveal when a tenant is home. This is a…",
-       "o": [
-        "Privacy risk",
-        "Formatting issue",
-        "Model accuracy issue",
-        "Hardware upgrade"
-       ],
-       "a": 0,
-       "why": "Presence data is sensitive personal information."
-      },
-      {
-       "q": "Why are cheap IoT devices a security risk?",
-       "o": [
-        "Many ship with default passwords that never get changed",
-        "They use too much electricity",
-        "They can't connect to Wi-Fi",
-        "They only work in Florida"
-       ],
-       "a": 0,
-       "why": "Default passwords are a well-known way in for attackers."
-      },
-      {
-       "q": "A building wants AC failure alerts. What's the smart first step?",
-       "o": [
-        "A simple rule on vibration or power draw, then ML only if needed",
-        "A deep learning model on day one",
-        "A chatbot for the tenants",
-        "Replace every AC unit"
-       ],
-       "a": 0,
-       "why": "Start simple, measure, then upgrade."
-      },
-      {
-       "q": "Sensor data with gaps from Wi-Fi drops is an example of…",
-       "o": [
-        "Missing data you must handle before modeling",
-        "Perfect data",
-        "A labeled dataset",
-        "Generative AI"
-       ],
-       "a": 0,
-       "why": "Real sensor data is noisy and patchy. Cleaning it is part of the job."
-      }
-     ],
-     "cards": [
-      [
-       "Internet of Things (IoT)",
-       "Everyday things with sensors and an internet connection."
-      ],
-      [
-       "Sensor",
-       "A part that measures something: heat, motion, light, sound."
-      ],
-      [
-       "Time series",
-       "Readings in time order."
-      ],
-      [
-       "Cloud",
-       "Rented servers that store and run things online."
-      ],
-      [
-       "Predictive maintenance",
-       "Using sensor data to fix machines before they fail."
-      ],
-      [
-       "Default password",
-       "The factory password that often never gets changed: a security hole."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1: data sources for AI, including the Internet of Things",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1, Fundamentals of AI and ML (20%): practical AI use cases and the data they need",
-      "tip": "Questions about \"predicting equipment failure\" point to predictive maintenance on sensor (time series) data."
-     },
-     "teacher": {
-      "notes": [
-       "Have students list every connected device in their home in 60 seconds.",
-       "Draw the sensor-to-model pipeline as a relay race.",
-       "Run the phyphox lab and compare graphs across students."
-      ]
-     }
-    },
-    {
-     "id": "1-5",
-     "t": "AI history I: Turing to the AI winters (1950s to 1990s)",
-     "skill": "Client communication",
-     "lanes": [
-      "L"
-     ],
-     "mins": 30,
-     "links": [
-      {
-       "c": "phi2010",
-       "u": "meta",
-       "code": "PHI 2010",
-       "t": "Metaphysics & mind: can machines think? (Spring 2028)"
-      }
-     ],
-     "why": "AI has crashed twice from overhyping, and the pattern still repeats. Knowing the history makes you the calm voice in the room: you promise what you can deliver, and clients who got burned by \"AI that runs your business\" vendors trust you more for it.",
-     "learn": [
-      {
-       "h": "The big start (1950 to 1960s)",
-       "list": [
-        "<b>1950</b>: Alan Turing asks \"Can machines think?\" and proposes the <b>imitation game</b>, now called the Turing test: can a machine chat well enough that a person can't tell it's a machine?",
-        "<b>1956</b>: a summer workshop at Dartmouth College gives the field its name, \"artificial intelligence.\" Researchers predict human-level AI within a generation.",
-        "<b>1958</b>: Frank Rosenblatt's <b>perceptron</b>, an early neural network that learns from examples.",
-        "<b>1966</b>: <b>ELIZA</b>, a chatbot that mostly repeats your words back as questions. People still felt understood."
-       ]
-      },
-      {
-       "h": "The first AI winter (1970s)",
-       "p": [
-        "The early promises didn't come true. Computers were slow and data was tiny. A 1969 book by Minsky and Papert showed the limits of simple perceptrons, and a 1973 UK government report (the Lighthill report) said AI had failed its goals.",
-        "Funding dried up. That stretch is called an <b>AI winter</b>: money and interest frozen."
-       ]
-      },
-      {
-       "h": "Boom and second winter (1980s to 1990s)",
-       "p": [
-        "<b>Expert systems</b>, programs packed with rules written by human experts, became big business in the 1980s. They worked in narrow cases but were expensive to build and broke on anything new.",
-        "By the late 1980s that market collapsed: the second AI winter. Then in <b>1997</b>, IBM's <b>Deep Blue</b> beat world chess champion Garry Kasparov, a sign of what focused computing power could do."
-       ]
-      }
-     ],
-     "analogy": "Market cycles. A hot sector rallies on hype, everyone overpromises, reality can't keep up, it crashes, and the quiet builders keep working through the downturn. When the next real breakthrough lands, the rally comes back. AI's history is the same chart: rally, winter, rally, winter, rally.",
-     "worked": {
-      "setup": "Put five events in order and label each one hype, winter or breakthrough.",
-      "steps": [
-       {
-        "do": "1956 Dartmouth workshop: <b>hype</b> begins.",
-        "why": "Big promises of human-level AI soon."
-       },
-       {
-        "do": "1966 ELIZA: early <b>breakthrough</b> in chat, mostly an illusion.",
-        "why": "It looked smart by reflecting words back, with no understanding."
-       },
-       {
-        "do": "1973 Lighthill report: <b>winter</b>.",
-        "why": "Governments cut funding after the promises fell short."
-       },
-       {
-        "do": "1980s expert systems: <b>hype</b>, then <b>winter</b> by the late 1980s.",
-        "why": "Rules-based systems couldn't scale or adapt."
-       },
-       {
-        "do": "1997 Deep Blue beats Kasparov: <b>breakthrough</b>.",
-        "why": "Narrow, focused computing power beat a human at one hard task."
-       }
-      ],
-      "result": "The lesson for clients: AI is real, and so is hype. Promise small, measurable wins."
-     },
-     "lab": {
-      "tool": "ELIZA in your browser (Masswerk's version)",
-      "u": "https://www.masswerk.at/elizabot/",
-      "mins": 15,
-      "steps": [
-       "Chat with ELIZA for 5 minutes about something real, like a stressful week.",
-       "Find the trick: notice how it turns your words into questions (\"Why do you say your week was stressful?\").",
-       "Ask it a fact question, like \"What's the capital of France?\" Watch it dodge.",
-       "Ask Claude the same things. Compare the answers.",
-       "Write two sentences on why ELIZA felt smart in 1966 and what's different now."
-      ],
-      "check": "You can name ELIZA's trick (pattern-matching and reflecting your words) and explain that modern LLMs learned language from huge amounts of data instead."
-     },
-     "best": {
-      "t": "The History of Artificial Intelligence",
-      "u": "https://sitn.hms.harvard.edu/flash/2017/history-artificial-intelligence/",
-      "by": "Rockwell Anyoha, Science in the News (Harvard)",
-      "date": "Aug 2017",
-      "mins": 15,
-      "tag": "Free",
-      "s": "A short, readable walk from Turing through the winters to the modern comeback."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner says: \"We paid a vendor in 2024 for AI that would 'run our marketing.' It did nothing. Why would this be different?\"",
-      "you": [
-       "Acknowledge it. Overpromising is AI's oldest problem, and it has caused two industry crashes.",
-       "Propose one small pilot with a number attached (\"cut lead response time from 4 hours to 15 minutes\").",
-       "Set a check-in date to measure it, and an exit if it doesn't work."
-      ],
-      "say": "You're right to be skeptical. AI has been overhyped since the 1950s. So let's not promise magic: one pilot, one number we can measure in 30 days, and if it doesn't hit, we stop."
-     },
-     "explain": "Explain what an \"AI winter\" is and why it happened, then say how that history changes the way you pitch AI to a client.",
-     "quiz": [
-      {
-       "q": "The Turing test asks whether…",
-       "o": [
-        "A machine can chat well enough that a person can't tell it's a machine",
-        "A computer can do math faster than a person",
-        "A robot can walk",
-        "A program can play chess"
-       ],
-       "a": 0,
-       "why": "Turing's imitation game is about conversation, not math or chess."
-      },
-      {
-       "q": "The name \"artificial intelligence\" came from…",
-       "o": [
-        "A 1956 workshop at Dartmouth College",
-        "IBM in 1997",
-        "ChatGPT in 2022",
-        "A 1973 UK report"
-       ],
-       "a": 0,
-       "why": "The Dartmouth summer workshop named the field."
-      },
-      {
-       "q": "An \"AI winter\" is…",
-       "o": [
-        "A period when AI funding and interest dried up after promises fell short",
-        "When AI runs slower in cold weather",
-        "The first AI built in winter",
-        "A type of neural network"
-       ],
-       "a": 0,
-       "why": "Overpromising led to frozen funding, twice."
-      },
-      {
-       "q": "ELIZA (1966) seemed smart because it…",
-       "o": [
-        "Reflected your own words back as questions",
-        "Understood human emotions",
-        "Was trained on the whole internet",
-        "Used a giant neural network"
-       ],
-       "a": 0,
-       "why": "Simple pattern-matching made people feel heard, with no real understanding."
-      },
-      {
-       "q": "Expert systems in the 1980s were built from…",
-       "o": [
-        "Rules written by human experts",
-        "Millions of labeled photos",
-        "Reinforcement learning",
-        "Large language models"
-       ],
-       "a": 0,
-       "why": "They were rules-based. That made them brittle and expensive to grow."
-      },
-      {
-       "q": "What happened in 1997?",
-       "o": [
-        "IBM's Deep Blue beat chess champion Garry Kasparov",
-        "ChatGPT launched",
-        "The perceptron was invented",
-        "The Turing test was proposed"
-       ],
-       "a": 0,
-       "why": "Deep Blue showed what focused computing power could do on a narrow task."
-      },
-      {
-       "q": "The perceptron (1958) was an early…",
-       "o": [
-        "Neural network that learns from examples",
-        "Chess program",
-        "Chatbot",
-        "Expert system"
-       ],
-       "a": 0,
-       "why": "Rosenblatt's perceptron is a great-grandparent of today's deep learning."
-      },
-      {
-       "q": "The main lesson of the AI winters for an FDE is…",
-       "o": [
-        "Don't overpromise: pitch small, measurable wins",
-        "AI never works",
-        "Always use the newest model",
-        "Avoid working with skeptical clients"
-       ],
-       "a": 0,
-       "why": "Overpromising caused both crashes. Measured pilots build trust."
-      },
-      {
-       "q": "Why did early AI hit limits in the 1960s and 1970s?",
-       "o": [
-        "Slow computers and very little data",
-        "Too much data",
-        "The internet was too fast",
-        "There were too many researchers"
-       ],
-       "a": 0,
-       "why": "Compute and data were tiny compared to what modern AI uses."
-      }
-     ],
-     "cards": [
-      [
-       "Turing test",
-       "Can a machine chat well enough that you can't tell it's a machine?"
-      ],
-      [
-       "Dartmouth 1956",
-       "The workshop that named the field \"artificial intelligence.\""
-      ],
-      [
-       "Perceptron",
-       "An early neural network (1958) that learned from examples."
-      ],
-      [
-       "ELIZA",
-       "A 1966 chatbot that reflected your words back as questions."
-      ],
-      [
-       "AI winter",
-       "A crash in AI funding after hype outran results."
-      ],
-      [
-       "Expert system",
-       "1980s AI built from rules written by human experts."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1: the history and evolution of the AI field",
-      "cert": "Supports AWS AI Practitioner (AIF-C01) Domain 1 vocabulary. History itself is rarely tested on that exam, but it is on your MDC exams.",
-      "tip": "Memorize the anchors: 1950 Turing, 1956 Dartmouth, 1966 ELIZA, 1970s and late-1980s winters, 1997 Deep Blue."
-     },
-     "teacher": {
-      "notes": [
-       "Build the timeline on the board with students calling out hype, winter or breakthrough.",
-       "Let the class chat with ELIZA, then vote on whether it \"understands.\"",
-       "Connect the winters to the current AI boom: what would a third winter look like?"
-      ]
-     }
-    },
-    {
-     "id": "1-6",
      "t": "AI history II: deep learning, transformers, generative AI and agents (2012 to now)",
      "skill": "Applied AI",
      "lanes": [
@@ -1518,15 +625,6 @@ window.CT = {
        "Write down how many layers it took before the spiral got separated."
       ],
       "check": "The bigger network separates the spiral and the small one can't. That's \"deep\" learning in one picture: more layers can learn more complex patterns."
-     },
-     "best": {
-      "t": "MIT 6.S191 · Lecture 1: Introduction to Deep Learning",
-      "u": "http://introtodeeplearning.com/",
-      "by": "Alexander Amini & Ava Amini, MIT",
-      "date": "2026 edition · checked Dec 2026",
-      "mins": 60,
-      "tag": "Free",
-      "s": "MIT's intro course, refreshed every year. Lecture 1 covers why deep learning took off and how networks learn."
      },
      "field": {
       "client": "Biscayne Bay Realty",
@@ -1688,2086 +786,776 @@ window.CT = {
        "Run TensorFlow Playground on the projector and let students call out how many layers to add.",
        "Close with \"what's the last mile?\" Students name one business problem where the model isn't the hard part."
       ]
-     }
-    }
-   ]
-  },
-  {
-   "id": "learn",
-   "title": "How Machines Learn",
-   "lanes": [
-    "A"
-   ],
-   "sum": "Supervised, unsupervised and reinforcement learning, and how neural networks learn.",
-   "lessons": [
+     },
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "In what year did the transformer paper \"Attention Is All You Need\" appear? Type the year.",
+      "a": [
+       "2017"
+      ],
+      "hint": "It is after AlexNet (2012) and AlphaGo (2016).",
+      "sol": "2017. It introduced the transformer, the design behind modern language models."
+     },
+     "img": "media/lesson-cai1001c-1-3.jpg",
+     "imgAlt": "Brass desk objects for ai history ii: deep learning, transformers, generative ai and agents (2012 to now), dark walnut study desk",
+     "best": {
+      "t": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+      "u": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+      "by": "3Blue1Brown",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 27,
+      "yt": {
+       "id": "wjZofJX0v4M",
+       "t": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+       "by": "3Blue1Brown",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.history2"
+    },
     {
-     "id": "2-1",
-     "t": "Machine learning in one picture: data, model, prediction",
+     "id": "1-4",
+     "t": "The AI project cycle",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
      "lanes": [
+      "L",
       "A"
      ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "mac1105",
-       "u": "functions",
-       "code": "MAC 1105",
-       "t": "Functions & graphs (Summer)"
-      },
-      {
-       "c": "sta2023",
-       "u": "reg",
-       "code": "STA 2023",
-       "t": "Correlation & regression (Fall)"
-      }
-     ],
-     "why": "Every ML project you'll ever ship follows one picture: <b>data goes in, a model learns a pattern, the model makes predictions on new cases</b>. If you can draw that picture on a napkin for a client, you can explain any AI project, and spot where theirs will break.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-1-4.jpg",
+     "imgAlt": "A brass compass and five labeled index cards in a circle on a walnut desk",
+     "why": "A gallery owner wants a model to predict which visitors buy art. If you jump straight to building, you will waste weeks. A fixed cycle keeps every AI job on track.",
      "learn": [
       {
-       "h": "The three boxes",
+       "h": "The five steps",
        "list": [
-        "<b>Data</b>: past examples. Each row is one example (one house, one trade, one customer). Each column is a detail about it.",
-        "<b>Model</b>: a math formula with adjustable settings. <b>Training</b> means letting the computer adjust those settings until the formula fits the past examples well.",
-        "<b>Prediction</b>: you give the trained model a new example it has never seen, and it gives back its best guess."
+        "<b>Problem.</b> Say in one sentence what you want predicted or decided and how you will know it worked.",
+        "<b>Data.</b> Find and prepare the examples the model will learn from.",
+        "<b>Train.</b> Let the algorithm learn patterns from part of the data.",
+        "<b>Test.</b> Check it on data it has never seen.",
+        "<b>Deploy.</b> Put it to work for real users, then keep watching it."
        ]
       },
       {
-       "h": "Features and the target",
+       "h": "It is a loop",
        "p": [
-        "The columns you feed in are called <b>features</b> (square feet, bedrooms, zip code). The column you want to predict is the <b>target</b> or <b>label</b> (sale price).",
-        "A model is only as good as the link between the features and the target. If nothing in the features explains the price, no model can predict it."
+        "Testing often shows the data was weak, so you go back a step. After deploying, the world changes and results drift, so you go back again. The cycle repeats."
        ]
       },
       {
-       "h": "Training vs. using the model",
+       "h": "Most time goes to data",
        "p": [
-        "<b>Training</b> happens once, or every so often, and can take a while. <b>Inference</b> means using the trained model to make a prediction, and it happens every time someone asks for one, usually in a fraction of a second.",
-        "Clients pay for inference (answers), but your project lives or dies on training data quality."
+        "In real projects, finding, cleaning and checking data usually takes more time than choosing a model."
        ]
       }
      ],
-     "analogy": "Cooking by taste. You cook the same rice 20 times, noting water, heat and time (features) and how it came out (target). After enough tries, your gut knows: \"this much water, this long, it'll be perfect.\" That gut feeling is the <b>model</b>. Making tonight's rice using that gut feeling is a <b>prediction</b>.",
      "worked": {
-      "setup": "A Coral Gables agent wants to estimate a home's price before the appraisal. Walk through the one picture.",
+      "setup": "Plan a \"will this visitor buy?\" project for the gallery.",
       "steps": [
        {
-        "do": "<b>Data:</b> pull 200 recent sales nearby with square feet, beds, baths, year built and sale price.",
-        "why": "Recent and nearby, because prices change by neighborhood and over time."
+        "do": "Problem: predict whether a visitor buys within 30 days. Success: right at least 80 of 100 times on new visitors.",
+        "why": "A measurable goal makes testing possible."
        },
        {
-        "do": "<b>Features:</b> square feet, beds, baths, year built. <b>Target:</b> sale price.",
-        "why": "These details plausibly drive price, and the target is what the agent wants to know."
+        "do": "Data: past visitor records with a yes/no for purchase.",
+        "why": "The model needs examples with the answer attached."
        },
        {
-        "do": "<b>Train:</b> fit a model that learns how each feature moves the price.",
-        "why": "The computer adjusts the formula's settings until its guesses match the 200 real prices as closely as possible."
+        "do": "Train on 80 percent, test on the other 20 percent.",
+        "why": "Testing on unseen data shows whether it really learned."
        },
        {
-        "do": "<b>Predict:</b> plug in the new home (2,100 sq ft, 4 bed, 3 bath, 1998) and get an estimate.",
-        "why": "That's inference: one new case, one quick answer."
-       },
-       {
-        "do": "<b>Check:</b> test it on 20 sales the model never saw and compare its guesses with the real prices.",
-        "why": "Fitting old data is easy. Guessing new data well is the real test."
+        "do": "Deploy to the front desk tablet and review monthly.",
+        "why": "Monitoring catches drift."
        }
-      ],
-      "result": "The agent gets a ballpark number in seconds, and you can tell them roughly how far off it usually is."
+      ]
      },
-     "lab": {
-      "tool": "Google Sheets",
-      "u": "https://sheets.google.com/",
-      "mins": 20,
-      "steps": [
-       "Make two columns: <b>Sq ft</b> and <b>Price</b>. Type 8 made-up Miami condos, for example 800 → 420000, 1000 → 510000, up to 2000 → 980000 (make them roughly but not perfectly in a line).",
-       "Select both columns and choose <b>Insert → Chart</b>. Set the chart type to <b>Scatter</b>.",
-       "In the chart editor, open <b>Customize → Series</b>, tick <b>Trendline</b>, and set the label to <b>Use equation</b>.",
-       "Read the equation. That line is your <b>model</b>: Sheets just trained it on your 8 examples.",
-       "Use the equation to predict a 1,500 sq ft condo. Then add a weird row (900 sq ft for $2,000,000) and watch the line move."
+     "turn": {
+      "q": "Which step comes right after Train? Type one word.",
+      "a": [
+       "test",
+       "testing"
       ],
-      "check": "You can point to the data (dots), the model (line) and a prediction (your 1,500 sq ft number), and explain why one weird row pulled the line."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Introduction to ML",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 30,
-      "tag": "Free",
-      "s": "Google's own short, visual intro to what models, features and labels are."
+      "hint": "Check on data it has never seen.",
+      "sol": "Test."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner asks: \"Can AI tell us which leads will actually buy?\"",
-      "you": [
-       "Draw the one picture with them: past leads (data), details about each lead (features), bought or not (target).",
-       "Ask if they recorded which past leads actually bought. Without that target column, there's nothing to learn from.",
-       "Agree on how you'll test it: on recent leads the model never saw."
-      ],
-      "say": "This works if you have a history of leads and whether they bought. The model learns from that history. If you never tracked who bought, step one is starting to track it."
+      "client": "In client work",
+      "ask": "The first week of any client AI job is the problem and data steps. Writing \"how we will know it worked\" into the plan prevents later arguments."
      },
-     "explain": "Draw the \"data → model → prediction\" picture in words for a client who runs a food truck and wants to predict how many tacos to prep each day. Name the features and the target.",
      "quiz": [
       {
-       "q": "In ML, the column you want to predict is called the…",
+       "q": "What is the first step of the cycle?",
        "o": [
-        "Target (or label)",
-        "Feature",
-        "Model",
-        "Server"
+        "Deploy",
+        "Define the problem",
+        "Buy more computers",
+        "Collect any data"
        ],
-       "a": 0,
-       "why": "Features go in; the target is what you're predicting."
+       "a": 1,
+       "why": "You cannot choose data or a model before you know the goal."
       },
       {
-       "q": "Training a model means…",
+       "q": "Why test on data the model has not seen?",
        "o": [
-        "Adjusting its settings until it fits past examples well",
-        "Typing rules by hand",
-        "Deleting old data",
-        "Buying a faster computer"
+        "To check it learned a real pattern",
+        "To make training faster",
+        "To hide mistakes",
+        "Because it is required by law"
        ],
        "a": 0,
-       "why": "The computer tunes the formula to match the examples."
+       "why": "Memorizing training data is not learning."
       },
       {
-       "q": "Using a trained model to answer a new question is called…",
+       "q": "After deployment you should:",
        "o": [
-        "Inference",
-        "Training",
-        "Labeling",
-        "Cleaning"
+        "Stop and never look again",
+        "Delete the data",
+        "Retrain every minute",
+        "Keep monitoring results"
        ],
-       "a": 0,
-       "why": "Inference = making a prediction with an already-trained model."
+       "a": 3,
+       "why": "The world changes and models can drift."
       },
       {
-       "q": "For predicting home prices, which is a <b>feature</b>?",
+       "q": "Which usually takes the most time?",
        "o": [
-        "Square feet",
-        "Sale price",
-        "The model",
-        "The prediction"
+        "Picking a model name",
+        "Writing the slide deck",
+        "Working with data",
+        "Saving the file"
        ],
-       "a": 0,
-       "why": "Square feet is an input detail. Sale price is the target."
+       "a": 2,
+       "why": "Data finding and cleaning dominates real projects."
       },
       {
-       "q": "A client wants to predict which leads will buy, but never recorded who bought. The problem is…",
+       "q": "A good problem statement includes:",
        "o": [
-        "There's no target column to learn from",
-        "They have too much data",
-        "The model will be too accurate",
-        "Leads can't be predicted by law"
+        "The model brand",
+        "A way to measure success",
+        "The server price",
+        "The logo"
        ],
-       "a": 0,
-       "why": "Supervised learning needs the answer in past data."
-      },
-      {
-       "q": "Why test a model on examples it never saw during training?",
-       "o": [
-        "Fitting old data is easy. Guessing new data well is the real test",
-        "It makes training faster",
-        "It's required by Google",
-        "To make the model bigger"
-       ],
-       "a": 0,
-       "why": "A model can memorize the past and still fail on new cases."
-      },
-      {
-       "q": "In your Sheets lab, the trendline is the…",
-       "o": [
-        "Model",
-        "Target",
-        "Raw data",
-        "Prediction"
-       ],
-       "a": 0,
-       "why": "The line is the learned pattern. The dots are data. A number read off the line is a prediction."
-      },
-      {
-       "q": "One extreme row ($2M for 900 sq ft) pulls the trendline. This shows…",
-       "o": [
-        "Models are only as good as their data",
-        "Trendlines are broken",
-        "More data is always bad",
-        "Prices can't be predicted"
-       ],
-       "a": 0,
-       "why": "Bad or unusual data changes what the model learns."
-      },
-      {
-       "q": "Which usually decides whether an ML project succeeds?",
-       "o": [
-        "The quality of the training data",
-        "The color of the dashboard",
-        "The programming language",
-        "How fast inference runs"
-       ],
-       "a": 0,
-       "why": "Garbage in, garbage out."
+       "a": 1,
+       "why": "Without a measure you cannot tell if it worked."
       }
      ],
      "cards": [
       [
-       "Data",
-       "Past examples: rows are examples, columns are details."
+       "Problem.",
+       "Problem."
       ],
       [
-       "Feature",
-       "An input column the model uses, like square feet."
+       "Data.",
+       "Data."
       ],
       [
-       "Target / label",
-       "The column you want to predict, like sale price."
+       "Train.",
+       "Train."
       ],
       [
-       "Model",
-       "A formula with settings the computer tunes to fit the data."
+       "Test.",
+       "Test."
       ],
       [
-       "Training",
-       "Letting the computer adjust the model until it fits past examples."
-      ],
-      [
-       "Inference",
-       "Using a trained model to predict a new case."
+       "Deploy.",
+       "Deploy."
       ]
      ],
-     "exam": {
-      "comp": "Competency 1: how machine learning works, from data to model to prediction",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): basic ML terms (features, labels, training, inference)",
-      "tip": "Training vs. inference shows up a lot. Training builds the model; inference uses it."
+     "best": {
+      "t": "Before machine learning",
+      "u": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+      "by": "Google Rules of Machine Learning",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "teacher": {
-      "notes": [
-       "Draw the three boxes on the board and fill them in with a student's own example.",
-       "Do the Sheets trendline live, then add the outlier and let the class react.",
-       "Ask: \"What's the target?\" for five different business questions."
-      ]
-     }
+     "refresh": "cai1001c.cycle"
     },
     {
-     "id": "2-2",
-     "t": "Supervised learning: classification vs. regression",
+     "id": "1-5",
+     "t": "Supervised, unsupervised and reinforcement learning",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
      "lanes": [
+      "L",
       "A"
      ],
-     "mins": 30,
-     "links": [
-      {
-       "c": "cai2100c",
-       "u": "models",
-       "code": "CAI 2100C",
-       "t": "Classification models (Summer)"
-      }
-     ],
-     "why": "Most business AI is <b>supervised learning</b>, and every supervised project is one of two kinds. Name the kind correctly in the first meeting and you've already picked half the toolbox, the way to measure success, and how to explain results.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-1-5.jpg",
+     "imgAlt": "Three brass keys of different shapes on a leather desk mat",
+     "why": "A client has years of sales records and asks, \"Can AI tell us something?\" The right kind of learning depends on whether the data comes with answers.",
      "learn": [
       {
        "h": "Supervised learning",
        "p": [
-        "<b>Supervised learning</b> means the model learns from examples that already have the right answer attached, the way a student learns from a workbook with an answer key."
+        "The examples come with answers, called <b>labels</b>. A photo marked \"cat\" is a labeled example. The model learns to predict the label for new inputs. Examples: spam or not spam, house price."
        ]
       },
       {
-       "h": "Two kinds of answers",
-       "list": [
-        "<b>Classification</b>: the answer is a <b>category</b>. Spam or not spam. Hot, warm or cold lead. Which room is in this photo.",
-        "<b>Regression</b>: the answer is a <b>number</b> on a scale. Sale price. Days until a listing sells. Tomorrow's sales."
-       ],
-       "ex": "\"Will this lead buy?\" (yes/no) is classification. \"How much will they spend?\" (a dollar amount) is regression."
+       "h": "Unsupervised learning",
+       "p": [
+        "The examples have no labels. The model looks for structure on its own, such as <b>clustering</b> customers into groups that behave alike."
+       ]
       },
       {
-       "h": "Why the kind matters",
-       "list": [
-        "It decides which models you try.",
-        "It decides how you score them: classification counts right vs. wrong answers; regression measures how far off the numbers are.",
-        "It decides how you explain results: \"right 9 times out of 10\" vs. \"usually within $25,000.\""
+       "h": "Reinforcement learning",
+       "p": [
+        "An <b>agent</b> (the learner) acts in a setting and gets a <b>reward</b> or penalty for what it does. Over many tries it learns which actions earn the most reward. Examples: game players, robot movement."
+       ]
+      },
+      {
+       "h": "Quick test",
+       "p": [
+        "Ask: do I have answers? Yes means supervised. No answers and I want groups means unsupervised. A learner that acts and gets scored means reinforcement."
        ]
       }
      ],
-     "analogy": "Trading. \"Will this setup be a win or a loss?\" is <b>classification</b>: two buckets. \"How many points will this trade make?\" is <b>regression</b>: a number. Same chart, two very different questions, and you'd judge your predictions differently for each.",
      "worked": {
-      "setup": "A brokerage owner fires off five wishes. Sort each one.",
+      "setup": "Match each job to a type.",
       "steps": [
        {
-        "do": "\"Flag listings likely to sit over 90 days\" → <b>classification</b> (yes/no).",
-        "why": "The answer is a bucket: over 90 days or not."
+        "do": "Predict if a loan will be repaid, using past loans marked repaid or not.",
+        "why": "Labels exist, so supervised."
        },
        {
-        "do": "\"Predict how many days each listing will sit\" → <b>regression</b>.",
-        "why": "The answer is a number on a scale."
+        "do": "Group a gallery's visitors into similar types with no preset groups.",
+        "why": "No labels, find structure, so unsupervised."
        },
        {
-        "do": "\"Tag each photo as kitchen, bath, pool or view\" → <b>classification</b> (several categories).",
-        "why": "More than two buckets is still classification."
-       },
-       {
-        "do": "\"Estimate next month's commission total\" → <b>regression</b>.",
-        "why": "A dollar amount."
-       },
-       {
-        "do": "\"Group our buyers into types\" → <b>neither</b>. That's unsupervised (next lesson).",
-        "why": "There's no answer key. The model has to find the groups itself."
+        "do": "Teach a robot arm to stack boxes by scoring each attempt.",
+        "why": "Actions and rewards, so reinforcement."
        }
-      ],
-      "result": "Five wishes, sorted in a minute. Now each one has a clear path, and one needs a different approach entirely."
+      ]
      },
-     "lab": {
-      "tool": "TensorFlow Playground",
-      "u": "https://playground.tensorflow.org/",
-      "mins": 15,
-      "steps": [
-       "Open TensorFlow Playground. At the top, <b>Problem type</b> is set to <b>Classification</b>. The dots are orange or blue: two categories.",
-       "Press play on the two-blob dataset. Watch the model color the background to split the two groups.",
-       "Change <b>Problem type</b> to <b>Regression</b>. Now the dots are shades on a scale, not two buckets.",
-       "Press play again. Notice the output becomes a smooth gradient instead of a hard split.",
-       "Write one business question for each problem type."
+     "turn": {
+      "q": "You have customer records with no labels and want natural groups. Which type of learning? (one word)",
+      "a": [
+       "unsupervised"
       ],
-      "check": "You can say in one sentence why the classification output has a boundary and the regression output is a smooth scale."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Classification and Linear regression modules",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 40,
-      "tag": "Free",
-      "s": "The two core supervised modules, side by side, with interactive exercises."
+      "hint": "No answers attached.",
+      "sol": "Unsupervised learning, using clustering."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner says: \"I want AI to predict how good each lead is.\"",
-      "you": [
-       "Ask what \"how good\" means to them: buy or not buy (classification), or how much they'll spend (regression)?",
-       "Check which answer they actually track in their CRM.",
-       "Pick the version their data supports, and say how you'll measure it."
-      ],
-      "say": "Do you want a yes-or-no (\"will they buy?\") or a number (\"how much will they spend?\")? They're two different builds, and your CRM history decides which one we can do well."
+      "client": "In client work",
+      "ask": "Most client problems are supervised, because clients have history with outcomes. Saying \"do you have past examples with the result recorded?\" scopes it fast."
      },
-     "explain": "Explain classification vs. regression to a gym owner using two questions about their members.",
      "quiz": [
       {
-       "q": "Predicting whether an email is spam is…",
+       "q": "What is a label?",
        "o": [
-        "Classification",
-        "Regression",
+        "A file name",
+        "A model setting",
+        "A chart color",
+        "The correct answer attached to an example"
+       ],
+       "a": 3,
+       "why": "Labels are the answers the model learns from in supervised learning."
+      },
+      {
+       "q": "Clustering is an example of:",
+       "o": [
+        "Supervised learning",
+        "Reinforcement learning",
+        "Unsupervised learning",
+        "Rule writing"
+       ],
+       "a": 2,
+       "why": "It finds groups without labels."
+      },
+      {
+       "q": "Rewards are central to:",
+       "o": [
+        "Supervised learning",
+        "Reinforcement learning",
         "Clustering",
-        "Reinforcement learning"
+        "Spreadsheets"
        ],
-       "a": 0,
-       "why": "The answer is a category: spam or not."
+       "a": 1,
+       "why": "The agent learns from reward signals."
       },
       {
-       "q": "Predicting a condo's sale price is…",
+       "q": "Predicting a house price from past sales with prices is:",
        "o": [
-        "Regression",
-        "Classification",
-        "Clustering",
-        "Robotics"
+        "Supervised",
+        "Unsupervised",
+        "Reinforcement",
+        "None"
        ],
        "a": 0,
-       "why": "The answer is a number on a scale."
+       "why": "Past sales have the price as the label."
       },
       {
-       "q": "Supervised learning needs…",
+       "q": "First question to pick a type of learning:",
        "o": [
-        "Examples with the right answers attached",
-        "No data at all",
-        "Only images",
-        "A robot"
+        "Which laptop do I own?",
+        "What color is the chart?",
+        "Is it Monday?",
+        "Do I have labeled answers?"
        ],
-       "a": 0,
-       "why": "The answer key is what \"supervises\" the learning."
-      },
-      {
-       "q": "Tagging photos as kitchen, bath, pool or view is…",
-       "o": [
-        "Classification with several categories",
-        "Regression",
-        "Unsupervised clustering",
-        "Not machine learning"
-       ],
-       "a": 0,
-       "why": "More than two buckets is still classification."
-      },
-      {
-       "q": "Which question is regression?",
-       "o": [
-        "How many days will this listing sit on the market?",
-        "Will this listing sell in 90 days, yes or no?",
-        "Is this photo a kitchen?",
-        "Is this lead hot or cold?"
-       ],
-       "a": 0,
-       "why": "Days on market is a number."
-      },
-      {
-       "q": "How do you usually describe a regression model's quality to a client?",
-       "o": [
-        "\"It's usually within $25,000\"",
-        "\"It's right 9 times out of 10\"",
-        "\"It found 4 groups\"",
-        "\"It got a reward of 100\""
-       ],
-       "a": 0,
-       "why": "Regression is judged by how far off the numbers are."
-      },
-      {
-       "q": "\"Group our buyers into types\" with no labels is…",
-       "o": [
-        "Unsupervised learning, not supervised",
-        "Regression",
-        "Classification",
-        "A spreadsheet formula"
-       ],
-       "a": 0,
-       "why": "No answer key means unsupervised."
-      },
-      {
-       "q": "\"Will this trade be a win or a loss?\" is…",
-       "o": [
-        "Classification",
-        "Regression",
-        "Clustering",
-        "Generative AI"
-       ],
-       "a": 0,
-       "why": "Two buckets: win or loss."
-      },
-      {
-       "q": "Why decide classification vs. regression early in a project?",
-       "o": [
-        "It picks the models, how you score them and how you explain results",
-        "It sets the price of the cloud server",
-        "It decides the app's colors",
-        "It doesn't matter until the end"
-       ],
-       "a": 0,
-       "why": "The kind of answer shapes the whole build."
+       "a": 3,
+       "why": "Labels decide between supervised and the rest."
       }
      ],
      "cards": [
       [
-       "Supervised learning",
-       "Learning from examples that have the right answer attached."
+       "labels",
+       "The examples come with answers, called labels."
       ],
       [
-       "Classification",
-       "Predicting a category: spam/not spam, hot/cold lead."
+       "clustering",
+       "The examples have no labels."
       ],
       [
-       "Regression",
-       "Predicting a number: price, days, dollars."
-      ],
-      [
-       "Label",
-       "The right answer attached to a training example."
-      ],
-      [
-       "Multi-class",
-       "Classification with more than two categories."
+       "agent",
+       "An agent (the learner) acts in a setting and gets a reward or penalty for what it does."
       ]
      ],
-     "exam": {
-      "comp": "Competency 1: types of machine learning, supervised (classification and regression)",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): supervised learning; choosing classification vs. regression for a use case",
-      "tip": "Look at the answer's type: a category means classification, a number means regression."
-     },
-     "teacher": {
-      "notes": [
-       "Rapid-fire: read business questions aloud; students hold up C or R.",
-       "Toggle Problem type in Playground on the projector.",
-       "Point out that \"how good is this lead\" is ambiguous on purpose."
-      ]
-     }
-    },
-    {
-     "id": "2-3",
-     "t": "Unsupervised learning: clustering and patterns",
-     "skill": "Data",
-     "lanes": [
-      "A",
-      "L"
-     ],
-     "mins": 30,
-     "links": [
-      {
-       "c": "cai2100c",
-       "u": "paradigms",
-       "code": "CAI 2100C",
-       "t": "Learning paradigms (Summer)"
-      }
-     ],
-     "why": "Lots of clients have tons of data and <b>no labels</b>: no one ever marked which customers are \"investors\" or which listings are \"luxury.\" Unsupervised learning finds those groups for you, and it's often the fastest way to give a client an \"oh wow\" insight in week one.",
-     "learn": [
-      {
-       "h": "No answer key",
-       "p": [
-        "<b>Unsupervised learning</b> works on data with no labels. Instead of learning to predict a known answer, the model looks for structure: groups, patterns and oddballs."
-       ]
-      },
-      {
-       "h": "Clustering",
-       "p": [
-        "<b>Clustering</b> sorts examples into groups (<b>clusters</b>) so that members of a group are similar to each other and different from other groups.",
-        "A popular method is <b>k-means</b>: you pick how many groups you want (k), the computer drops k center points, assigns every example to its nearest center, moves each center to the middle of its group, and repeats until things settle."
-       ]
-      },
-      {
-       "h": "Other unsupervised jobs",
-       "list": [
-        "<b>Anomaly detection</b>: spot the weird ones, like a fraudulent card swipe or a sensor going haywire.",
-        "<b>Pattern mining</b>: \"people who view waterfront condos also view boat slips.\""
-       ],
-       "p": [
-        "The catch: the model finds groups, but a <b>human names them</b>. The computer says \"cluster 3.\" You look inside and realize it's \"out-of-state investors.\""
-       ]
-      }
-     ],
-     "analogy": "Music. Dump 500 songs into a folder with no genre tags. Listening, you'd naturally pile them up: these share a beat and tempo, these all have horns, these are slow and acoustic. You found the genres without anyone telling you. That's clustering. Naming the piles \"trap,\" \"salsa\" and \"R&B\" is the human part.",
-     "worked": {
-      "setup": "A brokerage has 3,000 past buyers in their CRM, with budget, how fast they closed, cash vs. loan, and zip code searched. No one ever labeled buyer types.",
-      "steps": [
-       {
-        "do": "Choose a few features: budget, days to close, cash or loan, number of homes viewed.",
-        "why": "Clustering groups by what you feed it, so pick details that matter to the business."
-       },
-       {
-        "do": "Run k-means with k = 4.",
-        "why": "Four groups is a manageable number for a sales team to act on. You can try 3 and 5 too."
-       },
-       {
-        "do": "Look inside each cluster and describe it.",
-        "why": "The model only gives numbers. A human turns them into meaning."
-       },
-       {
-        "do": "Name them: \"fast cash investors,\" \"first-time buyers,\" \"luxury browsers,\" \"relocating families.\"",
-        "why": "Names make the groups usable by agents."
-       },
-       {
-        "do": "Give each group its own follow-up script.",
-        "why": "The insight only matters if it changes what people do."
-       }
-      ],
-      "result": "The team now treats a cash investor differently from a first-time buyer, without anyone hand-labeling 3,000 records."
-     },
-     "lab": {
-      "tool": "Visualizing K-Means Clustering (Naftali Harris)",
-      "u": "https://www.naftaliharris.com/blog/visualizing-k-means-clustering/",
-      "mins": 15,
-      "steps": [
-       "Open the page and scroll to the interactive demo.",
-       "Choose <b>Randomly</b> for the centroids and a dataset like <b>Gaussian Mixture</b>.",
-       "Click <b>Add Centroid</b> until you have 3, then press <b>Go</b> / update step by step. Watch dots change color and centers move.",
-       "Try the <b>Smiley Face</b> or another odd shape. Notice where k-means does a bad job.",
-       "Write down: what is one thing k-means can't figure out on its own?"
-      ],
-      "check": "You watched centers move until the groups settled, and you noticed that you had to choose k yourself, and that odd shapes can fool it."
-     },
      "best": {
-      "t": "Elements of AI · Chapter 4: Machine learning (unsupervised section)",
-      "u": "https://www.elementsofai.com/",
-      "by": "University of Helsinki & MinnaLearn",
-      "date": "checked Dec 2026",
-      "mins": 30,
+      "t": "The types of machine learning",
+      "u": "https://course.elementsofai.com/4/1",
+      "by": "Elements of AI (Univ. of Helsinki)",
       "tag": "Free",
-      "s": "Clear explanation of supervised vs. unsupervised learning with everyday examples."
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "Marketing says: \"We blast the same email to everyone. Can AI help?\"",
-      "you": [
-       "Cluster past buyers and leads into 3 to 5 groups.",
-       "Sit with marketing to name each group and write one message per group.",
-       "Measure open and reply rates per group against the old blast."
-      ],
-      "say": "Let's let the data show us your natural customer groups. Then your team names them, and we send each group something that actually fits them."
-     },
-     "explain": "Explain clustering to a store owner using their own customers, and say what part the computer does and what part a person does.",
-     "quiz": [
-      {
-       "q": "Unsupervised learning works with…",
-       "o": [
-        "Data that has no labels",
-        "Only labeled data",
-        "Only images",
-        "Rewards and penalties"
-       ],
-       "a": 0,
-       "why": "No answer key: the model looks for structure."
-      },
-      {
-       "q": "Grouping similar customers together is called…",
-       "o": [
-        "Clustering",
-        "Regression",
-        "Classification",
-        "Inference"
-       ],
-       "a": 0,
-       "why": "Clustering finds groups."
-      },
-      {
-       "q": "In k-means, the \"k\" is…",
-       "o": [
-        "The number of groups you ask for",
-        "The number of columns",
-        "The error rate",
-        "The learning speed"
-       ],
-       "a": 0,
-       "why": "You choose k; the algorithm finds that many groups."
-      },
-      {
-       "q": "After clustering, who names the groups?",
-       "o": [
-        "A human who looks inside each group",
-        "The model, automatically",
-        "The cloud provider",
-        "Nobody needs to"
-       ],
-       "a": 0,
-       "why": "The model says \"cluster 3.\" People give it meaning."
-      },
-      {
-       "q": "Spotting a fraudulent card swipe among millions of normal ones is…",
-       "o": [
-        "Anomaly detection",
-        "Regression",
-        "Speech recognition",
-        "Data cleaning"
-       ],
-       "a": 0,
-       "why": "Finding the oddballs is anomaly detection."
-      },
-      {
-       "q": "A client has 3,000 buyers and no \"buyer type\" column. Best first approach?",
-       "o": [
-        "Cluster them and have the team name the groups",
-        "Train a classifier on the missing labels",
-        "Wait until someone labels them all",
-        "Use regression"
-       ],
-       "a": 0,
-       "why": "No labels means unsupervised is the fit."
-      },
-      {
-       "q": "Which is a weakness of k-means?",
-       "o": [
-        "You must choose k, and odd-shaped groups can fool it",
-        "It needs labels",
-        "It only works on text",
-        "It never finishes"
-       ],
-       "a": 0,
-       "why": "Choosing k and handling weird shapes are its known limits."
-      },
-      {
-       "q": "Sorting 500 untagged songs into piles by how they sound is like…",
-       "o": [
-        "Clustering",
-        "Regression",
-        "Grounding",
-        "Inference"
-       ],
-       "a": 0,
-       "why": "You found groups with no labels."
-      },
-      {
-       "q": "Why does clustering often impress clients early?",
-       "o": [
-        "It surfaces groups they didn't know they had, from data they already own",
-        "It's always 100% accurate",
-        "It needs no data",
-        "It replaces their sales team"
-       ],
-       "a": 0,
-       "why": "Fast insight from existing data builds trust."
-      }
-     ],
-     "cards": [
-      [
-       "Unsupervised learning",
-       "Finding structure in data with no labels."
-      ],
-      [
-       "Clustering",
-       "Sorting examples into groups of similar items."
-      ],
-      [
-       "k-means",
-       "Pick k centers; assign points to the nearest; move centers; repeat."
-      ],
-      [
-       "Anomaly detection",
-       "Spotting the unusual ones, like fraud."
-      ],
-      [
-       "Cluster",
-       "One group found by clustering. A human names it."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1: types of machine learning, unsupervised learning",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): unsupervised learning and common use cases (segmentation, anomaly detection)",
-      "tip": "\"Customer segmentation\" with no labels = clustering. \"Fraud\" or \"unusual\" = anomaly detection."
-     },
-     "teacher": {
-      "notes": [
-       "Pour a bag of mixed candy on a table and have groups cluster it with no instructions.",
-       "Run the k-means demo on the projector, one step at a time.",
-       "Have students name clusters from a printed table of numbers."
-      ]
-     }
+     "refresh": "cai1001c.paradigms"
     },
     {
-     "id": "2-4",
-     "t": "Reinforcement learning: learning by reward (preview)",
+     "id": "1-6",
+     "t": "Digital literacy: judging sources and AI output",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
      "lanes": [
+      "L",
       "A"
      ],
      "mins": 25,
-     "links": [
-      {
-       "u": "robots",
-       "t": "Unit 7: Robots, RL & self-driving"
-      }
-     ],
-     "why": "<b>Reinforcement learning</b> is how AI learned to beat world champions at Go, how robots learn to walk, and part of how chatbots learned to be helpful. You'll go deep in Unit 7. Here you get the core idea so you can recognize it when a client or interviewer brings it up.",
+     "img": "media/lesson-cai1001c-1-6.jpg",
+     "imgAlt": "A brass magnifying glass over a printed page on a walnut desk",
+     "why": "A chatbot hands you a confident paragraph with a statistic. A client will paste it into a report. If you cannot check it, you pass along errors.",
      "learn": [
       {
-       "h": "Learning by trial and error",
+       "h": "AI can sound sure and be wrong",
        "p": [
-        "In <b>reinforcement learning (RL)</b>, an <b>agent</b> (the learner) takes <b>actions</b> in an <b>environment</b> (its world) and gets a <b>reward</b> (a score, positive or negative) for each result. Over many tries, it learns which actions lead to the biggest total reward.",
-        "There's no answer key like in supervised learning. There's only a score, often delayed: a chess move might only pay off 30 moves later."
+        "A language model produces likely-sounding text. Sometimes it states a false fact or invents a source. This is called a <b>hallucination</b>."
        ]
       },
       {
-       "h": "Explore vs. exploit",
-       "p": [
-        "The agent always faces one choice: <b>exploit</b> (do what has worked so far) or <b>explore</b> (try something new that might be better). Too much exploiting and it gets stuck; too much exploring and it never cashes in."
-       ]
-      },
-      {
-       "h": "Where RL shows up",
+       "h": "A quick check routine",
        "list": [
-        "Game-playing AI (AlphaGo).",
-        "Robots learning to walk or grab.",
-        "<b>RLHF</b> (reinforcement learning from human feedback): people rate chatbot answers, and the model is tuned toward answers people prefer.",
-        "Recommendation systems that learn from what you click."
+        "<b>Who</b> is the source, and why would they know?",
+        "<b>When</b> was it published? Is it still current?",
+        "<b>Evidence:</b> can I find the same fact somewhere reliable?",
+        "<b>Check the links.</b> Does the cited page really exist and say that?"
+       ]
+      },
+      {
+       "h": "Data sources",
+       "p": [
+        "Devices that sense and send data over the internet, called the <b>Internet of Things (IoT)</b>, now produce huge amounts of data. More data is not always better data. Ask where it came from and who is missing from it."
        ]
       }
      ],
-     "analogy": "Learning to scalp. Every trade is an action, the market is the environment, and your P&L is the reward. Over hundreds of trades you learn which setups pay. Sticking only with your one favorite setup is <b>exploiting</b>; testing a new setup with small size is <b>exploring</b>. The best traders balance both, and so does a good RL agent.",
      "worked": {
-      "setup": "A brokerage's website shows each visitor 3 featured listings. Can it learn which to show?",
+      "setup": "A chatbot says \"73 percent of small shops use AI\" and cites a report.",
       "steps": [
        {
-        "do": "<b>Agent:</b> the website's recommender. <b>Action:</b> which 3 listings to show.",
-        "why": "Naming the agent and actions is step one of any RL problem."
+        "do": "Search for the report title.",
+        "why": "Invented sources often do not exist."
        },
        {
-        "do": "<b>Reward:</b> +1 if the visitor clicks, +10 if they book a showing.",
-        "why": "The reward must match what the business actually wants: showings, not just clicks."
+        "do": "If it exists, open it and find the number.",
+        "why": "The number may be different or out of context."
        },
        {
-        "do": "Mostly show what's worked (exploit), but sometimes show something new (explore).",
-        "why": "Otherwise new listings never get a chance to prove themselves."
-       },
-       {
-        "do": "Watch for reward hacking: if clicks were the only reward, it might learn to show flashy but overpriced homes.",
-        "why": "RL chases exactly the score you give it, even in ways you didn't intend."
+        "do": "If you cannot confirm it, leave it out or label it unverified.",
+        "why": "Unchecked claims damage trust."
        }
-      ],
-      "result": "A clear picture of RL, plus the classic warning: design the reward carefully."
+      ]
      },
-     "lab": {
-      "tool": "REINFORCEjs GridWorld (Andrej Karpathy, Stanford)",
-      "u": "https://cs.stanford.edu/people/karpathy/reinforcejs/gridworld_td.html",
-      "mins": 15,
-      "steps": [
-       "Open the GridWorld page. The agent starts in a corner and the green square is the reward.",
-       "Press <b>Toggle TD Learning</b> (or the run button) and watch the agent wander at first.",
-       "Watch the arrows: over time they start pointing toward the reward. That's the learned strategy.",
-       "Find the <b>epsilon</b> setting (how often it explores). Turn it way up, then way down, and watch what changes.",
-       "Write: what did the agent do when exploring was very low?"
+     "turn": {
+      "q": "What do we call a confident false statement produced by an AI model? (one word)",
+      "a": [
+       "hallucination"
       ],
-      "check": "You saw random wandering turn into a direct path, and you can explain explore vs. exploit using what epsilon did."
+      "hint": "It starts with h.",
+      "sol": "A hallucination."
      },
+     "field": {
+      "client": "In client work",
+      "ask": "Every FDE deliverable gets an accuracy pass. Say how you verified numbers in the handoff so the client knows what to trust."
+     },
+     "quiz": [
+      {
+       "q": "A hallucination is:",
+       "o": [
+        "A slow computer",
+        "A false statement the model presents as fact",
+        "A kind of chart",
+        "A security patch"
+       ],
+       "a": 1,
+       "why": "The model can produce likely-sounding but wrong content."
+      },
+      {
+       "q": "What should you do with a statistic from a chatbot?",
+       "o": [
+        "Find the original source before using it",
+        "Use it as is",
+        "Round it up",
+        "Ask the chatbot to agree"
+       ],
+       "a": 0,
+       "why": "Chatbots can invent numbers and sources."
+      },
+      {
+       "q": "IoT stands for:",
+       "o": [
+        "Input Output Table",
+        "Index of Tools",
+        "Intelligent Online Test",
+        "Internet of Things"
+       ],
+       "a": 3,
+       "why": "Connected sensors and devices that send data."
+      },
+      {
+       "q": "More data always means better results.",
+       "o": [
+        "True always",
+        "True only on Mondays",
+        "False, quality and coverage matter",
+        "False, data is useless"
+       ],
+       "a": 2,
+       "why": "Biased or messy data gives biased or messy models."
+      },
+      {
+       "q": "Which is a source check?",
+       "o": [
+        "How long the title is",
+        "Who published it and when",
+        "The font",
+        "The page color"
+       ],
+       "a": 1,
+       "why": "Source and date are basic credibility checks."
+      }
+     ],
+     "cards": [
+      [
+       "hallucination",
+       "A language model produces likely-sounding text."
+      ],
+      [
+       "Who",
+       "Who is the source, and why would they know?"
+      ],
+      [
+       "When",
+       "When was it published? Is it still current?"
+      ],
+      [
+       "Evidence:",
+       "can I find the same fact somewhere reliable?"
+      ],
+      [
+       "Check the links.",
+       "Check the links."
+      ]
+     ],
      "best": {
-      "t": "CS50's Introduction to AI with Python · Lecture 4: Learning (reinforcement learning section)",
-      "u": "https://cs50.harvard.edu/ai/",
-      "by": "Brian Yu, Harvard University",
-      "date": "checked Dec 2026",
-      "mins": 30,
+      "t": "Intro to Lateral Reading",
+      "u": "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+      "by": "Stanford Civic Online Reasoning",
       "tag": "Free",
-      "s": "A clear lecture on agents, rewards and Q-learning, with Python code you'll use in Unit 7."
+      "s": "Exact page for this topic.",
+      "mins": 15
      },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "A vendor pitches them \"self-learning AI that optimizes your ads by reward.\"",
-      "you": [
-       "Ask the vendor what the reward is: clicks, leads or closed deals?",
-       "Warn that if the reward is clicks, it may optimize for clicks that never buy.",
-       "Ask how much budget goes to exploring vs. proven ads."
-      ],
-      "say": "These systems chase whatever score you give them. Let's make sure the score is closed deals or booked showings, not just clicks."
-     },
-     "explain": "Explain reinforcement learning using a dog learning tricks or your own trading, and name the agent, action, environment and reward.",
-     "quiz": [
-      {
-       "q": "In RL, the learner is called the…",
-       "o": [
-        "Agent",
-        "Label",
-        "Cluster",
-        "Feature"
-       ],
-       "a": 0,
-       "why": "The agent acts and learns."
-      },
-      {
-       "q": "RL learns mainly from…",
-       "o": [
-        "Rewards and penalties over many tries",
-        "An answer key for every example",
-        "Grouping data with no labels",
-        "Reading documents"
-       ],
-       "a": 0,
-       "why": "Trial, error and a score."
-      },
-      {
-       "q": "Trying a new strategy that might be better is called…",
-       "o": [
-        "Exploring",
-        "Exploiting",
-        "Inference",
-        "Labeling"
-       ],
-       "a": 0,
-       "why": "Explore = try something new. Exploit = repeat what works."
-      },
-      {
-       "q": "AlphaGo learning to beat a world champion is an example of…",
-       "o": [
-        "Reinforcement learning",
-        "Unsupervised clustering",
-        "Data cleaning",
-        "Rules-based AI only"
-       ],
-       "a": 0,
-       "why": "It learned from rewards over millions of games."
-      },
-      {
-       "q": "RLHF means…",
-       "o": [
-        "People rate model answers and the model is tuned toward preferred ones",
-        "Robots learning to walk",
-        "Reading handwriting",
-        "Cleaning human data"
-       ],
-       "a": 0,
-       "why": "Reinforcement learning from human feedback."
-      },
-      {
-       "q": "An ad system rewarded only for clicks starts promoting flashy, overpriced homes. This is…",
-       "o": [
-        "A badly designed reward (reward hacking)",
-        "Perfect behavior",
-        "Overfitting a regression",
-        "A hallucination"
-       ],
-       "a": 0,
-       "why": "RL chases the exact score you give it."
-      },
-      {
-       "q": "Why is RL's reward often \"delayed\"?",
-       "o": [
-        "An action might only pay off many steps later",
-        "The internet is slow",
-        "Rewards are paid monthly",
-        "The model is lazy"
-       ],
-       "a": 0,
-       "why": "Like a chess move that matters 30 moves later."
-      },
-      {
-       "q": "In the trading analogy, your P&L is the…",
-       "o": [
-        "Reward",
-        "Agent",
-        "Feature",
-        "Label"
-       ],
-       "a": 0,
-       "why": "It scores how your actions turned out."
-      },
-      {
-       "q": "If an agent only ever exploits, it may…",
-       "o": [
-        "Get stuck on an okay strategy and never find a better one",
-        "Learn faster forever",
-        "Need labeled data",
-        "Stop working entirely"
-       ],
-       "a": 0,
-       "why": "Without exploring, better options stay hidden."
-      }
-     ],
-     "cards": [
-      [
-       "Reinforcement learning (RL)",
-       "Learning by trial, error and rewards."
-      ],
-      [
-       "Agent",
-       "The learner that takes actions."
-      ],
-      [
-       "Environment",
-       "The world the agent acts in."
-      ],
-      [
-       "Reward",
-       "The score for an action's result."
-      ],
-      [
-       "Explore vs. exploit",
-       "Try something new vs. repeat what works."
-      ],
-      [
-       "RLHF",
-       "Tuning a model with people's ratings of its answers."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1 and 7: types of machine learning; reinforcement learning (full depth in Unit 7)",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): reinforcement learning; Domain 3: RLHF as a way to tune models",
-      "tip": "Words like \"reward,\" \"agent\" and \"trial and error\" mean RL."
-     },
-     "teacher": {
-      "notes": [
-       "Play \"hot and cold\": one student finds a hidden object guided only by warmer/colder.",
-       "Run GridWorld and change epsilon live.",
-       "Discuss a reward that backfires."
-      ]
-     }
-    },
-    {
-     "id": "2-5",
-     "t": "Neural networks: neurons, layers and weights",
-     "skill": "Applied AI",
-     "lanes": [
-      "A"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "mad2104",
-       "u": "matrix",
-       "code": "MAD 2104",
-       "t": "Vectors & matrices (Spring 2028)"
-      }
-     ],
-     "why": "Neural networks power almost every headline AI: image recognition, voice, chatbots. You don't need the math yet, but you do need a clear picture of what's inside, so \"it's a neural network\" never sounds like magic to you or to a client.",
-     "learn": [
-      {
-       "h": "A neuron is tiny math",
-       "p": [
-        "A <b>neuron</b> takes some numbers in, multiplies each by a <b>weight</b> (how much it matters), adds them up, adds a <b>bias</b> (a nudge), and passes the result through an <b>activation function</b> that decides how strongly it \"fires.\"",
-        "One neuron is dumb. Thousands working together are not."
-       ]
-      },
-      {
-       "h": "Layers",
-       "list": [
-        "<b>Input layer</b>: the raw data, like the pixels of a photo.",
-        "<b>Hidden layers</b>: neurons that build up patterns. Early layers spot simple things (edges); later layers combine them into bigger things (eyes, then faces).",
-        "<b>Output layer</b>: the answer, like \"93% cat, 7% dog.\""
-       ],
-       "p": [
-        "\"<b>Deep</b>\" learning just means many hidden layers."
-       ]
-      },
-      {
-       "h": "Weights are what gets learned",
-       "p": [
-        "A network's knowledge lives in its <b>weights</b>. Training (next lesson) is the process of adjusting millions or billions of them until the outputs come out right. When you hear a model has \"70 billion <b>parameters</b>,\" that mostly means 70 billion weights."
-       ]
-      }
-     ],
-     "analogy": "A mixing board. Each input is a track (vocals, drums, bass). Each fader is a <b>weight</b>: how loud that track is in the mix. The bias is the master gain. Stack several mixing boards, each feeding the next, and you can shape a very complex sound. Training is an engineer adjusting thousands of faders until the final mix sounds right.",
-     "worked": {
-      "setup": "One neuron decides whether a lead is \"hot.\" Inputs: visited the site 5 times, opened 3 emails, budget $600K.",
-      "steps": [
-       {
-        "do": "Weights: visits × 0.4, emails × 0.3, budget (in $100Ks) × 0.2.",
-        "why": "Weights say how much each input matters. Here visits matter most."
-       },
-       {
-        "do": "Multiply and add: 5×0.4 + 3×0.3 + 6×0.2 = 2.0 + 0.9 + 1.2 = <b>4.1</b>.",
-        "why": "That's the weighted sum, the neuron's raw signal."
-       },
-       {
-        "do": "Add the bias of −3: 4.1 − 3 = <b>1.1</b>.",
-        "why": "The bias sets how high the bar is before the neuron fires."
-       },
-       {
-        "do": "Activation: if the result is above 0, fire (\"hot\"). 1.1 > 0, so <b>hot</b>.",
-        "why": "The activation turns the signal into a decision."
-       },
-       {
-        "do": "In a real network, training would find these weights and bias from data, not us guessing.",
-        "why": "That's the whole point of learning."
-       }
-      ],
-      "result": "You just ran a neuron by hand. A network is thousands of these, layer after layer."
-     },
-     "lab": {
-      "tool": "TensorFlow Playground",
-      "u": "https://playground.tensorflow.org/",
-      "mins": 15,
-      "steps": [
-       "Pick the <b>circle</b> dataset. Set 1 hidden layer with 4 neurons.",
-       "Press play and let it train until the circle is separated.",
-       "Hover over each hidden neuron: its little picture shows the simple pattern it learned (usually a straight-line split).",
-       "Hover over the lines between neurons. Thicker lines are bigger weights; blue and orange show positive and negative.",
-       "Click a line and type a new weight. Watch the output change."
-      ],
-      "check": "You can explain that each neuron learned a simple split, and the output combined them into a circle."
-     },
-     "best": {
-      "t": "But what is a neural network? (Chapter 1)",
-      "u": "https://www.3blue1brown.com/topics/neural-networks",
-      "by": "Grant Sanderson, 3Blue1Brown",
-      "date": "checked Dec 2026",
-      "mins": 20,
-      "tag": "Free video",
-      "s": "The best animated explanation of neurons, layers and weights anywhere."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner asks: \"Our vendor says their AI is a 'deep neural network.' Should I be impressed?\"",
-      "you": [
-       "Explain in one line what a neural network is.",
-       "Point out that \"deep neural network\" describes the engine, not whether it solves their problem.",
-       "Ask the vendor for results on data like theirs."
-      ],
-      "say": "It means the model is built from many layers of simple math units. That's normal for modern AI, not special. What matters is how well it works on your listings, so let's ask them for proof on data like yours."
-     },
-     "explain": "Explain what a neural network is, and what \"weights\" are, to a musician using a mixing board, or to a trader using a checklist.",
-     "quiz": [
-      {
-       "q": "In a neural network, a <b>weight</b> is…",
-       "o": [
-        "How much an input matters to a neuron",
-        "How heavy the server is",
-        "The final answer",
-        "The number of layers"
-       ],
-       "a": 0,
-       "why": "Weights scale each input's importance."
-      },
-      {
-       "q": "\"Deep\" learning means the network has…",
-       "o": [
-        "Many hidden layers",
-        "A lot of data",
-        "A big screen",
-        "Only one neuron"
-       ],
-       "a": 0,
-       "why": "Depth = number of layers."
-      },
-      {
-       "q": "Where does a trained network's \"knowledge\" live?",
-       "o": [
-        "In its weights (parameters)",
-        "In the input data",
-        "In the activation function's name",
-        "In the output layer's color"
-       ],
-       "a": 0,
-       "why": "Training sets the weights; that's what it learned."
-      },
-      {
-       "q": "In an image network, early layers usually detect…",
-       "o": [
-        "Simple patterns like edges",
-        "Whole faces",
-        "The final label",
-        "Nothing until the end"
-       ],
-       "a": 0,
-       "why": "Simple patterns first, combined into bigger ones later."
-      },
-      {
-       "q": "A neuron computes 5×0.4 + 3×0.3 = 2.9, then adds a bias of −3. The result is…",
-       "o": [
-        "−0.1",
-        "5.9",
-        "2.9",
-        "0.1"
-       ],
-       "a": 0,
-       "why": "2.9 − 3 = −0.1."
-      },
-      {
-       "q": "If the activation fires only above 0, a neuron with −0.1…",
-       "o": [
-        "Does not fire",
-        "Fires",
-        "Crashes",
-        "Becomes a weight"
-       ],
-       "a": 0,
-       "why": "−0.1 is not above 0."
-      },
-      {
-       "q": "\"70 billion parameters\" mostly refers to…",
-       "o": [
-        "70 billion weights in the model",
-        "70 billion users",
-        "70 billion training files",
-        "70 billion layers"
-       ],
-       "a": 0,
-       "why": "Parameters are mostly the weights."
-      },
-      {
-       "q": "The output layer of a photo classifier gives…",
-       "o": [
-        "The answer, like 93% cat and 7% dog",
-        "Raw pixels",
-        "The training data",
-        "Edges only"
-       ],
-       "a": 0,
-       "why": "The last layer turns patterns into a prediction."
-      },
-      {
-       "q": "A vendor says \"deep neural network.\" The best FDE response is…",
-       "o": [
-        "Ask for results on data like the client's",
-        "Buy it, since deep means better",
-        "Refuse all neural networks",
-        "Ask how many layers it has, then decide"
-       ],
-       "a": 0,
-       "why": "The engine type doesn't prove it solves the problem."
-      }
-     ],
-     "cards": [
-      [
-       "Neuron",
-       "Tiny math: weighted inputs added up, plus a bias, then an activation."
-      ],
-      [
-       "Weight",
-       "How much an input matters. What training adjusts."
-      ],
-      [
-       "Bias",
-       "A nudge that sets how easily a neuron fires."
-      ],
-      [
-       "Activation function",
-       "Decides how strongly a neuron fires."
-      ],
-      [
-       "Hidden layer",
-       "Layers between input and output that build up patterns."
-      ],
-      [
-       "Parameters",
-       "A model's learned numbers, mostly weights."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1 and 4: neural networks and how they classify",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): deep learning and neural networks; Domain 2: model size and parameters",
-      "tip": "Parameters ≈ weights. Deep = many layers."
-     },
-     "teacher": {
-      "notes": [
-       "Do the hand-calculated neuron on the board, then change one weight and redo it.",
-       "Show 3Blue1Brown's first 5 minutes.",
-       "Let students edit a weight in Playground."
-      ]
-     }
-    },
-    {
-     "id": "2-6",
-     "t": "How networks learn: loss, gradient descent and overfitting",
-     "skill": "Applied AI",
-     "lanes": [
-      "A",
-      "L"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "mac1105",
-       "u": "functions",
-       "code": "MAC 1105",
-       "t": "Functions & graphs: slope (Summer)"
-      },
-      {
-       "c": "cai2100c",
-       "u": "eval",
-       "code": "CAI 2100C",
-       "t": "Evaluation & deployment (Summer)"
-      }
-     ],
-     "why": "When a client's model looks amazing in the demo and falls apart in real life, the cause is almost always <b>overfitting</b>. Knowing how models learn, and how they fool you, is what separates an FDE who ships working systems from one who ships impressive demos.",
-     "learn": [
-      {
-       "h": "Loss: how wrong is it?",
-       "p": [
-        "A <b>loss function</b> gives one number for how wrong the model's predictions are right now. High loss = very wrong. Training is all about pushing that number down."
-       ]
-      },
-      {
-       "h": "Gradient descent: walking downhill",
-       "p": [
-        "Picture the loss as a hilly landscape and the model standing somewhere on it. <b>Gradient descent</b> checks which direction is downhill (the <b>gradient</b>, or slope) and takes a small step that way, over and over, until it reaches a low spot.",
-        "The size of each step is the <b>learning rate</b>. Too big and it overshoots the valley; too small and it takes forever. One full pass through the training data is an <b>epoch</b>."
-       ]
-      },
-      {
-       "h": "Overfitting vs. underfitting",
-       "list": [
-        "<b>Overfitting</b>: the model memorizes the training data, including its noise, and fails on new data. Great test scores on old data, bad in real life.",
-        "<b>Underfitting</b>: the model is too simple to catch the real pattern. Bad everywhere.",
-        "The fix starts with a <b>test set</b>: data held back from training. Watch training loss and test loss together. If training loss keeps dropping while test loss starts rising, it's overfitting."
-       ]
-      }
-     ],
-     "analogy": "Backtesting a trading strategy. Tweak your rules until they would have nailed every trade last year, and you've probably <b>overfit</b>: your rules memorized last year's noise. Run it live this year and it bleeds. Real traders hold out data they never tuned on (a <b>test set</b>) and forward-test before risking money. Same discipline for ML.",
-     "worked": {
-      "setup": "You train a model to predict which leads will close. Here's what the numbers do over training.",
-      "steps": [
-       {
-        "do": "Epochs 1 to 10: training loss and test loss both drop.",
-        "why": "The model is learning real patterns that work on new data too."
-       },
-       {
-        "do": "Epochs 10 to 30: training loss keeps dropping, but test loss flattens, then rises.",
-        "why": "It has started memorizing quirks of the training leads that don't hold for new ones."
-       },
-       {
-        "do": "Stop around epoch 10 (this is called <b>early stopping</b>).",
-        "why": "That's where the model was best on data it hadn't seen."
-       },
-       {
-        "do": "Other fixes: more data, a simpler model, or fewer features.",
-        "why": "Each makes memorizing harder and real patterns easier to find."
-       },
-       {
-        "do": "Report the <b>test</b> score to the client, never the training score.",
-        "why": "The test score is the honest preview of real-life performance."
-       }
-      ],
-      "result": "You shipped the epoch-10 model, and you can tell the client honestly how it should perform on next month's leads."
-     },
-     "lab": {
-      "tool": "TensorFlow Playground",
-      "u": "https://playground.tensorflow.org/",
-      "mins": 20,
-      "steps": [
-       "Pick the two-blob dataset. Set <b>Noise</b> to 50 and <b>Ratio of training to test data</b> to 10%.",
-       "Build a big network: 4 hidden layers of 8 neurons.",
-       "Press play and watch the two loss numbers (top right): <b>Training loss</b> and <b>Test loss</b>.",
-       "Let it run a while. See the decision boundary get weird and squiggly around single dots, and test loss creep up.",
-       "Now try a small network (1 layer, 2 neurons) on the same data and compare the test loss.",
-       "Bonus: set the learning rate to 3 or 10 and watch it bounce around."
-      ],
-      "check": "You saw the big network's test loss end higher than the small network's, even though its training loss was lower. That's overfitting with your own eyes."
-     },
-     "best": {
-      "t": "Gradient descent, how neural networks learn (Chapter 2)",
-      "u": "https://www.3blue1brown.com/topics/neural-networks",
-      "by": "Grant Sanderson, 3Blue1Brown",
-      "date": "checked Dec 2026",
-      "mins": 21,
-      "tag": "Free video",
-      "s": "The clearest visual explanation of loss and gradient descent there is."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "A vendor shows a lead model that's \"99% accurate.\" The owner is ready to sign.",
-      "you": [
-       "Ask: 99% on what data? Training data or a held-out test set?",
-       "Ask for results on the brokerage's own recent leads the model never saw.",
-       "Suggest a 30-day trial scored on new leads before signing."
-      ],
-      "say": "99% on data it trained on doesn't tell us much. Let's see how it does on your last month of leads it's never seen. That's the number that matters."
-     },
-     "explain": "Explain overfitting to a trader using backtesting, then give two ways to catch or prevent it.",
-     "quiz": [
-      {
-       "q": "A <b>loss function</b> measures…",
-       "o": [
-        "How wrong the model's predictions are",
-        "How fast the server is",
-        "How many layers there are",
-        "How much the data costs"
-       ],
-       "a": 0,
-       "why": "Lower loss = less wrong."
-      },
-      {
-       "q": "Gradient descent improves a model by…",
-       "o": [
-        "Taking small steps in the direction that lowers the loss",
-        "Adding random layers",
-        "Deleting bad data",
-        "Asking a human each step"
-       ],
-       "a": 0,
-       "why": "It walks downhill on the loss landscape."
-      },
-      {
-       "q": "The <b>learning rate</b> controls…",
-       "o": [
-        "How big each step of gradient descent is",
-        "How many users the model has",
-        "The number of features",
-        "How often data is backed up"
-       ],
-       "a": 0,
-       "why": "Too big overshoots, too small crawls."
-      },
-      {
-       "q": "Training loss keeps falling while test loss rises. This is…",
-       "o": [
-        "Overfitting",
-        "Underfitting",
-        "Perfect training",
-        "A data leak fix"
-       ],
-       "a": 0,
-       "why": "It's memorizing training quirks that don't generalize."
-      },
-      {
-       "q": "A model that does badly on both training and test data is…",
-       "o": [
-        "Underfitting: too simple",
-        "Overfitting",
-        "Ready to ship",
-        "Hallucinating"
-       ],
-       "a": 0,
-       "why": "Too simple to catch even the real pattern."
-      },
-      {
-       "q": "Which number should you report to a client?",
-       "o": [
-        "The score on held-out test data",
-        "The score on training data",
-        "The highest number you saw",
-        "The loss at epoch 1"
-       ],
-       "a": 0,
-       "why": "Test performance is the honest preview of real life."
-      },
-      {
-       "q": "Tweaking a trading strategy until it would have won every trade last year risks…",
-       "o": [
-        "Overfitting to last year's noise",
-        "Underfitting",
-        "A better live result",
-        "Nothing"
-       ],
-       "a": 0,
-       "why": "It memorized the past instead of learning a real edge."
-      },
-      {
-       "q": "Stopping training when test loss starts to rise is called…",
-       "o": [
-        "Early stopping",
-        "Gradient ascent",
-        "Clustering",
-        "Grounding"
-       ],
-       "a": 0,
-       "why": "You keep the model from the point it was best on new data."
-      },
-      {
-       "q": "Which helps reduce overfitting?",
-       "o": [
-        "More data or a simpler model",
-        "Training forever",
-        "Removing the test set",
-        "Raising the learning rate to 100"
-       ],
-       "a": 0,
-       "why": "Both make memorizing harder."
-      },
-      {
-       "q": "One full pass through all the training data is called an…",
-       "o": [
-        "Epoch",
-        "Agent",
-        "Anomaly",
-        "API"
-       ],
-       "a": 0,
-       "why": "Models usually train for many epochs."
-      }
-     ],
-     "cards": [
-      [
-       "Loss function",
-       "One number for how wrong the model is."
-      ],
-      [
-       "Gradient descent",
-       "Small steps downhill to lower the loss."
-      ],
-      [
-       "Learning rate",
-       "The size of each step."
-      ],
-      [
-       "Epoch",
-       "One full pass through the training data."
-      ],
-      [
-       "Overfitting",
-       "Memorizes training data, fails on new data."
-      ],
-      [
-       "Underfitting",
-       "Too simple, bad everywhere."
-      ],
-      [
-       "Early stopping",
-       "Stop training when test loss starts rising."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 1 and 4: how models are trained and evaluated",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): the ML development lifecycle, overfitting vs. underfitting, model evaluation",
-      "tip": "\"Performs well in training but poorly in production\" = overfitting. Every time."
-     },
-     "teacher": {
-      "notes": [
-       "Blindfolded \"walk downhill\" demo for gradient descent.",
-       "Backtest story: show a strategy that fit perfectly and failed live.",
-       "Run the overfitting Playground setup and have students predict the test loss before pressing play."
-      ]
-     }
+     "refresh": "cai1001c.literacy"
     }
    ]
   },
   {
    "id": "data",
-   "title": "Data Sets",
+   "title": "Data",
    "lanes": [
     "A",
     "S"
    ],
-   "sum": "Finding, cleaning, visualizing and preparing data to train a model.",
+   "sum": "Where data comes from, licenses and consent, cleaning with pandas, charts with matplotlib, and splitting data to train and test.",
    "learn": [
     {
-     "h": "Data is the fuel",
+     "h": "Data is the project",
      "p": [
-      "A model is only as good as its data. Garbage in, garbage out.",
-      "Data comes from databases, spreadsheets, sensors and <b>IoT</b> devices (internet-connected things like smart meters), public data sets, and APIs."
-     ]
-    },
-    {
-     "h": "Getting data ready",
-     "list": [
-      "<b>Clean</b>: fix missing values, typos, duplicates.",
-      "<b>Transform</b>: turn text or categories into numbers.",
-      "<b>Split</b>: hold some data back to test the model honestly."
-     ],
-     "ex": "Your trading journal: remove duplicate trades, fill in missing exit prices, turn \"long/short\" into 1/0, then hold back the last month to test."
-    },
-    {
-     "h": "Labels",
-     "p": [
-      "A <b>label</b> is the answer you want the model to learn, like \"spam/not spam\" or \"win/loss\". Labeled data is what supervised learning needs."
+      "Most time goes to getting, checking and cleaning data. Know where it came from, what the license allows, and who agreed to its use.",
+      "Always hold back data the model has never seen to test it honestly."
      ]
     }
    ],
    "terms": [
     [
-     "Data set",
-     "A collection of examples, usually a table."
+     "Records the business already keeps",
+     "sales, tickets, emails."
     ],
     [
-     "Feature",
-     "One input column, like price or volume."
+     "Sensors",
+     "door counters, temperature, GPS."
     ],
     [
-     "Label",
-     "The answer column the model learns to predict."
+     "Public dataset",
+     "Free data from places like Kaggle or government portals."
     ],
     [
-     "Data cleaning",
-     "Fixing missing, wrong or duplicate data."
+     "API",
+     "A service that sends data on request, usually JSON."
     ],
     [
-     "Train/test split",
-     "Keep some data hidden to test the model fairly."
+     "Missing values",
+     "fill them with a sensible value, or drop the row."
+    ],
+    [
+     "Duplicates",
+     "remove repeated rows."
+    ],
+    [
+     "Histogram",
+     "how values are spread."
+    ],
+    [
+     "Bar chart",
+     "compare categories."
     ]
    ],
-   "fde": "The first week at any client is \"where is your data and how messy is it?\" Spotting bad data early saves the whole project.",
+   "fde": "Most client AI problems are data problems first.",
    "res": [
     {
-     "t": "Kaggle Learn · Pandas",
-     "u": "https://www.kaggle.com/learn/pandas",
-     "s": "Load and clean tables in Python. You'll use this every class from here on.",
+     "t": "Datasets: data characteristics",
+     "u": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+     "s": "Google ML Crash Course",
      "tag": "Free"
     },
     {
-     "t": "Kaggle Datasets",
-     "u": "https://www.kaggle.com/datasets",
-     "s": "Thousands of free real data sets to practice on.",
+     "t": "About CC licenses",
+     "u": "https://creativecommons.org/cc-licenses/",
+     "s": "Creative Commons",
+     "tag": "Free"
+    },
+    {
+     "t": "Working with missing data: dropping",
+     "u": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "s": "pandas docs",
      "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "In a data set predicting if a trade wins, \"win/loss\" is the…",
+     "q": "A door counter that sends numbers to a server is an example of:",
      "o": [
-      "Label",
-      "Feature",
-      "Model",
-      "Server"
+      "Public data",
+      "IoT sensor data",
+      "Survey data",
+      "Unstructured text"
      ],
-     "a": 0,
-     "why": "The label is the answer the model learns to predict."
+     "a": 1,
+     "why": "Connected sensors produce IoT data."
     },
     {
-     "q": "Why hold back a test set?",
+     "q": "A dataset's <b>license</b> tells you…",
      "o": [
-      "To check the model on data it never saw",
-      "To make training faster",
-      "To hide data from the client",
-      "Because the cloud requires it"
+      "What you're allowed to do with it",
+      "How big it is",
+      "How old it is",
+      "Which model to use"
      ],
      "a": 0,
-     "why": "Testing on unseen data shows if the model really learned."
+     "why": "Licenses set the rules of use."
     },
     {
-     "q": "A smart thermostat sending readings to the cloud is an example of…",
+     "q": "What does drop_duplicates do?",
      "o": [
-      "An IoT data source",
-      "A neural network",
-      "A label",
-      "A test set"
+      "Deletes the file",
+      "Sorts columns",
+      "Adds a column",
+      "Removes repeated rows"
      ],
-     "a": 0,
-     "why": "IoT = internet-connected devices that produce data."
+     "a": 3,
+     "why": "It keeps one copy of identical rows."
     }
    ],
-   "teach": "Walk through how you would prepare your own trading journal so a model could learn from it.",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "3-1",
-     "t": "What data is: structured vs. unstructured, features and labels",
-     "skill": "Data",
+     "id": "2-1",
+     "t": "Where data comes from",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
       "A",
       "S"
      ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "cgs1540c",
-       "u": "basics",
-       "code": "CGS 1540C",
-       "t": "Database fundamentals (this semester)"
-      },
-      {
-       "h": "python-output.html#level-26",
-       "code": "COP 1047C",
-       "t": "Python dictionaries (your Python trainer)"
-      }
-     ],
-     "why": "Before any model, there's a data conversation: \"What do you have, and what shape is it in?\" Knowing the kinds of data on sight tells you in minutes whether a client's idea is a quick build or a six-month cleanup, and that changes your price and your timeline.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-2-1.jpg",
+     "imgAlt": "Brass filing drawers and a loose stack of paper receipts on a dark desk",
+     "why": "A gallery has years of paper receipts, a ticket scanner and a website. Before any model, you must know what data exists and whether it is usable.",
      "learn": [
       {
-       "h": "Structured vs. unstructured",
+       "h": "Common sources",
        "list": [
-        "<b>Structured data</b> lives in rows and columns with a fixed meaning: a spreadsheet of listings, a CRM table of leads, your trade log. Easy for models to use.",
-        "<b>Unstructured data</b> has no table shape: photos, emails, voice notes, PDFs, chat messages. It's most of the world's data, and it needs extra steps (or deep learning) before a model can use it.",
-        "<b>Semi-structured</b> data sits in between: JSON from an API has labels but not a strict table."
+        "<b>Records the business already keeps</b>: sales, tickets, emails.",
+        "<b>Sensors</b> (IoT): door counters, temperature, GPS.",
+        "<b>Public data</b>: government and research data sets you can download.",
+        "<b>Collected on purpose</b>: surveys and forms."
        ]
       },
       {
-       "h": "Kinds of columns",
+       "h": "Questions to ask of any data",
        "list": [
-        "<b>Numerical</b>: numbers you can do math on (price, square feet, days on market).",
-        "<b>Categorical</b>: a fixed set of options (zip code, property type, \"cash\" or \"loan\"). A zip code is a number on paper, but it's categorical: adding two zip codes means nothing.",
-        "<b>Text, dates, images</b>: each needs its own handling."
+        "Who or what is missing from it?",
+        "How old is it, and has the world changed?",
+        "Are we allowed to use it? (privacy and permission come first)"
        ]
       },
       {
-       "h": "Rows, features, labels",
+       "h": "Structured and unstructured",
        "p": [
-        "Each <b>row</b> is one example. Each <b>feature</b> is an input column. The <b>label</b> is the answer column you want to predict (from Unit 2). In Python, the standard tool for tables is <b>pandas</b>, a library that holds data in a table called a <b>DataFrame</b>."
+        "<b>Structured</b> data fits tidy rows and columns, like a sales table. <b>Unstructured</b> data does not, like emails, photos and recordings."
        ]
       }
      ],
-     "analogy": "Your kitchen. Structured data is the spice rack: every jar labeled, every spot fixed, grab what you need. Unstructured data is the grocery bags on the counter after a big shop: everything you need is in there, but you have to unpack and sort it before you can cook.",
      "worked": {
-      "setup": "A brokerage says \"we have tons of data.\" You sort what they have.",
+      "setup": "List data a gallery could use to predict visitors.",
       "steps": [
        {
-        "do": "CRM export of 12,000 leads with name, phone, source, budget, status → <b>structured</b>.",
-        "why": "Rows and columns with fixed meanings. Ready for modeling after cleanup."
+        "do": "Ticket scanner logs (structured).",
+        "why": "Rows with date, time, ticket type."
        },
        {
-        "do": "40,000 listing photos → <b>unstructured</b>.",
-        "why": "Pixels, no columns. You'd need a vision model to turn them into features like \"has pool.\""
+        "do": "Visitor survey free-text comments (unstructured).",
+        "why": "Needs language tools to analyze."
        },
        {
-        "do": "Agents' email threads with buyers → <b>unstructured</b> text.",
-        "why": "Valuable, but needs language AI to pull out anything useful, plus privacy care."
-       },
-       {
-        "do": "MLS feed from an API → <b>semi-structured</b> JSON.",
-        "why": "Labeled fields, easy to flatten into a table with code."
-       },
-       {
-        "do": "Inside the CRM: budget is <b>numerical</b>; source (\"Zillow,\" \"referral\") is <b>categorical</b>; status (\"closed,\" \"lost\") could be the <b>label</b>.",
-        "why": "Knowing column types tells you how each one must be prepared."
+        "do": "Weather history (public).",
+        "why": "Outside data that may explain attendance."
        }
-      ],
-      "result": "In 10 minutes you know the fastest win is the CRM table, and the photos and emails are phase two."
+      ]
      },
-     "lab": {
-      "tool": "Google Colab (free Python notebook in your browser)",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "Open Google Colab, sign in with Google, and click <b>New notebook</b>.",
-       "In the first cell type <code>import pandas as pd</code> and press Shift+Enter to run it.",
-       "Make a small table: <code>df = pd.DataFrame({\"zip\": [\"33131\", \"33134\", \"33131\"], \"beds\": [2, 3, 1], \"price\": [650000, 820000, 480000], \"sold\": [\"yes\", \"no\", \"yes\"]})</code>",
-       "Run <code>df</code>, then <code>df.shape</code> (rows, columns) and <code>df.dtypes</code> (the type of each column).",
-       "Write a comment in a new cell: which columns are numerical, which are categorical, and which one is the label?"
+     "turn": {
+      "q": "Photos and emails are structured or unstructured data? (one word)",
+      "a": [
+       "unstructured"
       ],
-      "check": "Your table shows 3 rows and 4 columns, and you called <code>zip</code> categorical even though it looks like a number, and <code>sold</code> the label."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Working with numerical and categorical data",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 40,
-      "tag": "Free",
-      "s": "Google's modules on how different kinds of data must be prepared for a model."
+      "hint": "They do not fit rows and columns.",
+      "sol": "Unstructured."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner says: \"We have years of data. Can you just plug AI into it?\"",
-      "you": [
-       "Ask for a list of every data source, not access to everything at once.",
-       "Sort each source: structured, semi-structured or unstructured.",
-       "Start the first project on the cleanest structured source.",
-       "Put unstructured sources (photos, emails) on a phase-two list."
-      ],
-      "say": "Let's start with your CRM, since it's already in rows and columns. The photos and emails are valuable too, but they need more prep, so they're phase two."
+      "client": "In client work",
+      "ask": "Data discovery is a client meeting task: walk their folders and systems and write down what exists, who owns it and what you may use."
      },
-     "explain": "Explain structured vs. unstructured data to a restaurant owner using things their restaurant already has (receipts, reviews, menu photos, POS data). Then name one numerical and one categorical column from their POS.",
      "quiz": [
       {
-       "q": "Which is <b>structured</b> data?",
+       "q": "A door counter that sends numbers to a server is an example of:",
        "o": [
-        "A spreadsheet of listings with price, beds and zip code",
-        "A folder of listing photos",
-        "Voice memos from agents",
-        "A stack of scanned contracts"
+        "Public data",
+        "IoT sensor data",
+        "Survey data",
+        "Unstructured text"
        ],
-       "a": 0,
-       "why": "Rows and columns with fixed meanings = structured."
+       "a": 1,
+       "why": "Connected sensors produce IoT data."
       },
       {
-       "q": "A zip code like 33131 is best treated as…",
+       "q": "First question before using any data:",
        "o": [
-        "Categorical",
-        "Numerical",
-        "A label every time",
-        "Unstructured"
+        "Are we allowed to use it?",
+        "What color is it?",
+        "How big is the file name?",
+        "Who has the newest laptop?"
        ],
        "a": 0,
-       "why": "It names a place. Doing math on zip codes means nothing."
+       "why": "Permission and privacy come first."
       },
       {
-       "q": "Email threads between agents and buyers are…",
+       "q": "A table of sales with columns is:",
        "o": [
-        "Unstructured text",
-        "Structured",
-        "Numerical",
-        "A label"
-       ],
-       "a": 0,
-       "why": "Free text with no table shape."
-      },
-      {
-       "q": "JSON from an API is usually called…",
-       "o": [
-        "Semi-structured",
         "Unstructured",
-        "Fully structured",
-        "Image data"
+        "Audio",
+        "Video",
+        "Structured"
        ],
-       "a": 0,
-       "why": "It has labeled fields but not a strict table."
+       "a": 3,
+       "why": "Rows and columns are structured."
       },
       {
-       "q": "In pandas, a table of data is called a…",
+       "q": "Old data can mislead because:",
        "o": [
-        "DataFrame",
-        "Dictionary",
-        "Spreadsheet file",
-        "Feature"
+        "Numbers expire",
+        "Old data is always wrong",
+        "The world may have changed",
+        "It uses less memory"
        ],
-       "a": 0,
-       "why": "pandas holds tables as DataFrames."
+       "a": 2,
+       "why": "Patterns from years ago may no longer hold."
       },
       {
-       "q": "<code>df.shape</code> returns (1200, 8). That means…",
+       "q": "Public data sets are:",
        "o": [
-        "1,200 rows and 8 columns",
-        "8 rows and 1,200 columns",
-        "1,200 missing values",
-        "8 labels"
+        "Always private",
+        "Shared openly for anyone to download",
+        "Always paid",
+        "Only images"
        ],
-       "a": 0,
-       "why": "shape is (rows, columns)."
-      },
-      {
-       "q": "A client has 12,000 CRM rows and 40,000 photos. The fastest first win usually comes from…",
-       "o": [
-        "The structured CRM table",
-        "The photos",
-        "Both at once",
-        "Neither"
-       ],
-       "a": 0,
-       "why": "Structured data is quickest to model. Photos need more prep."
-      },
-      {
-       "q": "Which column is <b>numerical</b>?",
-       "o": [
-        "Days on market",
-        "Property type",
-        "Lead source",
-        "Agent name"
-       ],
-       "a": 0,
-       "why": "You can average days on market. The others are categories or names."
-      },
-      {
-       "q": "Most of the world's data is…",
-       "o": [
-        "Unstructured (photos, text, audio, video)",
-        "Clean spreadsheets",
-        "Already labeled",
-        "Stored in JSON"
-       ],
-       "a": 0,
-       "why": "Messy, unstructured data far outweighs neat tables."
+       "a": 1,
+       "why": "They are published for public use, often by governments or researchers."
       }
      ],
      "cards": [
       [
-       "Structured data",
-       "Rows and columns with fixed meanings."
+       "Records the business already keeps",
+       "sales, tickets, emails."
       ],
       [
-       "Unstructured data",
-       "Photos, text, audio, video: no table shape."
+       "Sensors",
+       "door counters, temperature, GPS."
       ],
       [
-       "Semi-structured",
-       "Labeled but flexible, like JSON."
+       "Public data",
+       "government and research data sets you can download."
       ],
       [
-       "Numerical feature",
-       "A number you can do math on."
+       "Collected on purpose",
+       "surveys and forms."
       ],
       [
-       "Categorical feature",
-       "A fixed set of options, like zip code or property type."
-      ],
-      [
-       "DataFrame",
-       "pandas' name for a table."
+       "Structured",
+       "Structured data fits tidy rows and columns, like a sales table."
       ]
      ],
-     "exam": {
-      "comp": "Competency 3: identify and describe data sets and data types used in AI",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): data types (structured, unstructured, labeled, unlabeled, time series, text, image)",
-      "tip": "Watch for numbers that are really categories, like zip codes and phone numbers."
-     },
-     "teacher": {
-      "notes": [
-       "Dump a pile of \"client data\" (printouts, photos, a CSV) and have groups sort it.",
-       "Live-code the DataFrame in Colab on the projector.",
-       "Quiz: \"number or category?\" for zip, age, rating, price."
-      ]
-     }
-    },
-    {
-     "id": "3-2",
-     "t": "Data sources, how data gets produced, and bias at collection",
-     "skill": "Data, ethics",
-     "lanes": [
-      "A",
-      "L"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "u": "ethics",
-       "t": "Unit 8: AI ethics & law"
-      },
-      {
-       "c": "pos2041",
-       "u": "rights",
-       "code": "POS 2041",
-       "t": "Civil liberties & civil rights (this semester)"
-      }
-     ],
-     "why": "Most AI bias isn't in the math. It's baked in when the data is collected. An FDE who asks \"how was this data produced, and who's missing from it?\" catches problems before they turn into lawsuits, especially in housing, lending and hiring.",
-     "learn": [
-      {
-       "h": "Every dataset has a story",
-       "p": [
-        "Data is produced by people, processes and machines, and each one leaves fingerprints. Ask three questions about any dataset: <b>Who</b> or what created it? <b>Why</b> was it collected? <b>Who is missing</b>?"
-       ]
-      },
-      {
-       "h": "How bias gets in at collection",
-       "list": [
-        "<b>Sampling bias</b>: the data doesn't represent everyone the model will serve. Leads only from English-language ads miss Spanish-speaking buyers.",
-        "<b>Historical bias</b>: the data faithfully records an unfair past. Ten years of \"who got approved\" repeats old discrimination.",
-        "<b>Measurement bias</b>: the thing you record is a poor stand-in for what you care about. \"Clicked an ad\" is not the same as \"ready to buy.\"",
-        "<b>Label bias</b>: the people labeling bring their own judgment, like agents marking leads \"low quality\" based on a gut feeling."
-       ]
-      },
-      {
-       "h": "Proxies: the sneaky one",
-       "p": [
-        "Even if you remove a protected trait (like race), other columns can stand in for it. That's called a <b>proxy</b>. In the U.S., zip code can act as a proxy for race because of segregation history. The federal Fair Housing Act bans housing discrimination based on race, color, national origin, religion, sex, familial status and disability, so a lead model that leans on zip code can create real legal risk."
-       ]
-      }
-     ],
-     "analogy": "A trading backtest built only on bull-market years. The data is real, but it's not the whole story, so the strategy looks great until the market turns. Data collected from only part of your customers does the same thing: real numbers, wrong picture.",
-     "worked": {
-      "setup": "A brokerage wants a model to score leads. Their past data: leads from the last 3 years, labeled \"good\" or \"bad\" by agents.",
-      "steps": [
-       {
-        "do": "<b>Who created it?</b> Agents typed the labels.",
-        "why": "Human labels can carry each agent's gut bias (label bias)."
-       },
-       {
-        "do": "<b>Where did leads come from?</b> 90% from English-only Facebook ads.",
-        "why": "Spanish- and Portuguese-speaking buyers are underrepresented (sampling bias)."
-       },
-       {
-        "do": "<b>What's being measured?</b> \"Good\" = closed within 60 days.",
-        "why": "Slow but serious buyers get marked \"bad\" (measurement bias)."
-       },
-       {
-        "do": "<b>Proxies?</b> Zip code and language preference are columns.",
-        "why": "They could stand in for protected traits. Flag them for a fair housing review."
-       },
-       {
-        "do": "Write a one-page <b>datasheet</b>: source, dates, who's missing, known risks.",
-        "why": "Anyone who uses the model later knows its limits."
-       }
-      ],
-      "result": "You found four risks before training anything. The client now trusts you more, not less."
-     },
-     "lab": {
-      "tool": "Google Colab",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "In a new Colab notebook, run <code>import pandas as pd</code>.",
-       "Build a practice lead table: <code>leads = pd.DataFrame({\"lang\": [\"en\"]*45 + [\"es\"]*4 + [\"pt\"]*1, \"label\": [\"good\"]*20 + [\"bad\"]*25 + [\"bad\"]*4 + [\"good\"]*1})</code>",
-       "Count who's in the data: <code>leads[\"lang\"].value_counts()</code>",
-       "Check the label rate per group: <code>leads.groupby(\"lang\")[\"label\"].value_counts(normalize=True)</code>",
-       "Write a comment: what would a model trained on this learn about Spanish-speaking leads, and why can't you trust it?"
-      ],
-      "check": "You noticed there are only 4 Spanish and 1 Portuguese leads, far too few to learn anything fair about those buyers. That's sampling bias you can see in two lines of code."
-     },
      "best": {
-      "t": "Machine Learning Crash Course · Fairness",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 35,
+      "t": "Datasets: data characteristics",
+      "u": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+      "by": "Google ML Crash Course",
       "tag": "Free",
-      "s": "Google's module on the types of bias in data and how to spot them."
+      "s": "Exact page for this topic.",
+      "mins": 8
      },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "They want to \"automatically deprioritize low-quality leads.\"",
-      "you": [
-       "Ask how \"low quality\" was decided in the past data.",
-       "Check who's missing or underrepresented (language, neighborhood).",
-       "Flag zip code and language as possible proxies for a fair housing review.",
-       "Recommend a human reviews any lead the model scores low."
-      ],
-      "say": "Before we automate this, I need to check how past leads were labeled and who's underrepresented. In housing, a model that quietly scores people down by zip code can become a fair housing problem."
-     },
-     "explain": "Explain to a client how a model can be biased even if nobody meant it to be. Use the words sampling bias and proxy, and give a real-estate example.",
-     "quiz": [
-      {
-       "q": "Leads collected only from English-language ads miss Spanish-speaking buyers. This is…",
-       "o": [
-        "Sampling bias",
-        "Overfitting",
-        "A hallucination",
-        "Regression"
-       ],
-       "a": 0,
-       "why": "The sample doesn't represent everyone the model will serve."
-      },
-      {
-       "q": "A model trained on ten years of past approvals repeats old discrimination. This is…",
-       "o": [
-        "Historical bias",
-        "Sampling bias only",
-        "Measurement accuracy",
-        "Data cleaning"
-       ],
-       "a": 0,
-       "why": "The data faithfully records an unfair past."
-      },
-      {
-       "q": "A <b>proxy</b> is…",
-       "o": [
-        "A column that stands in for a protected trait, like zip code for race",
-        "A backup server",
-        "A type of chart",
-        "A label typed by a human"
-       ],
-       "a": 0,
-       "why": "Removing a trait isn't enough if another column carries it."
-      },
-      {
-       "q": "Using \"clicked an ad\" to mean \"ready to buy\" is an example of…",
-       "o": [
-        "Measurement bias",
-        "Clustering",
-        "Grounding",
-        "Inference"
-       ],
-       "a": 0,
-       "why": "The recorded thing is a weak stand-in for what matters."
-      },
-      {
-       "q": "Which three questions should you ask about any dataset?",
-       "o": [
-        "Who created it, why, and who's missing?",
-        "How big, how fast, how cheap?",
-        "What color, what font, what size?",
-        "Which cloud, which GPU, which API?"
-       ],
-       "a": 0,
-       "why": "Origin, purpose and gaps reveal most collection bias."
-      },
-      {
-       "q": "Why is zip code risky in a housing lead model?",
-       "o": [
-        "It can act as a proxy for race, which fair housing law protects",
-        "Zip codes are too long",
-        "Models can't read numbers",
-        "It's unstructured data"
-       ],
-       "a": 0,
-       "why": "Proxies can create discrimination even without a race column."
-      },
-      {
-       "q": "Agents labeled leads \"bad\" based on gut feeling. That risks…",
-       "o": [
-        "Label bias",
-        "Underfitting",
-        "A data breach",
-        "Faster training"
-       ],
-       "a": 0,
-       "why": "Human labels carry human judgment."
-      },
-      {
-       "q": "A one-page datasheet for a dataset should include…",
-       "o": [
-        "Source, dates, who's missing and known risks",
-        "Only the row count",
-        "The model's accuracy",
-        "The client's logo"
-       ],
-       "a": 0,
-       "why": "It tells future users the data's limits."
-      },
-      {
-       "q": "In the lab, only 4 Spanish leads appear. The right takeaway is…",
-       "o": [
-        "Too few examples to learn anything fair about that group",
-        "Spanish speakers don't buy homes",
-        "Remove the language column and you're done",
-        "The model will be very accurate for them"
-       ],
-       "a": 0,
-       "why": "Tiny groups give unreliable, unfair predictions."
-      }
-     ],
-     "cards": [
-      [
-       "Sampling bias",
-       "Data doesn't represent everyone the model will serve."
-      ],
-      [
-       "Historical bias",
-       "Data faithfully records an unfair past."
-      ],
-      [
-       "Measurement bias",
-       "What you record is a poor stand-in for what matters."
-      ],
-      [
-       "Label bias",
-       "Human labelers bring their own judgment."
-      ],
-      [
-       "Proxy",
-       "A column that stands in for a protected trait."
-      ],
-      [
-       "Datasheet",
-       "A one-page record of a dataset's source, gaps and risks."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 3 and 2: how data is produced, and bias in AI",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 4, Responsible AI (14%): sources of bias, dataset characteristics (diversity, balance, representativeness)",
-      "tip": "\"Underrepresented group\" points to sampling bias. \"Past decisions\" points to historical bias."
-     },
-     "teacher": {
-      "notes": [
-       "Ask the class to imagine a survey only posted on one social app. Who's missing?",
-       "Explain proxies with zip codes and a redlining map.",
-       "Run the value_counts lab and discuss what a model would learn."
-      ]
-     }
+     "refresh": "cai1001c.sources"
     },
     {
-     "id": "3-3",
+     "id": "2-2",
      "t": "Getting data: datasets, APIs, licenses and consent",
      "skill": "Data, compliance",
      "lanes": [
@@ -3846,15 +1634,6 @@ window.CT = {
        "Open kaggle.com/datasets, pick any housing dataset, and find its license. Write it in a comment."
       ],
       "check": "You loaded a CSV from a link, turned API JSON into a table, and found a real dataset's license, which is three ways of getting data plus the rule check."
-     },
-     "best": {
-      "t": "Kaggle Learn · Pandas (Creating, reading and writing)",
-      "u": "https://www.kaggle.com/learn/pandas",
-      "by": "Kaggle",
-      "date": "checked Dec 2026",
-      "mins": 30,
-      "tag": "Free · certificate",
-      "s": "Short hands-on lessons on loading and exploring data with pandas. Do lesson 1 now and finish the course in 3.4."
      },
      "field": {
       "client": "Biscayne Bay Realty",
@@ -4005,856 +1784,747 @@ window.CT = {
        "Live-load the tips CSV and the practice API in Colab.",
        "Have students find and read one Kaggle license."
       ]
-     }
+     },
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "A dataset license says \"non-commercial use only\". Can you use it in a paid client product? Type yes or no.",
+      "a": [
+       "no"
+      ],
+      "hint": "Paid client work is commercial.",
+      "sol": "No. A non-commercial license does not allow commercial use. Ask the owner or find another dataset."
+     },
+     "img": "media/lesson-cai1001c-2-2.jpg",
+     "imgAlt": "Brass desk objects for getting data: datasets, apis, licenses and consent, dark walnut study desk",
+     "best": {
+      "t": "About CC licenses",
+      "u": "https://creativecommons.org/cc-licenses/",
+      "by": "Creative Commons",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 8
+     },
+     "refresh": "cai1001c.getdata"
     },
     {
-     "id": "3-4",
-     "t": "Cleaning and transforming data with pandas",
-     "skill": "Data",
+     "id": "2-3",
+     "t": "Cleaning and transforming data",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
-      "S",
-      "A"
+      "A",
+      "S"
      ],
-     "mins": 45,
-     "links": [
-      {
-       "h": "python-output.html#level-22",
-       "code": "COP 1047C",
-       "t": "Processing lists (your Python trainer)"
-      },
-      {
-       "c": "cai2100c",
-       "u": "prep",
-       "code": "CAI 2100C",
-       "t": "Data prep & exploration (Summer)"
-      }
-     ],
-     "why": "Data scientists often say most of a project is cleaning. Real client data has duplicates, blanks, typos and prices stored as text. If you can clean data fast and explain what you changed, you'll be useful on day one of any project.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-2-3.jpg",
+     "imgAlt": "A soft brass brush and a ledger with crossed-out lines on a walnut desk",
+     "why": "The gallery sales table has blank prices, \"N/A\", and a ticket type spelled three ways. A model fed that will learn nonsense.",
      "learn": [
       {
-       "h": "The usual mess",
+       "h": "Common clean-up",
        "list": [
-        "<b>Duplicates</b>: the same lead entered twice.",
-        "<b>Missing values</b>: blanks, shown in pandas as <code>NaN</code> (\"not a number\").",
-        "<b>Wrong types</b>: \"$450,000\" stored as text, so you can't do math on it.",
-        "<b>Inconsistent labels</b>: \"Yes,\" \"yes,\" \"Y\" and \"TRUE\" all meaning the same thing.",
-        "<b>Outliers</b>: a condo listed at $45 because someone forgot the zeros."
+        "<b>Missing values</b>: fill them with a sensible value, or drop the row.",
+        "<b>Duplicates</b>: remove repeated rows.",
+        "<b>Inconsistent text</b>: \"VIP\", \"vip\" and \"Vip \" should match.",
+        "<b>Outliers</b>: values far from the rest. Check if they are errors or real."
        ]
       },
       {
-       "h": "The pandas moves",
-       "list": [
-        "<code>df.drop_duplicates()</code> removes repeated rows.",
-        "<code>df.isna().sum()</code> counts blanks per column.",
-        "<code>df[\"beds\"].fillna(df[\"beds\"].median())</code> fills blanks with a typical value.",
-        "<code>df[\"price\"].str.replace(\"$\", \"\").str.replace(\",\", \"\").astype(int)</code> turns text money into numbers.",
-        "<code>df[\"sold\"].str.lower().map({\"yes\": 1, \"y\": 1, \"no\": 0, \"n\": 0})</code> standardizes labels into 1s and 0s."
-       ]
-      },
-      {
-       "h": "Transforming for models",
+       "h": "Transforming",
        "p": [
-        "Models need numbers. <b>Encoding</b> turns categories into numbers, for example one column per property type, each 0 or 1 (called <b>one-hot encoding</b>: <code>pd.get_dummies(df[\"type\"])</code>). <b>Scaling</b> puts features on similar ranges so a big number like price doesn't drown out beds.",
-        "Always keep a copy of the raw data and write down every change. That's your <b>cleaning log</b>."
+        "Models need numbers. Turning a category such as ticket type into numbers is called <b>encoding</b>. Putting numbers on a similar scale is <b>scaling</b>."
+       ]
+      },
+      {
+       "h": "In Python with pandas",
+       "p": [
+        "<code>pandas</code> is a library for tables. A table in it is a <b>DataFrame</b>. Handy calls: <code>df.isna().sum()</code> counts missing values, <code>df.drop_duplicates()</code> removes repeats, <code>df[\"type\"].str.lower()</code> makes text consistent."
        ]
       }
      ],
-     "analogy": "Prepping a fish. Before it's cookable you scale it, gut it, pull the bones and cut even portions. Skip a step and the dish is ruined no matter how good the recipe is. Data cleaning is that prep, and the model is the cooking.",
      "worked": {
-      "setup": "A client's lead export has 5 rows: two copies of the same lead, a blank budget, budgets written as \"$450,000,\" and \"Yes\"/\"y\"/\"NO\" in the bought column.",
+      "setup": "Clean a tiny table.",
       "steps": [
        {
-        "do": "<code>df = df.drop_duplicates()</code> → 4 rows.",
-        "why": "Duplicates would make the model count one lead twice."
+        "do": "df[\"type\"] = df[\"type\"].str.strip().str.lower()",
+        "why": "Makes \"VIP \" and \"vip\" the same."
        },
        {
-        "do": "<code>df[\"budget\"] = df[\"budget\"].str.replace(\"$\",\"\").str.replace(\",\",\"\")</code>, then <code>.astype(float)</code>.",
-        "why": "Now budget is a number you can average and compare."
+        "do": "df = df.drop_duplicates()",
+        "why": "Removes repeated rows."
        },
        {
-        "do": "<code>df[\"budget\"] = df[\"budget\"].fillna(df[\"budget\"].median())</code>",
-        "why": "The median (middle value) isn't thrown off by one huge budget the way an average is."
-       },
-       {
-        "do": "<code>df[\"bought\"] = df[\"bought\"].str.lower().map({\"yes\":1,\"y\":1,\"no\":0})</code>",
-        "why": "One consistent label the model can learn from."
-       },
-       {
-        "do": "Log it: \"Removed 1 duplicate; filled 1 missing budget with median; standardized bought labels.\"",
-        "why": "The client can see and trust every change."
+        "do": "df[\"price\"] = df[\"price\"].fillna(df[\"price\"].median())",
+        "why": "Fills blanks with the middle price, which outliers distort less than the average."
        }
-      ],
-      "result": "A clean 4-row table ready for modeling, plus a log anyone can audit."
+      ]
      },
-     "lab": {
-      "tool": "Google Colab",
-      "u": "https://colab.research.google.com/",
-      "mins": 25,
-      "steps": [
-       "Make a messy table: <code>df = pd.DataFrame({\"lead\": [\"Ana\",\"Ana\",\"Luis\",\"Mia\",\"Jo\"], \"budget\": [\"$450,000\",\"$450,000\",None,\"$1,200,000\",\"$380,000\"], \"bought\": [\"Yes\",\"Yes\",\"y\",\"NO\",\"no\"]})</code>",
-       "Count problems: <code>df.duplicated().sum()</code> and <code>df.isna().sum()</code>",
-       "Fix duplicates and money: <code>df = df.drop_duplicates()</code> then <code>df[\"budget\"] = df[\"budget\"].str.replace(\"$\",\"\").str.replace(\",\",\"\").astype(float)</code>",
-       "Fill the blank: <code>df[\"budget\"] = df[\"budget\"].fillna(df[\"budget\"].median())</code>",
-       "Fix labels: <code>df[\"bought\"] = df[\"bought\"].str.lower().map({\"yes\":1,\"y\":1,\"no\":0})</code> and print <code>df</code>.",
-       "Write your cleaning log as a comment: every change and why."
+     "turn": {
+      "q": "Type the pandas call that counts missing values per column of df.",
+      "a": [
+       "df.isna().sum()",
+       "df.isnull().sum()"
       ],
-      "check": "You end with 4 rows, budgets as numbers, no blanks, and <code>bought</code> as 1s and 0s, plus a log of what you changed."
-     },
-     "best": {
-      "t": "Kaggle Learn · Pandas (full course)",
-      "u": "https://www.kaggle.com/learn/pandas",
-      "by": "Kaggle",
-      "date": "checked Dec 2026",
-      "mins": 240,
-      "tag": "Free · certificate",
-      "s": "Six short lessons from loading to cleaning to combining tables, with a free certificate for your portfolio."
+      "hint": "isna then sum.",
+      "sol": "df.isna().sum()"
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "You open their CRM export: 12,000 rows, 9% duplicates, budgets as text, and \"status\" spelled 14 different ways.",
-      "you": [
-       "Keep the raw file untouched and work on a copy.",
-       "Clean step by step, logging each change.",
-       "Send the client a one-page cleaning summary with the before-and-after counts.",
-       "Suggest one CRM fix (a status dropdown instead of free text) so it doesn't get messy again."
-      ],
-      "say": "Your CRM had about 1,100 duplicates and 14 spellings of \"status.\" I cleaned it and logged every change. If we switch status to a dropdown, it stays clean from now on."
+      "client": "In client work",
+      "ask": "Most client data is messy. Showing a before-and-after of the cleaned table builds trust and documents what you changed."
      },
-     "explain": "Explain why data cleaning matters to a client who wants to \"skip straight to the AI.\" Use the fish-prep analogy, and name three problems you'd fix.",
      "quiz": [
       {
-       "q": "<code>NaN</code> in pandas means…",
+       "q": "What does drop_duplicates do?",
        "o": [
+        "Deletes the file",
+        "Sorts columns",
+        "Adds a column",
+        "Removes repeated rows"
+       ],
+       "a": 3,
+       "why": "It keeps one copy of identical rows."
+      },
+      {
+       "q": "Why make text lowercase before counting categories?",
+       "o": [
+        "To save disk space",
+        "To encrypt it",
+        "So \"VIP\" and \"vip\" count together",
+        "To hide errors"
+       ],
+       "a": 2,
+       "why": "Different spellings split one category."
+      },
+      {
+       "q": "Encoding means:",
+       "o": [
+        "Encrypting data",
+        "Turning categories into numbers",
+        "Deleting rows",
+        "Making charts"
+       ],
+       "a": 1,
+       "why": "Models need numeric input."
+      },
+      {
+       "q": "An outlier is:",
+       "o": [
+        "A value far from the rest",
         "A missing value",
-        "A negative number",
         "A duplicate row",
-        "A text column"
+        "A column name"
        ],
        "a": 0,
-       "why": "\"Not a number\": the cell is blank."
+       "why": "Check if it is an error or a real extreme."
       },
       {
-       "q": "Why fill blanks with the <b>median</b> instead of the average?",
+       "q": "A pandas table is called a:",
        "o": [
-        "The median isn't pulled off by a few extreme values",
-        "The median is always zero",
-        "pandas can't compute averages",
-        "It's faster to type"
+        "DataBook",
+        "Sheetlist",
+        "Cellmap",
+        "DataFrame"
        ],
-       "a": 0,
-       "why": "One $20M listing can drag the average way up. The middle value stays steady."
-      },
-      {
-       "q": "\"$450,000\" stored as text must be…",
-       "o": [
-        "Stripped of $ and commas and converted to a number",
-        "Deleted",
-        "Left alone",
-        "One-hot encoded"
-       ],
-       "a": 0,
-       "why": "You can't do math on text."
-      },
-      {
-       "q": "\"Yes,\" \"yes,\" \"Y\" and \"TRUE\" in one column is a problem of…",
-       "o": [
-        "Inconsistent labels",
-        "Duplicates",
-        "Overfitting",
-        "Licensing"
-       ],
-       "a": 0,
-       "why": "Standardize them into one value (like 1)."
-      },
-      {
-       "q": "One-hot encoding turns…",
-       "o": [
-        "A category column into several 0/1 columns",
-        "Numbers into text",
-        "Rows into columns",
-        "Blanks into zeros"
-       ],
-       "a": 0,
-       "why": "Each category gets its own yes/no column so models can use it."
-      },
-      {
-       "q": "Before cleaning, you should…",
-       "o": [
-        "Keep an untouched copy of the raw data",
-        "Delete the raw file",
-        "Train the model",
-        "Email the data to everyone"
-       ],
-       "a": 0,
-       "why": "You can always go back and check."
-      },
-      {
-       "q": "A condo priced at $45 is most likely…",
-       "o": [
-        "An outlier from a typo to fix or remove",
-        "A great deal",
-        "A label",
-        "A proxy"
-       ],
-       "a": 0,
-       "why": "Values that make no sense are usually data-entry errors."
-      },
-      {
-       "q": "Scaling features helps because…",
-       "o": [
-        "Big-number features (like price) don't drown out small ones (like beds)",
-        "It removes duplicates",
-        "It adds labels",
-        "It encrypts data"
-       ],
-       "a": 0,
-       "why": "Similar ranges let the model weigh features fairly."
-      },
-      {
-       "q": "What best prevents the same mess next month?",
-       "o": [
-        "Fixing the source, like a dropdown instead of free text in the CRM",
-        "Cleaning again every month forever",
-        "Using a bigger model",
-        "Ignoring the mess"
-       ],
-       "a": 0,
-       "why": "Fix the process, not just the data."
+       "a": 3,
+       "why": "DataFrame is the pandas table type."
       }
      ],
      "cards": [
       [
-       "NaN",
-       "pandas' marker for a missing value."
+       "Missing values",
+       "fill them with a sensible value, or drop the row."
       ],
       [
-       "drop_duplicates()",
-       "Removes repeated rows."
+       "Duplicates",
+       "remove repeated rows."
       ],
       [
-       "fillna()",
-       "Fills blanks with a value you choose."
+       "Inconsistent text",
+       "\"VIP\", \"vip\" and \"Vip \" should match."
       ],
       [
-       "Median",
-       "The middle value. Not thrown off by extremes."
+       "Outliers",
+       "values far from the rest."
       ],
       [
-       "One-hot encoding",
-       "Turning a category into several 0/1 columns."
-      ],
-      [
-       "Cleaning log",
-       "A written record of every change you made to the data."
+       "encoding",
+       "Models need numbers."
       ]
      ],
-     "exam": {
-      "comp": "Competency 3: clean, transform and prepare data sets",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): data preparation in the ML lifecycle (cleaning, feature engineering)",
-      "tip": "\"Feature engineering\" means creating or transforming columns to help the model, like one-hot encoding or scaling."
+     "best": {
+      "t": "Working with missing data: dropping",
+      "u": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+      "by": "pandas docs",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "teacher": {
-      "notes": [
-       "Hand out a deliberately messy CSV and race to clean it.",
-       "Show median vs. mean with one huge outlier.",
-       "Have students swap cleaning logs and audit each other."
-      ]
-     }
+     "refresh": "cai1001c.clean"
     },
     {
-     "id": "3-5",
-     "t": "Visualizing data to tell the story",
-     "skill": "Communication",
+     "id": "2-4",
+     "t": "Visualizing data",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
-      "L",
+      "A",
       "S"
      ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "sta2023",
-       "u": "desc",
-       "code": "STA 2023",
-       "t": "Describing data (Fall)"
-      },
-      {
-       "c": "cgs1540c",
-       "u": "bi",
-       "code": "CGS 1540C",
-       "t": "Business intelligence (this semester)"
-      }
-     ],
-     "why": "Clients don't read tables. They look at charts. One good chart in a meeting can win a project, and one misleading chart can lose trust forever. Picking the right chart is part of an FDE's job, not a design extra.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-2-4.jpg",
+     "imgAlt": "A hand-drawn bar chart on graph paper beside a brass ruler on a walnut desk",
+     "why": "Before any model, a chart often reveals the problem: a spike, a gap, a column that is almost all one value.",
      "learn": [
       {
-       "h": "Pick the chart from the question",
+       "h": "Pick the chart for the question",
        "list": [
-        "<b>How is one number spread out?</b> → <b>histogram</b> (bars showing how many values fall in each range).",
-        "<b>How do two numbers move together?</b> → <b>scatter plot</b> (one dot per example).",
-        "<b>How do groups compare?</b> → <b>bar chart</b>.",
-        "<b>How does something change over time?</b> → <b>line chart</b>.",
-        "Pie charts are hard to read beyond 2 or 3 slices. A bar chart usually does it better."
+        "<b>Histogram</b>: how values are spread.",
+        "<b>Bar chart</b>: compare categories.",
+        "<b>Line chart</b>: change over time.",
+        "<b>Scatter plot</b>: relationship between two numbers."
        ]
       },
       {
-       "h": "Explore first, then explain",
+       "h": "Matplotlib in Python",
        "p": [
-        "<b>Exploratory charts</b> are for you: quick, messy, looking for patterns and problems (like outliers). <b>Explanatory charts</b> are for the client: one clear point, a title that states the finding (\"Leads from referrals close 3× more often\"), and nothing extra."
+        "<code>matplotlib</code> draws charts. Example: <code>import matplotlib.pyplot as plt</code> then <code>plt.hist(df[\"price\"])</code> then <code>plt.show()</code>."
        ]
       },
       {
-       "h": "Don't mislead",
-       "list": [
-        "Start bar charts at zero, or small differences look huge.",
-        "Label your axes and units.",
-        "Don't cherry-pick the time range that tells the story you want."
+       "h": "Label everything",
+       "p": [
+        "Give a title and axis labels so a reader knows what they see: <code>plt.title(\"Ticket prices\")</code>."
        ]
       }
      ],
-     "analogy": "Your trading charts. You'd never read price action from a table of numbers: the candlestick chart shows the story at a glance. And you know how a zoomed-in chart can make a tiny move look like a crash. Data viz is the same skill: pick the view that shows the truth fast.",
      "worked": {
-      "setup": "The brokerage asks: \"Which lead source should we spend more on?\" You have 2,000 leads with source and whether they closed.",
+      "setup": "See if visitors rise with temperature.",
       "steps": [
        {
-        "do": "Explore: a histogram of budgets.",
-        "why": "You spot a few $50M \"budgets\" (typos) to clean before anything else."
+        "do": "plt.scatter(df[\"temp\"], df[\"visitors\"])",
+        "why": "A scatter plot shows relationship between two numbers."
        },
        {
-        "do": "Compute the close rate per source.",
-        "why": "The question is about comparing groups."
+        "do": "plt.xlabel(\"Temperature\"); plt.ylabel(\"Visitors\")",
+        "why": "Labels make it readable."
        },
        {
-        "do": "Show it as a <b>bar chart</b>, sorted high to low, starting at zero.",
-        "why": "Comparing groups = bars. Sorting makes the answer jump out."
-       },
-       {
-        "do": "Title it with the finding: \"Referrals close at 18%, 3× the rate of paid ads.\"",
-        "why": "The client gets the point without decoding the chart."
+        "do": "plt.show()",
+        "why": "Draws the chart."
        }
-      ],
-      "result": "One chart, one sentence, one decision: shift budget toward referrals."
+      ]
      },
-     "lab": {
-      "tool": "Google Colab",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "Load the practice data: <code>import seaborn as sns</code> then <code>tips = sns.load_dataset(\"tips\")</code>",
-       "How are bills spread out? <code>sns.histplot(tips[\"total_bill\"])</code>",
-       "Do bigger bills get bigger tips? <code>sns.scatterplot(data=tips, x=\"total_bill\", y=\"tip\")</code>",
-       "Which day has the biggest average bill? <code>sns.barplot(data=tips, x=\"day\", y=\"total_bill\")</code>",
-       "Write one explanatory title (a full-sentence finding) for each chart in a comment."
+     "turn": {
+      "q": "Which chart type shows change over time? (two words)",
+      "a": [
+       "linechart",
+       "line chart",
+       "line"
       ],
-      "check": "You made three charts that answer three different questions, and each has a title that states a finding, not just \"Total bill.\""
-     },
-     "best": {
-      "t": "Kaggle Learn · Data Visualization",
-      "u": "https://www.kaggle.com/learn/data-visualization",
-      "by": "Kaggle",
-      "date": "checked Dec 2026",
-      "mins": 240,
-      "tag": "Free · certificate",
-      "s": "Hands-on seaborn lessons on choosing and building the right chart."
+      "hint": "Time on the bottom axis, a connected path.",
+      "sol": "A line chart."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "You have 10 minutes with the owner to show what the data says.",
-      "you": [
-       "Bring 1 to 3 explanatory charts, not a dashboard of 20.",
-       "Title each chart with its finding.",
-       "End with the decision the chart supports."
-      ],
-      "say": "One chart: referrals close at three times the rate of paid ads. If we move 20% of the ad budget to a referral program, here's what that could mean."
+      "client": "In client work",
+      "ask": "One clear chart in a client meeting often does more than a page of numbers. Keep the title plain: what the chart answers."
      },
-     "explain": "A client hands you a table of monthly sales by store. Explain which chart you'd use for three different questions they might ask, and why.",
      "quiz": [
       {
-       "q": "To show how home prices are spread out, use a…",
+       "q": "To see how prices are spread, use a:",
        "o": [
+        "Pie of dates",
         "Histogram",
-        "Pie chart",
-        "Line chart",
-        "Scatter plot"
+        "Line to nowhere",
+        "Table of names"
        ],
-       "a": 0,
-       "why": "Histograms show the spread of one number."
+       "a": 1,
+       "why": "A histogram shows the distribution of values."
       },
       {
-       "q": "To see if square feet and price move together, use a…",
+       "q": "A scatter plot shows:",
        "o": [
-        "Scatter plot",
-        "Pie chart",
-        "Histogram",
-        "Bar chart of colors"
+        "Relationship between two numbers",
+        "Only one category",
+        "File sizes",
+        "Text meaning"
        ],
        "a": 0,
-       "why": "Two numbers, one dot per example."
+       "why": "Each point is one example with two values."
       },
       {
-       "q": "To compare close rates across lead sources, use a…",
+       "q": "Matplotlib call to display a chart:",
        "o": [
+        "plt.hide()",
+        "plt.open()",
+        "plt.clean()",
+        "plt.show()"
+       ],
+       "a": 3,
+       "why": "show() draws it."
+      },
+      {
+       "q": "Why add axis labels?",
+       "o": [
+        "To make the file bigger",
+        "To fix missing data",
+        "So readers know what is measured",
+        "They are required to run"
+       ],
+       "a": 2,
+       "why": "Unlabeled charts get misread."
+      },
+      {
+       "q": "Comparing sales across ticket types fits a:",
+       "o": [
+        "Scatter of one value",
         "Bar chart",
-        "Scatter plot",
-        "Histogram",
-        "Map"
+        "Heat of nothing",
+        "Word cloud only"
        ],
-       "a": 0,
-       "why": "Comparing groups = bars."
-      },
-      {
-       "q": "Monthly sales over two years is best as a…",
-       "o": [
-        "Line chart",
-        "Pie chart",
-        "Histogram",
-        "Scatter plot"
-       ],
-       "a": 0,
-       "why": "Change over time = line."
-      },
-      {
-       "q": "A bar chart starting at 95 instead of 0 makes a 2% difference look huge. This is…",
-       "o": [
-        "Misleading",
-        "Best practice",
-        "Required by law",
-        "An explanatory chart"
-       ],
-       "a": 0,
-       "why": "Bars should start at zero."
-      },
-      {
-       "q": "An explanatory chart's title should…",
-       "o": [
-        "State the finding, like \"Referrals close 3× more often\"",
-        "Just name the columns",
-        "Be left blank",
-        "Be as long as possible"
-       ],
-       "a": 0,
-       "why": "The client should get the point without decoding."
-      },
-      {
-       "q": "Exploratory charts are mainly for…",
-       "o": [
-        "You, to find patterns and problems",
-        "The final client deck",
-        "Printing posters",
-        "Replacing data cleaning"
-       ],
-       "a": 0,
-       "why": "Explore first, explain later."
-      },
-      {
-       "q": "Why avoid pie charts with many slices?",
-       "o": [
-        "Angles are hard to compare; bars do it better",
-        "They're illegal",
-        "Python can't draw them",
-        "They use too much color"
-       ],
-       "a": 0,
-       "why": "People judge lengths better than angles."
-      },
-      {
-       "q": "For a 10-minute client meeting, the best plan is…",
-       "o": [
-        "1 to 3 clear charts, each with a finding and a decision",
-        "A 20-chart dashboard",
-        "Raw tables only",
-        "No charts at all"
-       ],
-       "a": 0,
-       "why": "Focus wins meetings."
+       "a": 1,
+       "why": "Bars compare categories."
       }
      ],
      "cards": [
       [
        "Histogram",
-       "Shows how one number is spread out."
-      ],
-      [
-       "Scatter plot",
-       "Shows how two numbers move together."
+       "how values are spread."
       ],
       [
        "Bar chart",
-       "Compares groups."
+       "compare categories."
       ],
       [
        "Line chart",
-       "Shows change over time."
+       "change over time."
       ],
       [
-       "Exploratory chart",
-       "For you: finding patterns and problems."
-      ],
-      [
-       "Explanatory chart",
-       "For the client: one point, with a title that states it."
+       "Scatter plot",
+       "relationship between two numbers."
       ]
      ],
-     "exam": {
-      "comp": "Competency 3: visualize data sets",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): exploratory data analysis in the ML lifecycle",
-      "tip": "Match the chart to the question: spread, relationship, comparison or time."
+     "best": {
+      "t": "Quick start: labelling plots",
+      "u": "https://matplotlib.org/stable/users/explain/quick_start.html#labelling-plots",
+      "by": "Matplotlib docs",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "teacher": {
-      "notes": [
-       "Show the same data as a misleading chart and an honest one.",
-       "Have students write explanatory titles for each other's charts.",
-       "Live-build the three seaborn charts."
-      ]
-     }
+     "refresh": "cai1001c.viz"
     },
     {
-     "id": "3-6",
-     "t": "Getting data ready to train: train/test splits",
-     "skill": "Data, building",
+     "id": "2-5",
+     "t": "Splitting data into train and test",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
      "lanes": [
       "A",
       "S"
      ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "cai2100c",
-       "u": "eval",
-       "code": "CAI 2100C",
-       "t": "Evaluation & deployment (Summer)"
-      }
-     ],
-     "why": "The single most common way models fool people (including their builders) is being tested on data they already saw. A proper split is the honesty check behind every number you'll ever report to a client.",
+     "mins": 25,
+     "img": "media/lesson-cai1001c-2-5.jpg",
+     "imgAlt": "A stack of cards split into two piles with a brass divider on a walnut desk",
+     "why": "A model that scores 100 percent on data it has already seen may fail on a new customer. You need honest scoring.",
      "learn": [
       {
-       "h": "Why split",
+       "h": "Two piles",
        "p": [
-        "You hold back part of your data that the model never sees during training. That <b>test set</b> plays the role of \"the future.\" The rest is the <b>training set</b>. A common split is 80% train, 20% test.",
-        "Many projects add a third slice, the <b>validation set</b>, for tuning settings, so the test set stays untouched until the very end."
+        "The <b>training set</b> is the data the model learns from. The <b>test set</b> is held back and used only once, at the end, to score it."
        ]
       },
       {
-       "h": "Data leakage",
+       "h": "Overfitting",
        "p": [
-        "<b>Data leakage</b> is when information from the test set, or from the future, sneaks into training. The model looks brilliant in testing and fails in real life.",
-        "Classic example: predicting whether a lead will close, with a column called \"commission paid.\" That column only exists after the deal closes, so the model is basically cheating."
+        "<b>Overfitting</b> means the model memorized the training examples, noise included, so it does worse on new data. A big gap between training score and test score is the warning sign."
        ]
       },
       {
-       "h": "Split smart",
-       "list": [
-        "<b>Shuffle</b> randomly, unless time matters.",
-        "<b>Time-based split</b>: for anything over time (prices, sales), train on the past and test on the most recent period, exactly like real life.",
-        "<b>Stratify</b>: if only 10% of leads close, make sure both sets keep about 10% closers."
+       "h": "In scikit-learn",
+       "p": [
+        "<code>scikit-learn</code> is a popular Python library for classic ML. Splitting: <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)</code>. Here <code>X</code> holds the inputs and <code>y</code> holds the answers. The <code>random_state</code> makes the split repeatable."
        ]
       }
      ],
-     "analogy": "Forward-testing a strategy. You build your rules on 2023 to 2025 data, then run it on 2026 data you never peeked at. If you tuned it while looking at 2026, the test means nothing. A train/test split is the ML version of \"don't peek at the forward test.\"",
      "worked": {
-      "setup": "You're building a \"will this lead close?\" model on 5,000 leads from 2024 to 2026. 12% closed.",
+      "setup": "Split 1,000 rows 80/20.",
       "steps": [
        {
-        "do": "Drop columns that only exist after the outcome: \"commission paid,\" \"closing date.\"",
-        "why": "They'd leak the answer."
+        "do": "train_test_split(X, y, test_size=0.2, random_state=42)",
+        "why": "800 rows to train, 200 to test."
        },
        {
-        "do": "Split by time: train on 2024 to mid-2026, test on the last 6 months.",
-        "why": "Real use means predicting new leads from past patterns."
+        "do": "Train on X_train, y_train only.",
+        "why": "The test rows must stay unseen."
        },
        {
-        "do": "Check both sets have roughly 12% closers.",
-        "why": "If the test set has almost no closers, the score is meaningless."
-       },
-       {
-        "do": "Train only on the training set. Touch the test set once, at the end.",
-        "why": "Every peek at the test set makes it less honest."
-       },
-       {
-        "do": "Report the test score to the client.",
-        "why": "That's your best preview of next month."
+        "do": "Score on X_test, y_test once.",
+        "why": "That score estimates real-world performance."
        }
-      ],
-      "result": "A score you can stand behind, and a model with no hidden cheating."
+      ]
      },
-     "lab": {
-      "tool": "Google Colab",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "Load data: <code>tips = sns.load_dataset(\"tips\")</code> (after <code>import seaborn as sns</code>).",
-       "Pick features and a target: <code>X = tips[[\"total_bill\", \"size\"]]</code> and <code>y = tips[\"tip\"]</code>",
-       "Split: <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)</code>",
-       "Check sizes: <code>len(X_train), len(X_test)</code>",
-       "Leakage hunt: in a comment, name a column you would <b>never</b> use to predict the tip if it existed (hint: something only known after the tip is left)."
+     "turn": {
+      "q": "What word describes a model that memorized training data and fails on new data? (one word)",
+      "a": [
+       "overfitting",
+       "overfit",
+       "overfitted"
       ],
-      "check": "You get about 195 training rows and 49 test rows, and you named a leaky column, like \"tip percentage\" or \"server's nightly tip total.\""
-     },
-     "best": {
-      "t": "Kaggle Learn · Intro to Machine Learning (Model validation)",
-      "u": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "by": "Kaggle",
-      "date": "checked Dec 2026",
-      "mins": 45,
-      "tag": "Free · certificate",
-      "s": "Your first real model in Python, with the train/validation split done properly. A bridge straight into Unit 4."
+      "hint": "Starts with over.",
+      "sol": "Overfitting."
      },
      "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "A vendor's lead model scored 97% in their demo. You notice \"days until closing\" is one of its features.",
-      "you": [
-       "Point out that \"days until closing\" only exists after a lead closes: that's leakage.",
-       "Ask the vendor to retrain without it and test on recent leads.",
-       "Expect the real score to drop, and use that number for the decision."
-      ],
-      "say": "That 97% is using information you won't have when a new lead comes in. Let's see the score without it. That's the number that will match real life."
+      "client": "In client work",
+      "ask": "Always ask a client for fresh examples to test on. A score from data the model trained on is not proof."
      },
-     "explain": "Explain data leakage to a trader using a backtest example, then explain why you'd split house-price data by time instead of randomly.",
      "quiz": [
       {
-       "q": "The <b>test set</b> is…",
+       "q": "The test set is used to:",
        "o": [
-        "Data held back that the model never sees during training",
-        "The biggest part of the data",
-        "Data used to tune every setting",
-        "Data you delete"
+        "Train the model",
+        "Clean data",
+        "Draw charts",
+        "Score the model on unseen data"
        ],
-       "a": 0,
-       "why": "It stands in for the future."
+       "a": 3,
+       "why": "It is held back for an honest score."
       },
       {
-       "q": "A common train/test split is…",
+       "q": "Overfitting shows up as:",
        "o": [
-        "80% train, 20% test",
-        "10% train, 90% test",
-        "50% train, 0% test",
-        "100% train"
+        "Low on both",
+        "Equal on both",
+        "High training score, low test score",
+        "No scores"
        ],
-       "a": 0,
-       "why": "Enough to learn, enough to test."
+       "a": 2,
+       "why": "The model memorized the training set."
       },
       {
-       "q": "Using \"commission paid\" to predict whether a lead closes is…",
+       "q": "In X and y, y holds:",
        "o": [
-        "Data leakage",
-        "Feature scaling",
-        "Clustering",
-        "Good practice"
+        "The inputs",
+        "The answers (labels)",
+        "File names",
+        "Chart colors"
        ],
-       "a": 0,
-       "why": "That column only exists after the outcome."
+       "a": 1,
+       "why": "X is inputs, y is the labels."
       },
       {
-       "q": "For predicting next month's prices, you should split…",
+       "q": "random_state=42 does what?",
        "o": [
-        "By time: train on the past, test on the most recent period",
-        "Completely at random",
-        "By alphabetical order",
-        "Not at all"
+        "Makes the split repeatable",
+        "Adds noise",
+        "Doubles the data",
+        "Speeds up training"
        ],
        "a": 0,
-       "why": "Real use is predicting the future from the past."
+       "why": "A fixed seed gives the same split each run."
       },
       {
-       "q": "Only 10% of leads close. \"Stratifying\" the split means…",
+       "q": "Common test size:",
        "o": [
-        "Both sets keep about 10% closers",
-        "Removing all closers",
-        "Doubling the data",
-        "Using only closers"
+        "100 percent",
+        "0 percent",
+        "Exactly 3 rows",
+        "About 20 percent"
        ],
-       "a": 0,
-       "why": "Balanced sets give a meaningful score."
-      },
-      {
-       "q": "A validation set is used to…",
-       "o": [
-        "Tune settings, so the test set stays untouched until the end",
-        "Replace the training set",
-        "Store backups",
-        "Draw charts"
-       ],
-       "a": 0,
-       "why": "It protects the test set's honesty."
-      },
-      {
-       "q": "A model scores 97% in testing but fails in real life. A likely cause is…",
-       "o": [
-        "Data leakage",
-        "Too few charts",
-        "A correct split",
-        "Using pandas"
-       ],
-       "a": 0,
-       "why": "Leaked info makes test scores look too good."
-      },
-      {
-       "q": "In <code>train_test_split(X, y, test_size=0.2)</code>, test_size=0.2 means…",
-       "o": [
-        "20% of rows go to the test set",
-        "0.2 rows are tested",
-        "20 columns are used",
-        "Training stops at 20%"
-       ],
-       "a": 0,
-       "why": "0.2 = 20%."
-      },
-      {
-       "q": "Tuning your trading rules while looking at the forward-test data is like…",
-       "o": [
-        "Peeking at the test set: the result means nothing",
-        "Good validation",
-        "Stratifying",
-        "Scaling features"
-       ],
-       "a": 0,
-       "why": "Any peek makes the test dishonest."
+       "a": 3,
+       "why": "80/20 is a common starting split."
       }
      ],
      "cards": [
       [
-       "Training set",
-       "The data the model learns from."
+       "training set",
+       "The training set is the data the model learns from."
       ],
       [
-       "Test set",
-       "Held-back data that plays \"the future.\""
-      ],
-      [
-       "Validation set",
-       "A slice for tuning settings, protecting the test set."
-      ],
-      [
-       "Data leakage",
-       "Answer or future info sneaking into training."
-      ],
-      [
-       "Time-based split",
-       "Train on the past, test on the most recent period."
-      ],
-      [
-       "Stratify",
-       "Keep the same mix of outcomes in each split."
+       "Overfitting",
+       "Overfitting means the model memorized the training examples, noise included, so it does worse on new data."
       ]
      ],
-     "exam": {
-      "comp": "Competency 3: prepare data sets for training and testing",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): training, validation and test sets; evaluating models",
-      "tip": "If a model is \"too good to be true\" in testing, suspect leakage."
+     "best": {
+      "t": "Datasets: dividing the original dataset",
+      "u": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 8
      },
-     "teacher": {
-      "notes": [
-       "Tell the forward-testing story, then reveal a leaky column in a fake dataset.",
-       "Run train_test_split live.",
-       "Debate: random split or time split for five different business problems."
-      ]
-     }
+     "refresh": "cai1001c.split"
     }
    ]
   },
   {
    "id": "classify",
-   "title": "Classification in Python",
+   "title": "How machines learn and classify",
    "lanes": [
     "A",
     "S"
    ],
-   "sum": "Supervised vs. unsupervised learning and the classic classifiers in Python.",
+   "sum": "What a classifier does, judging it, regression, loss and gradient descent, then linear models, k-nearest neighbors, trees, SVMs, quadratic classifiers and neural networks, all in Python.",
    "learn": [
     {
-     "h": "Supervised vs. unsupervised",
-     "list": [
-      "<b>Supervised</b>: you give labeled examples (\"this is spam\") and the model learns to predict the label.",
-      "<b>Unsupervised</b>: no labels. The model finds groups on its own, like customer types."
+     "h": "One idea, many models",
+     "p": [
+      "A classifier learns from labeled examples and predicts a label for new ones. Models differ in the shape of the boundary they draw: a line, a vote of neighbors, a tree, a margin, a curve, or a network.",
+      "Compare them on the same split with the same metric, and prefer the simplest one that works."
      ]
-    },
-    {
-     "h": "The classifier lineup",
-     "list": [
-      "<b>k-nearest neighbor (k-NN)</b>: label a new point like its closest neighbors.",
-      "<b>Decision tree</b>: a flowchart of yes/no questions.",
-      "<b>Support vector machine (SVM)</b>: draws the widest possible line between classes.",
-      "<b>Linear classifier</b>: a weighted sum of features, then a cutoff.",
-      "<b>Neural network</b>: layers of weighted sums that can learn very curvy boundaries."
-     ],
-     "ex": "Decision tree for a trade: Is volume above average? → Is price above VWAP? → Take it / skip it."
     }
    ],
    "terms": [
     [
-     "Classification",
-     "Predicting a category, like yes/no or cat/dog."
+     "classifier",
+     "A classifier is a model that puts each input into one of several named groups called classes."
+    ],
+    [
+     "Features",
+     "Features are the measurable inputs about each example (age, price, word counts)."
+    ],
+    [
+     "Accuracy",
+     "Right answers ÷ all answers. Misleading with imbalance."
+    ],
+    [
+     "Confusion matrix",
+     "A 2×2 table of predictions vs. truth: TP, FP, FN, TN."
     ],
     [
      "Supervised learning",
-     "Learning from labeled examples."
+     "Learning from examples that have the right answer attached."
     ],
     [
-     "Unsupervised learning",
-     "Finding patterns with no labels."
+     "Classification",
+     "Predicting a category: spam/not spam, hot/cold lead."
     ],
     [
-     "k-NN",
-     "Classify by the closest known examples."
+     "Loss function",
+     "One number for how wrong the model is."
     ],
     [
-     "Decision tree",
-     "A model that asks a chain of yes/no questions."
+     "Gradient descent",
+     "Small steps downhill to lower the loss."
     ]
    ],
-   "fde": "Clients rarely need the fanciest model. A decision tree they can read often beats a black box they won't trust. Pick the simplest model that works.",
+   "fde": "You choose and defend the simplest model that meets the business number.",
    "res": [
     {
-     "t": "Kaggle · Intro to Machine Learning",
-     "u": "https://www.kaggle.com/learn/intro-to-machine-learning",
-     "s": "Build a decision tree in Python, step by step.",
+     "t": "Classification: thresholds and the confusion matrix",
+     "u": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+     "s": "Google ML Crash Course",
      "tag": "Free"
     },
     {
-     "t": "Google ML Crash Course · Classification",
-     "u": "https://developers.google.com/machine-learning/crash-course",
-     "s": "Thresholds, accuracy, and why accuracy can lie.",
+     "t": "Accuracy, recall, precision and related metrics",
+     "u": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "s": "Google ML Crash Course",
+     "tag": "Free"
+    },
+    {
+     "t": "Linear regression",
+     "u": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "s": "Google ML Crash Course",
      "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "Grouping customers into types with <b>no labels</b> is…",
+     "q": "A class is:",
      "o": [
-      "Unsupervised learning",
-      "Supervised learning",
-      "A decision tree",
-      "Data cleaning"
+      "A school course",
+      "One of the groups the model can output",
+      "A Python file",
+      "A chart type"
      ],
-     "a": 0,
-     "why": "No labels = unsupervised."
+     "a": 1,
+     "why": "Classification chooses among classes."
     },
     {
-     "q": "Which classifier works like a flowchart of yes/no questions?",
+     "q": "95 of 100 leads never buy. A model that always says \"won't buy\" is how accurate?",
      "o": [
-      "Decision tree",
-      "k-NN",
-      "SVM",
-      "Linear regression"
+      "95%",
+      "5%",
+      "50%",
+      "100%"
      ],
      "a": 0,
-     "why": "Decision trees split data with yes/no questions."
+     "why": "It's right about the 95 non-buyers. That's why accuracy alone can lie."
     },
     {
-     "q": "k-NN labels a new example by…",
+     "q": "Predicting whether an email is spam is…",
      "o": [
-      "Looking at its closest known examples",
-      "Drawing a random line",
-      "Asking a human every time",
-      "Counting the columns"
+      "Classification",
+      "Regression",
+      "Clustering",
+      "Reinforcement learning"
      ],
      "a": 0,
-     "why": "k-nearest neighbor copies its neighbors' label."
+     "why": "The answer is a category: spam or not."
     }
    ],
-   "teach": "Explain supervised vs. unsupervised learning using an example from your AI services clients.",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "4-1",
+     "id": "3-1",
+     "t": "What a classifier does",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-1.jpg",
+     "imgAlt": "Sorting trays with brass labels and small wooden tokens on a walnut desk",
+     "why": "A client wants support emails sorted into billing, shipping and complaints. That is classification.",
+     "learn": [
+      {
+       "h": "The idea",
+       "p": [
+        "A <b>classifier</b> is a model that puts each input into one of several named groups called <b>classes</b>. Two classes (yes/no) is <b>binary</b> classification."
+       ]
+      },
+      {
+       "h": "Features and labels",
+       "p": [
+        "<b>Features</b> are the measurable inputs about each example (age, price, word counts). The <b>label</b> is the class we want to predict."
+       ]
+      },
+      {
+       "h": "The usual code shape",
+       "p": [
+        "In scikit-learn nearly every model follows three steps: <code>model = SomeModel()</code>, <code>model.fit(X_train, y_train)</code>, then <code>model.predict(X_test)</code>. Score with <code>accuracy_score(y_test, predictions)</code> from <code>sklearn.metrics</code>."
+       ]
+      },
+      {
+       "h": "Accuracy is not everything",
+       "p": [
+        "If 99 of 100 emails are not fraud, a model that always says \"not fraud\" is 99 percent accurate and useless. Look at which mistakes the model makes."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Classify iris flowers (a small built-in practice data set).",
+      "steps": [
+       {
+        "do": "from sklearn.datasets import load_iris; X, y = load_iris(return_X_y=True)",
+        "why": "Loads measurements (features) and species (labels)."
+       },
+       {
+        "do": "Split with train_test_split.",
+        "why": "Keep a test pile unseen."
+       },
+       {
+        "do": "model.fit(X_train, y_train); model.predict(X_test)",
+        "why": "Learn, then predict."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Type the method that makes a scikit-learn model learn from training data (include the dot).",
+      "a": [
+       ".fit",
+       "model.fit",
+       "fit",
+       "model.fit(x_train,y_train)"
+      ],
+      "hint": "Three verbs in the pattern: fit, predict, score.",
+      "sol": "model.fit(X_train, y_train)"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Always ask what a wrong answer costs. A missed fraud and a false alarm are different costs, so accuracy alone is not the metric."
+     },
+     "quiz": [
+      {
+       "q": "A class is:",
+       "o": [
+        "A school course",
+        "One of the groups the model can output",
+        "A Python file",
+        "A chart type"
+       ],
+       "a": 1,
+       "why": "Classification chooses among classes."
+      },
+      {
+       "q": "Features are:",
+       "o": [
+        "The measurable inputs",
+        "The answers",
+        "The test set",
+        "The accuracy score"
+       ],
+       "a": 0,
+       "why": "Labels are the answers; features are inputs."
+      },
+      {
+       "q": "predict() is used to:",
+       "o": [
+        "Train the model",
+        "Split the data",
+        "Draw a chart",
+        "Output classes for new inputs"
+       ],
+       "a": 3,
+       "why": "After fit, predict applies what was learned."
+      },
+      {
+       "q": "Why can 99 percent accuracy mislead?",
+       "o": [
+        "Accuracy is always wrong",
+        "It means overfitting",
+        "If one class is rare, always guessing the common one scores high",
+        "It is a typo"
+       ],
+       "a": 2,
+       "why": "Class imbalance hides useless models."
+      },
+      {
+       "q": "Binary classification has:",
+       "o": [
+        "One class",
+        "Two classes",
+        "Ten classes",
+        "No labels"
+       ],
+       "a": 1,
+       "why": "Yes/no style."
+      }
+     ],
+     "cards": [
+      [
+       "classifier",
+       "A classifier is a model that puts each input into one of several named groups called classes."
+      ],
+      [
+       "Features",
+       "Features are the measurable inputs about each example (age, price, word counts)."
+      ]
+     ],
+     "best": {
+      "t": "Classification: thresholds and the confusion matrix",
+      "u": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.classifier"
+    },
+    {
+     "id": "3-2",
      "t": "Judging a classifier: accuracy, confusion matrix, precision and recall",
      "skill": "Quality control",
      "lanes": [
@@ -4947,15 +2617,6 @@ window.CT = {
        "Now try the lazy model: <code>y_lazy = [0]*100</code>. Check its accuracy and recall. Write a comment on what this proves."
       ],
       "check": "Your real model shows 6 TP, 5 FP, 4 FN and 85 TN, with precision 0.55 and recall 0.6. The lazy model is 90% accurate with 0 recall: accuracy alone lies."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Classification: accuracy, precision, recall",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 45,
-      "tag": "Free",
-      "s": "Interactive exercises on the confusion matrix and the precision-recall tradeoff."
      },
      "field": {
       "client": "Biscayne Bay Realty",
@@ -5121,959 +2782,36 @@ window.CT = {
        "Work the 1,000-lead example on the board.",
        "Debate: precision or recall for spam, fraud, cancer screening, leads."
       ]
-     }
-    },
-    {
-     "id": "4-2",
-     "t": "Linear classifiers: the perceptron and logistic regression, in Python",
-     "skill": "Building",
-     "lanes": [
-      "S",
-      "A"
-     ],
-     "mins": 40,
-     "links": [
-      {
-       "c": "mac1105",
-       "u": "functions",
-       "code": "MAC 1105",
-       "t": "Slope and lines (Summer)"
-      },
-      {
-       "l": "2-5",
-       "t": "Lesson 2.5: neurons and weights"
-      }
-     ],
-     "why": "Logistic regression is the workhorse of business classification: lead scoring, churn, fraud flags. It's fast, cheap and <b>explainable</b>, so when a client asks \"why did it score this lead low?\" you can actually answer. Many real projects ship it and never need anything fancier.",
-     "learn": [
-      {
-       "h": "A line that splits two groups",
-       "p": [
-        "A <b>linear classifier</b> draws a straight line (or a flat surface, with more features) that separates two classes. Points on one side get one label; points on the other side get the other. The line is called the <b>decision boundary</b>."
-       ]
-      },
-      {
-       "h": "The perceptron",
-       "p": [
-        "The <b>perceptron</b> (from Unit 1's history lesson) is the simplest linear classifier: weigh the features, add them up, and say yes if the total is above zero. It nudges its weights every time it gets an example wrong."
-       ]
-      },
-      {
-       "h": "Logistic regression",
-       "p": [
-        "<b>Logistic regression</b> works the same way but squeezes the total through an S-shaped curve (the <b>sigmoid</b>) to give a <b>probability</b> between 0 and 1: \"72% likely to buy.\" You pick a <b>threshold</b> (often 0.5) to turn that into yes or no.",
-        "Despite the name, it's a classifier. Each feature gets a <b>coefficient</b> (a weight) you can read: positive pushes toward yes, negative pushes toward no."
-       ]
-      }
-     ],
-     "analogy": "A trading checklist with points: +2 if above the 200-day average, +1 if volume is up, −2 if earnings are tomorrow. Add it up; above a cutoff, you take the trade. That's a linear classifier. Logistic regression just turns your score into a probability: \"this setup wins 68% of the time.\"",
-     "worked": {
-      "setup": "Logistic regression on leads gives these coefficients: site visits +0.8, opened emails +0.5, days since contact −0.3.",
-      "steps": [
-       {
-        "do": "Read the signs: visits and emails push toward \"buys\"; long silence pushes away.",
-        "why": "Coefficients are the explanation clients ask for."
-       },
-       {
-        "do": "A lead scores 0.81 probability. Threshold 0.5 → <b>hot</b>.",
-        "why": "The threshold turns a probability into a decision."
-       },
-       {
-        "do": "The brokerage wants fewer misses, so lower the threshold to 0.3.",
-        "why": "A lower threshold means more yeses: higher recall, lower precision (Lesson 4.1)."
-       },
-       {
-        "do": "Check the new confusion matrix on the test set.",
-        "why": "Every threshold change is a business tradeoff you can measure."
-       }
-      ],
-      "result": "A model you can explain in one sentence, with a dial (the threshold) the client controls."
      },
-     "lab": {
-      "tool": "Google Colab + scikit-learn",
-      "u": "https://colab.research.google.com/",
-      "mins": 25,
-      "steps": [
-       "Setup cell (run first): <code>import seaborn as sns, pandas as pd</code> then <code>df = sns.load_dataset(\"penguins\").dropna()</code>, <code>X = df[[\"bill_length_mm\",\"flipper_length_mm\"]]</code>, <code>y = df[\"species\"]</code>, and <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=1)</code>",
-       "Keep two species for a yes/no problem: <code>m = y_train != \"Gentoo\"</code> and <code>m2 = y_test != \"Gentoo\"</code>",
-       "<code>from sklearn.linear_model import LogisticRegression</code> then <code>clf = LogisticRegression().fit(X_train[m], y_train[m])</code>",
-       "Score it: <code>clf.score(X_test[m2], y_test[m2])</code> and look at the probabilities: <code>clf.predict_proba(X_test[m2])[:5]</code>",
-       "Read the weights: <code>clf.coef_</code>. Which feature matters more for telling Adelie from Chinstrap?"
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "A model flags 10 emails as spam and 8 really are spam. What is its precision? Type a decimal like 0.5.",
+      "a": [
+       "0.8",
+       "0.80",
+       "80%",
+       "8/10"
       ],
-      "check": "You get high accuracy (around 0.9 or better) and can say which coefficient is bigger, meaning that measurement does more of the separating."
+      "hint": "Precision = true positives / everything flagged.",
+      "sol": "Precision = 8 / 10 = 0.8."
      },
+     "img": "media/lesson-cai1001c-3-2.jpg",
+     "imgAlt": "Brass desk objects for judging a classifier: accuracy, confusion matrix, precision and recall, dark walnut study desk",
      "best": {
-      "t": "CS50's Introduction to AI with Python · Lecture 4: Learning",
-      "u": "https://cs50.harvard.edu/ai/",
-      "by": "Brian Yu, Harvard University",
-      "date": "checked Dec 2026",
-      "mins": 100,
-      "tag": "Free"
+      "t": "Accuracy, recall, precision and related metrics",
+      "u": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
      },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "Agents don't trust \"black box\" scores. They want to know why a lead is hot.",
-      "you": [
-       "Start with logistic regression, not a complex model.",
-       "Show the top 3 coefficients in plain English next to each score.",
-       "Give the sales manager the threshold dial and show what moving it does."
-      ],
-      "say": "Every score comes with its reasons: \"hot because they viewed 6 listings and opened every email.\" And you control how strict the cutoff is."
-     },
-     "explain": "Explain logistic regression to an agent using a points checklist, and explain what moving the threshold up or down does.",
-     "quiz": [
-      {
-       "q": "A linear classifier separates classes with…",
-       "o": [
-        "A straight line or flat surface",
-        "A random guess",
-        "A tree of questions",
-        "A cluster center"
-       ],
-       "a": 0,
-       "why": "The decision boundary is linear."
-      },
-      {
-       "q": "Logistic regression outputs…",
-       "o": [
-        "A probability between 0 and 1",
-        "A price in dollars",
-        "A cluster number",
-        "An image"
-       ],
-       "a": 0,
-       "why": "The sigmoid squeezes the score into a probability."
-      },
-      {
-       "q": "Despite its name, logistic regression is used for…",
-       "o": [
-        "Classification",
-        "Predicting exact prices",
-        "Clustering",
-        "Generating text"
-       ],
-       "a": 0,
-       "why": "It predicts which class, via a probability."
-      },
-      {
-       "q": "Lowering the threshold from 0.5 to 0.3 usually…",
-       "o": [
-        "Raises recall and lowers precision",
-        "Raises precision and lowers recall",
-        "Changes nothing",
-        "Deletes data"
-       ],
-       "a": 0,
-       "why": "More yeses: catch more, but more false alarms."
-      },
-      {
-       "q": "A negative coefficient on \"days since contact\" means…",
-       "o": [
-        "More days of silence push the prediction toward \"won't buy\"",
-        "More days push toward \"will buy\"",
-        "The feature is broken",
-        "The model is overfitting"
-       ],
-       "a": 0,
-       "why": "Negative weights pull toward the \"no\" side."
-      },
-      {
-       "q": "Why do clients like logistic regression?",
-       "o": [
-        "It's fast and explainable: you can read its weights",
-        "It's always the most accurate",
-        "It needs no data",
-        "It generates images"
-       ],
-       "a": 0,
-       "why": "Explainability builds trust."
-      },
-      {
-       "q": "The perceptron updates its weights…",
-       "o": [
-        "Every time it gets an example wrong",
-        "Never",
-        "Only on correct answers",
-        "Randomly every hour"
-       ],
-       "a": 0,
-       "why": "Mistakes drive its learning."
-      },
-      {
-       "q": "The line where the classifier switches from one label to the other is the…",
-       "o": [
-        "Decision boundary",
-        "Loss function",
-        "Learning rate",
-        "Test set"
-       ],
-       "a": 0,
-       "why": "One side yes, the other side no."
-      },
-      {
-       "q": "In scikit-learn, <code>clf.predict_proba(X)</code> returns…",
-       "o": [
-        "The probability of each class for each row",
-        "The accuracy",
-        "The training data",
-        "The coefficients"
-       ],
-       "a": 0,
-       "why": "Probabilities per class."
-      }
-     ],
-     "cards": [
-      [
-       "Linear classifier",
-       "Splits classes with a straight line or flat surface."
-      ],
-      [
-       "Decision boundary",
-       "Where predictions switch from one class to the other."
-      ],
-      [
-       "Perceptron",
-       "The simplest linear classifier; learns from mistakes."
-      ],
-      [
-       "Logistic regression",
-       "A linear classifier that outputs a probability."
-      ],
-      [
-       "Sigmoid",
-       "The S-curve that turns any score into 0 to 1."
-      ],
-      [
-       "Threshold",
-       "The probability cutoff for saying yes."
-      ],
-      [
-       "Coefficient",
-       "A feature's learned weight; its sign shows direction."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 4: linear and logistic classifiers, implemented in Python",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): selecting algorithms; explainability",
-      "tip": "\"Needs to be explainable\" in a question often points to a simple linear model."
-     },
-     "teacher": {
-      "notes": [
-       "Draw two colors of dots and have students place a ruler as the boundary.",
-       "Show the sigmoid curve and move the threshold live.",
-       "Run the penguin lab and read the coefficients together."
-      ]
-     }
+     "refresh": "cai1001c.judging"
     },
     {
-     "id": "4-3",
-     "t": "k-Nearest Neighbors, built in Python",
-     "skill": "Building",
-     "lanes": [
-      "S",
-      "A"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "mac1105",
-       "u": "geo",
-       "code": "MAC 1105",
-       "t": "The distance formula (Summer)"
-      }
-     ],
-     "why": "<b>k-Nearest Neighbors (k-NN)</b> is how \"comps\" work, and it's the idea behind modern recommendation and search systems that find \"items like this one.\" It's the easiest model to explain to a client, because it's literally \"we looked at the most similar past cases.\"",
-     "learn": [
-      {
-       "h": "Ask the neighbors",
-       "p": [
-        "To classify a new point, k-NN finds the <b>k</b> closest points in the training data and takes a vote. If k = 5 and 4 of the 5 nearest leads bought, it predicts \"buys.\"",
-        "There's no real training step: the model just stores the examples. The work happens when you predict."
-       ]
-      },
-      {
-       "h": "Distance and scaling",
-       "p": [
-        "\"Closest\" is measured with <b>distance</b>, usually the straight-line (Euclidean) distance you'll meet in College Algebra.",
-        "Because it's all about distance, <b>scaling</b> is critical: if price is in the hundreds of thousands and bedrooms is 1 to 5, price swamps everything. Scale features first (Lesson 3.4)."
-       ]
-      },
-      {
-       "h": "Choosing k",
-       "list": [
-        "Small k (like 1): follows every quirk, so it overfits.",
-        "Large k: smooths too much, so it underfits.",
-        "Try several and pick the best on validation data. Odd k avoids tie votes."
-       ]
-      }
-     ],
-     "analogy": "Real estate comps. To price a condo, an agent finds the 5 most similar recent sales nearby and looks at what they sold for. That's k-NN with k = 5. Pick weird comps (wrong neighborhood) and the estimate is off, just like bad features or no scaling.",
-     "worked": {
-      "setup": "A new lead: 4 site visits, $600K budget. Its 5 nearest past leads (after scaling) were: bought, bought, didn't, bought, bought.",
-      "steps": [
-       {
-        "do": "Scale visits and budget so both count fairly.",
-        "why": "Without it, budget dollars would decide \"nearest\" alone."
-       },
-       {
-        "do": "Find the 5 nearest neighbors by distance.",
-        "why": "k = 5 is a common starting point."
-       },
-       {
-        "do": "Vote: 4 bought, 1 didn't → predict <b>buys</b> (80% of neighbors).",
-        "why": "The share of votes works like a confidence score."
-       },
-       {
-        "do": "Explain it: \"Leads most like this one bought 4 out of 5 times.\"",
-        "why": "That sentence is the whole model, and clients get it instantly."
-       }
-      ],
-      "result": "A prediction plus a built-in explanation: here are the similar past cases."
-     },
-     "lab": {
-      "tool": "Google Colab + scikit-learn",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "Setup cell (run first): <code>import seaborn as sns, pandas as pd</code> then <code>df = sns.load_dataset(\"penguins\").dropna()</code>, <code>X = df[[\"bill_length_mm\",\"flipper_length_mm\"]]</code>, <code>y = df[\"species\"]</code>, and <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=1)</code>",
-       "<code>from sklearn.neighbors import KNeighborsClassifier</code>",
-       "Try k = 1, 5 and 25: <code>for k in [1,5,25]: print(k, KNeighborsClassifier(n_neighbors=k).fit(X_train, y_train).score(X_test, y_test))</code>",
-       "Add scaling: <code>from sklearn.preprocessing import StandardScaler</code> and <code>from sklearn.pipeline import make_pipeline</code>, then repeat with <code>make_pipeline(StandardScaler(), KNeighborsClassifier(n_neighbors=5))</code>",
-       "Write which k worked best and whether scaling helped."
-      ],
-      "check": "You compared three values of k and saw scaling change the score. You can say why k = 1 is risky."
-     },
-     "best": {
-      "t": "CS50's Introduction to AI with Python · Lecture 4: Learning",
-      "u": "https://cs50.harvard.edu/ai/",
-      "by": "Brian Yu, Harvard University",
-      "date": "checked Dec 2026",
-      "mins": 100,
-      "tag": "Free"
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "Agents want a \"price this listing\" helper they'll actually trust.",
-      "you": [
-       "Build k-NN on recent nearby sales: it mirrors how agents already pull comps.",
-       "Show the 5 comps it used, not just the number.",
-       "Let agents remove a bad comp and re-run."
-      ],
-      "say": "It works exactly like your comps: the five most similar recent sales, shown right there. If one doesn't fit, toss it out."
-     },
-     "explain": "Explain k-NN to an agent using comps, and explain why you have to scale features first.",
-     "quiz": [
-      {
-       "q": "k-NN classifies a new point by…",
-       "o": [
-        "A vote among the k closest training points",
-        "Drawing a straight line",
-        "Asking a chain of yes/no questions",
-        "Generating new data"
-       ],
-       "a": 0,
-       "why": "Nearest neighbors vote."
-      },
-      {
-       "q": "Why scale features before k-NN?",
-       "o": [
-        "Big-number features would dominate the distance",
-        "It makes the code shorter",
-        "k-NN needs text data",
-        "It removes labels"
-       ],
-       "a": 0,
-       "why": "Distance treats all units the same unless you scale."
-      },
-      {
-       "q": "k = 1 tends to…",
-       "o": [
-        "Overfit, following every quirk",
-        "Underfit",
-        "Always be best",
-        "Ignore the data"
-       ],
-       "a": 0,
-       "why": "One neighbor is very sensitive to noise."
-      },
-      {
-       "q": "A very large k tends to…",
-       "o": [
-        "Underfit by smoothing too much",
-        "Overfit",
-        "Crash",
-        "Need no data"
-       ],
-       "a": 0,
-       "why": "Too many voters wash out real patterns."
-      },
-      {
-       "q": "Why use an odd k for a two-class problem?",
-       "o": [
-        "To avoid tie votes",
-        "It's faster",
-        "Even numbers are illegal",
-        "It adds features"
-       ],
-       "a": 0,
-       "why": "5 voters can't split 50/50."
-      },
-      {
-       "q": "Real estate comps are closest to which model?",
-       "o": [
-        "k-Nearest Neighbors",
-        "Logistic regression",
-        "Clustering with no labels",
-        "Reinforcement learning"
-       ],
-       "a": 0,
-       "why": "Find similar past cases and use their outcomes."
-      },
-      {
-       "q": "k-NN's \"training\" step is mostly…",
-       "o": [
-        "Storing the examples",
-        "Adjusting millions of weights",
-        "Drawing a boundary line",
-        "Clustering"
-       ],
-       "a": 0,
-       "why": "The work happens at prediction time."
-      },
-      {
-       "q": "What makes k-NN easy to explain to a client?",
-       "o": [
-        "You can show the similar past cases it used",
-        "It has no data",
-        "It's always 100% accurate",
-        "It uses the sigmoid"
-       ],
-       "a": 0,
-       "why": "The neighbors are the explanation."
-      },
-      {
-       "q": "The usual way k-NN measures \"closest\" is…",
-       "o": [
-        "Straight-line (Euclidean) distance",
-        "Alphabetical order",
-        "File size",
-        "Random choice"
-       ],
-       "a": 0,
-       "why": "The distance formula from algebra."
-      }
-     ],
-     "cards": [
-      [
-       "k-Nearest Neighbors",
-       "Predict by a vote of the k most similar training examples."
-      ],
-      [
-       "k",
-       "How many neighbors vote."
-      ],
-      [
-       "Euclidean distance",
-       "Straight-line distance between two points."
-      ],
-      [
-       "Scaling",
-       "Putting features on similar ranges so none dominates."
-      ],
-      [
-       "Lazy learner",
-       "A model that stores data and does the work at prediction time."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 4: k-NN classification, implemented in Python",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): common ML algorithms and when to use them",
-      "tip": "\"Find similar items\" or \"recommend like this one\" points to nearest-neighbor thinking."
-     },
-     "teacher": {
-      "notes": [
-       "Comps role-play: students price a condo from five similar sales.",
-       "Show the unscaled vs. scaled result in Colab.",
-       "Plot accuracy vs. k on the board."
-      ]
-     }
-    },
-    {
-     "id": "4-4",
-     "t": "Decision trees and random forests, built in Python",
-     "skill": "Building",
-     "lanes": [
-      "S",
-      "A"
-     ],
-     "mins": 40,
-     "links": [
-      {
-       "c": "cai2100c",
-       "u": "models",
-       "code": "CAI 2100C",
-       "t": "Random forests and boosting (Summer)"
-      }
-     ],
-     "why": "Trees and forests are among the most-used models on real business tables. Trees read like a flowchart a client can follow, and random forests are a go-to \"strong default\" when you need accuracy fast on spreadsheet-style data.",
-     "learn": [
-      {
-       "h": "A decision tree is 20 questions",
-       "p": [
-        "A <b>decision tree</b> asks a chain of yes/no questions about the features (\"Budget over $500K?\" → \"Visited 3+ times?\") until it reaches a <b>leaf</b> with a prediction. The computer picks the questions that split the data most cleanly.",
-        "<b>Depth</b> is how many questions deep it goes. A very deep tree memorizes the training data (overfitting)."
-       ]
-      },
-      {
-       "h": "Random forests",
-       "p": [
-        "A <b>random forest</b> trains hundreds of trees, each on a random sample of rows and features, and lets them vote. Each tree is a bit wrong in its own way; together their mistakes cancel out. Combining many models like this is called an <b>ensemble</b>."
-       ]
-      },
-      {
-       "h": "Feature importance",
-       "p": [
-        "Forests report <b>feature importance</b>: which columns helped most. Clients love this, but remember it shows what the model used, not what causes buying."
-       ]
-      }
-     ],
-     "analogy": "A cooking decision tree: \"Is the oil smoking? Yes → lower heat. No → is the onion clear? Yes → add garlic.\" A random forest is asking 300 cooks the same question and going with the majority. Any one cook might be off, but the crowd rarely is.",
-     "worked": {
-      "setup": "A tree predicts whether a listing sells in 30 days.",
-      "steps": [
-       {
-        "do": "First split: \"Priced within 5% of comps?\" No → mostly slow sales.",
-        "why": "The tree picked the question that separated fast and slow sales best."
-       },
-       {
-        "do": "Second split (yes branch): \"Has pro photos?\" Yes → 80% sell fast.",
-        "why": "Each split makes the groups purer."
-       },
-       {
-        "do": "Limit depth to 4.",
-        "why": "Deeper trees start memorizing single listings."
-       },
-       {
-        "do": "Switch to a random forest of 300 trees; test accuracy rises.",
-        "why": "Voting smooths out each tree's quirks."
-       },
-       {
-        "do": "Show feature importance: price-vs-comps first, photos second.",
-        "why": "Gives the client two actions: price right, shoot pro photos."
-       }
-      ],
-      "result": "A flowchart the client can follow, then a stronger forest with clear priorities."
-     },
-     "lab": {
-      "tool": "Google Colab + scikit-learn",
-      "u": "https://colab.research.google.com/",
-      "mins": 25,
-      "steps": [
-       "Setup cell (run first): <code>import seaborn as sns, pandas as pd</code> then <code>df = sns.load_dataset(\"penguins\").dropna()</code>, <code>X = df[[\"bill_length_mm\",\"flipper_length_mm\"]]</code>, <code>y = df[\"species\"]</code>, and <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=1)</code>",
-       "<code>from sklearn.tree import DecisionTreeClassifier, plot_tree</code>",
-       "Train a small tree: <code>tree = DecisionTreeClassifier(max_depth=3).fit(X_train, y_train)</code> and score it on the test set.",
-       "See it: <code>plot_tree(tree, feature_names=X.columns, class_names=tree.classes_, filled=True)</code>",
-       "Now a forest: <code>from sklearn.ensemble import RandomForestClassifier</code>, <code>rf = RandomForestClassifier(n_estimators=300, random_state=1).fit(X_train, y_train)</code>, score it, then print <code>rf.feature_importances_</code>."
-      ],
-      "check": "You can read your tree's first question out loud, the forest scores at least as well as the single tree, and you know which feature mattered most."
-     },
-     "best": {
-      "t": "Kaggle Learn · Intro to Machine Learning (decision trees and random forests)",
-      "u": "https://www.kaggle.com/learn/intro-to-machine-learning",
-      "by": "Kaggle",
-      "date": "checked Dec 2026",
-      "mins": 180,
-      "tag": "Free · certificate",
-      "s": "Build trees and forests on real housing data, step by step."
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "The owner wants to know what actually makes listings sell faster.",
-      "you": [
-       "Train a forest on past listings, then show feature importance.",
-       "Show one shallow tree as a flowchart for the team meeting.",
-       "Warn that importance shows what predicts speed, not proof of what causes it."
-      ],
-      "say": "The strongest signals are pricing close to comps and pro photos. That's a pattern, not proof, so let's test it: pro photos on the next 20 listings."
-     },
-     "explain": "Explain a random forest to a client using \"ask 300 experts and take the vote,\" and explain why one deep tree is risky.",
-     "quiz": [
-      {
-       "q": "A decision tree predicts by…",
-       "o": [
-        "Asking a chain of yes/no questions",
-        "Drawing one straight line",
-        "Voting among nearest neighbors",
-        "Generating text"
-       ],
-       "a": 0,
-       "why": "Like 20 questions."
-      },
-      {
-       "q": "A very deep tree tends to…",
-       "o": [
-        "Overfit the training data",
-        "Underfit",
-        "Be easier to read",
-        "Need no data"
-       ],
-       "a": 0,
-       "why": "It memorizes single examples."
-      },
-      {
-       "q": "A random forest is…",
-       "o": [
-        "Many trees trained on random samples that vote",
-        "One very big tree",
-        "A clustering method",
-        "A neural network"
-       ],
-       "a": 0,
-       "why": "An ensemble of trees."
-      },
-      {
-       "q": "Combining many models into one prediction is called…",
-       "o": [
-        "An ensemble",
-        "A threshold",
-        "A proxy",
-        "A loss function"
-       ],
-       "a": 0,
-       "why": "The crowd beats the individual."
-      },
-      {
-       "q": "Feature importance tells you…",
-       "o": [
-        "Which features the model relied on most",
-        "What causes customers to buy",
-        "The model's accuracy",
-        "How many trees to use"
-       ],
-       "a": 0,
-       "why": "Use, not cause."
-      },
-      {
-       "q": "Why can a client follow a shallow decision tree?",
-       "o": [
-        "It reads like a flowchart",
-        "It has no math at all",
-        "It's always correct",
-        "It uses images"
-       ],
-       "a": 0,
-       "why": "Each step is a plain yes/no question."
-      },
-      {
-       "q": "An end point of a tree that gives the prediction is a…",
-       "o": [
-        "Leaf",
-        "Root",
-        "Weight",
-        "Neighbor"
-       ],
-       "a": 0,
-       "why": "Leaves hold the answers."
-      },
-      {
-       "q": "Why does a forest usually beat one tree?",
-       "o": [
-        "Each tree's mistakes partly cancel out in the vote",
-        "Forests use more colors",
-        "Trees can't classify",
-        "Forests don't need data"
-       ],
-       "a": 0,
-       "why": "Averaging reduces variance."
-      },
-      {
-       "q": "In scikit-learn, <code>max_depth=3</code> means…",
-       "o": [
-        "The tree can ask at most 3 questions in a row",
-        "Use 3 trees",
-        "Use 3 features",
-        "Train for 3 epochs"
-       ],
-       "a": 0,
-       "why": "Depth limits overfitting."
-      }
-     ],
-     "cards": [
-      [
-       "Decision tree",
-       "A chain of yes/no questions ending in a prediction."
-      ],
-      [
-       "Leaf",
-       "The end of a branch, holding the prediction."
-      ],
-      [
-       "Depth",
-       "How many questions deep a tree goes."
-      ],
-      [
-       "Random forest",
-       "Many trees on random samples, voting together."
-      ],
-      [
-       "Ensemble",
-       "Combining many models into one prediction."
-      ],
-      [
-       "Feature importance",
-       "Which features the model relied on most."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 4: decision trees and ensembles, implemented in Python",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): common algorithms; Domain 4: explainability and interpretability",
-      "tip": "\"Interpretable model\" questions often point to decision trees."
-     },
-     "teacher": {
-      "notes": [
-       "Play 20 questions to guess a mystery listing.",
-       "Draw the tree from plot_tree on the board.",
-       "Poll the class (the forest) vs. one student (the tree)."
-      ]
-     }
-    },
-    {
-     "id": "4-5",
-     "t": "Support vector machines, built in Python",
-     "skill": "Building",
-     "lanes": [
-      "S",
-      "A"
-     ],
-     "mins": 35,
-     "links": [
-      {
-       "c": "mad2104",
-       "u": "matrix",
-       "code": "MAD 2104",
-       "t": "Vectors (Spring 2028)"
-      }
-     ],
-     "why": "Support vector machines (SVMs) are a classic, strong classifier for smaller datasets with clear separation, and they show up on exams and in interviews. Understanding them also teaches a key idea: the <b>margin</b>, or how confidently a model separates classes.",
-     "learn": [
-      {
-       "h": "The widest street",
-       "p": [
-        "Many lines can split two groups. An <b>SVM</b> picks the line with the widest <b>margin</b>: the biggest empty \"street\" between the closest points of each class. A wide street means new points are less likely to land on the wrong side.",
-        "The points sitting right on the edge of the street are the <b>support vectors</b>. They alone decide where the line goes."
-       ]
-      },
-      {
-       "h": "Soft margins",
-       "p": [
-        "Real data is messy, so SVMs allow a few points inside the street. The setting <b>C</b> controls how strict that is: big C = strict, few mistakes allowed (risk of overfitting); small C = relaxed, a wider and smoother street."
-       ]
-      },
-      {
-       "h": "The kernel trick",
-       "p": [
-        "When no straight line works, a <b>kernel</b> lets the SVM draw curved boundaries by imagining the data in a higher dimension. The popular <b>RBF kernel</b> handles blobs and swirls. You'll see curved boundaries again in Lesson 4.6."
-       ]
-      }
-     ],
-     "analogy": "Support and resistance. You don't draw the line through the middle of a chart; you draw it off the few key touch points, and those few candles define the level. The support vectors are those touch points, and the margin is the room between support and resistance.",
-     "worked": {
-      "setup": "Two groups of leads, \"cash buyers\" and \"financed buyers,\" plotted by budget and days to close.",
-      "steps": [
-       {
-        "do": "Several lines could split them. The SVM picks the one with the widest gap.",
-        "why": "More room for error on new leads."
-       },
-       {
-        "do": "Only 4 leads sit on the street's edges: the support vectors.",
-        "why": "Moving any other point wouldn't change the line."
-       },
-       {
-        "do": "Set C = 1 as a balanced start.",
-        "why": "It tolerates a few messy points instead of contorting around them."
-       },
-       {
-        "do": "Groups overlap in a curve? Switch to <code>kernel=\"rbf\"</code>.",
-        "why": "The kernel lets the boundary bend."
-       }
-      ],
-      "result": "A clean, confident separation, and you know which handful of cases define it."
-     },
-     "lab": {
-      "tool": "Google Colab + scikit-learn",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
-      "steps": [
-       "Setup cell (run first): <code>import seaborn as sns, pandas as pd</code> then <code>df = sns.load_dataset(\"penguins\").dropna()</code>, <code>X = df[[\"bill_length_mm\",\"flipper_length_mm\"]]</code>, <code>y = df[\"species\"]</code>, and <code>from sklearn.model_selection import train_test_split</code> then <code>X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=1)</code>",
-       "<code>from sklearn.svm import SVC</code>, <code>from sklearn.preprocessing import StandardScaler</code> and <code>from sklearn.pipeline import make_pipeline</code>",
-       "Linear SVM: <code>make_pipeline(StandardScaler(), SVC(kernel=\"linear\")).fit(X_train, y_train).score(X_test, y_test)</code>",
-       "RBF SVM: same line with <code>SVC(kernel=\"rbf\")</code>.",
-       "Try <code>SVC(kernel=\"rbf\", C=0.01)</code> and <code>C=100</code>. Write what happened and why."
-      ],
-      "check": "You compared linear vs. RBF and saw C change the score. You can explain C as \"how strict the street is.\""
-     },
-     "best": {
-      "t": "CS50's Introduction to AI with Python · Lecture 4: Learning",
-      "u": "https://cs50.harvard.edu/ai/",
-      "by": "Brian Yu, Harvard University",
-      "date": "checked Dec 2026",
-      "mins": 100,
-      "tag": "Free"
-     },
-     "field": {
-      "client": "Biscayne Bay Realty",
-      "ask": "A small dataset: only 300 labeled leads. Which model?",
-      "you": [
-       "Try logistic regression, an SVM and a small forest.",
-       "Use cross-validation, since 300 rows is small.",
-       "Pick the most accurate that you can still explain, and report test results honestly."
-      ],
-      "say": "With 300 leads, I tested three solid models fairly and picked the one that held up best on leads it never saw."
-     },
-     "explain": "Explain the SVM's \"widest street\" idea using support and resistance on a chart.",
-     "quiz": [
-      {
-       "q": "An SVM chooses the boundary with…",
-       "o": [
-        "The widest margin between classes",
-        "The most points on it",
-        "The shortest length",
-        "A random angle"
-       ],
-       "a": 0,
-       "why": "Widest street = safest separation."
-      },
-      {
-       "q": "<b>Support vectors</b> are…",
-       "o": [
-        "The points on the edge of the margin that define the boundary",
-        "All the training data",
-        "The test set",
-        "The features"
-       ],
-       "a": 0,
-       "why": "Only these points set the line."
-      },
-      {
-       "q": "A very large C makes an SVM…",
-       "o": [
-        "Strict about mistakes, risking overfitting",
-        "Relaxed and smooth",
-        "Ignore the data",
-        "Faster always"
-       ],
-       "a": 0,
-       "why": "High C punishes every misclassified point."
-      },
-      {
-       "q": "The kernel trick lets an SVM…",
-       "o": [
-        "Draw curved boundaries",
-        "Skip training",
-        "Use text only",
-        "Remove labels"
-       ],
-       "a": 0,
-       "why": "It works in an imagined higher dimension."
-      },
-      {
-       "q": "The most common curved-boundary kernel is…",
-       "o": [
-        "RBF",
-        "CSV",
-        "JSON",
-        "GPU"
-       ],
-       "a": 0,
-       "why": "RBF handles blobs and swirls."
-      },
-      {
-       "q": "In the trading analogy, support vectors are like…",
-       "o": [
-        "The few touch points that define a support line",
-        "Every candle on the chart",
-        "The volume bars",
-        "The news"
-       ],
-       "a": 0,
-       "why": "A few key points set the level."
-      },
-      {
-       "q": "SVMs are a strong choice for…",
-       "o": [
-        "Smaller datasets with fairly clear separation",
-        "Generating images",
-        "Unlabeled clustering",
-        "Reinforcement learning"
-       ],
-       "a": 0,
-       "why": "They shine on modest, clean data."
-      },
-      {
-       "q": "Why scale features before an SVM?",
-       "o": [
-        "The margin is measured by distance, so big units would dominate",
-        "It's not needed",
-        "To add labels",
-        "To make the dataset bigger"
-       ],
-       "a": 0,
-       "why": "Like k-NN, distance-based."
-      },
-      {
-       "q": "A margin is…",
-       "o": [
-        "The empty \"street\" between the classes",
-        "The model's accuracy",
-        "The learning rate",
-        "The test split"
-       ],
-       "a": 0,
-       "why": "Wider is safer."
-      }
-     ],
-     "cards": [
-      [
-       "Support vector machine (SVM)",
-       "A classifier that finds the widest street between classes."
-      ],
-      [
-       "Margin",
-       "The gap between the boundary and the nearest points."
-      ],
-      [
-       "Support vectors",
-       "The edge points that define the boundary."
-      ],
-      [
-       "C",
-       "How strict the SVM is about mistakes."
-      ],
-      [
-       "Kernel",
-       "A trick for curved boundaries."
-      ],
-      [
-       "RBF kernel",
-       "The most common curved-boundary kernel."
-      ]
-     ],
-     "exam": {
-      "comp": "Competency 4: support vector machines, implemented in Python",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): common supervised algorithms",
-      "tip": "Margin, support vectors and kernel are the three SVM words to know."
-     },
-     "teacher": {
-      "notes": [
-       "Use tape on the floor as the street; students are data points.",
-       "Show linear vs. RBF boundaries on make_moons.",
-       "Let students slide C and predict the result."
-      ]
-     }
-    },
-    {
-     "id": "4-6",
-     "t": "Quadratic classifiers: curved decision boundaries",
+     "id": "3-3",
+     "t": "Supervised learning: classification vs. regression",
      "skill": "Applied AI",
      "lanes": [
       "A"
@@ -6081,228 +2819,1266 @@ window.CT = {
      "mins": 30,
      "links": [
       {
-       "c": "mac1105",
-       "u": "quad",
-       "code": "MAC 1105",
-       "t": "Quadratics and parabolas (Summer)"
+       "c": "cai2100c",
+       "u": "models",
+       "code": "CAI 2100C",
+       "t": "Classification models (Summer)"
       }
      ],
-     "why": "Real patterns are rarely straight lines. Knowing how models bend their boundaries, and when bending goes too far, helps you pick the right model and explain why a \"simple\" model is missing obvious cases.",
+     "why": "Most business AI is <b>supervised learning</b>, and every supervised project is one of two kinds. Name the kind correctly in the first meeting and you've already picked half the toolbox, the way to measure success, and how to explain results.",
      "learn": [
       {
-       "h": "When a line isn't enough",
+       "h": "Supervised learning",
        "p": [
-        "Imagine buyers who only purchase in a middle price band: too cheap and too expensive both say \"no.\" No single straight line can separate that. You need a curve."
+        "<b>Supervised learning</b> means the model learns from examples that already have the right answer attached, the way a student learns from a workbook with an answer key."
        ]
       },
       {
-       "h": "Two ways to bend",
+       "h": "Two kinds of answers",
        "list": [
-        "<b>Add curved features</b>: include squared terms (price²) or products (price × beds). A linear model on these new features draws a curved boundary. This is called <b>polynomial features</b> or feature crosses.",
-        "<b>Quadratic Discriminant Analysis (QDA)</b>: a model that assumes each class forms its own oval-shaped cloud, which naturally gives curved (quadratic) boundaries."
-       ]
+        "<b>Classification</b>: the answer is a <b>category</b>. Spam or not spam. Hot, warm or cold lead. Which room is in this photo.",
+        "<b>Regression</b>: the answer is a <b>number</b> on a scale. Sale price. Days until a listing sells. Tomorrow's sales."
+       ],
+       "ex": "\"Will this lead buy?\" (yes/no) is classification. \"How much will they spend?\" (a dollar amount) is regression."
       },
       {
-       "h": "Don't over-bend",
-       "p": [
-        "More curve = more flexibility = more risk of overfitting. Degree 2 is often plenty; degree 10 wraps around noise. Always check on test data."
+       "h": "Why the kind matters",
+       "list": [
+        "It decides which models you try.",
+        "It decides how you score them: classification counts right vs. wrong answers; regression measures how far off the numbers are.",
+        "It decides how you explain results: \"right 9 times out of 10\" vs. \"usually within $25,000.\""
        ]
       }
      ],
-     "analogy": "Tempo in music. A song that's too slow drags and too fast feels rushed; the sweet spot is in the middle. \"Faster is always better\" is a straight-line rule, and it fails. You need a curve that rises then falls, and that's what a quadratic boundary captures.",
+     "analogy": "Trading. \"Will this setup be a win or a loss?\" is <b>classification</b>: two buckets. \"How many points will this trade make?\" is <b>regression</b>: a number. Same chart, two very different questions, and you'd judge your predictions differently for each.",
      "worked": {
-      "setup": "Leads only convert when their budget is $400K to $900K, the brokerage's sweet spot.",
+      "setup": "A brokerage owner fires off five wishes. Sort each one.",
       "steps": [
        {
-        "do": "Plain logistic regression on budget: weak results.",
-        "why": "One straight cutoff can't capture \"middle band yes, both ends no.\""
+        "do": "\"Flag listings likely to sit over 90 days\" → <b>classification</b> (yes/no).",
+        "why": "The answer is a bucket: over 90 days or not."
        },
        {
-        "do": "Add a squared feature: budget².",
-        "why": "Now the model can draw a curved, U-shaped boundary."
+        "do": "\"Predict how many days each listing will sit\" → <b>regression</b>.",
+        "why": "The answer is a number on a scale."
        },
        {
-        "do": "Retrain: accuracy jumps on the test set.",
-        "why": "The model now matches the real shape of the pattern."
+        "do": "\"Tag each photo as kitchen, bath, pool or view\" → <b>classification</b> (several categories).",
+        "why": "More than two buckets is still classification."
        },
        {
-        "do": "Try degree 8 out of curiosity: training score rises, test score drops.",
-        "why": "Too much bending memorizes noise."
+        "do": "\"Estimate next month's commission total\" → <b>regression</b>.",
+        "why": "A dollar amount."
+       },
+       {
+        "do": "\"Group our buyers into types\" → <b>neither</b>. That's unsupervised (next lesson).",
+        "why": "There's no answer key. The model has to find the groups itself."
        }
       ],
-      "result": "Degree 2 wins: curved enough for the real pattern, simple enough to trust."
+      "result": "Five wishes, sorted in a minute. Now each one has a clear path, and one needs a different approach entirely."
      },
      "lab": {
-      "tool": "Google Colab + scikit-learn",
-      "u": "https://colab.research.google.com/",
-      "mins": 20,
+      "tool": "TensorFlow Playground",
+      "u": "https://playground.tensorflow.org/",
+      "mins": 15,
       "steps": [
-       "Make curved data: <code>from sklearn.datasets import make_circles</code> then <code>X, y = make_circles(n_samples=400, noise=0.1, factor=0.5, random_state=1)</code>, and split it with <code>train_test_split</code>.",
-       "Straight line: <code>LogisticRegression().fit(X_train, y_train).score(X_test, y_test)</code>. Expect about 50%.",
-       "Add curves: <code>from sklearn.preprocessing import PolynomialFeatures</code> then <code>make_pipeline(PolynomialFeatures(2), LogisticRegression()).fit(X_train, y_train).score(X_test, y_test)</code>",
-       "Try QDA: <code>from sklearn.discriminant_analysis import QuadraticDiscriminantAnalysis</code> and score it.",
-       "Write why the straight line failed on circles."
+       "Open TensorFlow Playground. At the top, <b>Problem type</b> is set to <b>Classification</b>. The dots are orange or blue: two categories.",
+       "Press play on the two-blob dataset. Watch the model color the background to split the two groups.",
+       "Change <b>Problem type</b> to <b>Regression</b>. Now the dots are shades on a scale, not two buckets.",
+       "Press play again. Notice the output becomes a smooth gradient instead of a hard split.",
+       "Write one business question for each problem type."
       ],
-      "check": "The straight line scores near 50% (a coin flip), and both curved models score far higher. You can explain why in one sentence."
-     },
-     "best": {
-      "t": "Machine Learning Crash Course · Feature crosses and nonlinearity",
-      "u": "https://developers.google.com/machine-learning/crash-course",
-      "by": "Google for Developers",
-      "date": "rebuilt Nov 2024 · checked Dec 2026",
-      "mins": 30,
-      "tag": "Free",
-      "s": "Visual lessons on how adding feature crosses lets simple models learn curved patterns."
+      "check": "You can say in one sentence why the classification output has a boundary and the regression output is a smooth scale."
      },
      "field": {
       "client": "Biscayne Bay Realty",
-      "ask": "The lead model misses that only mid-budget leads convert well.",
+      "ask": "The owner says: \"I want AI to predict how good each lead is.\"",
       "you": [
-       "Plot conversion rate by budget to show the curve.",
-       "Add a squared budget feature rather than jumping to a complex model.",
-       "Confirm the gain on test data and keep it explainable."
+       "Ask what \"how good\" means to them: buy or not buy (classification), or how much they'll spend (regression)?",
+       "Check which answer they actually track in their CRM.",
+       "Pick the version their data supports, and say how you'll measure it."
       ],
-      "say": "Your buyers convert best in a middle band, so I let the model bend instead of drawing one straight cutoff. Same simple model, better fit."
+      "say": "Do you want a yes-or-no (\"will they buy?\") or a number (\"how much will they spend?\")? They're two different builds, and your CRM history decides which one we can do well."
      },
-     "explain": "Explain why a straight-line model fails when the \"yes\" cases sit in the middle, using the tempo example, and name one fix.",
+     "explain": "Explain classification vs. regression to a gym owner using two questions about their members.",
      "quiz": [
       {
-       "q": "Yes cases sit only in a middle band. A straight-line model will…",
+       "q": "Predicting whether an email is spam is…",
        "o": [
-        "Struggle, because one line can't split middle from both ends",
-        "Work perfectly",
-        "Need no data",
-        "Overfit immediately"
+        "Classification",
+        "Regression",
+        "Clustering",
+        "Reinforcement learning"
        ],
        "a": 0,
-       "why": "You need a curve."
+       "why": "The answer is a category: spam or not."
       },
       {
-       "q": "Adding a squared feature like budget² lets a linear model…",
+       "q": "Predicting a condo's sale price is…",
        "o": [
-        "Draw a curved boundary",
-        "Train faster",
-        "Skip testing",
-        "Use images"
+        "Regression",
+        "Classification",
+        "Clustering",
+        "Robotics"
        ],
        "a": 0,
-       "why": "Curved features make curved boundaries."
+       "why": "The answer is a number on a scale."
       },
       {
-       "q": "QDA gives…",
+       "q": "Supervised learning needs…",
        "o": [
-        "Quadratic (curved) boundaries",
-        "Only straight lines",
-        "Clusters with no labels",
-        "Text output"
+        "Examples with the right answers attached",
+        "No data at all",
+        "Only images",
+        "A robot"
        ],
        "a": 0,
-       "why": "Quadratic Discriminant Analysis."
+       "why": "The answer key is what \"supervises\" the learning."
       },
       {
-       "q": "Polynomial degree 10 on simple data most likely…",
+       "q": "Tagging photos as kitchen, bath, pool or view is…",
        "o": [
-        "Overfits",
-        "Underfits",
-        "Improves test scores every time",
-        "Removes noise"
+        "Classification with several categories",
+        "Regression",
+        "Unsupervised clustering",
+        "Not machine learning"
        ],
        "a": 0,
-       "why": "Too much flexibility memorizes noise."
+       "why": "More than two buckets is still classification."
       },
       {
-       "q": "On circle-shaped data, logistic regression without new features scores about…",
+       "q": "Which question is regression?",
        "o": [
-        "50%, a coin flip",
-        "100%",
-        "0%",
-        "99%"
+        "How many days will this listing sit on the market?",
+        "Will this listing sell in 90 days, yes or no?",
+        "Is this photo a kitchen?",
+        "Is this lead hot or cold?"
        ],
        "a": 0,
-       "why": "No straight line can separate rings."
+       "why": "Days on market is a number."
       },
       {
-       "q": "Feature crosses multiply features together, like…",
+       "q": "How do you usually describe a regression model's quality to a client?",
        "o": [
-        "price × beds",
-        "price + 1",
-        "deleting price",
-        "renaming price"
+        "\"It's usually within $25,000\"",
+        "\"It's right 9 times out of 10\"",
+        "\"It found 4 groups\"",
+        "\"It got a reward of 100\""
        ],
        "a": 0,
-       "why": "Products let effects combine."
+       "why": "Regression is judged by how far off the numbers are."
       },
       {
-       "q": "How do you know if a curve is too bendy?",
+       "q": "\"Group our buyers into types\" with no labels is…",
        "o": [
-        "Training score rises while test score drops",
-        "The chart looks pretty",
-        "It trains slowly",
-        "It has many colors"
+        "Unsupervised learning, not supervised",
+        "Regression",
+        "Classification",
+        "A spreadsheet formula"
        ],
        "a": 0,
-       "why": "The overfitting signal from Unit 2."
+       "why": "No answer key means unsupervised."
       },
       {
-       "q": "Which kernel from Lesson 4.5 also gives curved boundaries?",
+       "q": "\"Will this trade be a win or a loss?\" is…",
        "o": [
-        "RBF",
-        "Linear",
-        "CSV",
-        "None"
+        "Classification",
+        "Regression",
+        "Clustering",
+        "Generative AI"
        ],
        "a": 0,
-       "why": "RBF SVMs bend too."
+       "why": "Two buckets: win or loss."
       },
       {
-       "q": "The best first fix for a curved pattern is usually…",
+       "q": "Why decide classification vs. regression early in a project?",
        "o": [
-        "Add a simple curved feature (degree 2)",
-        "Jump to a giant neural network",
-        "Delete half the data",
-        "Ignore it"
+        "It picks the models, how you score them and how you explain results",
+        "It sets the price of the cloud server",
+        "It decides the app's colors",
+        "It doesn't matter until the end"
        ],
        "a": 0,
-       "why": "Smallest change that works."
+       "why": "The kind of answer shapes the whole build."
       }
      ],
      "cards": [
       [
-       "Nonlinear pattern",
-       "A relationship a straight line can't capture."
+       "Supervised learning",
+       "Learning from examples that have the right answer attached."
       ],
       [
-       "Polynomial features",
-       "Adding squared or higher terms so models can curve."
+       "Classification",
+       "Predicting a category: spam/not spam, hot/cold lead."
       ],
       [
-       "Feature cross",
-       "Multiplying features together."
+       "Regression",
+       "Predicting a number: price, days, dollars."
       ],
       [
-       "QDA",
-       "A classifier with curved (quadratic) boundaries."
+       "Label",
+       "The right answer attached to a training example."
       ],
       [
-       "Degree",
-       "How bendy the polynomial is."
+       "Multi-class",
+       "Classification with more than two categories."
       ]
      ],
      "exam": {
-      "comp": "Competency 4: quadratic classifiers",
-      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): feature engineering; overfitting",
-      "tip": "If a linear model underfits a curved pattern, engineer features before switching models."
+      "comp": "Competency 1: types of machine learning, supervised (classification and regression)",
+      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): supervised learning; choosing classification vs. regression for a use case",
+      "tip": "Look at the answer's type: a category means classification, a number means regression."
      },
      "teacher": {
       "notes": [
-       "Show the circles dataset and ask students to draw one line. Impossible.",
-       "Add budget² live and watch accuracy jump.",
-       "Crank the degree until it breaks."
+       "Rapid-fire: read business questions aloud; students hold up C or R.",
+       "Toggle Problem type in Playground on the projector.",
+       "Point out that \"how good is this lead\" is ambiguous on purpose."
       ]
-     }
+     },
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "Predicting the price of a house in dollars: classification or regression? Type one word.",
+      "a": [
+       "regression"
+      ],
+      "hint": "Is the answer a category or a number?",
+      "sol": "Regression, because the answer is a number."
+     },
+     "img": "media/lesson-cai1001c-3-3.jpg",
+     "imgAlt": "Brass desk objects for supervised learning: classification vs. regression, dark walnut study desk",
+     "best": {
+      "t": "Linear regression",
+      "u": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.regression"
     },
     {
-     "id": "4-7",
+     "id": "3-4",
+     "t": "How networks learn: loss, gradient descent and overfitting",
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "L"
+     ],
+     "mins": 35,
+     "links": [
+      {
+       "c": "mac1105",
+       "u": "functions",
+       "code": "MAC 1105",
+       "t": "Functions & graphs: slope (Summer)"
+      },
+      {
+       "c": "cai2100c",
+       "u": "eval",
+       "code": "CAI 2100C",
+       "t": "Evaluation & deployment (Summer)"
+      }
+     ],
+     "why": "When a client's model looks amazing in the demo and falls apart in real life, the cause is almost always <b>overfitting</b>. Knowing how models learn, and how they fool you, is what separates an FDE who ships working systems from one who ships impressive demos.",
+     "learn": [
+      {
+       "h": "Loss: how wrong is it?",
+       "p": [
+        "A <b>loss function</b> gives one number for how wrong the model's predictions are right now. High loss = very wrong. Training is all about pushing that number down."
+       ]
+      },
+      {
+       "h": "Gradient descent: walking downhill",
+       "p": [
+        "Picture the loss as a hilly landscape and the model standing somewhere on it. <b>Gradient descent</b> checks which direction is downhill (the <b>gradient</b>, or slope) and takes a small step that way, over and over, until it reaches a low spot.",
+        "The size of each step is the <b>learning rate</b>. Too big and it overshoots the valley; too small and it takes forever. One full pass through the training data is an <b>epoch</b>."
+       ]
+      },
+      {
+       "h": "Overfitting vs. underfitting",
+       "list": [
+        "<b>Overfitting</b>: the model memorizes the training data, including its noise, and fails on new data. Great test scores on old data, bad in real life.",
+        "<b>Underfitting</b>: the model is too simple to catch the real pattern. Bad everywhere.",
+        "The fix starts with a <b>test set</b>: data held back from training. Watch training loss and test loss together. If training loss keeps dropping while test loss starts rising, it's overfitting."
+       ]
+      }
+     ],
+     "analogy": "Backtesting a trading strategy. Tweak your rules until they would have nailed every trade last year, and you've probably <b>overfit</b>: your rules memorized last year's noise. Run it live this year and it bleeds. Real traders hold out data they never tuned on (a <b>test set</b>) and forward-test before risking money. Same discipline for ML.",
+     "worked": {
+      "setup": "You train a model to predict which leads will close. Here's what the numbers do over training.",
+      "steps": [
+       {
+        "do": "Epochs 1 to 10: training loss and test loss both drop.",
+        "why": "The model is learning real patterns that work on new data too."
+       },
+       {
+        "do": "Epochs 10 to 30: training loss keeps dropping, but test loss flattens, then rises.",
+        "why": "It has started memorizing quirks of the training leads that don't hold for new ones."
+       },
+       {
+        "do": "Stop around epoch 10 (this is called <b>early stopping</b>).",
+        "why": "That's where the model was best on data it hadn't seen."
+       },
+       {
+        "do": "Other fixes: more data, a simpler model, or fewer features.",
+        "why": "Each makes memorizing harder and real patterns easier to find."
+       },
+       {
+        "do": "Report the <b>test</b> score to the client, never the training score.",
+        "why": "The test score is the honest preview of real-life performance."
+       }
+      ],
+      "result": "You shipped the epoch-10 model, and you can tell the client honestly how it should perform on next month's leads."
+     },
+     "lab": {
+      "tool": "TensorFlow Playground",
+      "u": "https://playground.tensorflow.org/",
+      "mins": 20,
+      "steps": [
+       "Pick the two-blob dataset. Set <b>Noise</b> to 50 and <b>Ratio of training to test data</b> to 10%.",
+       "Build a big network: 4 hidden layers of 8 neurons.",
+       "Press play and watch the two loss numbers (top right): <b>Training loss</b> and <b>Test loss</b>.",
+       "Let it run a while. See the decision boundary get weird and squiggly around single dots, and test loss creep up.",
+       "Now try a small network (1 layer, 2 neurons) on the same data and compare the test loss.",
+       "Bonus: set the learning rate to 3 or 10 and watch it bounce around."
+      ],
+      "check": "You saw the big network's test loss end higher than the small network's, even though its training loss was lower. That's overfitting with your own eyes."
+     },
+     "field": {
+      "client": "Biscayne Bay Realty",
+      "ask": "A vendor shows a lead model that's \"99% accurate.\" The owner is ready to sign.",
+      "you": [
+       "Ask: 99% on what data? Training data or a held-out test set?",
+       "Ask for results on the brokerage's own recent leads the model never saw.",
+       "Suggest a 30-day trial scored on new leads before signing."
+      ],
+      "say": "99% on data it trained on doesn't tell us much. Let's see how it does on your last month of leads it's never seen. That's the number that matters."
+     },
+     "explain": "Explain overfitting to a trader using backtesting, then give two ways to catch or prevent it.",
+     "quiz": [
+      {
+       "q": "A <b>loss function</b> measures…",
+       "o": [
+        "How wrong the model's predictions are",
+        "How fast the server is",
+        "How many layers there are",
+        "How much the data costs"
+       ],
+       "a": 0,
+       "why": "Lower loss = less wrong."
+      },
+      {
+       "q": "Gradient descent improves a model by…",
+       "o": [
+        "Taking small steps in the direction that lowers the loss",
+        "Adding random layers",
+        "Deleting bad data",
+        "Asking a human each step"
+       ],
+       "a": 0,
+       "why": "It walks downhill on the loss landscape."
+      },
+      {
+       "q": "The <b>learning rate</b> controls…",
+       "o": [
+        "How big each step of gradient descent is",
+        "How many users the model has",
+        "The number of features",
+        "How often data is backed up"
+       ],
+       "a": 0,
+       "why": "Too big overshoots, too small crawls."
+      },
+      {
+       "q": "Training loss keeps falling while test loss rises. This is…",
+       "o": [
+        "Overfitting",
+        "Underfitting",
+        "Perfect training",
+        "A data leak fix"
+       ],
+       "a": 0,
+       "why": "It's memorizing training quirks that don't generalize."
+      },
+      {
+       "q": "A model that does badly on both training and test data is…",
+       "o": [
+        "Underfitting: too simple",
+        "Overfitting",
+        "Ready to ship",
+        "Hallucinating"
+       ],
+       "a": 0,
+       "why": "Too simple to catch even the real pattern."
+      },
+      {
+       "q": "Which number should you report to a client?",
+       "o": [
+        "The score on held-out test data",
+        "The score on training data",
+        "The highest number you saw",
+        "The loss at epoch 1"
+       ],
+       "a": 0,
+       "why": "Test performance is the honest preview of real life."
+      },
+      {
+       "q": "Tweaking a trading strategy until it would have won every trade last year risks…",
+       "o": [
+        "Overfitting to last year's noise",
+        "Underfitting",
+        "A better live result",
+        "Nothing"
+       ],
+       "a": 0,
+       "why": "It memorized the past instead of learning a real edge."
+      },
+      {
+       "q": "Stopping training when test loss starts to rise is called…",
+       "o": [
+        "Early stopping",
+        "Gradient ascent",
+        "Clustering",
+        "Grounding"
+       ],
+       "a": 0,
+       "why": "You keep the model from the point it was best on new data."
+      },
+      {
+       "q": "Which helps reduce overfitting?",
+       "o": [
+        "More data or a simpler model",
+        "Training forever",
+        "Removing the test set",
+        "Raising the learning rate to 100"
+       ],
+       "a": 0,
+       "why": "Both make memorizing harder."
+      },
+      {
+       "q": "One full pass through all the training data is called an…",
+       "o": [
+        "Epoch",
+        "Agent",
+        "Anomaly",
+        "API"
+       ],
+       "a": 0,
+       "why": "Models usually train for many epochs."
+      }
+     ],
+     "cards": [
+      [
+       "Loss function",
+       "One number for how wrong the model is."
+      ],
+      [
+       "Gradient descent",
+       "Small steps downhill to lower the loss."
+      ],
+      [
+       "Learning rate",
+       "The size of each step."
+      ],
+      [
+       "Epoch",
+       "One full pass through the training data."
+      ],
+      [
+       "Overfitting",
+       "Memorizes training data, fails on new data."
+      ],
+      [
+       "Underfitting",
+       "Too simple, bad everywhere."
+      ],
+      [
+       "Early stopping",
+       "Stop training when test loss starts rising."
+      ]
+     ],
+     "exam": {
+      "comp": "Competency 1 and 4: how models are trained and evaluated",
+      "cert": "AWS AI Practitioner (AIF-C01) · Domain 1 (20%): the ML development lifecycle, overfitting vs. underfitting, model evaluation",
+      "tip": "\"Performs well in training but poorly in production\" = overfitting. Every time."
+     },
+     "teacher": {
+      "notes": [
+       "Blindfolded \"walk downhill\" demo for gradient descent.",
+       "Backtest story: show a strategy that fit perfectly and failed live.",
+       "Run the overfitting Playground setup and have students predict the test loss before pressing play."
+      ]
+     },
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "A model scores 99% on its training data and 70% on new data. What is this problem called? Type one word.",
+      "a": [
+       "overfitting"
+      ],
+      "hint": "The model memorized the training set.",
+      "sol": "Overfitting: it learned the training data, noise included, and does not generalize."
+     },
+     "img": "media/lesson-cai1001c-3-4.jpg",
+     "imgAlt": "Brass desk objects for how networks learn: loss, gradient descent and overfitting, dark walnut study desk",
+     "best": {
+      "t": "Linear regression: gradient descent",
+      "u": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.gradient"
+    },
+    {
+     "id": "3-5",
+     "t": "Linear classifiers",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-5.jpg",
+     "imgAlt": "A brass straight ruler laid between two groups of coins on a walnut desk",
+     "why": "Sometimes a straight line really can separate good loans from bad. It is the simplest model and the best first try.",
+     "learn": [
+      {
+       "h": "A line that splits the data",
+       "p": [
+        "A <b>linear classifier</b> draws a straight boundary (a line in 2D, a flat plane in more dimensions) between classes. Points on one side get one class, the other side gets the other."
+       ]
+      },
+      {
+       "h": "Logistic regression",
+       "p": [
+        "Despite the name, <b>logistic regression</b> is a classifier. It gives a probability between 0 and 1 for a class, and picks a class by a cutoff such as 0.5. In scikit-learn: <code>from sklearn.linear_model import LogisticRegression</code>."
+       ]
+      },
+      {
+       "h": "Strengths and limits",
+       "p": [
+        "Fast, easy to explain, hard to overfit. But it cannot separate data that needs a curved boundary."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Train a linear classifier on the breast cancer practice set.",
+      "steps": [
+       {
+        "do": "model = LogisticRegression(max_iter=5000)",
+        "why": "max_iter gives it enough steps to finish."
+       },
+       {
+        "do": "model.fit(X_train, y_train)",
+        "why": "Learns the boundary."
+       },
+       {
+        "do": "model.score(X_test, y_test)",
+        "why": "Accuracy on unseen data."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Type the import line for logistic regression from sklearn.linear_model.",
+      "a": [
+       "fromsklearn.linear_modelimportlogisticregression"
+      ],
+      "hint": "from ... import ...",
+      "sol": "from sklearn.linear_model import LogisticRegression"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Start with a simple baseline like this. If a fancy model barely beats it, ship the simple one."
+     },
+     "quiz": [
+      {
+       "q": "A linear classifier separates classes with:",
+       "o": [
+        "A curve only",
+        "A tree",
+        "A table",
+        "A straight line or flat plane"
+       ],
+       "a": 3,
+       "why": "That is what linear means here."
+      },
+      {
+       "q": "Logistic regression is used for:",
+       "o": [
+        "Drawing charts",
+        "Cleaning data",
+        "Classification",
+        "Sorting files"
+       ],
+       "a": 2,
+       "why": "The name is misleading; it classifies."
+      },
+      {
+       "q": "Its output is:",
+       "o": [
+        "An image",
+        "A probability from 0 to 1",
+        "A file",
+        "A graph"
+       ],
+       "a": 1,
+       "why": "A cutoff then turns that into a class."
+      },
+      {
+       "q": "A weakness of linear models:",
+       "o": [
+        "They cannot handle curved boundaries",
+        "They are slow",
+        "They need no data",
+        "They break on small data"
+       ],
+       "a": 0,
+       "why": "Curved class shapes need other methods."
+      },
+      {
+       "q": "A strength:",
+       "o": [
+        "Always most accurate",
+        "Needs no features",
+        "Works on any data",
+        "Easy to explain to a client"
+       ],
+       "a": 3,
+       "why": "Simple models are interpretable."
+      }
+     ],
+     "cards": [
+      [
+       "linear classifier",
+       "A linear classifier draws a straight boundary (a line in 2D, a flat plane in more dimensions) between classes."
+      ],
+      [
+       "logistic regression",
+       "Despite the name, logistic regression is a classifier."
+      ]
+     ],
+     "best": {
+      "t": "StatQuest: Logistic Regression",
+      "u": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+      "by": "StatQuest",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 9,
+      "yt": {
+       "id": "yIYKR4sgzI8",
+       "t": "StatQuest: Logistic Regression",
+       "by": "StatQuest",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.linear"
+    },
+    {
+     "id": "3-6",
+     "t": "k-nearest neighbor",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-6.jpg",
+     "imgAlt": "Brass pins on a paper map with a ring around the nearest few pins",
+     "why": "When a new visitor arrives, find the five most similar past visitors and see what they did. That is k-nearest neighbor.",
+     "learn": [
+      {
+       "h": "The idea",
+       "p": [
+        "To classify a new point, look at the <b>k</b> closest training points and let them vote. If k is 5 and four neighbors are \"buyer\", predict \"buyer\"."
+       ]
+      },
+      {
+       "h": "Distance and scale",
+       "p": [
+        "\"Closest\" uses distance between feature values. If one feature is in the thousands (income) and another is 0 to 1, the big one dominates. <b>Scale</b> features first."
+       ]
+      },
+      {
+       "h": "Choosing k",
+       "p": [
+        "Small k follows noise (overfits). Large k blurs real differences. Try several values and compare on test data."
+       ]
+      },
+      {
+       "h": "Code",
+       "p": [
+        "<code>from sklearn.neighbors import KNeighborsClassifier</code> then <code>KNeighborsClassifier(n_neighbors=5)</code>."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Predict iris species with k=3.",
+      "steps": [
+       {
+        "do": "model = KNeighborsClassifier(n_neighbors=3)",
+        "why": "Three neighbors vote."
+       },
+       {
+        "do": "model.fit(X_train, y_train)",
+        "why": "It just stores the training data."
+       },
+       {
+        "do": "model.predict(X_test)",
+        "why": "For each new flower, find the 3 nearest and vote."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Write the code that creates a k-nearest classifier with 7 neighbors (use the class name).",
+      "a": [
+       "kneighborsclassifier(n_neighbors=7)"
+      ],
+      "hint": "KNeighborsClassifier(n_neighbors=...)",
+      "sol": "KNeighborsClassifier(n_neighbors=7)"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "KNN is a handy explain-it-to-a-client model: \"we found customers like this one and looked at what they did.\""
+     },
+     "quiz": [
+      {
+       "q": "In k-nearest neighbor, k is:",
+       "o": [
+        "The number of classes",
+        "How many neighbors vote",
+        "The test size",
+        "The number of features"
+       ],
+       "a": 1,
+       "why": "It is the neighbor count."
+      },
+      {
+       "q": "Why scale features?",
+       "o": [
+        "So one large-valued feature does not dominate distance",
+        "To shrink the file",
+        "To add noise",
+        "It is optional never"
+       ],
+       "a": 0,
+       "why": "Distance is sensitive to feature size."
+      },
+      {
+       "q": "A very small k tends to:",
+       "o": [
+        "Underfit always",
+        "Ignore data",
+        "Use no neighbors",
+        "Overfit to noise"
+       ],
+       "a": 3,
+       "why": "One odd neighbor can decide the answer."
+      },
+      {
+       "q": "fit() in KNN mostly:",
+       "o": [
+        "Draws a line",
+        "Builds a tree",
+        "Stores the training data",
+        "Deletes data"
+       ],
+       "a": 2,
+       "why": "The work happens at prediction time."
+      },
+      {
+       "q": "Predictions come from:",
+       "o": [
+        "A random number",
+        "A vote among nearest neighbors",
+        "The first row",
+        "A rule typed by hand"
+       ],
+       "a": 1,
+       "why": "Majority class among the k nearest."
+      }
+     ],
+     "cards": [
+      [
+       "Scale",
+       "\"Closest\" uses distance between feature values."
+      ]
+     ],
+     "best": {
+      "t": "StatQuest: K-nearest neighbors",
+      "u": "https://www.youtube.com/watch?v=HVXime0nQeI",
+      "by": "StatQuest",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 6,
+      "yt": {
+       "id": "HVXime0nQeI",
+       "t": "StatQuest: K-nearest neighbors",
+       "by": "StatQuest",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.knn"
+    },
+    {
+     "id": "3-7",
+     "t": "Decision trees",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-7.jpg",
+     "imgAlt": "A small carved wooden tree with brass branches and tags on a walnut desk",
+     "why": "A manager wants to see why a loan was denied. A decision tree gives an answer you can read out loud.",
+     "learn": [
+      {
+       "h": "Yes/no questions",
+       "p": [
+        "A <b>decision tree</b> asks a chain of yes/no questions about features, such as \"Is income over 40,000?\", and ends at a class. The tree is learned from data by choosing questions that split the classes most cleanly."
+       ]
+      },
+      {
+       "h": "Depth and overfitting",
+       "p": [
+        "A tree allowed to grow deep can memorize the training data. Limit it with <code>max_depth</code>."
+       ]
+      },
+      {
+       "h": "Code",
+       "p": [
+        "<code>from sklearn.tree import DecisionTreeClassifier</code> then <code>DecisionTreeClassifier(max_depth=3)</code>. After fitting, <code>model.feature_importances_</code> shows which features mattered."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Train a tree on iris with max_depth=3.",
+      "steps": [
+       {
+        "do": "model = DecisionTreeClassifier(max_depth=3, random_state=0)",
+        "why": "Shallow tree, repeatable."
+       },
+       {
+        "do": "model.fit(X_train, y_train)",
+        "why": "Learns the questions."
+       },
+       {
+        "do": "print(model.feature_importances_)",
+        "why": "Shows which measurements drive decisions."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Which setting limits how deep a decision tree can grow? (parameter name)",
+      "a": [
+       "max_depth"
+      ],
+      "hint": "max_...",
+      "sol": "max_depth"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "When a client needs \"why\", trees are the first model to show. You can print the questions and walk through a real case."
+     },
+     "quiz": [
+      {
+       "q": "A decision tree is easy to:",
+       "o": [
+        "Hide",
+        "Encrypt",
+        "Compress",
+        "Read and explain"
+       ],
+       "a": 3,
+       "why": "It is a set of readable questions."
+      },
+      {
+       "q": "A very deep tree tends to:",
+       "o": [
+        "Underfit always",
+        "Run faster",
+        "Overfit",
+        "Use less data"
+       ],
+       "a": 2,
+       "why": "It memorizes training examples."
+      },
+      {
+       "q": "feature_importances_ tells you:",
+       "o": [
+        "The accuracy",
+        "Which features mattered most",
+        "The test size",
+        "The file name"
+       ],
+       "a": 1,
+       "why": "Higher number, more influence on splits."
+      },
+      {
+       "q": "Each node asks:",
+       "o": [
+        "A yes/no question about a feature",
+        "A math proof",
+        "A user name",
+        "A chart type"
+       ],
+       "a": 0,
+       "why": "Questions split the data."
+      },
+      {
+       "q": "To limit overfitting, set:",
+       "o": [
+        "color",
+        "title",
+        "axis",
+        "max_depth"
+       ],
+       "a": 3,
+       "why": "Shallower trees generalize better."
+      }
+     ],
+     "cards": [
+      [
+       "decision tree",
+       "A decision tree asks a chain of yes/no questions about features, such as \"Is income over 40,000?\", and ends at a class."
+      ]
+     ],
+     "best": {
+      "t": "Decision and Classification Trees, Clearly Explained",
+      "u": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+      "by": "StatQuest",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 18,
+      "yt": {
+       "id": "_L39rN6gz7Y",
+       "t": "Decision and Classification Trees, Clearly Explained",
+       "by": "StatQuest",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.trees"
+    },
+    {
+     "id": "3-8",
+     "t": "Support vector machines and quadratic classifiers",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-8.jpg",
+     "imgAlt": "A brass rail between two rows of dark wooden pegs, with a curved brass arc beside it",
+     "why": "When classes overlap or need a curved boundary, you need tools beyond a straight line.",
+     "learn": [
+      {
+       "h": "Support vector machine (SVM)",
+       "p": [
+        "An <b>SVM</b> finds the boundary with the widest gap (<b>margin</b>) between classes. The few points closest to the boundary are the <b>support vectors</b>. With a <b>kernel</b> it can bend the boundary to fit curved shapes. Code: <code>from sklearn.svm import SVC</code>."
+       ]
+      },
+      {
+       "h": "Quadratic classifier",
+       "p": [
+        "A <b>quadratic classifier</b> (quadratic discriminant analysis) allows a curved boundary by letting each class have its own spread. Code: <code>from sklearn.discriminant_analysis import QuadraticDiscriminantAnalysis</code>."
+       ]
+      },
+      {
+       "h": "Trade-off",
+       "p": [
+        "More flexible boundaries fit more shapes but can overfit and are harder to explain."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Compare SVC with a straight boundary and with a curved one.",
+      "steps": [
+       {
+        "do": "SVC(kernel=\"linear\")",
+        "why": "Straight boundary."
+       },
+       {
+        "do": "SVC(kernel=\"rbf\")",
+        "why": "Curved boundary."
+       },
+       {
+        "do": "Compare test scores for each.",
+        "why": "Choose the simpler one unless the curve clearly helps."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What are the points closest to an SVM boundary called? (two words)",
+      "a": [
+       "supportvectors",
+       "support vectors",
+       "support vector"
+      ],
+      "hint": "They give the method its name.",
+      "sol": "Support vectors."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Try the simple model first, then a flexible one. If the flexible model wins by a hair, simple wins on explain-ability and cost."
+     },
+     "quiz": [
+      {
+       "q": "An SVM maximizes the:",
+       "o": [
+        "Number of features",
+        "Margin between classes",
+        "Training time",
+        "Column count"
+       ],
+       "a": 1,
+       "why": "Widest gap is the goal."
+      },
+      {
+       "q": "A kernel lets an SVM:",
+       "o": [
+        "Bend its boundary",
+        "Skip training",
+        "Ignore labels",
+        "Use no data"
+       ],
+       "a": 0,
+       "why": "It handles curved separation."
+      },
+      {
+       "q": "A quadratic classifier gives:",
+       "o": [
+        "Only a straight line",
+        "No boundary",
+        "A table",
+        "A curved boundary"
+       ],
+       "a": 3,
+       "why": "Quadratic means curved shapes are allowed."
+      },
+      {
+       "q": "Flexible models can:",
+       "o": [
+        "Never overfit",
+        "Need no testing",
+        "Overfit",
+        "Skip splitting"
+       ],
+       "a": 2,
+       "why": "Always check on test data."
+      },
+      {
+       "q": "SVC is imported from:",
+       "o": [
+        "sklearn.tree",
+        "sklearn.svm",
+        "sklearn.neighbors",
+        "sklearn.cluster"
+       ],
+       "a": 1,
+       "why": "The svm module holds SVC."
+      }
+     ],
+     "cards": [
+      [
+       "SVM",
+       "An SVM finds the boundary with the widest gap (margin) between classes."
+      ],
+      [
+       "quadratic classifier",
+       "A quadratic classifier (quadratic discriminant analysis) allows a curved boundary by letting each class have its own spread."
+      ]
+     ],
+     "best": {
+      "t": "Support Vector Machines Part 1: Main Ideas",
+      "u": "https://www.youtube.com/watch?v=efR1C6CvhmE",
+      "by": "StatQuest",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 21,
+      "yt": {
+       "id": "efR1C6CvhmE",
+       "t": "Support Vector Machines Part 1: Main Ideas",
+       "by": "StatQuest",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.svm"
+    },
+    {
+     "id": "3-9",
+     "t": "Neural networks, first look",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-3-9.jpg",
+     "imgAlt": "Rows of small brass dials connected by thin copper wires on a dark walnut board",
+     "why": "Neural networks power the AI headlines. You should know what is inside in plain terms before a client asks.",
+     "learn": [
+      {
+       "h": "Layers of simple units",
+       "p": [
+        "A <b>neural network</b> is layers of small math units called <b>neurons</b>. Each takes numbers in, multiplies each by a <b>weight</b>, adds them up and passes the result forward. The last layer outputs the answer."
+       ]
+      },
+      {
+       "h": "Learning",
+       "p": [
+        "Training adjusts the weights bit by bit to cut the error. This repeated nudging is run over the training data many times, each pass called an <b>epoch</b>."
+       ]
+      },
+      {
+       "h": "Pros and cons",
+       "p": [
+        "Can learn very complex patterns, especially in images and language. Needs lots of data, is harder to explain, and can overfit."
+       ]
+      },
+      {
+       "h": "Code",
+       "p": [
+        "<code>from sklearn.neural_network import MLPClassifier</code> then <code>MLPClassifier(hidden_layer_sizes=(16,), max_iter=500)</code>. Scale features first."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Train a small network on digits (a built-in practice set of handwritten digits).",
+      "steps": [
+       {
+        "do": "model = MLPClassifier(hidden_layer_sizes=(32,), max_iter=500, random_state=0)",
+        "why": "One hidden layer of 32 neurons."
+       },
+       {
+        "do": "model.fit(X_train, y_train)",
+        "why": "Adjusts weights over many passes."
+       },
+       {
+        "do": "model.score(X_test, y_test)",
+        "why": "Check on unseen digits."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What are the numbers a network adjusts while learning called? (one word)",
+      "a": [
+       "weights",
+       "weight"
+      ],
+      "hint": "Each input is multiplied by one.",
+      "sol": "Weights."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Never promise a neural network by default. Show the simple baseline first, then justify the network only if it clearly wins on test data."
+     },
+     "quiz": [
+      {
+       "q": "A neuron in a network:",
+       "o": [
+        "Stores files",
+        "Draws charts",
+        "Cleans data",
+        "Combines weighted inputs and passes a result on"
+       ],
+       "a": 3,
+       "why": "It is a small math unit."
+      },
+      {
+       "q": "Training changes:",
+       "o": [
+        "The test set",
+        "The labels",
+        "The weights",
+        "The chart"
+       ],
+       "a": 2,
+       "why": "Weights are nudged to reduce error."
+      },
+      {
+       "q": "An epoch is:",
+       "o": [
+        "One neuron",
+        "One full pass over the training data",
+        "One feature",
+        "One file"
+       ],
+       "a": 1,
+       "why": "Training repeats many epochs."
+      },
+      {
+       "q": "A downside of neural networks:",
+       "o": [
+        "Harder to explain",
+        "They never learn",
+        "They need no data",
+        "They only run once"
+       ],
+       "a": 0,
+       "why": "The many weights are hard to interpret."
+      },
+      {
+       "q": "Neural networks usually shine on:",
+       "o": [
+        "A 3-row table",
+        "Phone numbers",
+        "File names",
+        "Images and language"
+       ],
+       "a": 3,
+       "why": "Complex, high-dimensional inputs."
+      }
+     ],
+     "cards": [
+      [
+       "neural network",
+       "A neural network is layers of small math units called neurons."
+      ],
+      [
+       "epoch",
+       "Training adjusts the weights bit by bit to cut the error."
+      ]
+     ],
+     "best": {
+      "t": "But what is a neural network? (Ch. 1)",
+      "u": "https://www.youtube.com/watch?v=aircAruvnKk",
+      "by": "3Blue1Brown",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 19,
+      "yt": {
+       "id": "aircAruvnKk",
+       "t": "But what is a neural network? (Ch. 1)",
+       "by": "3Blue1Brown",
+       "start": 0
+      }
+     },
+     "refresh": "cai1001c.nn"
+    },
+    {
+     "id": "3-10",
      "t": "A neural network classifier in Python, then compare every model",
      "skill": "Building, client communication",
      "lanes": [
@@ -6382,15 +4158,6 @@ window.CT = {
        "Write a 3-sentence recommendation in a comment, as if for a client: which model, why, and the runner-up."
       ],
       "check": "All five models print a cross-validated score, and your recommendation weighs more than just the top number."
-     },
-     "best": {
-      "t": "MIT 6.S191 · Lab 1: Intro to deep learning in Python",
-      "u": "http://introtodeeplearning.com/",
-      "by": "Alexander Amini & Ava Amini, MIT",
-      "date": "2026 edition · checked Dec 2026",
-      "mins": 60,
-      "tag": "Free",
-      "s": "MIT's first hands-on lab building neural networks in code. A step past this lesson toward CAI 2100C."
      },
      "field": {
       "client": "Biscayne Bay Realty",
@@ -6537,546 +4304,5017 @@ window.CT = {
        "Have teams write a client recommendation and defend it.",
        "Ask: when would the neural net be the right pick?"
       ]
-     }
+     },
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "turn": {
+      "q": "On the same test split, k-NN scores 0.91 and a decision tree scores 0.88. Which model has the higher test accuracy? Type knn or tree.",
+      "a": [
+       "knn",
+       "k-nn",
+       "k-nearestneighbors"
+      ],
+      "hint": "Compare 0.91 with 0.88.",
+      "sol": "k-NN, at 0.91. Also ask if the 0.03 gap is worth a slower model."
+     },
+     "img": "media/lesson-cai1001c-3-10.jpg",
+     "imgAlt": "Brass desk objects for a neural network classifier in python, then compare every model, dark walnut study desk",
+     "best": {
+      "t": "Classifier comparison example",
+      "u": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+      "by": "scikit-learn docs",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.compare"
     }
    ]
   },
   {
-   "id": "vision",
-   "title": "Computer Vision",
+   "id": "perceive",
+   "title": "Vision, language and speech",
    "lanes": [
     "A"
    ],
-   "sum": "Image segmentation, object and motion detection, and facial recognition.",
+   "sum": "How computers see, face recognition and its limits, text and sentiment, attention and transformers, speech recognition and synthesis, and a small chatbot.",
    "learn": [
     {
-     "h": "How computers \"see\"",
+     "h": "Turning the world into numbers",
      "p": [
-      "To a computer, an image is a grid of numbers: one number per pixel per color. Vision models learn patterns in that grid."
+      "Images, text and sound all become numbers before a model sees them. Convolutions find patterns in images. Attention finds relevant words. Both need testing on real client data."
      ]
-    },
-    {
-     "h": "The main vision jobs",
-     "list": [
-      "<b>Classification</b>: what is in this picture?",
-      "<b>Object detection</b>: where is each object? (boxes around them)",
-      "<b>Segmentation</b>: which exact pixels belong to each object?",
-      "<b>Motion detection</b>: what changed between video frames?"
-     ],
-     "ex": "A flooring client like Mr. Wood could snap a photo and get the room's square footage estimated by segmentation."
     }
    ],
    "terms": [
     [
-     "Pixel",
-     "One dot of an image, stored as numbers."
+     "pixels",
+     "A picture is a grid of pixels, each with numbers for color."
     ],
     [
-     "Object detection",
-     "Finding and boxing objects in an image."
+     "Classification",
+     "what is in this image?"
     ],
     [
-     "Segmentation",
-     "Labeling every pixel by what it belongs to."
+     "face detection",
+     "First face detection finds a face in the image."
     ],
     [
-     "Facial recognition",
-     "Matching a face to an identity. High privacy risk."
+     "Verification",
+     "Verification asks \"is this person who they claim?\" (one-to-one, like phone unlock)."
+    ],
+    [
+     "Natural language processing (NLP)",
+     "Natural language processing (NLP) is getting computers to work with human language."
+    ],
+    [
+     "embeddings",
+     "Models need numbers."
+    ],
+    [
+     "Attention",
+     "A learned score for which input words matter for the word being written."
+    ],
+    [
+     "Transformer",
+     "The 2017 model design where every token attends to every other token at once."
     ]
    ],
-   "fde": "Vision is where clients get excited, and where privacy gets real. Always ask whose faces or property are in the images and whether they agreed.",
+   "fde": "Clients bring photos, emails, calls and chats. You test the tool on their real examples.",
    "res": [
     {
-     "t": "Elements of AI",
-     "u": "https://www.elementsofai.com/",
-     "s": "Neural networks and image recognition basics.",
+     "t": "Lecture 5: Computer vision",
+     "u": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "s": "Harvard CS50 AI",
+     "tag": "Free"
+    },
+    {
+     "t": "FRVT Part 3: Demographic Effects (NISTIR 8280)",
+     "u": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+     "s": "NIST",
+     "tag": "Free"
+    },
+    {
+     "t": "Lecture 6: Naive Bayes (sentiment classification)",
+     "u": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "s": "Harvard CS50 AI",
      "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "Drawing boxes around every car in a photo is…",
+     "q": "A bounding box is:",
      "o": [
-      "Object detection",
-      "Segmentation",
-      "Sentiment analysis",
-      "Clustering"
+      "A file type",
+      "A rectangle around a detected object",
+      "A color",
+      "A neuron"
      ],
-     "a": 0,
-     "why": "Boxes around objects = object detection."
+     "a": 1,
+     "why": "Detection draws boxes."
     },
     {
-     "q": "To a computer, an image is…",
+     "q": "An embedding is:",
      "o": [
-      "A grid of numbers",
-      "A sentence",
-      "A sound wave",
-      "A decision tree"
+      "A photo frame",
+      "A camera",
+      "A chart",
+      "A list of numbers describing a face"
      ],
-     "a": 0,
-     "why": "Pixels are numbers."
+     "a": 3,
+     "why": "Matching compares these number lists."
     },
     {
-     "q": "Which vision task has the biggest privacy risk?",
+     "q": "Sentiment analysis decides:",
      "o": [
-      "Facial recognition",
-      "Counting boxes on a shelf",
-      "Detecting rust",
-      "Reading a barcode"
+      "The language",
+      "The mood of text",
+      "The file size",
+      "The author age"
      ],
-     "a": 0,
-     "why": "Faces identify real people."
+     "a": 1,
+     "why": "Positive, negative or neutral."
     }
    ],
-   "teach": "Pitch one computer-vision idea for a real Miami business and name one risk.",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "5-1",
-     "t": "How computers see: pixels, channels and CNNs",
-     "skill": "Applied AI",
-     "soon": true
-    },
-    {
-     "id": "5-2",
-     "t": "Image and object classification",
-     "skill": "Building",
-     "soon": true
-    },
-    {
-     "id": "5-3",
-     "t": "Object detection and motion detection",
-     "skill": "Applied AI",
-     "soon": true
-    },
-    {
-     "id": "5-4",
-     "t": "Image segmentation",
-     "skill": "Applied AI",
-     "soon": true
-    },
-    {
-     "id": "5-5",
-     "t": "Facial recognition: how it works and where it's legal",
-     "skill": "Ethics, compliance",
-     "soon": true
-    }
-   ]
-  },
-  {
-   "id": "nlp",
-   "title": "Language AI & Chatbots",
-   "lanes": [
-    "A",
-    "S"
-   ],
-   "sum": "Translation, sentiment, speech, and building a Python chatbot.",
-   "learn": [
-    {
-     "h": "NLP in plain English",
-     "p": [
-      "<b>Natural language processing</b> lets computers read, write and talk in human language. ChatGPT and Claude are the big modern examples."
-     ]
-    },
-    {
-     "h": "Common NLP jobs",
-     "list": [
-      "<b>Sentiment analysis</b>: is this review positive or negative?",
-      "<b>Machine translation</b>: English → Spanish.",
-      "<b>Speech recognition</b>: voice → text. <b>Speech synthesis</b>: text → voice.",
-      "<b>Chatbots</b>: answer questions in conversation."
+     "id": "4-1",
+     "t": "Computer vision basics: segmentation and detection",
+     "tags": [
+      "BACHELOR'S"
      ],
-     "ex": "In class you'll build a simple Python chatbot. Think about what one would do for David's art gallery."
-    }
-   ],
-   "terms": [
-    [
-     "NLP",
-     "AI that works with human language."
-    ],
-    [
-     "Sentiment analysis",
-     "Detecting the feeling in text."
-    ],
-    [
-     "Chatbot",
-     "A program that holds a conversation."
-    ],
-    [
-     "Speech recognition",
-     "Turning spoken words into text."
-    ]
-   ],
-   "fde": "Chatbots and LLM tools are the #1 thing clients ask an FDE for right now. CAI 2300C goes deep on this in Fall 2027.",
-   "res": [
-    {
-     "t": "Hugging Face LLM Course · Chapter 1",
-     "u": "https://huggingface.co/learn/llm-course/chapter1/1",
-     "s": "What language models are and how they're used. Skim it now, finish it in CAI 2300C.",
-     "tag": "Free"
-    }
-   ],
-   "quiz": [
-    {
-     "q": "Classifying restaurant reviews as positive or negative is…",
-     "o": [
-      "Sentiment analysis",
-      "Speech synthesis",
-      "Object detection",
-      "Segmentation"
-     ],
-     "a": 0,
-     "why": "Sentiment = the feeling in text."
-    },
-    {
-     "q": "Turning a voice memo into text is…",
-     "o": [
-      "Speech recognition",
-      "Speech synthesis",
-      "Translation",
-      "Clustering"
-     ],
-     "a": 0,
-     "why": "Voice → text is recognition."
-    },
-    {
-     "q": "Claude and ChatGPT are examples of…",
-     "o": [
-      "NLP / language models",
-      "Computer vision only",
-      "Databases",
-      "Robotics"
-     ],
-     "a": 0,
-     "why": "They are large language models, the modern face of NLP."
-    }
-   ],
-   "teach": "Describe a chatbot you could build for one of your clients: what it answers, where its info comes from, and what it should never say.",
-   "lessons": [
-    {
-     "id": "6-1",
-     "t": "How machines read: tokens and embeddings",
      "skill": "Applied AI",
-     "soon": true
+     "lanes": [
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-4-1.jpg",
+     "imgAlt": "A brass loupe over a printed photograph with small paper frames drawn around objects",
+     "why": "A warehouse wants cameras to count boxes on a shelf. That is computer vision: getting useful answers out of pixels.",
+     "learn": [
+      {
+       "h": "Images are numbers",
+       "p": [
+        "A picture is a grid of <b>pixels</b>, each with numbers for color. A model reads those numbers, not \"a picture\"."
+       ]
+      },
+      {
+       "h": "Common tasks",
+       "list": [
+        "<b>Classification</b>: what is in this image?",
+        "<b>Object detection</b>: where are the objects? It draws <b>bounding boxes</b> and names each.",
+        "<b>Segmentation</b>: label every pixel, so you get the exact outline of each object.",
+        "<b>Motion detection</b>: compare frames to see what moved."
+       ]
+      },
+      {
+       "h": "Why deep learning",
+       "p": [
+        "Hand-writing rules for every shape and light is hopeless. Networks that learn visual patterns from many labeled images do far better."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Pick the task for each need.",
+      "steps": [
+       {
+        "do": "Is this photo a damaged package or not?",
+        "why": "One label for the whole image: classification."
+       },
+       {
+        "do": "Count and locate boxes on a shelf.",
+        "why": "Need positions: object detection."
+       },
+       {
+        "do": "Measure the exact area of a stain.",
+        "why": "Need the outline: segmentation."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Which task labels every pixel of an image? (one word)",
+      "a": [
+       "segmentation"
+      ],
+      "hint": "It splits the image into regions.",
+      "sol": "Segmentation."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Vision jobs depend on lighting and camera angle. Ask for sample photos from the real site before promising results."
+     },
+     "quiz": [
+      {
+       "q": "A bounding box is:",
+       "o": [
+        "A file type",
+        "A rectangle around a detected object",
+        "A color",
+        "A neuron"
+       ],
+       "a": 1,
+       "why": "Detection draws boxes."
+      },
+      {
+       "q": "Segmentation gives:",
+       "o": [
+        "A label for each pixel",
+        "One label per image",
+        "A sound file",
+        "A table"
+       ],
+       "a": 0,
+       "why": "It outlines each object exactly."
+      },
+      {
+       "q": "Motion detection compares:",
+       "o": [
+        "Two file names",
+        "Two users",
+        "Two models",
+        "Frames over time"
+       ],
+       "a": 3,
+       "why": "Changes between frames show movement."
+      },
+      {
+       "q": "A pixel is:",
+       "o": [
+        "A whole photo",
+        "A label",
+        "One small colored dot with numbers",
+        "A model"
+       ],
+       "a": 2,
+       "why": "Images are grids of pixels."
+      },
+      {
+       "q": "To count items on a shelf use:",
+       "o": [
+        "Spell check",
+        "Object detection",
+        "Sorting",
+        "Clustering of names"
+       ],
+       "a": 1,
+       "why": "Detection finds and counts objects."
+      }
+     ],
+     "cards": [
+      [
+       "pixels",
+       "A picture is a grid of pixels, each with numbers for color."
+      ],
+      [
+       "Classification",
+       "what is in this image?"
+      ],
+      [
+       "Object detection",
+       "where are the objects? It draws bounding boxes and names each."
+      ],
+      [
+       "Segmentation",
+       "label every pixel, so you get the exact outline of each object."
+      ],
+      [
+       "Motion detection",
+       "compare frames to see what moved."
+      ]
+     ],
+     "best": {
+      "t": "Lecture 5: Computer vision",
+      "u": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+      "by": "Harvard CS50 AI",
+      "tag": "Free",
+      "s": "Official video, opens at 53:01. Linked and credited, never copied.",
+      "mins": 10,
+      "yt": {
+       "id": "J1QD9hLDEDY",
+       "t": "Lecture 5: Computer vision",
+       "by": "Harvard CS50 AI",
+       "start": 3181
+      }
+     },
+     "refresh": "cai1001c.vision"
     },
     {
-     "id": "6-2",
-     "t": "Sentiment analysis, built in Python",
-     "skill": "Building",
-     "soon": true
+     "id": "4-2",
+     "t": "Face recognition and its limits",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-4-2.jpg",
+     "imgAlt": "A brass-framed empty portrait mirror on a dark wall above a walnut desk",
+     "why": "A client wants door cameras that recognize staff. It can work, but there are accuracy and privacy limits you must raise.",
+     "learn": [
+      {
+       "h": "Detect, then match",
+       "p": [
+        "First <b>face detection</b> finds a face in the image. Then <b>recognition</b> turns the face into a list of numbers (an <b>embedding</b>) and compares it with stored ones."
+       ]
+      },
+      {
+       "h": "Verify versus identify",
+       "p": [
+        "<b>Verification</b> asks \"is this person who they claim?\" (one-to-one, like phone unlock). <b>Identification</b> asks \"who is this?\" among many people (one-to-many), which is harder and riskier."
+       ]
+      },
+      {
+       "h": "Limits",
+       "list": [
+        "Accuracy can differ across groups if training data was not balanced.",
+        "Poor light, angle and masks lower accuracy.",
+        "Faces are sensitive personal data. Laws and permission rules apply."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "The client asks for a staff-only door camera.",
+      "steps": [
+       {
+        "do": "Choose verification with opt-in staff enrollment.",
+        "why": "One-to-one matching with consent is less risky."
+       },
+       {
+        "do": "Test on staff of different ages, skin tones and lighting.",
+        "why": "Find uneven accuracy before launch."
+       },
+       {
+        "do": "Keep a non-face fallback like a key card.",
+        "why": "Mistakes must not lock people out."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Matching one face to one claimed identity is called what? (one word)",
+      "a": [
+       "verification",
+       "verify"
+      ],
+      "hint": "Like phone unlock.",
+      "sol": "Verification."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "The FDE move here is to say the limits out loud in the first meeting and offer a lower-risk design."
+     },
+     "quiz": [
+      {
+       "q": "An embedding is:",
+       "o": [
+        "A photo frame",
+        "A camera",
+        "A chart",
+        "A list of numbers describing a face"
+       ],
+       "a": 3,
+       "why": "Matching compares these number lists."
+      },
+      {
+       "q": "One-to-many matching is called:",
+       "o": [
+        "Verification",
+        "Training",
+        "Identification",
+        "Scaling"
+       ],
+       "a": 2,
+       "why": "It asks who this is among many."
+      },
+      {
+       "q": "A known risk of face recognition is:",
+       "o": [
+        "It is too cheap",
+        "Uneven accuracy across groups",
+        "It is always 100 percent right",
+        "It needs no data"
+       ],
+       "a": 1,
+       "why": "Unbalanced training data causes bias."
+      },
+      {
+       "q": "Face data is:",
+       "o": [
+        "Sensitive personal data",
+        "Public always",
+        "Not data",
+        "Useless"
+       ],
+       "a": 0,
+       "why": "Get permission and follow the law."
+      },
+      {
+       "q": "A good safeguard is:",
+       "o": [
+        "No testing",
+        "Hiding limits from users",
+        "More cameras",
+        "A non-face fallback"
+       ],
+       "a": 3,
+       "why": "Errors should not lock people out."
+      }
+     ],
+     "cards": [
+      [
+       "face detection",
+       "First face detection finds a face in the image."
+      ],
+      [
+       "Verification",
+       "Verification asks \"is this person who they claim?\" (one-to-one, like phone unlock)."
+      ]
+     ],
+     "best": {
+      "t": "FRVT Part 3: Demographic Effects (NISTIR 8280)",
+      "u": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+      "by": "NIST",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 60
+     },
+     "refresh": "cai1001c.faces"
     },
     {
-     "id": "6-3",
+     "id": "4-3",
+     "t": "Natural language processing: sentiment, translation and speech",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-4-3.jpg",
+     "imgAlt": "An open leather notebook of handwritten text next to a brass microphone on a walnut desk",
+     "why": "A client has 5,000 customer comments and no time to read them. Language tools can sort them by mood and topic.",
+     "learn": [
+      {
+       "h": "What NLP covers",
+       "p": [
+        "<b>Natural language processing (NLP)</b> is getting computers to work with human language. Tasks: <b>sentiment analysis</b> (positive, negative or neutral), <b>machine translation</b>, <b>speech recognition</b> (speech to text) and <b>speech synthesis</b> (text to speech)."
+       ]
+      },
+      {
+       "h": "Text becomes numbers",
+       "p": [
+        "Models need numbers. Simple methods count words. Modern ones use <b>embeddings</b>, vectors that place similar words and sentences close together. Deep language models learn these from huge text collections."
+       ]
+      },
+      {
+       "h": "Limits",
+       "p": [
+        "Sarcasm, slang and mixed languages are hard. Always spot-check results by reading some examples."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Sentiment on gallery comments.",
+      "steps": [
+       {
+        "do": "Collect comments and label 200 as positive, negative or neutral by hand.",
+        "why": "Labeled examples allow training and testing."
+       },
+       {
+        "do": "Turn text into word counts, train a logistic regression.",
+        "why": "A simple, explainable baseline."
+       },
+       {
+        "do": "Read 20 wrong predictions.",
+        "why": "Shows where sarcasm or slang breaks it."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Speech to text is called speech what? (one word)",
+      "a": [
+       "recognition"
+      ],
+      "hint": "The reverse is synthesis.",
+      "sol": "Speech recognition."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Comment sorting is a classic first client win: cheap, visible, and easy to check by reading a sample."
+     },
+     "quiz": [
+      {
+       "q": "Sentiment analysis decides:",
+       "o": [
+        "The language",
+        "The mood of text",
+        "The file size",
+        "The author age"
+       ],
+       "a": 1,
+       "why": "Positive, negative or neutral."
+      },
+      {
+       "q": "Speech synthesis is:",
+       "o": [
+        "Text to speech",
+        "Speech to text",
+        "Translation",
+        "Sorting"
+       ],
+       "a": 0,
+       "why": "The computer speaks."
+      },
+      {
+       "q": "Embeddings put similar meanings:",
+       "o": [
+        "In the same file",
+        "In alphabetical order",
+        "On one line",
+        "Close together as number vectors"
+       ],
+       "a": 3,
+       "why": "Closeness encodes similarity."
+      },
+      {
+       "q": "A hard case for sentiment tools:",
+       "o": [
+        "Plain facts",
+        "Numbers",
+        "Sarcasm",
+        "Dates"
+       ],
+       "a": 2,
+       "why": "\"Great, another delay\" is negative but uses positive words."
+      },
+      {
+       "q": "Always do this with NLP output:",
+       "o": [
+        "Trust it fully",
+        "Spot-check examples",
+        "Delete the data",
+        "Hide errors"
+       ],
+       "a": 1,
+       "why": "Reading samples catches systematic mistakes."
+      }
+     ],
+     "cards": [
+      [
+       "Natural language processing (NLP)",
+       "Natural language processing (NLP) is getting computers to work with human language."
+      ],
+      [
+       "embeddings",
+       "Models need numbers."
+      ]
+     ],
+     "best": {
+      "t": "Lecture 6: Naive Bayes (sentiment classification)",
+      "u": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+      "by": "Harvard CS50 AI",
+      "tag": "Free",
+      "s": "Official video, opens at 19:09. Linked and credited, never copied.",
+      "mins": 12,
+      "yt": {
+       "id": "QAZc9xsQNjQ",
+       "t": "Lecture 6: Naive Bayes (sentiment classification)",
+       "by": "Harvard CS50 AI",
+       "start": 1149
+      }
+     },
+     "refresh": "cai1001c.nlp"
+    },
+    {
      "t": "Machine translation, transformers and attention",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
-     "soon": true
+     "lanes": [
+      "A"
+     ],
+     "mins": 30,
+     "imgAlt": "A brass reading lamp lighting some words on a long page while the rest stays dim, dark walnut desk",
+     "why": "A client in Miami gets support emails in English, Spanish and Portuguese and wants them all in English by morning. Translation is the oldest language job we gave to AI, and the idea that made it work (<b>attention</b>) is the same idea inside every chatbot you will deploy.",
+     "learn": [
+      {
+       "h": "Translation is a sequence job",
+       "p": [
+        "<b>Machine translation</b> turns a sentence in one language into a sentence in another. Both are <b>sequences</b>: order matters and the lengths differ. \"No me gusta\" is three words and \"I don't like it\" is four.",
+        "Early systems used hand-written grammar rules, then counted phrases in huge bilingual text collections. Neural networks replaced both. A neural translator first reads the whole sentence into numbers, then writes the new sentence one <b>token</b> (a small piece of a word) at a time."
+       ]
+      },
+      {
+       "h": "Attention: look at what matters",
+       "p": [
+        "Old neural translators squeezed a whole sentence into one fixed set of numbers, so long sentences lost detail. <b>Attention</b> fixes that: while writing each new word, the model scores every input word for how useful it is right now, then leans on the high scorers.",
+        "Writing \"it\" in \"The trophy did not fit in the suitcase because it was too big\", the model has to attend to <i>trophy</i>, not <i>suitcase</i>."
+       ]
+      },
+      {
+       "h": "The transformer",
+       "p": [
+        "In 2017 Google researchers published \"Attention Is All You Need\" and introduced the <b>transformer</b>. It drops the one-word-at-a-time reading and lets every token attend to every other token at the same time. That runs well on GPUs and scales to huge training sets.",
+        "Almost every modern language model, including the ones behind Claude and ChatGPT, is a transformer. Translation was where it started; chat, summaries and code came after."
+       ]
+      },
+      {
+       "h": "Where it still fails",
+       "p": [
+        "Translation quality drops for rare languages with little training text, for slang, and for names and numbers. A fluent wrong translation is dangerous because it reads well."
+       ],
+       "list": [
+        "For anything legal, medical or contractual, have a fluent human review the output.",
+        "Test the tool on 20 real messages from the client before promising anything."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "In the sentence \"The cat chased the mouse because it was hungry\", which word should \"it\" attend to?",
+      "steps": [
+       {
+        "do": "List the candidates: cat and mouse.",
+        "why": "Attention scores each earlier word, so name the options first."
+       },
+       {
+        "do": "Ask which one can be hungry and is the one doing the chasing.",
+        "why": "Meaning, not position, decides the score."
+       },
+       {
+        "do": "Cat gets the high score, mouse the low one.",
+        "why": "The model leans on cat when it picks the next word or its translation."
+       }
+      ],
+      "result": "Attention is a learned relevance score between words."
+     },
+     "turn": {
+      "q": "In what year did the paper \"Attention Is All You Need\" introduce the transformer? Type the year.",
+      "a": [
+       "2017"
+      ],
+      "hint": "It is the year after AlphaGo beat Lee Sedol.",
+      "sol": "2017. Google researchers published it, and nearly every modern language model builds on the design."
+     },
+     "field": {
+      "client": "Trilingual support inbox",
+      "ask": "You test a translation tool on 20 real emails, score it by hand, and flag the names and prices it garbles before the client trusts it."
+     },
+     "explain": "Explain attention to a client with one example sentence, in 4 sentences or fewer.",
+     "quiz": [
+      {
+       "q": "What does attention do while a model writes the next word?",
+       "o": [
+        "Translates each word alone",
+        "Checks spelling",
+        "Scores which input words matter most right now",
+        "Deletes the unimportant words"
+       ],
+       "a": 2,
+       "why": "Attention is a learned relevance score over the input."
+      },
+      {
+       "q": "What made the transformer practical at huge scale?",
+       "o": [
+        "Every token attends to every other token in parallel, which suits GPUs",
+        "It needs no training data",
+        "It uses hand-written grammar",
+        "It reads tokens one at a time very fast"
+       ],
+       "a": 0,
+       "why": "Parallel attention trains well on GPUs."
+      },
+      {
+       "q": "A token is:",
+       "o": [
+        "A password",
+        "A small piece of text, often part of a word",
+        "A kind of GPU",
+        "A translated sentence"
+       ],
+       "a": 1,
+       "why": "Models read and write text as tokens."
+      },
+      {
+       "q": "Which case is MOST likely to be translated badly?",
+       "o": [
+        "A product name list in English",
+        "Common Spanish business email",
+        "A rare language with little training text",
+        "A short greeting"
+       ],
+       "a": 2,
+       "why": "Less training text means weaker quality."
+      },
+      {
+       "q": "Before a client relies on a translation tool you should:",
+       "o": [
+        "Only test one sentence",
+        "Skip testing for common languages",
+        "Trust the vendor demo",
+        "Score it on real client messages and flag names and numbers"
+       ],
+       "a": 3,
+       "why": "Real messages reveal real failures."
+      }
+     ],
+     "cards": [
+      [
+       "Attention",
+       "A learned score for which input words matter for the word being written."
+      ],
+      [
+       "Transformer",
+       "The 2017 model design where every token attends to every other token at once."
+      ],
+      [
+       "Token",
+       "A small piece of text a model reads or writes."
+      ],
+      [
+       "Machine translation",
+       "Turning a sequence in one language into a sequence in another."
+      ]
+     ],
+     "refresh": "cai1001c.transformers",
+     "id": "4-4",
+     "img": "media/lesson-cai1001c-4-4.jpg",
+     "best": {
+      "t": "Attention in transformers, step-by-step (Ch. 6)",
+      "u": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+      "by": "3Blue1Brown",
+      "tag": "Free",
+      "s": "Official video, opens at 4:29. Linked and credited, never copied.",
+      "mins": 10,
+      "yt": {
+       "id": "eMlx5fFNoYc",
+       "t": "Attention in transformers, step-by-step (Ch. 6)",
+       "by": "3Blue1Brown",
+       "start": 269
+      }
+     }
     },
     {
-     "id": "6-4",
      "t": "Speech recognition and speech synthesis",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
-     "soon": true
+     "lanes": [
+      "A"
+     ],
+     "mins": 25,
+     "imgAlt": "A vintage microphone and a sound wave drawn on parchment, brass and leather tones",
+     "why": "A restaurant owner wants phone orders typed into the system while staff keep cooking, and wants the system to read the total back. That is two jobs: <b>speech recognition</b> (sound to text) and <b>speech synthesis</b> (text to sound).",
+     "learn": [
+      {
+       "h": "Sound is numbers",
+       "p": [
+        "A microphone measures air pressure thousands of times a second. For speech, 16,000 measurements per second (a <b>sample rate</b> of 16 kHz) is common. The recording is just a long list of numbers.",
+        "Models usually turn that list into a picture of which pitches are present over time (a <b>spectrogram</b>) and read the picture."
+       ]
+      },
+      {
+       "h": "Speech recognition (ASR)",
+       "p": [
+        "<b>Automatic speech recognition</b> maps audio to text. Modern systems use neural networks trained on many hours of audio paired with transcripts.",
+        "Quality is measured with <b>word error rate (WER)</b>: count the substituted, deleted and inserted words compared with a correct transcript, then divide by the number of words in the correct transcript. Lower is better."
+       ],
+       "ex": "Correct: \"two large pizzas\". Heard: \"to large pizza\". 2 substitutions out of 3 words, so WER = 2/3, about 67%."
+      },
+      {
+       "h": "What makes it hard",
+       "list": [
+        "Background noise, kitchens and phone lines.",
+        "Accents and dialects the training audio lacked.",
+        "Names, menu items and jargon the model never saw.",
+        "Two people talking at once."
+       ],
+       "p": [
+        "Test with audio from the real place, not a quiet office."
+       ]
+      },
+      {
+       "h": "Speech synthesis (TTS)",
+       "p": [
+        "<b>Text-to-speech</b> goes the other way: text in, audio out. Neural voices sound natural but can mispronounce names and numbers.",
+        "A cloned voice raises consent and fraud issues. Only use a voice with the speaker's permission."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Compute the WER. Correct: \"add two lemon cakes\". Heard: \"add to lemon cake\".",
+      "steps": [
+       {
+        "do": "Line the words up: add/add, two/to, lemon/lemon, cakes/cake.",
+        "why": "Compare word by word against the correct transcript."
+       },
+       {
+        "do": "Count the wrong words: two→to and cakes→cake are 2 substitutions.",
+        "why": "No words were deleted or inserted."
+       },
+       {
+        "do": "Divide by the correct length: 2 / 4 = 0.5.",
+        "why": "WER uses the number of words in the correct transcript."
+       }
+      ],
+      "result": "WER = 0.5, or 50%."
+     },
+     "turn": {
+      "q": "Correct transcript: \"one large coffee\" (3 words). The system heard \"one large\" (it dropped a word). What is the WER as a fraction, like 1/3?",
+      "a": [
+       "1/3",
+       "0.33",
+       "33%"
+      ],
+      "hint": "One deletion. Divide by the 3 words in the correct transcript.",
+      "sol": "1 deletion / 3 words = 1/3, about 33%."
+     },
+     "field": {
+      "client": "Phone orders at a restaurant",
+      "ask": "You record 30 real calls, measure WER, and list the menu words it gets wrong so you can add them to a custom vocabulary if the tool allows it."
+     },
+     "explain": "Explain word error rate to a client who wants to know how accurate the transcription will be.",
+     "quiz": [
+      {
+       "q": "ASR stands for:",
+       "o": [
+        "Artificial speech reply",
+        "Audio storage routine",
+        "Applied sound ratio",
+        "Automatic speech recognition"
+       ],
+       "a": 3,
+       "why": "It converts speech audio to text."
+      },
+      {
+       "q": "Which formula describes word error rate?",
+       "o": [
+        "(substitutions + deletions + insertions) / words in the correct transcript",
+        "Correct words / audio seconds",
+        "Number of speakers / words",
+        "Insertions only"
+       ],
+       "a": 0,
+       "why": "All three kinds of error count, divided by the reference length."
+      },
+      {
+       "q": "Which is a lower, better WER?",
+       "o": [
+        "25%",
+        "40%",
+        "5%",
+        "60%"
+       ],
+       "a": 2,
+       "why": "Fewer errors per word is better."
+      },
+      {
+       "q": "Best way to test a phone-order transcriber:",
+       "o": [
+        "Read the vendor's accuracy claim",
+        "Test one call",
+        "Use clean studio recordings",
+        "Use recordings from the real noisy phone line"
+       ],
+       "a": 3,
+       "why": "Test conditions must match real use."
+      },
+      {
+       "q": "Before cloning someone's voice you need:",
+       "o": [
+        "The speaker's permission",
+        "A faster GPU",
+        "A longer script",
+        "Nothing, it is public"
+       ],
+       "a": 0,
+       "why": "Consent matters, and cloned voices are used in fraud."
+      }
+     ],
+     "cards": [
+      [
+       "ASR",
+       "Automatic speech recognition: audio to text."
+      ],
+      [
+       "TTS",
+       "Text-to-speech: text to audio."
+      ],
+      [
+       "Word error rate",
+       "(Substitutions + deletions + insertions) divided by words in the correct transcript."
+      ],
+      [
+       "Spectrogram",
+       "A picture of which pitches are present over time."
+      ]
+     ],
+     "refresh": "cai1001c.speech",
+     "id": "4-5",
+     "img": "media/lesson-cai1001c-4-5.jpg",
+     "best": {
+      "t": "Lecture 12: End-to-end models for speech processing",
+      "u": "https://www.youtube.com/watch?v=3MjIkWxXigM",
+      "by": "Stanford CS224S",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 77,
+      "yt": {
+       "id": "3MjIkWxXigM",
+       "t": "Lecture 12: End-to-end models for speech processing",
+       "by": "Stanford CS224S",
+       "start": 0
+      }
+     }
     },
     {
-     "id": "6-5",
-     "t": "A rule-based chatbot in Python",
-     "skill": "Building",
-     "soon": true
-    },
-    {
-     "id": "6-6",
-     "t": "An LLM chatbot in Python (API calls and prompt basics)",
-     "skill": "Building, applied AI",
-     "soon": true
+     "id": "4-6",
+     "t": "Build a small chatbot in Python",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-4-6.jpg",
+     "imgAlt": "Two brass speech tokens facing each other on a walnut desk beside an open notebook of code",
+     "why": "MDC lists building a chatbot in Python as a skill. Start with the plain version so you see what a language model adds later.",
+     "learn": [
+      {
+       "h": "A rule-based chatbot",
+       "p": [
+        "The simplest chatbot matches keywords to canned replies:",
+        "<code>if \"hours\" in text: print(\"We open at 10.\")</code>"
+       ]
+      },
+      {
+       "h": "A loop",
+       "p": [
+        "A chat needs a loop that reads input until the user quits: <code>while True: text = input(\"You: \").lower()</code> then <code>if text == \"quit\": break</code>."
+       ]
+      },
+      {
+       "h": "Limits",
+       "p": [
+        "It only answers what you planned. The model-based chatbot in Unit 6 handles open questions, at the cost of new risks."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A gallery FAQ bot.",
+      "steps": [
+       {
+        "do": "replies = {\"hours\": \"Open 10 to 6.\", \"price\": \"Tickets are $15.\"}",
+        "why": "A dictionary maps keywords to answers."
+       },
+       {
+        "do": "for key in replies: if key in text: print(replies[key])",
+        "why": "Finds the first matching keyword."
+       },
+       {
+        "do": "Add a fallback: print(\"Sorry, ask the front desk.\")",
+        "why": "Always handle unknowns."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Type the Python line that reads input and lowercases it into text.",
+      "a": [
+       "text=input(\"you:\").lower()",
+       "text=input('you:').lower()",
+       "text=input().lower()"
+      ],
+      "hint": "input(...) then .lower()",
+      "sol": "text = input(\"You: \").lower()"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "A keyword bot is a fine v1 for a tiny FAQ. Show it, then explain when to upgrade to a language model."
+     },
+     "quiz": [
+      {
+       "q": "A rule-based chatbot works by:",
+       "o": [
+        "Learning from huge text",
+        "Guessing randomly",
+        "Calling a human",
+        "Matching keywords to replies"
+       ],
+       "a": 3,
+       "why": "You wrote the rules."
+      },
+      {
+       "q": "Why .lower()?",
+       "o": [
+        "To hide text",
+        "To speed up Python",
+        "So matching ignores capital letters",
+        "To delete spaces"
+       ],
+       "a": 2,
+       "why": "\"Hours\" and \"hours\" should match."
+      },
+      {
+       "q": "A fallback reply handles:",
+       "o": [
+        "Slow computers",
+        "Questions you did not plan for",
+        "Typos in code",
+        "Updates"
+       ],
+       "a": 1,
+       "why": "Never leave users with silence."
+      },
+      {
+       "q": "A dictionary in Python holds:",
+       "o": [
+        "Key and value pairs",
+        "Only numbers",
+        "Only images",
+        "Nothing"
+       ],
+       "a": 0,
+       "why": "Keywords map to replies."
+      },
+      {
+       "q": "Main limit of a rule-based bot:",
+       "o": [
+        "Too creative",
+        "Needs a GPU",
+        "Costs per word",
+        "Only knows what you wrote"
+       ],
+       "a": 3,
+       "why": "Open-ended questions fail."
+      }
+     ],
+     "cards": [],
+     "best": {
+      "t": "Tutorial: more control flow tools",
+      "u": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+      "by": "Python docs",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 15
+     },
+     "refresh": "cai1001c.chatbot"
     }
    ]
   },
   {
    "id": "robots",
-   "title": "Robots, RL & Self-Driving",
+   "title": "Robots, planning and self-driving",
    "lanes": [
-    "A"
+    "A",
+    "L"
    ],
-   "sum": "Sensing, navigation, reinforcement learning, and self-driving cars.",
+   "sum": "Sensing and acting, path planning with A*, learning by reward with Q-learning, humans working with robots, and self-driving cars.",
    "learn": [
     {
-     "h": "Robots = sense, think, act",
+     "h": "Sense, plan, act",
      "p": [
-      "Robots use <b>sensors</b> (cameras, lidar) to sense the world, a model to decide, and motors to act."
+      "Robots sense, plan a path, and act. Search (A*) plans paths, reinforcement learning learns from reward, and people have to be able to trust and stop the machine."
      ]
-    },
-    {
-     "h": "Reinforcement learning (RL)",
-     "p": [
-      "RL learns by trial and error. The agent tries actions and gets <b>rewards</b> or penalties, and slowly learns what works."
-     ],
-     "ex": "Like learning to scalp: try a setup, see the P&L, adjust. Over thousands of tries the agent finds the best policy."
     }
    ],
    "terms": [
     [
-     "Sensor",
-     "A device that measures the world, like a camera or lidar."
-    ],
-    [
-     "Reinforcement learning",
-     "Learning by trial, error and rewards."
-    ],
-    [
-     "Reward",
-     "The score RL tries to maximize."
+     "sense",
+     "sense the world with cameras and sensors, plan what to do, act with motors, then repeat."
     ],
     [
      "Path planning",
-     "Finding a safe route from A to B."
+     "Path planning finds a route from A to B around obstacles."
+    ],
+    [
+     "Node and edge",
+     "A place and a step between places in a graph."
+    ],
+    [
+     "g",
+     "Cost paid so far to reach a node."
+    ],
+    [
+     "Agent / state / action / reward",
+     "Who acts, what it sees, what it does, and the feedback."
+    ],
+    [
+     "Q value",
+     "Estimated total future reward for an action in a state."
+    ],
+    [
+     "Cobot",
+     "A collaborative robot built to work safely beside people."
+    ],
+    [
+     "Automation bias",
+     "Trusting automation too much."
     ]
    ],
-   "fde": "Robotics clients are rare for a new FDE, but RL ideas (rewards, feedback loops) show up in recommendation systems and AI agents.",
+   "fde": "Automation on a real floor needs planning, safety and worker trust.",
    "res": [
     {
-     "t": "Elements of AI",
-     "u": "https://www.elementsofai.com/",
-     "s": "Search and problem-solving chapters cover planning basics.",
+     "t": "Foundations of Robot Motion (course video lessons)",
+     "u": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/",
+     "s": "Northwestern Modern Robotics",
+     "tag": "Free"
+    },
+    {
+     "t": "Lecture 0: A* search",
+     "u": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=3915s",
+     "s": "Harvard CS50 AI",
+     "tag": "Free"
+    },
+    {
+     "t": "Lecture 4: Q-learning",
+     "u": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+     "s": "Harvard CS50 AI",
      "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "An AI that learns by getting rewards and penalties uses…",
+     "q": "The robot loop is:",
      "o": [
-      "Reinforcement learning",
-      "Unsupervised learning",
-      "Segmentation",
-      "SQL"
+      "Buy, sell, hold",
+      "Sense, plan, act",
+      "Read, write, save",
+      "Start, stop, wait"
      ],
-     "a": 0,
-     "why": "Rewards and penalties = RL."
+     "a": 1,
+     "why": "It repeats constantly."
     },
     {
-     "q": "Lidar on a self-driving car is a…",
+     "q": "In A*, f equals:",
      "o": [
-      "Sensor",
-      "Label",
-      "Database",
-      "Loss function"
+      "h only",
+      "g + h",
+      "g - h",
+      "g × h"
      ],
-     "a": 0,
-     "why": "It senses distance to objects."
+     "a": 1,
+     "why": "Cost so far plus the guess of cost left."
     },
     {
-     "q": "Robots follow which loop?",
+     "q": "In reinforcement learning the agent learns from:",
      "o": [
-      "Sense, think, act",
-      "Train, test, sell",
-      "Read, write, delete",
-      "Plan, guess, quit"
+      "A teacher's answers",
+      "Clustering",
+      "Labeled examples",
+      "Rewards for its actions"
      ],
-     "a": 0,
-     "why": "Sense the world, decide, then move."
+     "a": 3,
+     "why": "It tries, gets rewards, and adjusts."
     }
    ],
-   "teach": "Explain reinforcement learning using your own trading as the example.",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "7-1",
-     "t": "Robots: sensing and manipulation",
+     "id": "5-1",
+     "t": "Robotics: sensing, planning, reinforcement learning and self-driving",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
-     "soon": true
+     "lanes": [
+      "A",
+      "L"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-5-1.jpg",
+     "imgAlt": "A small brass-jointed mechanical arm on a walnut desk next to a hand-drawn route map",
+     "why": "A warehouse asks about robots that move boxes. You need the vocabulary to say what is realistic.",
+     "learn": [
+      {
+       "h": "Sense, plan, act",
+       "p": [
+        "A robot loop: <b>sense</b> the world with cameras and sensors, <b>plan</b> what to do, <b>act</b> with motors, then repeat."
+       ]
+      },
+      {
+       "h": "Navigation and path planning",
+       "p": [
+        "<b>Path planning</b> finds a route from A to B around obstacles. <b>Manipulation</b> is grabbing and moving objects, which is harder than driving."
+       ]
+      },
+      {
+       "h": "Reinforcement learning",
+       "p": [
+        "Robots can learn tasks by trial, reward and penalty. Training usually happens in <b>simulation</b> first because real mistakes break things."
+       ]
+      },
+      {
+       "h": "Self-driving vehicles",
+       "p": [
+        "They combine all of the above at high speed, in rare and unpredictable situations, so safety testing is the main challenge. Humans and robots working near each other also need clear <b>human-robot interaction</b> design: signals, stop buttons, predictable motion."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A box-moving robot in a warehouse.",
+      "steps": [
+       {
+        "do": "Sensing: cameras and distance sensors.",
+        "why": "The robot must see shelves and people."
+       },
+       {
+        "do": "Planning: map the aisles and plan routes around obstacles.",
+        "why": "That is path planning."
+       },
+       {
+        "do": "Safety: slow near humans and add an emergency stop.",
+        "why": "Human-robot interaction rules come first."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Finding a route around obstacles is called path what? (one word)",
+      "a": [
+       "planning"
+      ],
+      "hint": "Sense, plan, act.",
+      "sol": "Path planning."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "For physical systems, the FDE role is scoping safe, narrow tasks first and insisting on a manual override."
+     },
+     "quiz": [
+      {
+       "q": "The robot loop is:",
+       "o": [
+        "Buy, sell, hold",
+        "Sense, plan, act",
+        "Read, write, save",
+        "Start, stop, wait"
+       ],
+       "a": 1,
+       "why": "It repeats constantly."
+      },
+      {
+       "q": "Why train robots in simulation first?",
+       "o": [
+        "Real mistakes can break things",
+        "It is always more accurate",
+        "Robots cannot be real",
+        "Law requires it"
+       ],
+       "a": 0,
+       "why": "Cheap, safe trial and error."
+      },
+      {
+       "q": "Manipulation means:",
+       "o": [
+        "Lying to users",
+        "Editing photos",
+        "Typing",
+        "Grabbing and moving objects"
+       ],
+       "a": 3,
+       "why": "Arms and hands, a hard problem."
+      },
+      {
+       "q": "Self-driving cars struggle most with:",
+       "o": [
+        "Daylight",
+        "Straight roads",
+        "Rare unexpected situations",
+        "Parking meters"
+       ],
+       "a": 2,
+       "why": "Edge cases dominate the safety problem."
+      },
+      {
+       "q": "Human-robot interaction design includes:",
+       "o": [
+        "Hiding the robot",
+        "Stop buttons and predictable motion",
+        "Ignoring people",
+        "Faster speed"
+       ],
+       "a": 1,
+       "why": "Safety near people comes first."
+      }
+     ],
+     "cards": [
+      [
+       "sense",
+       "sense the world with cameras and sensors, plan what to do, act with motors, then repeat."
+      ],
+      [
+       "Path planning",
+       "Path planning finds a route from A to B around obstacles."
+      ],
+      [
+       "simulation",
+       "Robots can learn tasks by trial, reward and penalty."
+      ],
+      [
+       "human-robot interaction",
+       "They combine all of the above at high speed, in rare and unpredictable situations, so safety testing is the main challenge."
+      ]
+     ],
+     "best": {
+      "t": "Foundations of Robot Motion (course video lessons)",
+      "u": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/",
+      "by": "Northwestern Modern Robotics",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 60
+     },
+     "refresh": "cai1001c.robotics"
     },
     {
-     "id": "7-2",
-     "t": "Navigation and path planning (search and A*)",
-     "skill": "Building",
-     "soon": true
-    },
-    {
-     "id": "7-3",
-     "t": "Reinforcement learning: agents, rewards, Q-learning",
+     "t": "Navigation and path planning: search and A*",
+     "tags": [
+      "BACHELOR'S"
+     ],
      "skill": "Applied AI",
-     "soon": true
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 35,
+     "imgAlt": "A small brass robot at the edge of a hand-drawn grid maze on parchment, a thread showing the shortest route",
+     "why": "A warehouse client wants a cart robot to carry parts from shelf to packing table without hitting racks. Before the robot moves, software must find a route. Route finding is a <b>search</b> problem, and <b>A*</b> (say \"A star\") is the classic answer.",
+     "learn": [
+      {
+       "h": "A map becomes a graph",
+       "p": [
+        "Chop the floor into a grid. Each free square is a <b>node</b>. A step to a neighboring square is an <b>edge</b> with a cost (1 per step). Racks are blocked squares. The job: find a cheap path from start to goal."
+       ]
+      },
+      {
+       "h": "Blind search and its cost",
+       "p": [
+        "<b>Breadth-first search</b> explores outward in rings and always finds the fewest-steps path, but it wastes time exploring in every direction, including away from the goal."
+       ]
+      },
+      {
+       "h": "A*: search with a hunch",
+       "p": [
+        "A* scores each square with <b>f = g + h</b>.",
+        "<b>g</b> is the cost already paid to reach the square. <b>h</b> is a <b>heuristic</b>, a quick guess of the cost left to the goal. A* always expands the square with the lowest f next."
+       ],
+       "list": [
+        "On a grid with 4-way moves, a good h is the <b>Manhattan distance</b>: |row difference| + |column difference|.",
+        "If h never overestimates the true remaining cost (it is <b>admissible</b>), A* is guaranteed to find the cheapest path."
+       ]
+      },
+      {
+       "h": "In Python",
+       "p": [
+        "The usual tool is a priority queue: <code>import heapq</code>, push <code>(f, node)</code>, pop the smallest. Real robots then smooth the path and replan when something blocks it."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Start (0,0), goal (2,3), 4-way moves. You stand on (1,1) after 2 steps. Compute f.",
+      "steps": [
+       {
+        "do": "g = 2.",
+        "why": "g is the steps already taken."
+       },
+       {
+        "do": "h = |2-1| + |3-1| = 1 + 2 = 3.",
+        "why": "Manhattan distance to the goal."
+       },
+       {
+        "do": "f = g + h = 5.",
+        "why": "A* compares this score with the other squares waiting to be explored."
+       }
+      ],
+      "result": "f = 5. The shortest possible route here is 5 steps, so this square is on a best path."
+     },
+     "turn": {
+      "q": "A square is 4 steps from the start (g = 4). Its Manhattan distance to the goal is 3 (h = 3). What is f?",
+      "a": [
+       "7"
+      ],
+      "hint": "f = g + h.",
+      "sol": "f = 4 + 3 = 7."
+     },
+     "field": {
+      "client": "Warehouse cart robot",
+      "ask": "You do not write A* from scratch. You choose the planner in the robot's software, test it with blocked aisles, and check what the robot does when a person steps in front of it."
+     },
+     "explain": "Explain f = g + h using a trip to a store you know.",
+     "quiz": [
+      {
+       "q": "In A*, f equals:",
+       "o": [
+        "h only",
+        "g + h",
+        "g - h",
+        "g × h"
+       ],
+       "a": 1,
+       "why": "Cost so far plus the guess of cost left."
+      },
+      {
+       "q": "What is a heuristic here?",
+       "o": [
+        "The robot's battery level",
+        "A blocked square",
+        "A guess of the remaining cost to the goal",
+        "A bug"
+       ],
+       "a": 2,
+       "why": "It points the search toward the goal."
+      },
+      {
+       "q": "Manhattan distance from (1,1) to (4,5):",
+       "o": [
+        "7",
+        "9",
+        "3",
+        "5"
+       ],
+       "a": 0,
+       "why": "|4-1| + |5-1| = 3 + 4 = 7."
+      },
+      {
+       "q": "An admissible heuristic:",
+       "o": [
+        "Never overestimates the true remaining cost",
+        "Always equals the true cost",
+        "Ignores walls and goal",
+        "Is random"
+       ],
+       "a": 0,
+       "why": "That guarantee keeps A* optimal."
+      },
+      {
+       "q": "Why use A* instead of blind breadth-first search?",
+       "o": [
+        "It is easier to say",
+        "It explores fewer squares by leaning toward the goal",
+        "It ignores obstacles",
+        "It needs no map"
+       ],
+       "a": 1,
+       "why": "The heuristic cuts wasted exploration."
+      }
+     ],
+     "cards": [
+      [
+       "Node and edge",
+       "A place and a step between places in a graph."
+      ],
+      [
+       "g",
+       "Cost paid so far to reach a node."
+      ],
+      [
+       "h (heuristic)",
+       "A guess of the cost still to go."
+      ],
+      [
+       "Manhattan distance",
+       "|row difference| + |column difference|."
+      ]
+     ],
+     "refresh": "cai1001c.astar",
+     "id": "5-2",
+     "img": "media/lesson-cai1001c-5-2.jpg",
+     "best": {
+      "t": "Lecture 0: A* search",
+      "u": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=3915s",
+      "by": "Harvard CS50 AI",
+      "tag": "Free",
+      "s": "Official video, opens at 1:05:15. Linked and credited, never copied.",
+      "mins": 7,
+      "yt": {
+       "id": "WbzNRTTrX0g",
+       "t": "Lecture 0: A* search",
+       "by": "Harvard CS50 AI",
+       "start": 3915
+      }
+     }
     },
     {
-     "id": "7-4",
+     "t": "Reinforcement learning in action: Q-learning",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "A"
+     ],
+     "mins": 35,
+     "imgAlt": "A brass robot in a small hand-drawn maze, with coins marking good squares on parchment",
+     "why": "A client wants a delivery bot that learns the quickest way through a changing building without anyone labeling examples. <b>Reinforcement learning</b> does that: the agent tries things and learns from rewards. <b>Q-learning</b> is the simplest version you can do by hand.",
+     "learn": [
+      {
+       "h": "The loop",
+       "p": [
+        "An <b>agent</b> sees a <b>state</b>, picks an <b>action</b>, and the world gives back a <b>reward</b> and a new state. The goal is to collect the most reward over time, not just right now."
+       ]
+      },
+      {
+       "h": "The Q table",
+       "p": [
+        "Keep a table with a number Q(state, action): how good it is to take that action in that state. Start at zero. After every step, nudge the number toward what you just saw."
+       ],
+       "ex": "Q(s,a) ← Q(s,a) + α × ( r + γ × max Q(s',a') − Q(s,a) )"
+      },
+      {
+       "h": "Reading the formula",
+       "list": [
+        "<b>r</b>: the reward just received.",
+        "<b>max Q(s',a')</b>: the best value available from the next state.",
+        "<b>γ (gamma)</b>, between 0 and 1: how much future reward counts. Near 1 means the agent plans ahead.",
+        "<b>α (alpha)</b>, between 0 and 1: the learning rate, how big each nudge is."
+       ]
+      },
+      {
+       "h": "Explore or exploit",
+       "p": [
+        "If the agent always takes its best-known action it may never find a better one. Common fix: <b>epsilon-greedy</b>. Most of the time choose the best action, and with small probability ε choose randomly.",
+        "Real systems also need a safe place to practice. A bot should learn in a simulator before it touches a real warehouse."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Q(s,a) = 0. The agent gets r = 1 and the next state's best Q is 2. Use α = 0.5 and γ = 0.9.",
+      "steps": [
+       {
+        "do": "Compute the target: r + γ × maxQ' = 1 + 0.9 × 2 = 2.8.",
+        "why": "That is what the step says the value should be."
+       },
+       {
+        "do": "Find the error: 2.8 − 0 = 2.8.",
+        "why": "How far the old number is from the target."
+       },
+       {
+        "do": "Nudge: new Q = 0 + 0.5 × 2.8 = 1.4.",
+        "why": "α controls how much of the gap you close."
+       }
+      ],
+      "result": "New Q(s,a) = 1.4."
+     },
+     "turn": {
+      "q": "Old Q = 1, reward r = 0, best next Q = 10, α = 0.1, γ = 0.9. Compute the new Q.",
+      "a": [
+       "1.8"
+      ],
+      "hint": "Target = 0 + 0.9 × 10 = 9. Error = 9 − 1. Then 1 + 0.1 × error.",
+      "sol": "Target 9. Error 8. New Q = 1 + 0.1 × 8 = 1.8."
+     },
+     "field": {
+      "client": "Learning delivery bot",
+      "ask": "You explain that the bot's reward defines its behavior. A reward for speed alone teaches it to cut corners, so you add a penalty for bumping into things and test in simulation first."
+     },
+     "explain": "Explain why the reward you choose matters so much, with an example where a bad reward causes bad behavior.",
+     "quiz": [
+      {
+       "q": "In reinforcement learning the agent learns from:",
+       "o": [
+        "A teacher's answers",
+        "Clustering",
+        "Labeled examples",
+        "Rewards for its actions"
+       ],
+       "a": 3,
+       "why": "It tries, gets rewards, and adjusts."
+      },
+      {
+       "q": "What does γ (gamma) control?",
+       "o": [
+        "The size of the map",
+        "The random seed",
+        "The reward itself",
+        "How much future reward counts"
+       ],
+       "a": 3,
+       "why": "Higher gamma values the future more."
+      },
+      {
+       "q": "Epsilon-greedy means:",
+       "o": [
+        "Always pick the best action",
+        "Mostly pick the best action, sometimes try a random one",
+        "Never explore",
+        "Pick randomly always"
+       ],
+       "a": 1,
+       "why": "Occasional random tries find better actions."
+      },
+      {
+       "q": "Q = 0, r = 2, best next Q = 0, α = 0.5. New Q:",
+       "o": [
+        "0.5",
+        "1",
+        "2",
+        "0"
+       ],
+       "a": 1,
+       "why": "Target 2, error 2, nudge 0.5 × 2 = 1."
+      },
+      {
+       "q": "Why train a robot in a simulator first?",
+       "o": [
+        "It needs no reward",
+        "It is required by law",
+        "Mistakes in the real world cost money or hurt people",
+        "Simulators are always exact"
+       ],
+       "a": 2,
+       "why": "Exploration means mistakes, so make them safely."
+      }
+     ],
+     "cards": [
+      [
+       "Agent / state / action / reward",
+       "Who acts, what it sees, what it does, and the feedback."
+      ],
+      [
+       "Q value",
+       "Estimated total future reward for an action in a state."
+      ],
+      [
+       "Gamma",
+       "How much the agent cares about future reward."
+      ],
+      [
+       "Epsilon-greedy",
+       "Mostly best action, sometimes a random one."
+      ]
+     ],
+     "refresh": "cai1001c.qlearn",
+     "id": "5-3",
+     "img": "media/lesson-cai1001c-5-3.jpg",
+     "best": {
+      "t": "Lecture 4: Q-learning",
+      "u": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+      "by": "Harvard CS50 AI",
+      "tag": "Free",
+      "s": "Official video, opens at 1:19:56. Linked and credited, never copied.",
+      "mins": 22,
+      "yt": {
+       "id": "-g0iJjnO2_w",
+       "t": "Lecture 4: Q-learning",
+       "by": "Harvard CS50 AI",
+       "start": 4796
+      }
+     }
+    },
+    {
      "t": "Humans and robots working together",
-     "skill": "Ethics",
-     "soon": true
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "L",
+      "A"
+     ],
+     "mins": 25,
+     "imgAlt": "A brass robot arm and a person's hands passing a small box across a walnut workbench",
+     "why": "A small manufacturer wants a robot arm beside two workers, no cage. That is a <b>collaborative robot</b> (cobot). The hard part is not the arm. It is making sure people stay safe and trust the machine the right amount.",
+     "learn": [
+      {
+       "h": "Sharing a workspace",
+       "p": [
+        "Classic industrial robots work behind fences. <b>Collaborative robots</b> are built to share space, so they use force limits, speed limits, and sensors that slow or stop the arm when a person gets close.",
+        "Industry standards describe four ways to collaborate: a <b>safety-rated monitored stop</b>, <b>hand guiding</b> (you move the arm by hand), <b>speed and separation monitoring</b>, and <b>power and force limiting</b>. Your job is to know these names and ask which one the vendor's safety case uses."
+       ]
+      },
+      {
+       "h": "Trust has to be calibrated",
+       "p": [
+        "Too little trust and workers ignore the robot or work around it. Too much trust, called <b>automation bias</b>, and they stop checking its work. Good design shows what the robot is doing and why, and makes it easy to stop."
+       ]
+      },
+      {
+       "h": "Hand-offs and communication",
+       "list": [
+        "Clear signals: lights, sounds or a screen that say what the robot will do next.",
+        "Predictable motion so people can guess where it goes.",
+        "A visible emergency stop within reach.",
+        "Training and a written procedure for when something goes wrong."
+       ]
+      },
+      {
+       "h": "Jobs and people",
+       "p": [
+        "Robots change jobs. Involve the workers early, explain what changes, and plan training. A system people resent will be bypassed."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A cobot arm hands parts to a worker. List three checks before go-live.",
+      "steps": [
+       {
+        "do": "Ask which collaboration mode the safety case uses and who assessed it.",
+        "why": "Safety is a documented analysis, not a feeling."
+       },
+       {
+        "do": "Walk the real workspace with the workers and mark where hands and heads go.",
+        "why": "Risk lives in the actual layout."
+       },
+       {
+        "do": "Run a drill: emergency stop, power loss, someone steps in too close.",
+        "why": "You learn what really happens in failure."
+       }
+      ],
+      "result": "The client gets a written safety checklist and trained operators."
+     },
+     "turn": {
+      "q": "Name the bias where people trust a machine too much and stop checking its work. Type it (two words).",
+      "a": [
+       "automationbias"
+      ],
+      "hint": "It starts with the word for machines doing work for us.",
+      "sol": "Automation bias."
+     },
+     "field": {
+      "client": "Small manufacturer with a cobot",
+      "ask": "You are not the safety engineer, but you ask for the safety assessment, walk the floor with the workers, and make sure the stop button and training exist before launch."
+     },
+     "explain": "Explain the difference between too little and too much trust in a robot, with one example of each.",
+     "quiz": [
+      {
+       "q": "What is a cobot?",
+       "o": [
+        "A robot with no sensors",
+        "A chatbot",
+        "A drone",
+        "A robot designed to share space with people"
+       ],
+       "a": 3,
+       "why": "Collaborative robots work next to people with built-in safety limits."
+      },
+      {
+       "q": "Automation bias is:",
+       "o": [
+        "Trusting the machine too much and not checking",
+        "Machines making biased lists",
+        "A faulty sensor",
+        "Robots disliking work"
+       ],
+       "a": 0,
+       "why": "People defer to automation even when it is wrong."
+      },
+      {
+       "q": "Which is a collaborative operation mode?",
+       "o": [
+        "Batch printing",
+        "Power and force limiting",
+        "Cloud syncing",
+        "Auto-update"
+       ],
+       "a": 1,
+       "why": "It limits force so contact is not harmful."
+      },
+      {
+       "q": "Best way to find real safety risks?",
+       "o": [
+        "Run it only at night",
+        "Skip testing",
+        "Walk the actual workspace with the workers",
+        "Read the brochure"
+       ],
+       "a": 2,
+       "why": "Risks depend on the real layout and habits."
+      },
+      {
+       "q": "A system workers resent will likely:",
+       "o": [
+        "Run perfectly",
+        "Cost nothing",
+        "Fix itself",
+        "Be worked around or ignored"
+       ],
+       "a": 3,
+       "why": "People adoption decides success."
+      }
+     ],
+     "cards": [
+      [
+       "Cobot",
+       "A collaborative robot built to work safely beside people."
+      ],
+      [
+       "Automation bias",
+       "Trusting automation too much."
+      ],
+      [
+       "Power and force limiting",
+       "A cobot mode that keeps contact force low."
+      ],
+      [
+       "Safety-rated monitored stop",
+       "The robot stops when a person enters its zone."
+      ]
+     ],
+     "refresh": "cai1001c.hri",
+     "id": "5-4",
+     "img": "media/lesson-cai1001c-5-4.jpg",
+     "best": {
+      "t": "Understanding people for better human-robot interaction",
+      "u": "https://www.youtube.com/watch?v=D7mhIlojD1s",
+      "by": "Henny Admoni (talk)",
+      "tag": "Free",
+      "s": "Official video. Linked and credited, never copied.",
+      "mins": 41,
+      "yt": {
+       "id": "D7mhIlojD1s",
+       "t": "Understanding people for better human-robot interaction",
+       "by": "Henny Admoni (talk)",
+       "start": 0
+      }
+     }
     },
     {
-     "id": "7-5",
      "t": "Self-driving cars: levels of autonomy and the impact on society",
-     "skill": "Ethics, government",
-     "soon": true
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "L",
+      "A"
+     ],
+     "mins": 30,
+     "imgAlt": "A toy brass car on a small hand-drawn road map with a compass, dark walnut desk",
+     "why": "A fleet client asks \"are self-driving trucks ready?\" The honest answer depends on a number from 0 to 5. Knowing the <b>levels of autonomy</b> lets you answer the question and spot marketing that stretches the truth.",
+     "learn": [
+      {
+       "h": "The six levels",
+       "p": [
+        "SAE International defines levels 0 to 5 by <b>who is responsible for driving</b>."
+       ],
+       "list": [
+        "<b>Level 0</b>: no automation, maybe warnings.",
+        "<b>Level 1</b>: one assist, such as adaptive cruise control.",
+        "<b>Level 2</b>: steering and speed together, but the <b>human must watch the road at all times</b>.",
+        "<b>Level 3</b>: the system drives in set conditions and the human must take over when asked.",
+        "<b>Level 4</b>: no human needed inside a limited area or condition, such as a mapped city zone.",
+        "<b>Level 5</b>: drives anywhere a human could. No product like this exists yet."
+       ]
+      },
+      {
+       "h": "How a car drives itself",
+       "p": [
+        "Cameras, radar and sometimes lidar sense the road. Neural networks detect objects and predict where they will move. A planner picks a path (the same idea as A*) and controllers steer and brake. Each stage has to work in rain, glare and strange situations."
+       ]
+      },
+      {
+       "h": "Why it is hard",
+       "p": [
+        "Rare events (a couch in the road, a person waving traffic through) are hard to train for because they hardly ever appear in data. This is the <b>long tail</b> problem."
+       ]
+      },
+      {
+       "h": "Society",
+       "list": [
+        "Safety: potentially fewer crashes, but new kinds of crashes.",
+        "Responsibility: who pays when a Level 3 or 4 car crashes, the driver, the maker, the software company?",
+        "Jobs: driving is a common job.",
+        "Access: mobility for people who cannot drive.",
+        "Privacy: cars collect video and location."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A car holds the lane and speed on a highway, but its manual says the driver must keep eyes on the road. Which level?",
+      "steps": [
+       {
+        "do": "Does the system handle steering and speed? Yes.",
+        "why": "That rules out levels 0 and 1."
+       },
+       {
+        "do": "Must the human supervise at all times? Yes.",
+        "why": "Supervision required means Level 2."
+       },
+       {
+        "do": "A system that lets you look away until it asks would start at Level 3.",
+        "why": "The dividing line is who is responsible for watching the road."
+       }
+      ],
+      "result": "Level 2."
+     },
+     "turn": {
+      "q": "At which SAE level (type the number) does the system drive in set conditions and ask the human to take over when needed?",
+      "a": [
+       "3",
+       "level3"
+      ],
+      "hint": "Level 2 needs constant watching. Level 4 never needs a human inside its zone.",
+      "sol": "Level 3, conditional automation."
+     },
+     "field": {
+      "client": "Trucking fleet",
+      "ask": "You help the owner separate marketing from reality: ask which level, in which conditions, who is liable, and what data the vehicle collects."
+     },
+     "explain": "Explain to a client why \"self-driving\" on a brochure does not tell you much without a level.",
+     "quiz": [
+      {
+       "q": "At Level 2 the human must:",
+       "o": [
+        "Watch the road at all times",
+        "Do nothing",
+        "Sleep",
+        "Only steer in cities"
+       ],
+       "a": 0,
+       "why": "Level 2 is driver assistance, not self-driving."
+      },
+      {
+       "q": "Which level means no human is needed inside a limited area?",
+       "o": [
+        "Level 0",
+        "Level 1",
+        "Level 3",
+        "Level 4"
+       ],
+       "a": 3,
+       "why": "Level 4 works without a human within its design domain."
+      },
+      {
+       "q": "Does a Level 5 car exist in products today?",
+       "o": [
+        "Only for trucks",
+        "Only at night",
+        "Yes, in every city",
+        "No, it remains a goal"
+       ],
+       "a": 3,
+       "why": "No vehicle drives everywhere a human can."
+      },
+      {
+       "q": "The long tail problem is:",
+       "o": [
+        "Slow internet",
+        "Long roads",
+        "Battery wear",
+        "Rare unusual events that are hard to train for"
+       ],
+       "a": 3,
+       "why": "Rare cases barely appear in data."
+      },
+      {
+       "q": "A key society question about Level 4 crashes:",
+       "o": [
+        "Who is responsible",
+        "What color the car is",
+        "How loud the radio is",
+        "Nothing, no questions"
+       ],
+       "a": 0,
+       "why": "Liability moves from the driver to makers and operators."
+      }
+     ],
+     "cards": [
+      [
+       "SAE levels",
+       "0 to 5, set by who is responsible for driving."
+      ],
+      [
+       "Level 2",
+       "System assists, human watches at all times."
+      ],
+      [
+       "Level 4",
+       "No human needed inside a limited area."
+      ],
+      [
+       "Long tail",
+       "Rare events that are hard to cover in training data."
+      ]
+     ],
+     "refresh": "cai1001c.selfdriving",
+     "id": "5-5",
+     "img": "media/lesson-cai1001c-5-5.jpg",
+     "best": {
+      "t": "SAE Levels of Driving Automation",
+      "u": "https://www.sae.org/news/blog/sae-levels-driving-automation-clarity-refinements",
+      "by": "SAE International",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     }
     }
    ]
   },
   {
    "id": "ethics",
-   "title": "AI Ethics & Law",
+   "title": "Ethics, law and enterprise AI",
    "lanes": [
     "L"
    ],
-   "sum": "Privacy, fairness, bias, and who is responsible when AI gets it wrong.",
+   "sum": "Privacy, fairness and bias, ethics at each stage, AI law, enterprise readiness, scoping a project, choosing build, buy or rent, and measuring success and handing off.",
    "learn": [
     {
-     "h": "Where AI goes wrong",
-     "list": [
-      "<b>Bias</b>: the model treats groups unfairly because the training data did.",
-      "<b>Privacy</b>: the model uses or leaks personal data people didn't agree to share.",
-      "<b>Transparency</b>: nobody can explain why it made a decision."
-     ],
-     "ex": "A hiring model trained on 10 years of mostly-male hires learns to rank women lower. (You covered this in PHI 2680.)"
-    },
-    {
-     "h": "Algorithmic fairness",
+     "h": "Responsible AI is part of the job",
      "p": [
-      "Fairness means checking results across groups (age, race, gender) before you ship, not after a news story.",
-      "<b>Human-in-the-loop</b> means a person reviews high-stakes AI decisions like loans, hiring and health."
+      "Privacy, fairness and accountability are checked at build, rollout and run. Laws and frameworks (NIST AI RMF, EU AI Act) tell you which questions to ask. Scoping, choosing build, buy or rent, and a real handoff turn a demo into a project."
      ]
     }
    ],
    "terms": [
     [
-     "Algorithmic bias",
-     "Unfair results that come from skewed data or design."
+     "Privacy",
+     "control over personal information."
     ],
     [
-     "Algorithmic privacy",
-     "Protecting personal data used or produced by AI."
+     "Bias",
+     "a pattern that treats some groups worse, often because of unbalanced or unfair training data."
     ],
     [
-     "Human-in-the-loop",
-     "A person checks the AI before the decision counts."
+     "Govern, Map, Measure, Manage",
+     "The four functions of the NIST AI RMF."
     ],
     [
-     "Explainability",
-     "Being able to say why the model decided what it did."
+     "High-risk AI",
+     "Uses like hiring or credit with strict duties under the EU AI Act."
+    ],
+    [
+     "data pipeline",
+     "A data pipeline is the automatic path data takes from where it is created, through cleaning, to where the model uses it."
+    ],
+    [
+     "Accuracy",
+     "You usually cannot have it all."
+    ],
+    [
+     "Scoping card",
+     "Problem, user, success measure, data, risks, first pilot."
+    ],
+    [
+     "Baseline",
+     "How things are today, before the project."
     ]
    ],
-   "fde": "Clients trust the engineer who brings up risk first. Your AI Ethics class already gave you the vocabulary. Use it in every scoping doc as a short \"risks and safeguards\" section.",
+   "fde": "You keep a risk log, point to the right rules and leave legal calls to counsel.",
    "res": [
     {
-     "t": "Elements of AI · Chapter 6",
-     "u": "https://www.elementsofai.com/",
-     "s": "Implications of AI: bias, privacy, jobs.",
+     "t": "Fairness: types of bias",
+     "u": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "s": "Google ML Crash Course",
+     "tag": "Free"
+    },
+    {
+     "t": "AI RMF Playbook",
+     "u": "https://airc.nist.gov/airmf-resources/playbook/",
+     "s": "NIST",
+     "tag": "Free"
+    },
+    {
+     "t": "AI Risk Management Framework",
+     "u": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "s": "NIST",
      "tag": "Free"
     }
    ],
    "quiz": [
     {
-     "q": "A loan model approves fewer applicants from one zip code because past data was skewed. This is…",
+     "q": "Bias in AI often comes from:",
      "o": [
-      "Algorithmic bias",
-      "Overclocking",
-      "Explainability",
-      "Cloud computing"
+      "Fast chips",
+      "Unbalanced or unfair data",
+      "Long file names",
+      "Blue charts"
      ],
-     "a": 0,
-     "why": "Skewed data led to unfair results: that's algorithmic bias."
+     "a": 1,
+     "why": "Models copy patterns in data."
     },
     {
-     "q": "\"Human-in-the-loop\" means…",
+     "q": "Telling users they talk to AI is part of:",
      "o": [
-      "A person reviews important AI decisions",
-      "Humans label every pixel",
-      "The AI runs on a human brain",
-      "The AI asks humans for passwords"
+      "Build only",
+      "Chart design",
+      "Hardware",
+      "Rollout"
      ],
-     "a": 0,
-     "why": "A human checks high-stakes outputs before they count."
+     "a": 3,
+     "why": "Transparency at launch."
     },
     {
-     "q": "When should you check a model for fairness?",
+     "q": "The NIST AI RMF is:",
      "o": [
-      "Before you deploy it",
-      "Only if a client complains",
-      "Never, math is neutral",
-      "After a year in production"
+      "A binding EU law",
+      "A programming language",
+      "A chip",
+      "A voluntary framework"
      ],
-     "a": 0,
-     "why": "Test across groups before shipping."
+     "a": 3,
+     "why": "Voluntary guidance from a US standards agency."
     }
    ],
-   "teach": "A client wants to use AI to screen job applicants. In 4–5 sentences, what risks do you raise and what safeguards do you suggest?",
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "8-1",
-     "t": "Ethics vocabulary: privacy, fairness, transparency, accountability",
-     "skill": "Ethics",
-     "soon": true
+     "id": "6-1",
+     "t": "Privacy, fairness and bias",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "L"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-6-1.jpg",
+     "imgAlt": "A brass balance scale with uneven weights beside a locked leather folder",
+     "why": "A hiring model trained on past hires may copy past unfairness. Clients can be harmed and so can you.",
+     "learn": [
+      {
+       "h": "Key terms",
+       "list": [
+        "<b>Privacy</b>: control over personal information.",
+        "<b>Bias</b>: a pattern that treats some groups worse, often because of unbalanced or unfair training data.",
+        "<b>Fairness</b>: results that are justified and not systematically worse for a group.",
+        "<b>Consent</b>: permission to use someone's data for a stated purpose."
+       ]
+      },
+      {
+       "h": "Where bias enters",
+       "p": [
+        "In the data collected, in the labels people chose, in what the model is told to optimize, and in how the result is used."
+       ]
+      },
+      {
+       "h": "What you can do",
+       "list": [
+        "Use only the data you need.",
+        "Check scores separately for different groups.",
+        "Keep a human review for high-stakes decisions."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A resume-screening model rejects more applicants from one group.",
+      "steps": [
+       {
+        "do": "Check the training data for who was hired before.",
+        "why": "Past patterns may carry old bias."
+       },
+       {
+        "do": "Compare error rates by group.",
+        "why": "Shows who is harmed."
+       },
+       {
+        "do": "Add human review and remove features that proxy for group.",
+        "why": "Reduces risk."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What word names permission to use someone's data for a stated purpose? (one word)",
+      "a": [
+       "consent"
+      ],
+      "hint": "You give it by agreeing.",
+      "sol": "Consent."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Put bias checks in the delivery checklist. Clients rarely ask, and that is exactly why it matters."
+     },
+     "quiz": [
+      {
+       "q": "Bias in AI often comes from:",
+       "o": [
+        "Fast chips",
+        "Unbalanced or unfair data",
+        "Long file names",
+        "Blue charts"
+       ],
+       "a": 1,
+       "why": "Models copy patterns in data."
+      },
+      {
+       "q": "Data minimization means:",
+       "o": [
+        "Using only the data you need",
+        "Deleting all data",
+        "Selling data",
+        "Hiding the model"
+       ],
+       "a": 0,
+       "why": "Less data, less privacy risk."
+      },
+      {
+       "q": "To check fairness, compare:",
+       "o": [
+        "File sizes",
+        "Server speeds",
+        "Colors",
+        "Results across groups"
+       ],
+       "a": 3,
+       "why": "Uneven error rates reveal harm."
+      },
+      {
+       "q": "High-stakes decisions should have:",
+       "o": [
+        "No review",
+        "Random choice",
+        "A human review",
+        "Longer prompts"
+       ],
+       "a": 2,
+       "why": "People can catch and correct errors."
+      },
+      {
+       "q": "Consent covers:",
+       "o": [
+        "Anything later",
+        "A stated purpose",
+        "Nothing",
+        "Only images"
+       ],
+       "a": 1,
+       "why": "Use must match what people agreed to."
+      }
+     ],
+     "cards": [
+      [
+       "Privacy",
+       "control over personal information."
+      ],
+      [
+       "Bias",
+       "a pattern that treats some groups worse, often because of unbalanced or unfair training data."
+      ],
+      [
+       "Fairness",
+       "results that are justified and not systematically worse for a group."
+      ],
+      [
+       "Consent",
+       "permission to use someone's data for a stated purpose."
+      ]
+     ],
+     "best": {
+      "t": "Fairness: types of bias",
+      "u": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.privacy"
     },
     {
-     "id": "8-2",
-     "t": "Ethics while building AI: data and bias",
-     "skill": "Ethics, data",
-     "soon": true
+     "id": "6-2",
+     "t": "Ethics at build, rollout and run",
+     "tags": [
+      "BACHELOR'S"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "L"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-6-2.jpg",
+     "imgAlt": "Three brass keys on labeled tags: build, rollout, run, on a walnut desk",
+     "why": "Ethical problems show up at different times. A checklist for each stage catches them earlier.",
+     "learn": [
+      {
+       "h": "Build",
+       "list": [
+        "Is the data legal and fairly collected?",
+        "Who might be harmed?",
+        "Is the goal itself acceptable?"
+       ]
+      },
+      {
+       "h": "Rollout",
+       "list": [
+        "Do users know AI is involved?",
+        "Can people appeal or reach a human?",
+        "Was it tested on the real users?"
+       ]
+      },
+      {
+       "h": "Run",
+       "list": [
+        "Is it monitored for drift and new harms?",
+        "Who is accountable when it fails?",
+        "Can it be switched off?"
+       ]
+      },
+      {
+       "h": "Law",
+       "p": [
+        "Privacy and AI rules differ by place and change often. Treat this course as an overview and ask the client's lawyer for specifics."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A chatbot that answers customers.",
+      "steps": [
+       {
+        "do": "Build: no private customer records in training text.",
+        "why": "Protects privacy."
+       },
+       {
+        "do": "Rollout: label it as AI and offer a human option.",
+        "why": "Transparency and recourse."
+       },
+       {
+        "do": "Run: review conversations weekly.",
+        "why": "Catch new problems."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Which stage asks \"can it be switched off?\": build, rollout or run?",
+      "a": [
+       "run"
+      ],
+      "hint": "It is about live operation.",
+      "sol": "Run."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "A one-page ethics checklist by stage is a cheap deliverable that clients value."
+     },
+     "quiz": [
+      {
+       "q": "Telling users they talk to AI is part of:",
+       "o": [
+        "Build only",
+        "Chart design",
+        "Hardware",
+        "Rollout"
+       ],
+       "a": 3,
+       "why": "Transparency at launch."
+      },
+      {
+       "q": "Monitoring for drift belongs to:",
+       "o": [
+        "Build",
+        "Planning only",
+        "Run",
+        "Never"
+       ],
+       "a": 2,
+       "why": "Systems change over time."
+      },
+      {
+       "q": "Who is accountable should be decided:",
+       "o": [
+        "Never",
+        "Before launch",
+        "After a lawsuit",
+        "By the model"
+       ],
+       "a": 1,
+       "why": "Name owners in advance."
+      },
+      {
+       "q": "For legal specifics, you should:",
+       "o": [
+        "Ask a lawyer",
+        "Guess",
+        "Ignore",
+        "Trust a chatbot"
+       ],
+       "a": 0,
+       "why": "Laws vary and change."
+      },
+      {
+       "q": "Can people reach a human?",
+       "o": [
+        "Irrelevant",
+        "Only for tech staff",
+        "Banned",
+        "A good rollout question"
+       ],
+       "a": 3,
+       "why": "Recourse is a fairness safeguard."
+      }
+     ],
+     "cards": [],
+     "best": {
+      "t": "AI RMF Playbook",
+      "u": "https://airc.nist.gov/airmf-resources/playbook/",
+      "by": "NIST",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 20
+     },
+     "refresh": "cai1001c.ethics3"
     },
     {
-     "id": "8-3",
-     "t": "Ethics while running AI: monitoring and human oversight",
-     "skill": "Ethics, compliance",
-     "soon": true
-    },
-    {
-     "id": "8-4",
      "t": "AI law: NIST AI RMF, the EU AI Act and US state laws",
-     "skill": "Compliance, government",
-     "soon": true
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Responsible AI",
+     "lanes": [
+      "L"
+     ],
+     "mins": 30,
+     "imgAlt": "A brass balance scale next to a closed leather book on a dark walnut desk",
+     "why": "A client asks \"are we allowed to use AI to screen job applicants?\" You are not their lawyer, but you must know which rulebooks exist and when to say \"ask counsel.\" This lesson gives you the map.",
+     "learn": [
+      {
+       "h": "Three kinds of rulebook",
+       "list": [
+        "<b>Voluntary frameworks</b> such as the NIST AI Risk Management Framework.",
+        "<b>Binding laws</b> such as the EU AI Act.",
+        "<b>Existing laws</b> that already apply to AI, such as anti-discrimination, consumer protection and privacy laws."
+       ]
+      },
+      {
+       "h": "NIST AI RMF",
+       "p": [
+        "The US National Institute of Standards and Technology published the <b>AI Risk Management Framework</b> (AI RMF 1.0) in January 2023. It is voluntary. It organizes the work into four functions:"
+       ],
+       "list": [
+        "<b>Govern</b>: policies, roles, accountability.",
+        "<b>Map</b>: understand the system's context and who it affects.",
+        "<b>Measure</b>: test and track the risks.",
+        "<b>Manage</b>: act on risks and monitor over time."
+       ]
+      },
+      {
+       "h": "EU AI Act",
+       "p": [
+        "The European Union's <b>AI Act</b> is the first broad AI law. It sorts systems by risk: <b>unacceptable risk</b> (banned), <b>high risk</b> (strict duties such as documentation, oversight and testing, for uses like hiring or credit), <b>transparency risk</b> (people must be told, for example that they are talking to a chatbot) and <b>minimal risk</b> (mostly free).",
+        "It applies in phases over several years, and it can reach companies outside the EU that serve EU users. Check the European Commission's page for the current timeline."
+       ]
+      },
+      {
+       "h": "United States",
+       "p": [
+        "There is no single US AI law. Rules come from existing laws, agency actions and a growing set of state laws, for example on automated hiring decisions, deepfakes and chatbot disclosures. The picture changes often, so check the current status before you advise anyone."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A client wants an AI tool to rank job applicants. Which questions do you raise?",
+      "steps": [
+       {
+        "do": "Is this a high-risk use under the EU AI Act, or covered by a state or city hiring law?",
+        "why": "Hiring is a typical regulated use."
+       },
+       {
+        "do": "Map: who is affected, what data is used, could it treat groups unfairly?",
+        "why": "That is the NIST Map function."
+       },
+       {
+        "do": "Measure and Manage: test for bias, keep a human decision-maker, keep logs.",
+        "why": "Shows the tool is checked and accountable."
+       }
+      ],
+      "result": "You hand the client a question list for their lawyer, not legal advice."
+     },
+     "turn": {
+      "q": "Name the four NIST AI RMF functions. Type just the first one, the one about policies and accountability.",
+      "a": [
+       "govern"
+      ],
+      "hint": "Govern, Map, Measure, Manage. Policies and roles come first.",
+      "sol": "Govern."
+     },
+     "field": {
+      "client": "Any client using AI on people",
+      "ask": "You raise the right questions, keep a risk log, and say clearly: this is a risk map, not legal advice. The client's counsel makes the legal call."
+     },
+     "explain": "Explain to a client why \"it is just a model\" does not remove their legal responsibility.",
+     "quiz": [
+      {
+       "q": "The NIST AI RMF is:",
+       "o": [
+        "A binding EU law",
+        "A programming language",
+        "A chip",
+        "A voluntary framework"
+       ],
+       "a": 3,
+       "why": "Voluntary guidance from a US standards agency."
+      },
+      {
+       "q": "Which is NOT one of its four functions?",
+       "o": [
+        "Govern",
+        "Map",
+        "Measure",
+        "Advertise"
+       ],
+       "a": 3,
+       "why": "They are Govern, Map, Measure and Manage."
+      },
+      {
+       "q": "In the EU AI Act, what happens to unacceptable-risk systems?",
+       "o": [
+        "They are taxed",
+        "They are banned",
+        "They need a sticker",
+        "They are free"
+       ],
+       "a": 1,
+       "why": "Some uses are prohibited outright."
+      },
+      {
+       "q": "A chatbot telling users they are talking to an AI is mainly about:",
+       "o": [
+        "Cost",
+        "Color",
+        "Transparency",
+        "Speed"
+       ],
+       "a": 2,
+       "why": "Limited-risk systems carry transparency duties."
+      },
+      {
+       "q": "Your role when a client asks for legal advice:",
+       "o": [
+        "Give a firm legal answer",
+        "Ignore it",
+        "Hide it",
+        "Flag the issue and send them to counsel"
+       ],
+       "a": 3,
+       "why": "Stay inside your expertise."
+      }
+     ],
+     "cards": [
+      [
+       "Govern, Map, Measure, Manage",
+       "The four functions of the NIST AI RMF."
+      ],
+      [
+       "High-risk AI",
+       "Uses like hiring or credit with strict duties under the EU AI Act."
+      ],
+      [
+       "Transparency duty",
+       "Telling people when they deal with an AI."
+      ],
+      [
+       "Counsel",
+       "The client's lawyer, who makes legal calls."
+      ]
+     ],
+     "refresh": "cai1001c.law",
+     "id": "6-3",
+     "img": "media/lesson-cai1001c-6-3.jpg",
+     "best": {
+      "t": "AI Risk Management Framework",
+      "u": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "by": "NIST",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 15
+     }
+    },
+    {
+     "id": "6-4",
+     "t": "Enterprise readiness: scale, trade-offs and data pipelines",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Applied AI",
+     "lanes": [
+      "L"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-6-4.jpg",
+     "imgAlt": "A brass pipe system with valves running between wooden crates on a dark workshop bench",
+     "why": "A prototype that worked on 100 rows fails on 10 million. Big clients ask, \"Is this ready for real use?\"",
+     "learn": [
+      {
+       "h": "Data pipeline",
+       "p": [
+        "A <b>data pipeline</b> is the automatic path data takes from where it is created, through cleaning, to where the model uses it. If it breaks, the model starves or gets bad input."
+       ]
+      },
+      {
+       "h": "Scale",
+       "p": [
+        "More users mean more requests, more cost and slower answers. Plan for peaks, not averages."
+       ]
+      },
+      {
+       "h": "Trade-offs",
+       "p": [
+        "You usually cannot have it all. <b>Accuracy</b>, <b>speed</b>, <b>cost</b> and <b>explainability</b> pull against each other. State which one the client values most."
+       ]
+      },
+      {
+       "h": "Readiness questions",
+       "list": [
+        "Is the data reliable and owned?",
+        "Who maintains it after launch?",
+        "What happens when it is wrong or down?"
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "The gallery wants ticket forecasts for 12 locations.",
+      "steps": [
+       {
+        "do": "Automate daily sales into one table.",
+        "why": "A pipeline replaces manual copying."
+       },
+       {
+        "do": "Choose a fast simple model over a slower slightly better one.",
+        "why": "Trade accuracy for speed and cost."
+       },
+       {
+        "do": "Define a fallback: last week's numbers if the model fails.",
+        "why": "Systems need a safe default."
+       }
+      ]
+     },
+     "turn": {
+      "q": "The automatic path data takes from source to model is called a data what? (one word)",
+      "a": [
+       "pipeline"
+      ],
+      "hint": "Pipes carry things.",
+      "sol": "Pipeline."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "This is the core FDE conversation: moving from demo to something the client can run without you."
+     },
+     "quiz": [
+      {
+       "q": "A data pipeline:",
+       "o": [
+        "Draws charts",
+        "Moves and prepares data automatically",
+        "Trains people",
+        "Stores passwords"
+       ],
+       "a": 1,
+       "why": "It feeds the model reliably."
+      },
+      {
+       "q": "Plan for scale by looking at:",
+       "o": [
+        "Peak demand",
+        "Only the average",
+        "File names",
+        "Fonts"
+       ],
+       "a": 0,
+       "why": "Peaks break systems."
+      },
+      {
+       "q": "Which pairs often trade off?",
+       "o": [
+        "Color and size",
+        "Name and date",
+        "Up and down",
+        "Accuracy and speed or cost"
+       ],
+       "a": 3,
+       "why": "Better models are often slower and costlier."
+      },
+      {
+       "q": "A fallback is:",
+       "o": [
+        "A model brand",
+        "A chart",
+        "A safe default when the model fails",
+        "A password"
+       ],
+       "a": 2,
+       "why": "Service should continue when AI is down."
+      },
+      {
+       "q": "Readiness includes:",
+       "o": [
+        "Logo choice",
+        "Who maintains it after launch",
+        "Desk color",
+        "Nothing"
+       ],
+       "a": 1,
+       "why": "Ownership keeps systems alive."
+      }
+     ],
+     "cards": [
+      [
+       "data pipeline",
+       "A data pipeline is the automatic path data takes from where it is created, through cleaning, to where the model uses it."
+      ],
+      [
+       "Accuracy",
+       "You usually cannot have it all."
+      ]
+     ],
+     "best": {
+      "t": "Production ML systems",
+      "u": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.enterprise"
+    },
+    {
+     "t": "Scoping an AI project with a real client",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Client communication",
+     "lanes": [
+      "L"
+     ],
+     "mins": 30,
+     "imgAlt": "A notebook with a hand-drawn problem statement, a brass pen and a cup of coffee on a walnut desk",
+     "why": "\"We want AI\" is not a project. Scoping turns it into one sentence, one measure and one first pilot. Most failed AI projects fail here, long before any model is trained.",
+     "learn": [
+      {
+       "h": "Start with the pain, not the tool",
+       "p": [
+        "Ask the owner: what takes the most time, costs the most, or goes wrong most often? Write the problem as <b>who</b> struggles with <b>what</b> and how often. \"Front-desk staff spend 2 hours a day typing quote requests from emails.\""
+       ]
+      },
+      {
+       "h": "The scoping card",
+       "list": [
+        "<b>Problem</b>: one sentence.",
+        "<b>User</b>: who touches it daily.",
+        "<b>Success measure</b>: a number you can check, with a baseline (\"typing time from 2 hours to 30 minutes\").",
+        "<b>Data</b>: what exists, where, how clean, who owns it.",
+        "<b>Risks</b>: privacy, wrong answers, people affected.",
+        "<b>First pilot</b>: smallest version you can finish in 2 weeks."
+       ]
+      },
+      {
+       "h": "Check that AI fits",
+       "p": [
+        "Not every problem needs AI. If a rule can solve it, use the rule. If the data does not exist, the first project is collecting it. Say no early. That earns trust."
+       ]
+      },
+      {
+       "h": "Say it back",
+       "p": [
+        "End the call by reading the scoping card back to the client. Anything they correct is a misunderstanding you just avoided."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Owner: \"Can AI do our marketing?\" Turn it into a scope.",
+      "steps": [
+       {
+        "do": "Ask what marketing task costs the most time. Answer: replying to the same 10 customer questions on Instagram.",
+        "why": "That is a real, repeated task."
+       },
+       {
+        "do": "Set the measure: reply time from 4 hours to 10 minutes, with a person approving each reply.",
+        "why": "A number you can check, with a human safety net."
+       },
+       {
+        "do": "Pilot: draft replies for the 10 questions for 2 weeks and count edits.",
+        "why": "Small, testable and honest about quality."
+       }
+      ],
+      "result": "\"Do our marketing\" becomes a 2-week reply-drafting pilot."
+     },
+     "turn": {
+      "q": "Which part of a scoping card says how you will know it worked: problem, user, success measure, or risks? Type the answer (2 words).",
+      "a": [
+       "successmeasure",
+       "successmetric"
+      ],
+      "hint": "It needs a number and a baseline.",
+      "sol": "The success measure."
+     },
+     "field": {
+      "client": "Small business owner",
+      "ask": "You run the first 15-minute call with the scoping card, write the answers in plain words, and send them back the same day for the owner to correct."
+     },
+     "explain": "Write a scoping card for a business you know in 5 lines.",
+     "quiz": [
+      {
+       "q": "The best way to start scoping is to ask about:",
+       "o": [
+        "The logo",
+        "The owner's biggest repeated pain",
+        "Which model is newest",
+        "GPU prices"
+       ],
+       "a": 1,
+       "why": "Start with the problem."
+      },
+      {
+       "q": "A good success measure has:",
+       "o": [
+        "A model name",
+        "No date",
+        "A number and a baseline",
+        "A feeling"
+       ],
+       "a": 2,
+       "why": "Without a baseline you cannot show improvement."
+      },
+      {
+       "q": "If a simple rule solves the problem you should:",
+       "o": [
+        "Force AI in",
+        "Buy more data",
+        "Stop the client",
+        "Use the rule"
+       ],
+       "a": 3,
+       "why": "Pick the simplest tool that works."
+      },
+      {
+       "q": "The first pilot should be:",
+       "o": [
+        "The smallest version you can finish in about 2 weeks",
+        "The whole company roadmap",
+        "Only slides",
+        "Secret"
+       ],
+       "a": 0,
+       "why": "Small pilots give fast evidence."
+      },
+      {
+       "q": "Why read the scoping card back to the client?",
+       "o": [
+        "To avoid writing it",
+        "To catch misunderstandings early",
+        "To fill time",
+        "To bill hours"
+       ],
+       "a": 1,
+       "why": "Corrections cost almost nothing at this stage."
+      }
+     ],
+     "cards": [
+      [
+       "Scoping card",
+       "Problem, user, success measure, data, risks, first pilot."
+      ],
+      [
+       "Baseline",
+       "How things are today, before the project."
+      ],
+      [
+       "Pilot",
+       "A small first version used to learn."
+      ],
+      [
+       "Say it back",
+       "Repeat the plan to the client so they can correct it."
+      ]
+     ],
+     "refresh": "cai1001c.scoping",
+     "id": "6-5",
+     "img": "media/lesson-cai1001c-6-5.jpg",
+     "best": {
+      "t": "User Needs + Defining Success",
+      "u": "https://pair.withgoogle.com/chapter/user-needs/",
+      "by": "Google People + AI Guidebook",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 20
+     }
+    },
+    {
+     "t": "Build, buy or rent: choosing the AI approach",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Client communication",
+     "lanes": [
+      "L",
+      "A"
+     ],
+     "mins": 25,
+     "imgAlt": "Three brass keys on a leather tray beside a small ledger on a dark walnut desk",
+     "why": "After scoping, the client asks \"should we build this ourselves or just buy something?\" The right answer saves them months. You need a simple way to decide that you can explain in two minutes.",
+     "learn": [
+      {
+       "h": "Three options",
+       "list": [
+        "<b>Buy a product</b>: software that already does the job, such as a support-desk tool with AI built in.",
+        "<b>Rent a model</b>: call a model through an API (for example Claude) and build the workflow around it.",
+        "<b>Train your own</b>: collect data and train a custom model. Slowest and costliest, rarely the right first step."
+       ]
+      },
+      {
+       "h": "Questions that decide it",
+       "list": [
+        "Is this what makes the client's business special, or a common task?",
+        "How sensitive is the data, and where is it allowed to go?",
+        "How fast do they need results?",
+        "Who will maintain it in a year?",
+        "What does it cost per month at their volume?"
+       ],
+       "p": [
+        "Common task and fast timeline points to buying. A special workflow with their own data points to renting a model. A truly special model need plus lots of data and a team points to training."
+       ]
+      },
+      {
+       "h": "Hidden costs",
+       "p": [
+        "Count integration work, human review time, monitoring, vendor price changes and switching costs. Design so you can swap the model later, because models keep changing."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A dental office wants appointment reminders that answer simple questions.",
+      "steps": [
+       {
+        "do": "Common task, little custom data.",
+        "why": "Points to buy."
+       },
+       {
+        "do": "Check scheduling-tool vendors that include reminders and a chat helper.",
+        "why": "A product may already do 90 percent of it."
+       },
+       {
+        "do": "Rent a model only if the product cannot read their custom rules.",
+        "why": "Build the smallest custom piece."
+       }
+      ],
+      "result": "Buy first, rent a model only for the gap, never train from scratch."
+     },
+     "turn": {
+      "q": "Which option is usually slowest and costliest: buy, rent, or train? Type one word.",
+      "a": [
+       "train"
+      ],
+      "hint": "It needs data, time and a team.",
+      "sol": "Train your own model."
+     },
+     "field": {
+      "client": "Any client choosing a tool",
+      "ask": "You present three options in a one-page table with cost, time, risk and who maintains it, and recommend the smallest option that works."
+     },
+     "explain": "Choose buy, rent or train for a plumbing company that wants to answer customer texts, and say why.",
+     "quiz": [
+      {
+       "q": "Renting a model means:",
+       "o": [
+        "Buying a server farm",
+        "Using paper",
+        "Calling a model through an API",
+        "Training from scratch"
+       ],
+       "a": 2,
+       "why": "You pay per use and build the workflow."
+      },
+      {
+       "q": "Which task usually points to buying a product?",
+       "o": [
+        "A world-first research model",
+        "A secret algorithm",
+        "A one-off script",
+        "A very common task with little custom data"
+       ],
+       "a": 3,
+       "why": "Common tasks are already solved."
+      },
+      {
+       "q": "Why design for swapping models later?",
+       "o": [
+        "Models and prices keep changing",
+        "Models never change",
+        "It is required by law",
+        "To use more code"
+       ],
+       "a": 0,
+       "why": "Avoid lock-in."
+      },
+      {
+       "q": "A hidden cost of AI projects:",
+       "o": [
+        "Faster typing",
+        "Human review and monitoring time",
+        "Free updates",
+        "Nothing"
+       ],
+       "a": 1,
+       "why": "People time is easy to forget."
+      },
+      {
+       "q": "Sensitive data affects the decision because:",
+       "o": [
+        "It lowers cost",
+        "It is irrelevant",
+        "It limits where data may be sent",
+        "It makes models faster"
+       ],
+       "a": 2,
+       "why": "Privacy rules may block some vendors."
+      }
+     ],
+     "cards": [
+      [
+       "Buy",
+       "Use a finished product."
+      ],
+      [
+       "Rent",
+       "Call a model through an API."
+      ],
+      [
+       "Train",
+       "Build a custom model from your own data."
+      ],
+      [
+       "Lock-in",
+       "Being stuck with one vendor."
+      ]
+     ],
+     "refresh": "cai1001c.buildbuy",
+     "id": "6-6",
+     "img": "media/lesson-cai1001c-6-6.jpg",
+     "best": {
+      "t": "Automated machine learning (AutoML)",
+      "u": "https://developers.google.com/machine-learning/crash-course/automl",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     }
+    },
+    {
+     "t": "Measuring success and handing the project off",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Client communication",
+     "lanes": [
+      "L",
+      "A"
+     ],
+     "mins": 25,
+     "imgAlt": "A leather folder with a checklist, a brass pen and a small stack of pages on a dark walnut desk",
+     "why": "A pilot that worked on your laptop is not finished. The project is done when the client can run it, measure it, and fix it without you. This lesson is the last mile of the project cycle.",
+     "learn": [
+      {
+       "h": "Measure against the baseline",
+       "p": [
+        "In scoping you wrote a baseline. Now measure the same thing after the pilot: minutes saved, error rate, tickets answered, dollars. Report the plain numbers and what you did <b>not</b> measure."
+       ],
+       "ex": "Quote typing: 2 hours a day before. 35 minutes a day after, with 6 of 40 drafts needing edits."
+      },
+      {
+       "h": "Watch for drift",
+       "p": [
+        "Data and customers change, so a model that worked in March can slip by June. This is <b>drift</b>. Pick one or two numbers to check every week and a level that triggers a review."
+       ]
+      },
+      {
+       "h": "The handoff pack",
+       "list": [
+        "A one-page <b>readme</b>: what it does, what it does not do, how to run it.",
+        "An <b>owner</b> on the client side with a name.",
+        "A <b>runbook</b>: what to do when it breaks or gives a bad answer.",
+        "Where keys, logs and data live, and who can change them.",
+        "A short training session with the people who use it.",
+        "A date for the first check-in."
+       ]
+      },
+      {
+       "h": "Acceptance",
+       "p": [
+        "Agree up front what \"done\" means. A signed-off checklist keeps both sides honest."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Your quote-drafting pilot ran 2 weeks. Write the result line for the client.",
+      "steps": [
+       {
+        "do": "State the baseline and the result: 2 hours to 35 minutes daily.",
+        "why": "Same measure before and after."
+       },
+       {
+        "do": "State the quality: 6 of 40 drafts needed edits (15%).",
+        "why": "Honest about errors."
+       },
+       {
+        "do": "State the next step and owner: Maria checks the edit rate weekly, review if above 25%.",
+        "why": "Gives drift a trigger and a person."
+       }
+      ],
+      "result": "A client can read this in 30 seconds and act on it."
+     },
+     "turn": {
+      "q": "Quality slowly gets worse because the real data changes over time. What is this called? Type one word.",
+      "a": [
+       "drift"
+      ],
+      "hint": "Starts with d. The model slides away from reality.",
+      "sol": "Drift."
+     },
+     "field": {
+      "client": "Any pilot that works",
+      "ask": "You deliver the readme, runbook and training, name a client-side owner, and book a check-in before you leave the project."
+     },
+     "explain": "List what you would put in a one-page handoff for a client who has never used AI.",
+     "quiz": [
+      {
+       "q": "Results should be compared against:",
+       "o": [
+        "The newest model",
+        "A competitor's slide",
+        "Nothing",
+        "The baseline set during scoping"
+       ],
+       "a": 3,
+       "why": "Same measure, before and after."
+      },
+      {
+       "q": "Drift means:",
+       "o": [
+        "Performance slips as real data changes",
+        "The server moves",
+        "A bug in the loop",
+        "More users"
+       ],
+       "a": 0,
+       "why": "The world changes after training."
+      },
+      {
+       "q": "A runbook says:",
+       "o": [
+        "The model weights",
+        "What to do when it breaks or gives bad output",
+        "How to sell it",
+        "The logo colors"
+       ],
+       "a": 1,
+       "why": "It lets the client fix problems without you."
+      },
+      {
+       "q": "Who must own the system after handoff?",
+       "o": [
+        "The model",
+        "The vendor's intern",
+        "A named person at the client",
+        "Nobody"
+       ],
+       "a": 2,
+       "why": "Unowned systems decay."
+      },
+      {
+       "q": "Reporting results honestly includes:",
+       "o": [
+        "Only good numbers",
+        "Hiding errors",
+        "Skipping the baseline",
+        "What you did not measure"
+       ],
+       "a": 3,
+       "why": "Trust comes from honest limits."
+      }
+     ],
+     "cards": [
+      [
+       "Baseline",
+       "The measure before the project."
+      ],
+      [
+       "Drift",
+       "Quality slipping as real data changes."
+      ],
+      [
+       "Runbook",
+       "Steps to follow when it breaks."
+      ],
+      [
+       "Acceptance",
+       "An agreed checklist for done."
+      ]
+     ],
+     "refresh": "cai1001c.handoff",
+     "id": "6-7",
+     "img": "media/lesson-cai1001c-6-7.jpg",
+     "best": {
+      "t": "Production ML: monitoring pipelines",
+      "u": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+      "by": "Google ML Crash Course",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 8
+     }
     }
    ]
   },
   {
-   "id": "projects",
-   "title": "AI Projects (the FDE unit)",
+   "id": "claude",
+   "title": "Bachelor's+: Working with Claude",
    "lanes": [
-    "L",
-    "I"
+    "A",
+    "S"
    ],
-   "sum": "The AI project cycle, scoping with a client, readiness, deployment and handoff.",
+   "sum": "The Claude API, system prompts, prompt techniques, evals, tool use, RAG, MCP, and agents versus workflows.",
+   "learn": [
+    {
+     "h": "Using a model as a part",
+     "p": [
+      "You call a model through an API, steer it with prompts, test it with evals, give it tools, feed it documents (RAG), and connect it to other systems with MCP. Workflows are steps you write; agents choose their own."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "API",
+     "An API (application programming interface) lets your code talk to another service."
+    ],
+    [
+     "API key",
+     "Your API key is a secret password that bills your account."
+    ],
+    [
+     "system prompt",
+     "A system prompt is standing instruction placed before the chat, for example the role, tone and rules."
+    ],
+    [
+     "Temperature",
+     "Temperature controls randomness."
+    ],
+    [
+     "few-shot",
+     "Show one to three input and output examples."
+    ],
+    [
+     "eval",
+     "realistic inputs, each with the expected answer or a quality rule."
+    ],
+    [
+     "Code grading",
+     "Code grading uses a function to check output exactly, for example \"does the JSON have a date key?\" Fast and objective."
+    ],
+    [
+     "tool_use block",
+     "The reply has stop_reason == \"tool_use\" and a tool_use block with a name, inputs and an id."
+    ]
+   ],
+   "fde": "Most FDE builds in this decade call a model through an API with tools and checks.",
+   "res": [
+    {
+     "t": "Making a request",
+     "u": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "s": "Claude Academy",
+     "tag": "Free"
+    },
+    {
+     "t": "System prompts",
+     "u": "https://academy.claude.com/courses/building-with-the-claude-api/system-prompts",
+     "s": "Claude Academy",
+     "tag": "Free"
+    },
+    {
+     "t": "Being clear and direct",
+     "u": "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct",
+     "s": "Claude Academy",
+     "tag": "Free"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where should an API key live?",
+     "o": [
+      "In a public GitHub file",
+      "In an environment variable",
+      "In a screenshot",
+      "In an email to a friend"
+     ],
+     "a": 1,
+     "why": "Keys are secrets; keep them out of code you share."
+    },
+    {
+     "q": "A system prompt is:",
+     "o": [
+      "A computer part",
+      "A user message",
+      "An error",
+      "Standing instructions for the model"
+     ],
+     "a": 3,
+     "why": "It sets role and rules."
+    },
+    {
+     "q": "Which prompt is better?",
+     "o": [
+      "Do it",
+      "Summarize in two sentences for a manager",
+      "Summarize",
+      "Help"
+     ],
+     "a": 1,
+     "why": "Specific tasks get specific results."
+    }
+   ],
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
    "lessons": [
     {
-     "id": "9-1",
-     "t": "The AI project cycle: scoping, data, modeling, evaluation, deployment",
-     "skill": "Discovery and scoping",
-     "soon": true
+     "id": "7-1",
+     "t": "Your first API request, key safety and multi-turn chat",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-1.jpg",
+     "imgAlt": "A brass key beside a sealed envelope on a dark walnut desk",
+     "why": "A client wants a feature that summarizes support tickets. Under any chat window is an API: your code sends a request, the model sends back text.",
+     "learn": [
+      {
+       "h": "The request",
+       "p": [
+        "An <b>API</b> (application programming interface) lets your code talk to another service. With the Anthropic Python library you create a client and call <code>client.messages.create(...)</code> with a <b>model</b> name, a <b>max_tokens</b> limit and a list of <b>messages</b>. A <b>token</b> is a small chunk of text, roughly a word piece."
+       ]
+      },
+      {
+       "h": "Key safety",
+       "p": [
+        "Your <b>API key</b> is a secret password that bills your account. Never type it into code you share or commit to GitHub. Store it in an <b>environment variable</b> (a setting held outside your code) named ANTHROPIC_API_KEY, and the library reads it for you."
+       ]
+      },
+      {
+       "h": "Multi-turn",
+       "p": [
+        "The model does not remember earlier requests. To continue a conversation, send the whole history each time as alternating <code>{\"role\": \"user\", ...}</code> and <code>{\"role\": \"assistant\", ...}</code> messages, adding the new reply to the list."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A first call.",
+      "steps": [
+       {
+        "do": "import anthropic; client = anthropic.Anthropic()",
+        "why": "Reads the key from the environment."
+       },
+       {
+        "do": "msg = client.messages.create(model=MODEL, max_tokens=300, messages=[{\"role\": \"user\", \"content\": \"Summarize: ...\"}])",
+        "why": "MODEL is a variable holding a current model id."
+       },
+       {
+        "do": "print(msg.content[0].text)",
+        "why": "The reply is a list of content blocks; the first holds the text."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Name the environment variable the Anthropic library reads the key from.",
+      "a": [
+       "anthropic_api_key"
+      ],
+      "hint": "ANTHROPIC_...",
+      "sol": "ANTHROPIC_API_KEY"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Key hygiene is an instant credibility signal. Clients' keys go in their secret store, never in your repo."
+     },
+     "quiz": [
+      {
+       "q": "Where should an API key live?",
+       "o": [
+        "In a public GitHub file",
+        "In an environment variable",
+        "In a screenshot",
+        "In an email to a friend"
+       ],
+       "a": 1,
+       "why": "Keys are secrets; keep them out of code you share."
+      },
+      {
+       "q": "To continue a chat you must:",
+       "o": [
+        "Send the full message history again",
+        "Send only the last word",
+        "Restart the server",
+        "Do nothing"
+       ],
+       "a": 0,
+       "why": "The API is stateless."
+      },
+      {
+       "q": "max_tokens limits:",
+       "o": [
+        "Your balance",
+        "The prompt color",
+        "The model size",
+        "The length of the reply"
+       ],
+       "a": 3,
+       "why": "It caps output length."
+      },
+      {
+       "q": "Roles in messages alternate between:",
+       "o": [
+        "admin and guest",
+        "red and blue",
+        "user and assistant",
+        "input and output files"
+       ],
+       "a": 2,
+       "why": "That is the message format."
+      },
+      {
+       "q": "A token is:",
+       "o": [
+        "A login",
+        "A chunk of text the model reads",
+        "A file",
+        "A coin"
+       ],
+       "a": 1,
+       "why": "Cost and limits count tokens."
+      }
+     ],
+     "cards": [
+      [
+       "API",
+       "An API (application programming interface) lets your code talk to another service."
+      ],
+      [
+       "API key",
+       "Your API key is a secret password that bills your account."
+      ]
+     ],
+     "best": {
+      "t": "Making a request",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.api"
     },
     {
-     "id": "9-2",
-     "t": "Scoping an AI project with a real client",
-     "skill": "Discovery and scoping",
-     "soon": true
+     "id": "7-2",
+     "t": "System prompts, temperature, streaming and structured output",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-2.jpg",
+     "imgAlt": "A brass dial with a pointer between two marks next to a folded instruction card",
+     "why": "A support bot must always stay polite and reply in a fixed format your app can read. These four settings control that.",
+     "learn": [
+      {
+       "h": "System prompt",
+       "p": [
+        "A <b>system prompt</b> is standing instruction placed before the chat, for example the role, tone and rules. In the call it is the <code>system=</code> argument."
+       ]
+      },
+      {
+       "h": "Temperature",
+       "p": [
+        "<b>Temperature</b> controls randomness. Low (near 0) gives steady, repeatable answers, good for extraction. Higher gives more varied wording, good for brainstorming."
+       ]
+      },
+      {
+       "h": "Streaming",
+       "p": [
+        "<b>Streaming</b> sends the reply in pieces as it is written, so users see words appear instead of waiting for the whole answer."
+       ]
+      },
+      {
+       "h": "Structured output",
+       "p": [
+        "When code consumes the answer, ask for a fixed shape such as JSON and then parse it with <code>json.loads(text)</code>. Always handle the case where parsing fails."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Extract name and date from emails.",
+      "steps": [
+       {
+        "do": "system=\"Reply only with JSON: {\\\"name\\\": ..., \\\"date\\\": ...}\"",
+        "why": "The system prompt fixes the format."
+       },
+       {
+        "do": "temperature=0",
+        "why": "Steady output for extraction."
+       },
+       {
+        "do": "data = json.loads(msg.content[0].text) inside try/except",
+        "why": "Catches replies that are not valid JSON."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Which setting should be low for repeatable extraction: temperature or max_tokens?",
+      "a": [
+       "temperature"
+      ],
+      "hint": "It controls randomness.",
+      "sol": "Temperature."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Most client apps are \"model plus fixed format plus error handling.\" Show the failure path in your demo."
+     },
+     "quiz": [
+      {
+       "q": "A system prompt is:",
+       "o": [
+        "A computer part",
+        "A user message",
+        "An error",
+        "Standing instructions for the model"
+       ],
+       "a": 3,
+       "why": "It sets role and rules."
+      },
+      {
+       "q": "Low temperature gives:",
+       "o": [
+        "More random answers",
+        "No answers",
+        "More steady answers",
+        "Longer answers"
+       ],
+       "a": 2,
+       "why": "Less randomness."
+      },
+      {
+       "q": "Streaming helps with:",
+       "o": [
+        "Cheaper keys",
+        "Showing words as they arrive",
+        "Saving files",
+        "Training"
+       ],
+       "a": 1,
+       "why": "Better perceived speed."
+      },
+      {
+       "q": "Why wrap json.loads in try/except?",
+       "o": [
+        "The reply may not be valid JSON",
+        "To speed up Python",
+        "To hide the key",
+        "It is required by law"
+       ],
+       "a": 0,
+       "why": "Models can slip."
+      },
+      {
+       "q": "For brainstorming names, use:",
+       "o": [
+        "Temperature 0",
+        "No prompt",
+        "Streaming off",
+        "Higher temperature"
+       ],
+       "a": 3,
+       "why": "Variety helps creativity."
+      }
+     ],
+     "cards": [
+      [
+       "system prompt",
+       "A system prompt is standing instruction placed before the chat, for example the role, tone and rules."
+      ],
+      [
+       "Temperature",
+       "Temperature controls randomness."
+      ],
+      [
+       "Streaming",
+       "Streaming sends the reply in pieces as it is written, so users see words appear instead of waiting for the whole answer."
+      ]
+     ],
+     "best": {
+      "t": "System prompts",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/system-prompts",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 8
+     },
+     "refresh": "cai1001c.sysprompt"
     },
     {
-     "id": "9-3",
-     "t": "Enterprise AI readiness: scale, tradeoffs, build vs. buy",
-     "skill": "Discovery, cloud",
-     "soon": true
+     "id": "7-3",
+     "t": "Prompt engineering techniques",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-3.jpg",
+     "imgAlt": "A brass fountain pen over a carefully structured handwritten page with tabbed sections",
+     "why": "Same model, different prompt, very different results. Good prompts are cheap quality gains.",
+     "learn": [
+      {
+       "h": "Be clear and specific",
+       "p": [
+        "Say the task, the audience, the length and the format. \"Summarize this ticket in two sentences for a manager\" beats \"summarize\"."
+       ]
+      },
+      {
+       "h": "Give examples",
+       "p": [
+        "Show one to three input and output examples. This is called <b>few-shot</b> prompting and teaches the format fast."
+       ]
+      },
+      {
+       "h": "Use structure",
+       "p": [
+        "Separate parts with labeled tags like <code><ticket>...</ticket></code> so the model can tell your instructions from the data."
+       ]
+      },
+      {
+       "h": "Iterate",
+       "p": [
+        "Change one thing at a time and re-check. Lesson 7 shows how to measure the change instead of guessing."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Improve \"Summarize this.\"",
+      "steps": [
+       {
+        "do": "Add audience and length: \"for a manager, two sentences\".",
+        "why": "Specific."
+       },
+       {
+        "do": "Wrap data in <ticket> tags.",
+        "why": "Separates data from instructions."
+       },
+       {
+        "do": "Add one example summary.",
+        "why": "Shows the style."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Showing the model a few input and output samples is called what kind of prompting? (one word + shot, e.g. few-shot)",
+      "a": [
+       "few-shot",
+       "fewshot",
+       "few shot"
+      ],
+      "hint": "A few examples = few-...",
+      "sol": "Few-shot prompting."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Keep a versioned prompt file in the repo. Clients will ask what changed when quality shifts."
+     },
+     "quiz": [
+      {
+       "q": "Which prompt is better?",
+       "o": [
+        "Do it",
+        "Summarize in two sentences for a manager",
+        "Summarize",
+        "Help"
+       ],
+       "a": 1,
+       "why": "Specific tasks get specific results."
+      },
+      {
+       "q": "Tags like <ticket> are used to:",
+       "o": [
+        "Separate data from instructions",
+        "Encrypt text",
+        "Speed up the model",
+        "Count tokens"
+       ],
+       "a": 0,
+       "why": "Clear structure reduces confusion."
+      },
+      {
+       "q": "Few-shot prompting means:",
+       "o": [
+        "Using few words",
+        "Short replies",
+        "Few users",
+        "Giving a few examples"
+       ],
+       "a": 3,
+       "why": "Examples teach format."
+      },
+      {
+       "q": "When improving a prompt, change:",
+       "o": [
+        "Everything at once",
+        "Nothing",
+        "One thing at a time",
+        "Only the title"
+       ],
+       "a": 2,
+       "why": "Otherwise you cannot tell what helped."
+      },
+      {
+       "q": "Prompts should state:",
+       "o": [
+        "Only the topic",
+        "Audience, length and format",
+        "A joke",
+        "The key"
+       ],
+       "a": 1,
+       "why": "Clear constraints improve output."
+      }
+     ],
+     "cards": [
+      [
+       "few-shot",
+       "Show one to three input and output examples."
+      ]
+     ],
+     "best": {
+      "t": "Being clear and direct",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 8
+     },
+     "refresh": "cai1001c.prompting"
     },
     {
-     "id": "9-4",
-     "t": "Data pipelines and deploying a model",
-     "skill": "Cloud and deployment",
-     "soon": true
+     "id": "7-4",
+     "t": "Prompt evals: datasets and grading",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-4.jpg",
+     "imgAlt": "A brass scale next to a row of graded index cards on a walnut desk",
+     "why": "\"It seems better\" is not a result. An eval is a repeatable test that tells you if a prompt change really helped. This is the skill behind Milestone 2.",
+     "learn": [
+      {
+       "h": "Dataset",
+       "p": [
+        "An <b>eval</b> starts with a <b>dataset</b>: realistic inputs, each with the expected answer or a quality rule. Include easy, hard and weird cases."
+       ]
+      },
+      {
+       "h": "Code-graded",
+       "p": [
+        "<b>Code grading</b> uses a function to check output exactly, for example \"does the JSON have a date key?\" Fast and objective."
+       ]
+      },
+      {
+       "h": "Model-graded",
+       "p": [
+        "<b>Model grading</b> asks another model to judge quality with a rubric. Useful for open-ended text but needs spot-checking by a human."
+       ]
+      },
+      {
+       "h": "Score and compare",
+       "p": [
+        "Run the whole set with each prompt version and compare pass rates. Look at the failures, not just the number."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Test a date-extraction prompt on 10 emails.",
+      "steps": [
+       {
+        "do": "Write 10 emails with the correct dates.",
+        "why": "The dataset."
+       },
+       {
+        "do": "passed = [extract(e) == d for e, d in cases]",
+        "why": "Code grading with exact match."
+       },
+       {
+        "do": "print(sum(passed), \"of\", len(passed))",
+        "why": "A score you can compare across prompt versions."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Grading by a function that checks output exactly is called what kind of grading? (code or model)",
+      "a": [
+       "code"
+      ],
+      "hint": "No second AI involved.",
+      "sol": "Code grading."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Selling an eval is easy: \"before we change anything, here is the score; after, here is the score.\""
+     },
+     "quiz": [
+      {
+       "q": "An eval dataset should include:",
+       "o": [
+        "Only easy cases",
+        "One case",
+        "No answers",
+        "Easy, hard and odd cases"
+       ],
+       "a": 3,
+       "why": "Coverage finds weak spots."
+      },
+      {
+       "q": "Code grading is best for:",
+       "o": [
+        "Judging poetry",
+        "Tone",
+        "Exact checks like valid JSON",
+        "Humor"
+       ],
+       "a": 2,
+       "why": "It is objective and fast."
+      },
+      {
+       "q": "Model grading needs:",
+       "o": [
+        "No review",
+        "Human spot-checks",
+        "No rubric",
+        "No data"
+       ],
+       "a": 1,
+       "why": "A grader model can also be wrong."
+      },
+      {
+       "q": "After scoring, you should:",
+       "o": [
+        "Read the failures",
+        "Ignore them",
+        "Delete the set",
+        "Change only the score"
+       ],
+       "a": 0,
+       "why": "Failures show what to fix."
+      },
+      {
+       "q": "Why use evals?",
+       "o": [
+        "To pass time",
+        "To avoid prompts",
+        "To lower cost always",
+        "To measure instead of guess"
+       ],
+       "a": 3,
+       "why": "Repeatable measurement beats feel."
+      }
+     ],
+     "cards": [
+      [
+       "eval",
+       "realistic inputs, each with the expected answer or a quality rule."
+      ],
+      [
+       "Code grading",
+       "Code grading uses a function to check output exactly, for example \"does the JSON have a date key?\" Fast and objective."
+      ],
+      [
+       "Model grading",
+       "Model grading asks another model to judge quality with a rubric."
+      ]
+     ],
+     "best": {
+      "t": "A typical eval workflow",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.evals"
     },
     {
-     "id": "9-5",
-     "t": "Measuring success and handing it off to the client",
-     "skill": "Communication",
-     "soon": true
+     "id": "7-5",
+     "t": "Tool use: schemas and message blocks",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-5.jpg",
+     "imgAlt": "A brass toolbox open on a walnut desk with labeled tool cards beside it",
+     "why": "A model cannot check today's weather or a client's order. With tool use it can ask your code to do it and then use the result.",
+     "learn": [
+      {
+       "h": "The idea",
+       "p": [
+        "You describe functions the model may request. The model does not run them. It replies asking you to run one with certain inputs, your code runs it, and you send the result back."
+       ]
+      },
+      {
+       "h": "A tool definition",
+       "p": [
+        "Each tool has a <code>name</code>, a <code>description</code>, and an <code>input_schema</code>, a JSON Schema describing the inputs the model must supply."
+       ]
+      },
+      {
+       "h": "The message flow",
+       "list": [
+        "You send messages plus the tools list.",
+        "The reply has <code>stop_reason == \"tool_use\"</code> and a <b>tool_use block</b> with a name, inputs and an id.",
+        "You run the function.",
+        "You send back a <b>tool_result block</b> with that id and the output.",
+        "The model writes the final answer."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "A tool for order status.",
+      "steps": [
+       {
+        "do": "Define get_order_status with input_schema requiring order_id (string).",
+        "why": "The schema tells the model what to provide."
+       },
+       {
+        "do": "When stop_reason is \"tool_use\", read block.input[\"order_id\"].",
+        "why": "The model's request."
+       },
+       {
+        "do": "Return a tool_result with tool_use_id=block.id.",
+        "why": "The id links the result to the request."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What stop_reason value means the model wants you to run a tool? (type the value)",
+      "a": [
+       "tool_use"
+      ],
+      "hint": "Two words joined by an underscore.",
+      "sol": "tool_use"
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Most useful FDE builds are tools around a client system: look up an order, create a ticket, check inventory."
+     },
+     "quiz": [
+      {
+       "q": "Who runs the tool?",
+       "o": [
+        "The model",
+        "Your code",
+        "The API automatically",
+        "The user by hand"
+       ],
+       "a": 1,
+       "why": "The model only requests it."
+      },
+      {
+       "q": "input_schema describes:",
+       "o": [
+        "The inputs the tool needs",
+        "The output colors",
+        "The price",
+        "The model name"
+       ],
+       "a": 0,
+       "why": "A JSON Schema of arguments."
+      },
+      {
+       "q": "You return the result as a:",
+       "o": [
+        "system prompt",
+        "new key",
+        "temperature",
+        "tool_result block"
+       ],
+       "a": 3,
+       "why": "Matched to the request by id."
+      },
+      {
+       "q": "Why does the description matter?",
+       "o": [
+        "It is printed on invoices",
+        "It sets cost",
+        "The model uses it to decide when to call the tool",
+        "It is optional decoration"
+       ],
+       "a": 2,
+       "why": "Clear descriptions improve choices."
+      },
+      {
+       "q": "Tool use lets a model:",
+       "o": [
+        "Become human",
+        "Reach live data and actions",
+        "Skip tokens",
+        "Avoid errors"
+       ],
+       "a": 1,
+       "why": "It bridges to your systems."
+      }
+     ],
+     "cards": [
+      [
+       "tool_use block",
+       "The reply has stop_reason == \"tool_use\" and a tool_use block with a name, inputs and an id."
+      ],
+      [
+       "tool_result block",
+       "You send back a tool_result block with that id and the output."
+      ]
+     ],
+     "best": {
+      "t": "Tool schemas",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/tool-schemas",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.tools"
+    },
+    {
+     "id": "7-6",
+     "t": "Multiple tools, parallel calls and strict schemas",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-6.jpg",
+     "imgAlt": "Several brass tools laid out in a row on a walnut bench with matching labeled tags",
+     "why": "Real assistants juggle several tools and sometimes need more than one answer at the same moment.",
+     "learn": [
+      {
+       "h": "Several tools",
+       "p": [
+        "Give each tool a distinct name and a clear description of when to use it. Overlapping descriptions cause wrong picks."
+       ]
+      },
+      {
+       "h": "Parallel calls",
+       "p": [
+        "A single reply can contain more than one tool_use block when requests are independent (for example order status and shipping time). Run them all and return one tool_result for each, matched by id."
+       ]
+      },
+      {
+       "h": "Strict schemas and errors",
+       "p": [
+        "Check the model's inputs before using them. A strict schema setting, where offered, asks the API to enforce the declared shape; check the current docs for how it works. If a tool fails, return the error text in the tool_result so the model can recover or explain."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "The reply has two tool_use blocks.",
+      "steps": [
+       {
+        "do": "Loop over msg.content and pick blocks where type == \"tool_use\".",
+        "why": "There may be several."
+       },
+       {
+        "do": "Run each and build a tool_result with its own tool_use_id.",
+        "why": "Every request needs an answer."
+       },
+       {
+        "do": "Send all results back in one user message.",
+        "why": "Then the model continues."
+       }
+      ]
+     },
+     "turn": {
+      "q": "How many tool_result blocks must you return if the model made 2 tool_use blocks? (number)",
+      "a": [
+       "2",
+       "two"
+      ],
+      "hint": "One per request.",
+      "sol": "2, one per tool_use block, each with its own id."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Add logging for every tool call. When a client asks why the bot did something, the log is the answer."
+     },
+     "quiz": [
+      {
+       "q": "Parallel tool calls mean:",
+       "o": [
+        "Two models at once",
+        "Faster typing",
+        "A cheaper key",
+        "Several tool_use blocks in one reply"
+       ],
+       "a": 3,
+       "why": "Independent requests can arrive together."
+      },
+      {
+       "q": "Overlapping tool descriptions cause:",
+       "o": [
+        "Faster answers",
+        "Better security",
+        "Wrong tool picks",
+        "Nothing"
+       ],
+       "a": 2,
+       "why": "Make each description distinct."
+      },
+      {
+       "q": "If a tool errors, you should:",
+       "o": [
+        "Crash the app",
+        "Return the error in the tool_result",
+        "Hide it",
+        "Guess a result"
+       ],
+       "a": 1,
+       "why": "The model can recover or explain."
+      },
+      {
+       "q": "Validate model inputs because:",
+       "o": [
+        "They may not match what you expect",
+        "They are always perfect",
+        "Law requires it",
+        "Models cannot write inputs"
+       ],
+       "a": 0,
+       "why": "Never trust unchecked inputs."
+      },
+      {
+       "q": "Each tool_result must carry:",
+       "o": [
+        "A new key",
+        "A temperature",
+        "A system prompt",
+        "The matching tool_use_id"
+       ],
+       "a": 3,
+       "why": "It links result to request."
+      }
+     ],
+     "cards": [],
+     "best": {
+      "t": "Using multiple tools",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/using-multiple-tools",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.tools2"
+    },
+    {
+     "id": "7-7",
+     "t": "RAG basics: chunking, embeddings and search",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-7.jpg",
+     "imgAlt": "A brass-cornered library card catalog with a few cards pulled out on a walnut desk",
+     "why": "A client has 400 pages of policy documents. The model has never seen them and cannot fit them all in a prompt.",
+     "learn": [
+      {
+       "h": "Retrieval-augmented generation",
+       "p": [
+        "<b>RAG</b> finds the few most relevant passages from your documents and puts them in the prompt, so the model answers from them."
+       ]
+      },
+      {
+       "h": "Chunking",
+       "p": [
+        "Split documents into <b>chunks</b>, short passages (for example a few paragraphs). Too big wastes space; too small loses context."
+       ]
+      },
+      {
+       "h": "Search",
+       "p": [
+        "<b>Keyword search</b> methods like BM25 match words. <b>Embedding search</b> turns chunks and the question into number vectors and finds the closest meaning. Many systems combine both."
+       ]
+      },
+      {
+       "h": "Check the answer",
+       "p": [
+        "Tell the model to answer only from the supplied passages and to say when they do not contain the answer. Show sources to the user."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Ask a policy question.",
+      "steps": [
+       {
+        "do": "Split policies into chunks and store them with embeddings.",
+        "why": "Prepared once ahead of time."
+       },
+       {
+        "do": "Embed the question and fetch the 3 closest chunks.",
+        "why": "Retrieval."
+       },
+       {
+        "do": "Prompt: \"Answer using only these passages. If not found, say so.\"",
+        "why": "Grounding reduces made-up answers."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What do we call the short passages documents are split into? (one word)",
+      "a": [
+       "chunks",
+       "chunk"
+      ],
+      "hint": "Chunk-ing.",
+      "sol": "Chunks."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "RAG over client documents is the most common first FDE build. Always show the source passage next to the answer."
+     },
+     "quiz": [
+      {
+       "q": "RAG adds:",
+       "o": [
+        "More GPUs",
+        "Retrieved passages to the prompt",
+        "A new keyboard",
+        "Charts"
+       ],
+       "a": 1,
+       "why": "The model answers from supplied text."
+      },
+      {
+       "q": "Embedding search finds:",
+       "o": [
+        "Closest meaning",
+        "Same file name",
+        "Same font",
+        "Newest file"
+       ],
+       "a": 0,
+       "why": "Vectors close together mean similar."
+      },
+      {
+       "q": "BM25 is a:",
+       "o": [
+        "Chip",
+        "Chart",
+        "Model brand",
+        "Keyword-based search method"
+       ],
+       "a": 3,
+       "why": "It scores word matches."
+      },
+      {
+       "q": "Good RAG prompts say:",
+       "o": [
+        "Make up anything",
+        "Ignore passages",
+        "Answer only from these passages",
+        "Be short only"
+       ],
+       "a": 2,
+       "why": "Grounding."
+      },
+      {
+       "q": "Chunks too small:",
+       "o": [
+        "Always better",
+        "Lose context",
+        "Cost nothing",
+        "Fix bias"
+       ],
+       "a": 1,
+       "why": "Meaning needs surrounding text."
+      }
+     ],
+     "cards": [
+      [
+       "RAG",
+       "RAG finds the few most relevant passages from your documents and puts them in the prompt, so the model answers from them."
+      ],
+      [
+       "chunks",
+       "Split documents into chunks, short passages (for example a few paragraphs)."
+      ],
+      [
+       "Keyword search",
+       "Keyword search methods like BM25 match words."
+      ]
+     ],
+     "best": {
+      "t": "Introducing retrieval augmented generation",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.rag"
+    },
+    {
+     "id": "7-8",
+     "t": "Model Context Protocol: servers, clients and the three primitives",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-8.jpg",
+     "imgAlt": "A brass universal wall plug with several different adapters laid beside it",
+     "why": "Without a standard, every AI app needs custom code for every data source. MCP is a shared plug shape.",
+     "learn": [
+      {
+       "h": "What MCP is",
+       "p": [
+        "The <b>Model Context Protocol (MCP)</b> is an open standard for connecting AI applications to outside tools and data."
+       ]
+      },
+      {
+       "h": "Server and client",
+       "p": [
+        "An <b>MCP server</b> exposes capabilities (for example a company database). An <b>MCP client</b> lives inside the AI application and connects to servers."
+       ]
+      },
+      {
+       "h": "Three primitives",
+       "list": [
+        "<b>Tools</b>: actions the model can request.",
+        "<b>Resources</b>: data the app can read.",
+        "<b>Prompts</b>: reusable prompt templates."
+       ]
+      },
+      {
+       "h": "Why it matters",
+       "p": [
+        "Write the server once, and any app that speaks MCP can use it. Treat third-party servers like any outside code: check what they can access."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Offer order lookup to several AI apps.",
+      "steps": [
+       {
+        "do": "Build one MCP server with a get_order tool.",
+        "why": "The tool primitive."
+       },
+       {
+        "do": "Expose the price list as a resource.",
+        "why": "Read-only data."
+       },
+       {
+        "do": "Connect apps as clients.",
+        "why": "No custom code per app."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Which MCP primitive is an action the model can request: tools, resources or prompts?",
+      "a": [
+       "tools",
+       "tool"
+      ],
+      "hint": "Like lesson 6-5.",
+      "sol": "Tools."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "MCP lets you hand a client one server that works with many tools. It also makes access review easier."
+     },
+     "quiz": [
+      {
+       "q": "MCP is:",
+       "o": [
+        "A chip",
+        "A language model",
+        "A chart format",
+        "An open standard for connecting AI apps to tools and data"
+       ],
+       "a": 3,
+       "why": "A shared protocol."
+      },
+      {
+       "q": "An MCP server:",
+       "o": [
+        "Is the chat window",
+        "Trains models",
+        "Exposes capabilities",
+        "Stores keys for you"
+       ],
+       "a": 2,
+       "why": "Clients connect to it."
+      },
+      {
+       "q": "Resources are:",
+       "o": [
+        "Actions",
+        "Data the app can read",
+        "Keys",
+        "Charts"
+       ],
+       "a": 1,
+       "why": "Read-only context."
+      },
+      {
+       "q": "Prompts in MCP are:",
+       "o": [
+        "Reusable templates",
+        "Errors",
+        "Servers",
+        "Logs"
+       ],
+       "a": 0,
+       "why": "Standard prompt starters."
+      },
+      {
+       "q": "Before using a third-party server:",
+       "o": [
+        "Install blindly",
+        "Share your key",
+        "Disable logs",
+        "Check what it can access"
+       ],
+       "a": 3,
+       "why": "Outside code is a trust decision."
+      }
+     ],
+     "cards": [
+      [
+       "Model Context Protocol (MCP)",
+       "The Model Context Protocol (MCP) is an open standard for connecting AI applications to outside tools and data."
+      ],
+      [
+       "MCP server",
+       "An MCP server exposes capabilities (for example a company database)."
+      ],
+      [
+       "Tools",
+       "actions the model can request."
+      ],
+      [
+       "Resources",
+       "data the app can read."
+      ],
+      [
+       "Prompts",
+       "reusable prompt templates."
+      ]
+     ],
+     "best": {
+      "t": "Introducing MCP",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-mcp",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.mcp"
+    },
+    {
+     "id": "7-9",
+     "t": "Agents versus workflows: chain, route and parallelize",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "A",
+      "S"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-7-9.jpg",
+     "imgAlt": "A brass railway switch lever and three small tracks on a walnut table",
+     "why": "A client says \"build an agent.\" Often a fixed workflow is safer and cheaper. Knowing the difference is a core FDE judgment.",
+     "learn": [
+      {
+       "h": "Workflows",
+       "p": [
+        "A <b>workflow</b> follows steps you wrote. Common patterns: <b>chaining</b> (output of step 1 feeds step 2), <b>routing</b> (classify the request, then send it to the right prompt), and <b>parallelization</b> (run independent steps at once, then combine)."
+       ]
+      },
+      {
+       "h": "Agents",
+       "p": [
+        "An <b>agent</b> chooses its own steps in a loop, using tools until it decides it is done. Flexible, but less predictable and harder to test."
+       ]
+      },
+      {
+       "h": "Rule of thumb",
+       "p": [
+        "Use the simplest thing that works. If you can write the steps, build a workflow. Use an agent only when the path truly cannot be known ahead of time, and add limits: max steps, budget, human approval for risky actions."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Handle support emails.",
+      "steps": [
+       {
+        "do": "Route: classify each email as billing, shipping or other.",
+        "why": "Routing."
+       },
+       {
+        "do": "Chain: draft the reply, then check it against policy.",
+        "why": "Chaining."
+       },
+       {
+        "do": "Parallelize: run checks for tone and accuracy at once.",
+        "why": "Parallelization."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Sending a request to a different prompt based on its type is called what? (one word)",
+      "a": [
+       "routing",
+       "route"
+      ],
+      "hint": "Like a railway switch.",
+      "sol": "Routing."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "Saying \"a workflow will do this reliably, here is where an agent would be worth the risk\" is the most senior sentence in the meeting."
+     },
+     "quiz": [
+      {
+       "q": "A workflow differs from an agent because:",
+       "o": [
+        "It uses no model",
+        "You wrote the steps",
+        "It never ends",
+        "It needs no tools"
+       ],
+       "a": 1,
+       "why": "Agents choose their own steps."
+      },
+      {
+       "q": "Chaining means:",
+       "o": [
+        "One output feeds the next step",
+        "Two models fight",
+        "A long key",
+        "Parallel runs"
+       ],
+       "a": 0,
+       "why": "Steps in order."
+      },
+      {
+       "q": "Parallelization is for:",
+       "o": [
+        "Dependent steps",
+        "Deleting data",
+        "Naming files",
+        "Independent steps at once"
+       ],
+       "a": 3,
+       "why": "It saves time."
+      },
+      {
+       "q": "Safe limits for an agent include:",
+       "o": [
+        "No limits",
+        "Unlimited budget",
+        "Max steps and human approval for risky actions",
+        "Hidden logs"
+       ],
+       "a": 2,
+       "why": "Contain unpredictability."
+      },
+      {
+       "q": "Default advice:",
+       "o": [
+        "Always build agents",
+        "Use the simplest design that works",
+        "Avoid tools",
+        "Skip testing"
+       ],
+       "a": 1,
+       "why": "Simple is cheaper and testable."
+      }
+     ],
+     "cards": [
+      [
+       "workflow",
+       "A workflow follows steps you wrote."
+      ],
+      [
+       "agent",
+       "An agent chooses its own steps in a loop, using tools until it decides it is done."
+      ]
+     ],
+     "best": {
+      "t": "Agents and workflows",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-workflows",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.agents"
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "title": "Capstone: M3 tool-using agent",
+   "lanes": [
+    "S",
+    "A"
+   ],
+   "sum": "Plan, build and score a small tool-using agent with a fixed 10-case eval.",
+   "learn": [
+    {
+     "h": "Prove it with numbers",
+     "p": [
+      "The capstone is a small agent with at least two tools, a bounded loop, and a fixed eval you score before and after one fix."
+     ]
+    }
+   ],
+   "terms": [
+    [
+     "tool-using agent",
+     "A small tool-using agent for a task you pick, with at least two tools, a step limit, error handling and a 10-case eval that scores it like M2 did."
+    ]
+   ],
+   "fde": "A scored, documented agent on GitHub is portfolio proof.",
+   "res": [
+    {
+     "t": "Agents and tools",
+     "u": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-tools",
+     "s": "Claude Academy",
+     "tag": "Free"
+    },
+    {
+     "t": "Running the eval",
+     "u": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "s": "Claude Academy",
+     "tag": "Free"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "M3 must include at least:",
+     "o": [
+      "No tools",
+      "Two tools",
+      "Ten tools",
+      "One image"
+     ],
+     "a": 1,
+     "why": "See the spec."
+    },
+    {
+     "q": "Test each tool:",
+     "o": [
+      "Never",
+      "Only in production",
+      "After deploy",
+      "Alone first"
+     ],
+     "a": 3,
+     "why": "Isolate bugs."
+    }
+   ],
+   "teach": "Explain this unit to a client who has never heard of it, in 5 sentences.",
+   "lessons": [
+    {
+     "id": "8-1",
+     "t": "Capstone M3, part 1: plan the tool-using agent",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "S",
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-8-1.jpg",
+     "imgAlt": "A blueprint sheet with brass drafting tools and a pencil on a dark walnut desk",
+     "why": "M2 sent trades to Claude and checked the reply. M3 goes one step further: Claude may ask your code for information and act on it, and you prove it works with an eval.",
+     "learn": [
+      {
+       "h": "What M3 is",
+       "p": [
+        "A small <b>tool-using agent</b> for a task you pick, with at least two tools, a step limit, error handling and a 10-case eval that scores it like M2 did."
+       ]
+      },
+      {
+       "h": "Plan before code",
+       "list": [
+        "One-sentence job and who uses it.",
+        "List the tools: name, input, output, what can go wrong.",
+        "Write the 10 eval cases and their expected results first, computed in code, never by Claude.",
+        "Choose the ship bar (M2 used 90 percent)."
+       ]
+      },
+      {
+       "h": "Scope small",
+       "p": [
+        "Pick a job a person could check in seconds, like looking up a trade by id and totalling a symbol."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "Plan a journal helper.",
+      "steps": [
+       {
+        "do": "Job: answer questions about today's trades.",
+        "why": "Narrow and checkable."
+       },
+       {
+        "do": "Tools: get_trades(symbol) and total_pnl(symbol).",
+        "why": "Two simple tools."
+       },
+       {
+        "do": "Eval: 10 questions with answers computed from the trade list.",
+        "why": "Expected results never come from Claude."
+       }
+      ]
+     },
+     "turn": {
+      "q": "Who computes the expected answers in the eval: Claude or your code?",
+      "a": [
+       "code",
+       "yourcode",
+       "my code"
+      ],
+      "hint": "See cases.py in M2.",
+      "sol": "Your code."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "A written plan with tools and eval cases is the same artifact you will hand a client at the start of an engagement."
+     },
+     "quiz": [
+      {
+       "q": "M3 must include at least:",
+       "o": [
+        "No tools",
+        "Two tools",
+        "Ten tools",
+        "One image"
+       ],
+       "a": 1,
+       "why": "See the spec."
+      },
+      {
+       "q": "Write the eval cases:",
+       "o": [
+        "Before the code",
+        "After shipping",
+        "Never",
+        "Only if it fails"
+       ],
+       "a": 0,
+       "why": "Plan first so the target is fixed."
+      },
+      {
+       "q": "Expected answers come from:",
+       "o": [
+        "The agent",
+        "A guess",
+        "The user",
+        "Your code"
+       ],
+       "a": 3,
+       "why": "Otherwise the test is circular."
+      },
+      {
+       "q": "A good first scope is:",
+       "o": [
+        "Everything a firm does",
+        "Secret",
+        "Small and checkable",
+        "Unlimited"
+       ],
+       "a": 2,
+       "why": "Easy to verify."
+      },
+      {
+       "q": "Ship bar means:",
+       "o": [
+        "A bar graph",
+        "The pass rate you require",
+        "A server",
+        "A key"
+       ],
+       "a": 1,
+       "why": "Set it up front."
+      }
+     ],
+     "cards": [
+      [
+       "tool-using agent",
+       "A small tool-using agent for a task you pick, with at least two tools, a step limit, error handling and a 10-case eval that scores it like M2 did."
+      ]
+     ],
+     "best": {
+      "t": "Agents and tools",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-tools",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.m3plan"
+    },
+    {
+     "id": "8-2",
+     "t": "Capstone M3, part 2: build and score it",
+     "tags": [
+      "BACHELOR'S",
+      "FDE"
+     ],
+     "skill": "Software",
+     "lanes": [
+      "S",
+      "A"
+     ],
+     "mins": 25,
+     "img": "media/lesson-cai1001c-8-2.jpg",
+     "imgAlt": "A finished brass-and-wood mechanism with a scorecard beside it on a walnut desk",
+     "why": "Shipping means proof. You run the eval, read the failures, fix one cause at a time and write down the result.",
+     "learn": [
+      {
+       "h": "Build loop",
+       "list": [
+        "Write the tools and test each alone.",
+        "Write the agent loop: call Claude, run any tool_use blocks, return tool_results, repeat until a final answer or the step limit.",
+        "Add validation and clear error messages.",
+        "Run the eval offline first with mocked replies, then with the real API."
+       ]
+      },
+      {
+       "h": "Read failures",
+       "p": [
+        "Group failures by cause: wrong tool picked, bad input, wrong math, chatty output. Fix the biggest group first and re-run."
+       ]
+      },
+      {
+       "h": "Write it up",
+       "p": [
+        "README with setup, run steps, the pass rate, failures by cause, and what you would do next. Never commit the API key."
+       ]
+      }
+     ],
+     "worked": {
+      "setup": "First real run scores 7 of 10.",
+      "steps": [
+       {
+        "do": "Group the 3 failures: 2 wrong tool picks, 1 bad number.",
+        "why": "Causes, not just counts."
+       },
+       {
+        "do": "Sharpen the two tool descriptions.",
+        "why": "Fixes the biggest group."
+       },
+       {
+        "do": "Re-run; record 9 of 10 in the README.",
+        "why": "Evidence of improvement."
+       }
+      ]
+     },
+     "turn": {
+      "q": "What must stop an agent loop that never finishes? (two words)",
+      "a": [
+       "steplimit",
+       "step limit",
+       "maxsteps",
+       "max steps"
+      ],
+      "hint": "A cap on loops.",
+      "sol": "A step limit."
+     },
+     "field": {
+      "client": "In client work",
+      "ask": "This is the portfolio piece: an agent, an eval, a written result. It is what an FDE interviewer wants to see."
+     },
+     "quiz": [
+      {
+       "q": "Test each tool:",
+       "o": [
+        "Never",
+        "Only in production",
+        "After deploy",
+        "Alone first"
+       ],
+       "a": 3,
+       "why": "Isolate bugs."
+      },
+      {
+       "q": "Group failures by:",
+       "o": [
+        "Date",
+        "File size",
+        "Cause",
+        "Color"
+       ],
+       "a": 2,
+       "why": "Fix the biggest cause first."
+      },
+      {
+       "q": "Before using the API, first run:",
+       "o": [
+        "Nothing",
+        "A dry run with mocked replies",
+        "The deploy",
+        "A press release"
+       ],
+       "a": 1,
+       "why": "Free and safe."
+      },
+      {
+       "q": "The README should include:",
+       "o": [
+        "The pass rate and failure causes",
+        "The API key",
+        "Passwords",
+        "Nothing"
+       ],
+       "a": 0,
+       "why": "Evidence, not secrets."
+      },
+      {
+       "q": "An agent loop needs:",
+       "o": [
+        "No end",
+        "No logging",
+        "No tools",
+        "A step limit"
+       ],
+       "a": 3,
+       "why": "Prevents runaway loops and cost."
+      }
+     ],
+     "cards": [],
+     "best": {
+      "t": "Running the eval",
+      "u": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+      "by": "Claude Academy",
+      "tag": "Free",
+      "s": "Exact page for this topic.",
+      "mins": 10
+     },
+     "refresh": "cai1001c.m3build"
     }
    ]
   }
  ],
  "mission": {
-  "title": "AI Readiness Scan",
-  "why": "Your first real FDE deliverable: a one-page scan that tells a small business where AI fits. Do it for a real client (David, Mr. Wood, or the injector lead).",
+  "title": "M3: a small tool-using agent scored by an eval",
+  "why": "Milestone 3 of the FDE curriculum, built on your M2 eval. A command-line agent whose tools answer questions about a small data set, proved with a fixed 10-case eval.",
   "steps": [
-   "Interview the owner for 15 minutes: their 3 most time-wasting tasks.",
-   "For each task, name the AI type that could help (classification, vision, NLP, none).",
-   "List the data they already have and what's missing.",
-   "Flag one ethics or privacy risk per idea.",
-   "Pick the one idea with the best value-to-effort and write a 3-step pilot plan."
+   "Write the job in one sentence and pick at least 2 tools with JSON-Schema inputs.",
+   "Build the agent loop: run every tool_use block, return one tool_result per id, stop on an answer or a 6-step limit.",
+   "Validate tool inputs, return errors as text, read the API key only from ANTHROPIC_API_KEY.",
+   "Write 10 fixed cases (include empty data, bad input, a two-tool question and an unanswerable one). Compute expected answers in Python.",
+   "Add --dry-run with mocked replies that include 2 planted mistakes. Set the ship bar (90%) before running.",
+   "Run it, group failures by cause, fix one cause, re-run and report both scores in the README."
   ],
-  "deliver": "A one-page \"AI Readiness Scan\" PDF with the top idea, data needed, risks, and a 2-week pilot.",
-  "stretch": "Turn the scan into a reusable template for every new AI services client."
+  "deliver": "A GitHub repo with README, real pass rates, a one-command eval run, and no secrets in history.",
+  "stretch": "Move the tools into an MCP server, or add a human-approval step before any tool that changes data."
  },
  "learner": "Juelz",
  "capstone": {
@@ -7116,40 +9354,6 @@ window.CT = {
   "deliver": "A portfolio case study: the problem, what you built, the results, the risks you handled, and screenshots. It goes in your Portfolio Hub.",
   "real": "Running alongside: David Banegas's gallery is your real client. After each unit, try the same step on his project, and use his info only with his written OK."
  },
- "cert": {
-  "name": "AWS Certified AI Practitioner (AIF-C01)",
-  "why": "The entry-level AI certification employers recognize. It tests concepts and business use, not heavy coding, which makes it a great match for this class. Take it right after the semester while it's fresh.",
-  "domains": [
-   [
-    "Fundamentals of AI and ML",
-    "20%",
-    "Units 1–4"
-   ],
-   [
-    "Fundamentals of generative AI",
-    "24%",
-    "Lessons 1.3, 1.6, Unit 6"
-   ],
-   [
-    "Applications of foundation models",
-    "28%",
-    "Unit 6, Unit 9"
-   ],
-   [
-    "Guidelines for responsible AI",
-    "14%",
-    "Unit 8"
-   ],
-   [
-    "Security, compliance and governance for AI",
-    "14%",
-    "Lesson 1.2, Unit 8, Unit 9"
-   ]
-  ],
-  "plan": "Exam: 50 scored questions plus 15 unscored, passing score 700 out of 1,000. After the class, add AWS Skill Builder's free AI Practitioner exam prep and its official practice questions. Check the price on the AWS page before booking.",
-  "u": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
-  "date": "Dec 2026"
- },
  "interview": [
   {
    "q": "Explain the difference between AI, machine learning and generative AI to a business owner.",
@@ -7171,5 +9375,39 @@ window.CT = {
    "q": "Tell me about a time you had to explain something technical to a non-technical person.",
    "a": "Use a real story from your own life here, like explaining a trade setup or your Master Trainer to someone. Structure: who they were, what was confusing, the analogy you used, and how you knew they got it."
   }
- ]
+ ],
+ "cert": {
+  "name": "AWS Certified AI Practitioner (AIF-C01)",
+  "why": "The entry-level AI certification employers recognize. It tests concepts and business use, not heavy coding, which makes it a great match for this class. Take it right after the semester while it's fresh.",
+  "domains": [
+   [
+    "Fundamentals of AI and ML",
+    "20%",
+    "Units 1 to 3"
+   ],
+   [
+    "Fundamentals of generative AI",
+    "24%",
+    "Lessons 1-3, 4-4, Unit 7"
+   ],
+   [
+    "Applications of foundation models",
+    "28%",
+    "Unit 7 and lesson 6-6"
+   ],
+   [
+    "Guidelines for responsible AI",
+    "14%",
+    "Unit 6"
+   ],
+   [
+    "Security, compliance and governance for AI",
+    "14%",
+    "Lessons 1-6, 6-3, 7-3"
+   ]
+  ],
+  "plan": "Exam: 50 scored questions plus 15 unscored, passing score 700 out of 1,000. After the class, add AWS Skill Builder's free AI Practitioner exam prep and its official practice questions. Check the price on the AWS page before booking.",
+  "u": "https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+  "date": "Dec 2026"
+ }
 };

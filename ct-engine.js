@@ -356,10 +356,10 @@
   var YT_OK = /^[A-Za-z0-9_-]{11}$/;
   function videoHtml(best) {
     var v = best && best.yt; if (!v || !YT_OK.test(v.id || '')) return '';
-    var off = navigator.onLine === false, watch = 'https://www.youtube.com/watch?v=' + v.id;
+    var off = navigator.onLine === false, watch = 'https://www.youtube.com/watch?v=' + v.id + (v.start ? '&t=' + v.start + 's' : '');
     return '<div class="vid" data-vid-box="' + esc(v.id) + '"><div class="vid-stage">' +
       (off ? '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'
-        : '<button type="button" class="btn vid-play" data-vid="' + esc(v.id) + '" data-vt="' + esc(v.t || best.t) + '">▶ Watch the lecture here</button>') +
+        : '<button type="button" class="btn vid-play" data-vid="' + esc(v.id) + '" data-vt="' + esc(v.t || best.t) + '" data-vs="' + (+v.start || 0) + '">▶ Watch the lecture here</button>') +
       '</div><div class="vid-row"><a class="btn ghost" href="' + esc(watch) + '" target="_blank" rel="noopener" data-mt-ext>Watch on YouTube</a>' +
       '<small>Official video from ' + esc(v.by || best.by || 'the course') + (v.t ? ' · ' + esc(v.t) : '') + '. Plays only with internet.</small></div></div>';
   }
@@ -969,7 +969,7 @@
     if (vp) {
       var vb = vp.closest('.vid-stage');
       if (navigator.onLine === false) { vb.innerHTML = '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'; return; }
-      var ifr = document.createElement('iframe'); ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vp.dataset.vid) + '?rel=0';
+      var ifr = document.createElement('iframe'); ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vp.dataset.vid) + '?rel=0' + (+vp.dataset.vs ? '&start=' + (+vp.dataset.vs) : '');
       ifr.title = vp.dataset.vt || 'Official course video'; ifr.setAttribute('allow', 'accelerometer; encrypted-media; picture-in-picture; fullscreen'); ifr.setAttribute('allowfullscreen', ''); ifr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); ifr.loading = 'lazy';
       vb.innerHTML = ''; vb.appendChild(ifr); return;
     }

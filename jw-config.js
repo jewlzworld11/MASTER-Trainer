@@ -113,15 +113,14 @@ window.JW_CONFIG = {
     { id: 'cai1001c', name: "AI Thinking", code: 'CAI 1001C', semester: 'sp27', color: '#E84BFF', status: 'active', engine: 'ct',
       trainer: 'cai1001c.html',
       units: [
-        { id: "found", name: "Unit 1 \u00b7 What AI Is & Where It Came From" },
-        { id: "learn", name: "Unit 2 \u00b7 How Machines Learn" },
-        { id: "data", name: "Unit 3 \u00b7 Data Sets" },
-        { id: "classify", name: "Unit 4 \u00b7 Classification in Python" },
-        { id: "vision", name: "Unit 5 \u00b7 Computer Vision" },
-        { id: "nlp", name: "Unit 6 \u00b7 Language AI & Chatbots" },
-        { id: "robots", name: "Unit 7 \u00b7 Robots, RL & Self-Driving" },
-        { id: "ethics", name: "Unit 8 \u00b7 AI Ethics & Law" },
-        { id: "projects", name: "Unit 9 \u00b7 AI Projects (the FDE unit)" }
+        { id: "what", name: "Unit 1 \u00b7 What AI is and where it came from" },
+        { id: "data", name: "Unit 2 \u00b7 Data" },
+        { id: "classify", name: "Unit 3 \u00b7 How machines learn and classify" },
+        { id: "perceive", name: "Unit 4 \u00b7 Vision, language and speech" },
+        { id: "robots", name: "Unit 5 \u00b7 Robots, planning and self-driving" },
+        { id: "ethics", name: "Unit 6 \u00b7 Ethics, law and enterprise AI" },
+        { id: "claude", name: "Unit 7 \u00b7 Bachelor\u0027s+: Working with Claude" },
+        { id: "cap", name: "Unit 8 \u00b7 Capstone: M3 tool-using agent" }
       ] },
     { id: 'cgs1540c', name: "Database Concepts & Design", code: 'CGS 1540C', semester: 'sp27', color: '#4F7BFF', status: 'active', engine: 'ct',
       trainer: 'cgs1540c.html',

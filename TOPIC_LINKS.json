@@ -1483,6 +1483,2092 @@
      "timestamp": null
     }
    ]
+  },
+  "cai1001c.defs": {
+   "title": "AI, machine learning and deep learning",
+   "recap": {
+    "p": "AI is software doing tasks that need judgment. Machine learning is AI that finds its own rules from examples. Deep learning is machine learning with many-layer neural networks.",
+    "ex": "Rule: if amount > 10000 then flag.\nLearned: train on 5,000 flagged and fine transfers, then predict."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 0: What is AI (intro)",
+     "link": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=15s",
+     "yt": {
+      "id": "WbzNRTTrX0g",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "How should we define AI?",
+     "link": "https://course.elementsofai.com/1/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 0: Artificial Intelligence",
+     "link": "https://cs50.harvard.edu/ai/notes/0/#artificial-intelligence",
+     "section": "artificial-intelligence",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.history": {
+   "title": "A short history of AI",
+   "recap": {
+    "p": "AI began as a 1950s research field with the question \"can machines think?\" Progress came in waves of hype and disappointment (AI winters) until data, GPUs and better methods arrived.",
+    "ex": "1950 Turing test idea -> 1956 field named -> winters -> 2012 deep learning wave."
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Philosophy of AI (Turing test, general vs narrow AI)",
+     "link": "https://course.elementsofai.com/1/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 40,
+     "title": "The Turing Test",
+     "link": "https://plato.stanford.edu/entries/turing-test/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.history2": {
+   "title": "Deep learning to generative AI and agents",
+   "recap": {
+    "p": "Since 2012 deep networks on GPUs, the 2017 transformer and huge text data produced models that write, code and use tools. Agents are models that call tools and take actions.",
+    "ex": "2012 AlexNet -> 2017 transformer -> 2022 chat assistants -> tools and agents."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 27,
+     "title": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "yt": {
+      "id": "wjZofJX0v4M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": 60,
+     "title": "Intro to Large Language Models (1 hr talk)",
+     "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+     "yt": {
+      "id": "zjkBMFhNj_g",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.cycle": {
+   "title": "The AI project cycle",
+   "recap": {
+    "p": "A project runs: define the problem, get and clean data, train, test on held-out data, deploy and monitor. It loops back when results are weak. Most time goes to data.",
+    "ex": "Problem -> data -> train -> test -> deploy -> monitor -> back to data."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.paradigms": {
+   "title": "Supervised, unsupervised and reinforcement learning",
+   "recap": {
+    "p": "Supervised learning learns from labeled examples. Unsupervised learning finds structure with no labels. Reinforcement learning learns by trying actions and getting rewards.",
+    "ex": "Labeled emails -> spam filter. Unlabeled customers -> groups. Game moves -> reward."
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The types of machine learning",
+     "link": "https://course.elementsofai.com/4/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.literacy": {
+   "title": "Judging sources and AI output",
+   "recap": {
+    "p": "Do not judge a claim by how confident it sounds. Open a new tab, search who is behind it (lateral reading), and check a second source. AI answers need the same check.",
+    "ex": "Claim seen -> new tab -> who runs this site? -> do two others agree?"
+   },
+   "options": [
+    {
+     "src": "Stanford Civic Online Reasoning",
+     "type": "reading",
+     "mins": 15,
+     "title": "Intro to Lateral Reading",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Civic Online Reasoning",
+     "type": "reading",
+     "mins": 15,
+     "title": "Click Restraint",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/click-restraint/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.sources": {
+   "title": "Where data comes from",
+   "recap": {
+    "p": "Data comes from sensors, logs, forms, purchases and public datasets. Ask who collected it, when, how, and what is missing before you trust it.",
+    "ex": "Phone sensors -> logs; web forms -> structured rows; photos -> unstructured."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: data characteristics",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.getdata": {
+   "title": "Datasets, APIs, licenses and consent",
+   "recap": {
+    "p": "Before using data check the license (what you may do with it), the consent behind it, and the terms of any API. A public file is not always free to use commercially.",
+    "ex": "CC BY: use with credit. CC BY-NC: no commercial use."
+   },
+   "options": [
+    {
+     "src": "Creative Commons",
+     "type": "reading",
+     "mins": 8,
+     "title": "About CC licenses",
+     "link": "https://creativecommons.org/cc-licenses/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Requests docs",
+     "type": "practice",
+     "mins": "make-a-request",
+     "title": "Quickstart: make a request",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.clean": {
+   "title": "Cleaning and transforming data",
+   "recap": {
+    "p": "Real data has missing values, duplicates, wrong types and outliers. Clean it, then transform it (scale, encode) so a model can use it. Keep a copy of the raw file.",
+    "ex": "df = df.dropna()\ndf[\"price\"] = df[\"price\"].astype(float)"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Working with missing data: dropping",
+     "link": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "section": "dropping-missing-data",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Cleaning: handling missing values",
+     "link": "https://www.kaggle.com/code/alexisbcook/handling-missing-values",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.viz": {
+   "title": "Visualizing data",
+   "recap": {
+    "p": "Pick the chart for the question: lines for change over time, bars for comparing groups, scatter for relationships, histograms for spread. Label axes and units.",
+    "ex": "plt.plot(x, y)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Sales\")"
+   },
+   "options": [
+    {
+     "src": "Matplotlib docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Quick start: labelling plots",
+     "link": "https://matplotlib.org/stable/users/explain/quick_start.html#labelling-plots",
+     "section": "labelling-plots",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Visualization: hello seaborn",
+     "link": "https://www.kaggle.com/code/alexisbcook/hello-seaborn",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Chart visualization",
+     "link": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.split": {
+   "title": "Splitting data into train and test",
+   "recap": {
+    "p": "Hold some data back. Train on one part and test on the part the model never saw. Testing on training data hides overfitting.",
+    "ex": "X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: dividing the original dataset",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "Machine Learning Fundamentals: Cross Validation",
+     "link": "https://www.youtube.com/watch?v=fSytzGwwBVw",
+     "yt": {
+      "id": "fSytzGwwBVw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "train_test_split",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "Model validation",
+     "link": "https://www.kaggle.com/code/dansbecker/model-validation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.classifier": {
+   "title": "What a classifier does",
+   "recap": {
+    "p": "A classifier puts each example in a category using its features. Train with labeled examples, then predict labels for new ones. Accuracy alone can hide mistakes.",
+    "ex": "model.fit(X_train, y_train)\nmodel.predict(X_test)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classification: thresholds and the confusion matrix",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.judging": {
+   "title": "Accuracy, confusion matrix, precision and recall",
+   "recap": {
+    "p": "The confusion matrix counts true and false positives and negatives. Precision = TP / (TP + FP). Recall = TP / (TP + FN). Choose which error costs more.",
+    "ex": "TP=8, FP=2, FN=4 -> precision 0.8, recall 0.67"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Classification metrics",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics",
+     "section": "classification-metrics",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.regression": {
+   "title": "Classification versus regression",
+   "recap": {
+    "p": "Classification predicts a category. Regression predicts a number. Same training idea, different kind of answer and different error measure.",
+    "ex": "Spam or not -> classification. House price -> regression."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 4: Regression",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=2371s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 2371
+     },
+     "timestamp": "39:31",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Regression",
+     "link": "https://course.elementsofai.com/4/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.gradient": {
+   "title": "Loss, gradient descent and overfitting",
+   "recap": {
+    "p": "Loss measures how wrong the model is. Gradient descent changes the weights a small step in the direction that lowers loss. Too much training on one set causes overfitting.",
+    "ex": "w = w - learning_rate * gradient"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression: gradient descent",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 24,
+     "title": "Gradient Descent, Step-by-Step",
+     "link": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+     "yt": {
+      "id": "sDv4f4s2SB8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.linear": {
+   "title": "Linear classifiers and logistic regression",
+   "recap": {
+    "p": "A linear classifier splits the data with a straight boundary. The perceptron updates weights after each mistake. Logistic regression turns a score into a probability.",
+    "ex": "LogisticRegression().fit(X_train, y_train)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 20,
+     "title": "Lecture 4: Perceptron learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=750s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 750
+     },
+     "timestamp": "12:30",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.knn": {
+   "title": "k-nearest neighbors",
+   "recap": {
+    "p": "To classify a new point, find its k closest training points and take a vote. Scale features first. Small k is noisy, large k is smooth.",
+    "ex": "KNeighborsClassifier(n_neighbors=5)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "StatQuest: K-nearest neighbors",
+     "link": "https://www.youtube.com/watch?v=HVXime0nQeI",
+     "yt": {
+      "id": "HVXime0nQeI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 4,
+     "title": "Lecture 4: Nearest-neighbor classification",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=491s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 491
+     },
+     "timestamp": "8:11",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Nearest neighbors classification",
+     "link": "https://scikit-learn.org/stable/modules/neighbors.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The nearest neighbor classifier",
+     "link": "https://course.elementsofai.com/4/2",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.trees": {
+   "title": "Decision trees and random forests",
+   "recap": {
+    "p": "A decision tree asks yes/no questions that split the data. Deep trees overfit. A random forest averages many trees to be steadier.",
+    "ex": "DecisionTreeClassifier(max_depth=3)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 18,
+     "title": "Decision and Classification Trees, Clearly Explained",
+     "link": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+     "yt": {
+      "id": "_L39rN6gz7Y",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Decision trees: classification",
+     "link": "https://scikit-learn.org/stable/modules/tree.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "How models work (decision trees)",
+     "link": "https://www.kaggle.com/code/dansbecker/how-models-work",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.svm": {
+   "title": "Support vector machines and quadratic classifiers",
+   "recap": {
+    "p": "An SVM picks the boundary with the widest margin between classes. A quadratic classifier allows a curved boundary by letting each class have its own spread.",
+    "ex": "SVC(kernel=\"rbf\")\nQuadraticDiscriminantAnalysis()"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 21,
+     "title": "Support Vector Machines Part 1: Main Ideas",
+     "link": "https://www.youtube.com/watch?v=efR1C6CvhmE",
+     "yt": {
+      "id": "efR1C6CvhmE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 4: Support vector machines",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=1999s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 1999
+     },
+     "timestamp": "33:19",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SVM classification",
+     "link": "https://scikit-learn.org/stable/modules/svm.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear and quadratic discriminant analysis",
+     "link": "https://scikit-learn.org/stable/modules/lda_qda.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.nn": {
+   "title": "Neural networks, first look",
+   "recap": {
+    "p": "A neural network stacks layers of simple units. Each unit weights its inputs, adds them and applies an activation. Training adjusts the weights to cut loss.",
+    "ex": "MLPClassifier(hidden_layer_sizes=(16, 8))"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Neural network basics",
+     "link": "https://course.elementsofai.com/5/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 5: Neural networks",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=15s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.compare": {
+   "title": "Comparing models fairly",
+   "recap": {
+    "p": "Compare models on the same split and the same metric. A simpler model that scores about the same is usually the better choice. Watch bias and variance.",
+    "ex": "for m in models: print(m, m.fit(X_tr, y_tr).score(X_te, y_te))"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classifier comparison example",
+     "link": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.vision": {
+   "title": "Computer vision basics",
+   "recap": {
+    "p": "An image is a grid of numbers. Convolutional networks slide small filters over it to find edges, then shapes, then objects. Tasks differ: classify, detect, segment.",
+    "ex": "Classify: \"cat\". Detect: box around cat. Segment: label every cat pixel."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": 30,
+     "title": "Convolutional neural networks",
+     "link": "https://cs231n.github.io/convolutional-networks/#convolutional-neural-networks-cnns--convnets",
+     "section": "convolutional-neural-networks-cnns--convnets",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford CS231n (2025)",
+     "type": "video",
+     "mins": 74,
+     "title": "Lecture 9: Object detection and segmentation",
+     "link": "https://www.youtube.com/watch?v=PTypu6GqEd4",
+     "yt": {
+      "id": "PTypu6GqEd4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.faces": {
+   "title": "Face recognition and its limits",
+   "recap": {
+    "p": "Face recognition detects a face, turns it into numbers and matches it. Verification asks \"is this the same person?\". Identification searches a gallery. Error rates differ by group and image quality.",
+    "ex": "Verify 1:1 (phone unlock). Identify 1:N (find a face in a database)."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "FRVT Part 3: Demographic Effects (NISTIR 8280)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.nlp": {
+   "title": "Natural language processing basics",
+   "recap": {
+    "p": "Text is split into tokens and turned into numbers (counts or embeddings). Simple models like Naive Bayes then classify sentiment. Translation and speech use bigger neural networks.",
+    "ex": "tokens = text.lower().split()"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 6: Naive Bayes",
+     "link": "https://cs50.harvard.edu/ai/notes/6/#naive-bayes",
+     "section": "naive-bayes",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.transformers": {
+   "title": "Attention and transformers",
+   "recap": {
+    "p": "Attention scores how much each word should look at every other word. A transformer stacks attention layers and reads all tokens in parallel. This is the design behind modern chat models.",
+    "ex": "score(it, trophy) high, score(it, suitcase) low"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6: Attention and transformers",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=2918s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 2918
+     },
+     "timestamp": "48:38",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.speech": {
+   "title": "Speech recognition and synthesis",
+   "recap": {
+    "p": "Speech recognition turns audio into text and is scored by word error rate. Speech synthesis turns text into audio. Test with real, noisy audio.",
+    "ex": "WER = (substitutions + deletions + insertions) / words in the correct transcript"
+   },
+   "options": [
+    {
+     "src": "Stanford CS224S",
+     "type": "video",
+     "mins": 77,
+     "title": "Lecture 12: End-to-end models for speech processing",
+     "link": "https://www.youtube.com/watch?v=3MjIkWxXigM",
+     "yt": {
+      "id": "3MjIkWxXigM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Hugging Face Audio Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Evaluation metrics for ASR",
+     "link": "https://huggingface.co/learn/audio-course/chapter5/evaluation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Audio Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Unit 6: From text to speech",
+     "link": "https://huggingface.co/learn/audio-course/chapter6/introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.chatbot": {
+   "title": "A rule-based chatbot in Python",
+   "recap": {
+    "p": "A rule-based bot loops: read input, match keywords to replies, print, repeat until the user quits. It is predictable but cannot handle new phrasing.",
+    "ex": "while True:\n    text = input(\"> \").lower()\n    if text == \"quit\":\n        break"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tutorial: more control flow tools",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+     "section": "for-statements",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Tutorial: data structures (dictionaries)",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+     "section": "dictionaries",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.robotics": {
+   "title": "Robotics: sensing, planning and acting",
+   "recap": {
+    "p": "A robot senses with cameras and range sensors, plans a motion or path, and acts with motors. Errors in sensing mean the plan must be checked and repeated.",
+    "ex": "loop: sense -> plan -> act"
+   },
+   "options": [
+    {
+     "src": "Northwestern Modern Robotics",
+     "type": "reading",
+     "mins": 60,
+     "title": "Foundations of Robot Motion (course video lessons)",
+     "link": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Search and problem solving",
+     "link": "https://course.elementsofai.com/2/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.astar": {
+   "title": "Search and A* path planning",
+   "recap": {
+    "p": "Model the map as a graph. A* picks the square with the lowest f = g + h, where g is the cost so far and h is a guess of the cost left. A never-overestimating guess gives the cheapest path.",
+    "ex": "f = g + h = 4 + 3 = 7"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 0: A* search",
+     "link": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=3915s",
+     "yt": {
+      "id": "WbzNRTTrX0g",
+      "start": 3915
+     },
+     "timestamp": "1:05:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS221",
+     "type": "video",
+     "mins": 82,
+     "title": "Search 2: A*",
+     "link": "https://www.youtube.com/watch?v=HEs1ZCvLH2s",
+     "yt": {
+      "id": "HEs1ZCvLH2s",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 15,
+     "title": "Notes 0: Search",
+     "link": "https://cs50.harvard.edu/ai/notes/0/#search",
+     "section": "search",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "practice",
+     "mins": "basic-examples",
+     "title": "heapq: priority queue examples",
+     "link": "https://docs.python.org/3/library/heapq.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.qlearn": {
+   "title": "Q-learning",
+   "recap": {
+    "p": "Q-learning keeps a table of how good each action is in each state. After every step it nudges the value toward reward plus the best future value, scaled by a learning rate.",
+    "ex": "Q += alpha * (r + gamma * maxQ_next - Q)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 22,
+     "title": "Lecture 4: Q-learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 4796
+     },
+     "timestamp": "1:19:56",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 4: Q-learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#q-learning",
+     "section": "q-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Deep RL Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "A Q-Learning example",
+     "link": "https://huggingface.co/learn/deep-rl-course/unit2/q-learning-example",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.hri": {
+   "title": "Humans and robots working together",
+   "recap": {
+    "p": "Collaborative robots share space with people using force limits and sensors. Good design makes the robot predictable, easy to stop, and trusted the right amount.",
+    "ex": "Too little trust: ignored. Too much: unchecked."
+   },
+   "options": [
+    {
+     "src": "Henny Admoni (talk)",
+     "type": "video",
+     "mins": 41,
+     "title": "Understanding people for better human-robot interaction",
+     "link": "https://www.youtube.com/watch?v=D7mhIlojD1s",
+     "yt": {
+      "id": "D7mhIlojD1s",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: human-robot interaction",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#HumRobInt",
+     "section": "HumRobInt",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.selfdriving": {
+   "title": "Self-driving cars and autonomy levels",
+   "recap": {
+    "p": "SAE levels 0 to 5 say who is responsible for driving. At level 2 the human watches at all times. Level 4 needs no human only inside a limited area. Level 5 does not exist yet.",
+    "ex": "L2: human supervises. L3: human takes over when asked. L4: no human in zone."
+   },
+   "options": [
+    {
+     "src": "SAE International",
+     "type": "reading",
+     "mins": 10,
+     "title": "SAE Levels of Driving Automation",
+     "link": "https://www.sae.org/news/blog/sae-levels-driving-automation-clarity-refinements",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT 6.S094 (Lex Fridman)",
+     "type": "video",
+     "mins": 91,
+     "title": "Introduction to deep learning and self-driving cars",
+     "link": "https://www.youtube.com/watch?v=1L0TKZQcUtA",
+     "yt": {
+      "id": "1L0TKZQcUtA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: autonomous systems",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#AutAISys",
+     "section": "AutAISys",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.privacy": {
+   "title": "Privacy, fairness and bias",
+   "recap": {
+    "p": "Privacy is control over personal data. Fairness asks whether groups are treated equally. Bias can enter at collection, labeling, modeling or use.",
+    "ex": "Photos mostly of one group -> worse accuracy on others."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: privacy and data protection",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#PriDatPro",
+     "section": "PriDatPro",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.ethics3": {
+   "title": "Ethics at build, rollout and run",
+   "recap": {
+    "p": "Check ethics at every stage: data and design while building, testing and notice at rollout, monitoring and human oversight while running. Write down who is accountable.",
+    "ex": "Build: audit data. Roll out: pilot. Run: monitor and review."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: mitigating bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/mitigating-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.law": {
+   "title": "AI law: NIST AI RMF, EU AI Act, US states",
+   "recap": {
+    "p": "NIST AI RMF is a voluntary US framework (Govern, Map, Measure, Manage). The EU AI Act is a binding law sorted by risk. The US has no single AI law, only existing laws and state rules. Ask counsel.",
+    "ex": "Hiring AI: high risk in the EU. Check state hiring-tool rules too."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Act: risk-based approach and timeline",
+     "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.enterprise": {
+   "title": "Enterprise readiness, scale and pipelines",
+   "recap": {
+    "p": "A production system needs a data pipeline, monitoring, retraining plans and owners. Plan for cost at scale and for what happens when inputs change.",
+    "ex": "ingest -> clean -> predict -> log -> monitor"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.scoping": {
+   "title": "Scoping an AI project",
+   "recap": {
+    "p": "Turn \"we want AI\" into one problem, one user, one measurable success number with a baseline, the data available, the risks and a two-week pilot.",
+    "ex": "Typing quotes: 2 hours a day -> 30 minutes."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.buildbuy": {
+   "title": "Build, buy or rent",
+   "recap": {
+    "p": "Buy a product for common tasks, rent a model through an API for custom workflows, and train your own only when you have unique data and a team. Count maintenance and switching costs.",
+    "ex": "Common task -> buy. Custom flow -> rent. Unique model -> train."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Automated machine learning (AutoML)",
+     "link": "https://developers.google.com/machine-learning/crash-course/automl",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.handoff": {
+   "title": "Measuring success and handing off",
+   "recap": {
+    "p": "Measure the same thing before and after. Watch for drift. Hand over a readme, a runbook, a named owner and a check-in date.",
+    "ex": "Baseline 2 hours -> 35 minutes; check edit rate weekly."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Monitoring",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#monitoring",
+     "section": "monitoring",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Human analysis of the system",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#human_analysis_of_the_system",
+     "section": "human_analysis_of_the_system",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.api": {
+   "title": "Your first Claude API request",
+   "recap": {
+    "p": "A request sends a model name, a max token limit and a list of messages, and returns a message with content blocks. Keep the key in an environment variable, never in code. Multi-turn chat means you resend the whole history.",
+    "ex": "client.messages.create(model=MODEL, max_tokens=300, messages=[{\"role\":\"user\",\"content\":\"Hi\"}])"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making a request",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Getting an API key",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Multi-turn conversations",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.sysprompt": {
+   "title": "System prompts, temperature and structured output",
+   "recap": {
+    "p": "A system prompt sets the role and rules. Temperature controls randomness (low for facts, higher for ideas). Ask for JSON and validate it before using it.",
+    "ex": "system=\"You are a polite support agent. Reply in two sentences.\""
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "System prompts",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/system-prompts",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Temperature",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/temperature",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Structured data",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/structured-data",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Response streaming",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/response-streaming",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.prompting": {
+   "title": "Prompt engineering techniques",
+   "recap": {
+    "p": "Be clear and direct, be specific about format and length, put structure in XML-style tags, and show a few examples. Change one thing at a time and re-test.",
+    "ex": "<email>...</email> Summarize in 2 bullets."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Being clear and direct",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Structure with XML tags",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/structure-with-xml-tags",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Providing examples",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.evals": {
+   "title": "Prompt evals",
+   "recap": {
+    "p": "An eval is a fixed set of test cases plus a way to grade each answer. Code grading checks exact facts. Model grading uses a rubric. Track the score when you change the prompt.",
+    "ex": "score = passed / total"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.tools": {
+   "title": "Tool use: schemas and message blocks",
+   "recap": {
+    "p": "You describe a tool with a name, description and JSON schema. The model replies with a tool_use block. You run the tool and send back a tool_result with the same id.",
+    "ex": "{\"type\":\"tool_result\",\"tool_use_id\":\"toolu_1\",\"content\":\"42\"}"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Tool schemas",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/tool-schemas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Handling message blocks",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/handling-message-blocks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Sending tool results",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/sending-tool-results",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.tools2": {
+   "title": "Multiple tools, parallel calls and strict schemas",
+   "recap": {
+    "p": "A model can call several tools, even in one turn. Run every tool_use block, answer each by id, validate inputs, and return errors as text instead of crashing.",
+    "ex": "for block in response.content: if block.type == \"tool_use\": ..."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Using multiple tools",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/using-multiple-tools",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fine-grained tool calling",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/fine-grained-tool-calling",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Implementing multiple turns",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/implementing-multiple-turns",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.rag": {
+   "title": "RAG basics",
+   "recap": {
+    "p": "Retrieval-augmented generation finds relevant text first, then puts it in the prompt so the model answers from it. Split documents into chunks, search them by meaning or keywords, and check the answer against the source.",
+    "ex": "chunks -> embed -> top 3 matches -> prompt"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing retrieval augmented generation",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.mcp": {
+   "title": "Model Context Protocol",
+   "recap": {
+    "p": "MCP is an open standard for connecting models to tools and data. A server offers tools, resources and prompts; a client inside an app connects to it. Write a tool once, use it in many apps.",
+    "ex": "server: tools + resources + prompts; client: calls them"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing MCP",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-mcp",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "MCP clients",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/mcp-clients",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Model Context Protocol",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is MCP?",
+     "link": "https://modelcontextprotocol.io/docs/getting-started/intro",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.agents": {
+   "title": "Agents versus workflows",
+   "recap": {
+    "p": "A workflow follows steps you wrote (chain, route, parallelize). An agent decides its own steps with tools. Use a workflow when the steps are known, an agent when they are not, and bound every loop.",
+    "ex": "max_steps = 6"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Agents and workflows",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-workflows",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Workflows vs agents",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": 20,
+     "title": "Building effective AI agents",
+     "link": "https://www.anthropic.com/research/building-effective-agents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.m3plan": {
+   "title": "Planning a tool-using agent",
+   "recap": {
+    "p": "Write the job in one sentence, list the tools, set a step limit, and write the eval cases and ship bar before any code.",
+    "ex": "Job: answer questions about one day of trades."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Agents and tools",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-tools",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.m3build": {
+   "title": "Building and scoring the agent",
+   "recap": {
+    "p": "Run the eval, group failures by cause, fix one cause, re-run, and report both scores. Compute expected answers in code, not with the model.",
+    "ex": "first pass 70% -> fix tool description -> 90%"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Environment inspection",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/environment-inspection",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
   }
  }
 }
