@@ -23,7 +23,7 @@ After the first visit it works offline. Progress saves on the device you use.
 | `fde-lab.html` | FDE Lab (end goal) |
 | `python-output.html` | Intro to Python |
 | `math-placement.html` | Math placement test prep |
-| `ai-business.html` | GEB 1432 · Applied AI in business |
+| `geb1432.html` | GEB 1432 · AI in Business (34 lessons, ct engine; data in `ct-data/geb1432.js`). Old chapter trainer `ai-business.html` is its Drill Lab |
 | `ethics-octagon.html` | PHI 2680 · AI Ethics |
 | `english-writing.html` | ENC 1101 · English Comp |
 

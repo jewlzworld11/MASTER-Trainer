@@ -35,7 +35,7 @@
       });
       return { done: done, total: C.units.length, unit: 'units test-ready', next: next };
     },
-    business: function () {
+    businessdrill: function () {
       var D = window.TRAINER_DATA; if (!D || !D.chapters) return null;
       var q = (get('geb1432-trainer-v1', {}).q) || {}, done = 0, total = 0, next = null;
       D.chapters.forEach(function (c) {

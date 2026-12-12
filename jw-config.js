@@ -50,17 +50,17 @@ window.JW_CONFIG = {
         { id: "bp", name: "Unit 7 · Bachelor's+: College Algebra and the math behind AI" },
         { id: "cap", name: "Unit 8 · Capstone: the placement mock and score plan" }
       ] },
-    { id: 'business', name: 'AI Business',    code: 'GEB 1432',                     semester: 'fa26', color: '#2FE6C8', status: 'active',
-      trainer: 'ai-business.html',
+    { id: 'business', name: 'AI Business',    code: 'GEB 1432',                     semester: 'fa26', color: '#2FE6C8', status: 'active', engine: 'ct',
+      trainer: 'geb1432.html',
       units: [
-        { id: "ch1", name: "Ch 1 · Foundations" },
-        { id: "ch2", name: "Ch 2 · Management" },
-        { id: "ch3", name: "Ch 3 · Decision Making" },
-        { id: "ch4", name: "Ch 4 · Ethics" },
-        { id: "ch5", name: "Ch 5 · HR" },
-        { id: "ch6", name: "Ch 6 · Marketing" },
-        { id: "ch7", name: "Ch 7 · Operations" },
-        { id: "ch8", name: "Ch 8 · Finance" }
+        { id: "found", name: "Unit 1 · Foundations: Industry 4.0, what AI is and why businesses use it" },
+        { id: "mgmt", name: "Unit 2 · Management, strategy and decisions" },
+        { id: "resp", name: "Unit 3 · Responsible AI and the NIST framework" },
+        { id: "people", name: "Unit 4 · People and customers: HR and marketing" },
+        { id: "ops", name: "Unit 5 · Operations and finance" },
+        { id: "work", name: "Unit 6 · Working with AI: prompts, checking and the two big ideas" },
+        { id: "plus", name: "Unit 7 · Bachelor\u0027s+: building and judging AI for a client" },
+        { id: "cap", name: "Unit 8 · Capstone: client discovery template and case files" }
       ] },
     { id: 'ethics',   name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',         semester: 'fa26', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'phi2680.html',
