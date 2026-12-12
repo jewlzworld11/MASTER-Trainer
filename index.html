@@ -43,6 +43,11 @@ body.phone #stage video{top:8.789%;height:80.566%;-webkit-mask-image:url(media/l
    without dark side bars. The real desk photo sits on top with soft edges that melt into it. */
 #stage #wide{left:-36.523%;right:auto;width:173.047%;top:-31.029%;bottom:auto;height:131.029%;max-width:none;max-height:none;opacity:0;transition:opacity .3s}
 body.phone #stage #wide{display:none}
+/* phones: when the picture is a little narrower than the screen (short screens with browser bars showing), the room continues
+   on each side as a mirror of the picture's own edge, so there are never empty bands. Not tappable, desktop never shows it. */
+#stage img.mir{display:none;pointer-events:none;width:100%;max-width:none}
+body.phone #stage img.mir{display:block;transform:scaleX(-1)}
+#stage #mirL{left:-100%;right:auto}#stage #mirR{left:100%;right:auto}
 body.wideok #stage #wide{opacity:1}
 body.wideok:not(.phone) #still{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent)}
 body.wideok:not(.phone) #stage video{-webkit-mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-composite:source-in;mask-composite:intersect}
@@ -301,6 +306,7 @@ body.reading #notes,body.reading #tags{opacity:0;pointer-events:none}
 </head>
 <body>
 <div id="view"><div id="ambient" aria-hidden="true"></div><div id="stage">
+  <img id="mirL" class="mir" alt="" aria-hidden="true"><img id="mirR" class="mir" alt="" aria-hidden="true">
   <img id="wide" alt="" aria-hidden="true" decoding="async"><img id="still" src="media/desk.jpg" alt="A night study above the city: a half human, half AI brain floats inside a gold ring over a glowing FDE chip set in a circuit-board desk, with six books plugged into dock stations: Semester 1 to Semester 5 and Business. A neon sign reads AI is the future.">
   <video id="loop" muted loop playsinline preload="none" poster="media/desk.jpg" aria-hidden="true" src="media/desk-loop5.mp4"></video>
   <svg id="glowP" class="phoneonly" viewBox="0 0 720 1589" preserveAspectRatio="none" aria-hidden="true">
@@ -1079,8 +1085,9 @@ function fit() {
      cropping the sign or the books; the blurred ambient picture fills the thin side gaps. */
   let phoneTop = null;
   if (PHONE) {
+    $('#mirL').src = $('#mirR').src = L.img;
     const need = PH_BOTTOM - PH_TOP, room = vh - PH_BAR - PH_EDGE;
-    S = Math.max(Math.min(S, room / need), vw / IW * .84);
+    S = Math.max(Math.min(S, room / need), vw / IW * .72);
     const lo = Math.max(PH_EDGE - PH_TOP * S, vh - IH * S), hi = Math.min(vh - PH_BAR - PH_BOTTOM * S, 0);
     const mid = (vh - IH * S) / 2 + (IH / 2 - L.focus[1]) * S;
     phoneTop = lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, mid));
