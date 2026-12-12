@@ -165,7 +165,7 @@
     '</header>' +
     '<div class="ctbar" id="ctbar" role="toolbar" aria-label="Trainer tools"></div>' +
     '<section class="examcd" id="examcd" aria-label="Exam countdown"></section>' +
-    '<div class="sec-h"><h2>Pick your <em>unit</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
+    '<div class="sec-h" id="cmap"><h2>Course <em>Map</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
     '<section class="upnext-wrap" id="upnext" aria-label="Up next"></section>' +
     '<section class="levels" id="levels" aria-label="Units"></section>' +
     '<section class="panel" id="panel" aria-live="polite"></section>' +
@@ -237,7 +237,27 @@
   window.CT_OPEN = function (lid) { openLesson(lid); };
 
   /* ---------- navigation ---------- */
-  function scrollPanel() { requestAnimationFrame(function () { requestAnimationFrame(function () { var p = $('#panel'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); }); }
+  /* Unit/lesson tap -> scroll so the title sits just under the sticky breadcrumb bar. Driven by our own animation that re-measures
+     every frame and re-checks after layout settles, so late layout shifts (images, fonts, re-render) cannot leave you short. */
+  var scrollAnim = 0;
+  function crumbOffset() { var c = $('#crumbs'); return (c ? c.getBoundingClientRect().height : 0) + 14; }
+  function scrollToEl(el) {
+    var id = ++scrollAnim, stop = false, from = scrollY, t0 = performance.now(), D = 600;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function abort() { stop = true; }
+    addEventListener('touchstart', abort, { once: true, passive: true }); addEventListener('wheel', abort, { once: true, passive: true });
+    function target() { return Math.max(0, el.getBoundingClientRect().top + scrollY - crumbOffset()); }
+    function settle(n) { if (stop || id !== scrollAnim) return; var tg = target(); if (Math.abs(tg - scrollY) > 3) scrollTo(0, tg); if (n < 5) setTimeout(function () { settle(n + 1); }, 300); }
+    function step(now) { if (stop || id !== scrollAnim) return; var k = reduce ? 1 : Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3); scrollTo(0, from + (target() - from) * e); if (k < 1) requestAnimationFrame(step); else settle(0); }
+    requestAnimationFrame(step);
+  }
+  function flash(el) { if (!el) return; el.classList.remove('hl-flash'); void el.offsetWidth; el.classList.add('hl-flash'); setTimeout(function () { el.classList.remove('hl-flash'); }, 2300); }
+  function scrollPanel() {
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      var p = $('#panel'); if (!p) return;
+      scrollToEl(p); flash($('.panel-head', p) || p); flash($('#levels .lv.on'));
+    }); });
+  }
   /* breadcrumb trail + one-step-at-a-time history (added 2026-12-12; see LESSON_STANDARD.md "Navigation rule") */
   try { history.scrollRestoration = 'manual'; } catch (e) {}
   var RET = null; try { RET = JSON.parse(sessionStorage.getItem('mt.restore')); sessionStorage.removeItem('mt.restore'); } catch (e) {}
@@ -252,7 +272,7 @@
     var st = history.state; return st && typeof st.y === 'number' && st.y > 0 ? st.y : null;
   }
   function trail() {
-    var t = [{ t: D.crumb || D.name || 'Trainer', k: 'top' }];
+    var t = [{ t: D.crumb || D.name || 'Trainer', k: 'top' }, { t: 'Course Map', k: 'map', h: '#map' }];
     if (cur === 'mixed' || cur === 'final') { t.push({ t: cur === 'mixed' ? 'Mixed test' : 'Practice final', h: '#' + cur }); return t; }
     var u = unitOf(cur); if (!u) return t;
     t.push({ t: 'Unit ' + (D.units.indexOf(u) + 1), full: u.title, h: '#u-' + u.id });
@@ -265,8 +285,12 @@
       return '<li><button type="button" data-crumb="' + esc(c.k || c.h) + '"' + (c.full ? ' title="' + esc(c.full) + '"' : '') + (i === tr.length - 1 ? ' aria-current="location"' : '') + '>' + esc(c.t) + '</button></li>';
     }).join('') + '</ol>';
   }
-  function saveReturn() {
-    var tr = trail(); try { sessionStorage.setItem('mt.ret', JSON.stringify({ page: location.pathname.split('/').pop() || '', h: location.hash, y: Math.round(scrollY), trail: tr.filter(function (c) { return !c.k; }), name: tr[0].t, at: Date.now() })); } catch (e) {}
+  function goMap() { var h = $('#cmap'); if (h) { scrollToEl(h); flash(h); } }
+  function unitLabel(u) { return 'Unit ' + (D.units.indexOf(u) + 1); }
+  function saveReturn(el) {
+    /* from the Course Map (Learning Path etc.) the way back is the Course Map; from a lesson or unit panel it is that exact place */
+    var tr = trail(); if (!(el && el.closest && el.closest('#panel'))) tr = tr.slice(0, 2);
+    try { sessionStorage.setItem('mt.ret', JSON.stringify({ page: location.pathname.split('/').pop() || '', h: location.hash, y: Math.round(scrollY), trail: tr.filter(function (c) { return c.k !== 'top'; }), name: tr[0].t, at: Date.now() })); } catch (e) {}
   }
   function openUnit(id, t2, noScroll) {
     flushTeach(); stopTutor();
@@ -299,7 +323,7 @@
   /* ---------- v2: unit home (lesson list) ---------- */
   function unitHome(P, u) {
     var i = D.units.indexOf(u);
-    P.innerHTML = '<div class="panel-head"><span class="tag">Unit ' + (i + 1) + ' of ' + D.units.length + ' · ' + mastered(u) + ' of ' + u.lessons.length + ' lessons mastered</span><h2>' + esc(u.title) + '</h2><p>' + rich(u.sum) + '</p>' +
+    P.innerHTML = '<div class="panel-head"><div class="lesson-nav"><button type="button" class="btn ghost" data-act="map">‹ Back to Course Map</button></div><span class="tag">Unit ' + (i + 1) + ' of ' + D.units.length + ' · ' + mastered(u) + ' of ' + u.lessons.length + ' lessons mastered</span><h2>' + esc(u.title) + '</h2><p>' + rich(u.sum) + '</p>' +
       '<div class="chip-row">' + (u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + '</div></div>' +
       '<ol class="lessons">' + u.lessons.map(function (L) {
         var f = lfrac(L), b = S.lb[L.id];
@@ -318,7 +342,7 @@
     (u.quiz || []).forEach(function (q, k) { pool.push(norm(q, 'u' + k, null, 'Unit overview')); });
     var P = $('#panel');
     P.innerHTML = '<div class="panel-head"><span class="tag">Unit checkpoint</span><h2>' + esc(u.title) + '</h2><p>Ten questions from every lesson in this unit. 100% marks the unit mastered.</p></div><div class="pane" id="pane"></div>' +
-      '<div class="actions"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to the unit</button></div>';
+      '<div class="actions"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to ' + unitLabel(u) + '</button></div>';
     runQuiz($('#pane'), shuffle(pool).slice(0, 10), { kind: 'unit', u: u });
   }
 
@@ -410,7 +434,7 @@
     var h = '<div class="panel-head lesson-head"><span class="tag">Lesson ' + esc(L0._n) + ' · ' + esc(u.title) + '</span><h2>' + esc(L.t) + '</h2>' +
       '<div class="chip-row">' + (L0.tags || []).map(function (t) { return '<span class="ltag ltag-' + esc(String(t).replace(/[^A-Za-z]/g, '').toLowerCase()) + '">' + esc(t) + '</span>'; }).join('') + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
       (esWait ? '<p class="note" id="es-note">' + (CAP.sample ? 'Traduciendo esta lección… (translating, about 20 seconds)' : 'Spanish needs the Claude connection. Open this on claude.ai.') + '</p>' : '') +
-      '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ All lessons</button>' +
+      '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to ' + unitLabel(u) + '</button>' +
       (L0.refresh ? '<button type="button" class="btn" data-act="stuck">Stuck? Refresh it</button>' : '') + (D.drill ? '<a class="btn ghost" href="' + esc(D.drill.u) + '" data-ret="1">' + esc(D.drill.t || 'Drill Lab') + ' ›</a>' : '') + (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
 
     h += '<div class="lesson">';
@@ -957,6 +981,7 @@
       if (a === 'teacher') { S.teacher = !S.teacher; save(); paintBar(); return; }
       if (a === 'lang') { S.lang = S.lang === 'es' ? 'en' : 'es'; save(); paintBar(); panel(); boxes(); return; }
       if (a === 'final') { openUnit('final'); return; }
+      if (a === 'map') { goMap(); return; }
       if (a === 'exprac') { examPractice(act.dataset.k); return; }
       if (a === 'exdel') { delete S.exams[act.dataset.k]; save(); exams(); return; }
       if (a === 'student') { studentCopy(act); return; }
@@ -974,8 +999,8 @@
       vb.innerHTML = ''; vb.appendChild(ifr); return;
     }
     var cb = t.closest('[data-crumb]');
-    if (cb) { var ck = cb.dataset.crumb; if (ck === 'top') { scrollTo({ top: 0, behavior: 'smooth' }); } else if (ck === location.hash) { scrollPanel(); } else if (ck.indexOf('#l-') === 0) openLesson(ck.slice(3)); else if (ck === '#mixed' || ck === '#final') openUnit(ck.slice(1)); else openUnit(ck.slice(3)); return; }
-    if (t.closest('[data-ret]')) saveReturn();
+    if (cb) { var ck = cb.dataset.crumb; if (ck === 'top') { scrollTo({ top: 0, behavior: 'smooth' }); } else if (ck === 'map') { goMap(); } else if (ck === location.hash) { scrollPanel(); } else if (ck.indexOf('#l-') === 0) openLesson(ck.slice(3)); else if (ck === '#mixed' || ck === '#final') openUnit(ck.slice(1)); else openUnit(ck.slice(3)); return; }
+    var rt = t.closest('[data-ret]'); if (rt) saveReturn(rt);
     var ls = t.closest('[data-lesson]'); if (ls) { openLesson(ls.dataset.lesson); return; }
     var uh = t.closest('[data-unit-home]'); if (uh) { stopTutor(); openUnit(uh.dataset.unitHome); return; }
     var lv = t.closest('.lv[data-id]'); if (lv) { openUnit(lv.dataset.id); return; }
@@ -991,6 +1016,7 @@
     if (m && ready(LBYID[m[1]])) { openLesson(m[1], true); if (scroll) later(); return true; }
     m = /^#u-([\w-]+)$/.exec(location.hash);
     if (m && unitOf(m[1])) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
+    if (location.hash === '#map') { if (!cur || (!unitOf(cur) && cur !== 'final')) cur = defaultCur(); levels(); panel(); crumbs(); if (scroll) setTimeout(function () { var y = wantY(); if (y != null) scrollTo(0, y); else goMap(); }, 250); return true; }
     m = /^#(mixed|final)$/.exec(location.hash);
     if (m && (m[1] === 'mixed' || LESSONS.length)) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
     return false;
@@ -1000,7 +1026,8 @@
 
   paintBar();
   cur = null;
-  if (!fromHash(true)) { cur = S.last && (unitOf(S.last) || S.last === 'final') ? S.last : D.units[0].id; if (S.last === 'final') cur = D.units[0].id; }
+  function defaultCur() { var c = S.last && (unitOf(S.last) || S.last === 'final') ? S.last : D.units[0].id; return c === 'final' ? D.units[0].id : c; }
+  if (!fromHash(true)) cur = defaultCur();
   if (!location.hash && cur && unitOf(cur)) { try { history.replaceState(history.state, '', '#u-' + cur); } catch (e) {} }
   levels(); panel(); crumbs(); boxes(); weak(); radar(); feeds(); exams(); certPlan();
   sync.start();
