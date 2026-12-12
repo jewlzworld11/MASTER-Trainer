@@ -28,7 +28,7 @@
   var LANES = { S: 'Software', A: 'AI engineering', I: 'Infrastructure', L: 'Liaison' };
   var MASTER = 100, PER_QUIZ = 5;
   var COLORS = ['#FF4FB0', '#FF9E45', '#2FE6C8', '#6FC3FF', '#B48CFF', '#FFD25A'];
-  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams'];
+  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'];
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function fill(s) { MAPS.forEach(function (k) { if (!s[k] || typeof s[k] !== 'object') s[k] = {}; }); return s; }
@@ -120,7 +120,7 @@
       ['best', 'lb'].forEach(function (k) { var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (typeof a[id] === 'number' && !(S[k][id] >= a[id])) S[k][id] = a[id]; }); });
       ['mixed', 'final'].forEach(function (k) { if (typeof R[k] === 'number' && !(S[k] >= R[k])) S[k] = R[k]; });
       var newer = (R.upd || 0) > (S.upd || 0);
-      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams'].forEach(function (k) {
+      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'].forEach(function (k) {
         var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (!(id in S[k]) || newer) S[k][id] = a[id]; });
       });
       if (!S.last && R.last) S.last = R.last;
@@ -298,7 +298,7 @@
       }).catch(function () { ES[L.id] = null; var n = $('#es-note'); if (n) n.textContent = 'Couldn\'t translate right now. Showing English.'; });
   }
 
-  function sec(n, id, title, body, cls) { return '<section class="lp chunk' + (cls ? ' ' + cls : '') + '" id="lp-' + id + '"><h3><span class="pn">' + n + '</span>' + esc(title) + '</h3>' + body + '</section>'; }
+  function secRaw(n, id, title, body, cls) { return '<section class="lp chunk' + (cls ? ' ' + cls : '') + '" id="lp-' + id + '"><h3><span class="pn">' + n + '</span>' + esc(title) + '</h3>' + body + '</section>'; }
   function para(a) { return (a || []).map(function (p) { return '<p>' + rich(p) + '</p>'; }).join(''); }
   function bullets(a, ordered) { var t = ordered ? 'ol' : 'ul'; return a && a.length ? '<' + t + '>' + a.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</' + t + '>' : ''; }
   function lessonView(P, L0) {
@@ -307,8 +307,9 @@
     var esWait = S.lang === 'es' && L === L0;
     if (esWait) translate(L0);
     var lab = L.lab || {}, best = L.best || {}, fld = L.field || {}, ex = L.exam || {}, wk = L.worked || {};
+    var sn = 0, sec = function (n, id, title, body, cls) { return secRaw(++sn, id, title, body, cls); };
     var h = '<div class="panel-head lesson-head"><span class="tag">Lesson ' + esc(L0._n) + ' · ' + esc(u.title) + '</span><h2>' + esc(L.t) + '</h2>' +
-      '<div class="chip-row">' + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
+      '<div class="chip-row">' + (L0.tags || []).map(function (t) { return '<span class="ltag ltag-' + esc(String(t).replace(/[^A-Za-z]/g, '').toLowerCase()) + '">' + esc(t) + '</span>'; }).join('') + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
       (esWait ? '<p class="note" id="es-note">' + (CAP.sample ? 'Traduciendo esta lección… (translating, about 20 seconds)' : 'Spanish needs the Claude connection. Open this on claude.ai.') + '</p>' : '') +
       '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ All lessons</button>' +
       (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
@@ -318,15 +319,16 @@
       var href = x.h || ((x.c && x.c !== D.id ? x.c + '.html' : '') + (x.l ? '#l-' + x.l : x.u ? '#u-' + x.u : ''));
       return '<a href="' + esc(href) + '"' + (x.c && x.c !== D.id ? ' data-mt-ext' : '') + '>' + esc((x.code ? x.code + ' · ' : '') + x.t) + '</a>';
     }).join('') + '</div>';
-    h += sec(1, 'why', 'Why it matters', '<p class="lead">' + rich(L.why) + '</p>');
+    h += sec(1, 'why', 'Why it matters', '<p class="lead">' + rich(L.why) + '</p>' + (L0.img ? '<figure class="lvisual"><img src="' + esc(L0.img) + '" alt="' + esc(L0.imgAlt || L.t) + '" loading="lazy" decoding="async" onerror="this.parentNode.hidden=true"></figure>' : ''));
     h += sec(2, 'learn', 'The lesson', (L.learn || []).map(function (c) {
       return '<div class="lchunk">' + (c.h ? '<h4>' + esc(c.h) + '</h4>' : '') + para(c.p) + bullets(c.list) + (c.ex ? '<span class="ex good"><span class="lbl good">Example</span>' + rich(c.ex) + '</span>' : '') + '</div>';
     }).join('') + (L.analogy ? '<div class="callout ana"><span class="ic" aria-hidden="true">≈</span><div><h4>Think of it like this</h4><p>' + rich(L.analogy) + '</p></div></div>' : ''));
     h += sec(3, 'worked', 'Worked example', (wk.setup ? '<p>' + rich(wk.setup) + '</p>' : '') + (wk.steps ? '<ol class="steps">' + wk.steps.map(function (s) { return '<li><b>' + rich(s.do || s) + '</b>' + (s.why ? '<span class="whyline">Why: ' + rich(s.why) + '</span>' : '') + '</li>'; }).join('') + '</ol>' : '') + (wk.result ? '<p class="result">' + rich(wk.result) + '</p>' : ''));
-    h += sec(4, 'lab', 'Hands-on lab', (lab.tool ? '<p class="meta">Tool · ' + (lab.u ? '<a href="' + esc(lab.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(lab.tool) + '</a>' : esc(lab.tool)) + (lab.mins ? ' · about ' + esc(lab.mins) + ' min' : '') + '</p>' : '') +
+    if (L.turn) h += sec(4, 'turn', 'Your turn', turnHtml(L0, L.turn));
+    if (L.lab) h += sec(4, 'lab', 'Hands-on lab', (lab.tool ? '<p class="meta">Tool · ' + (lab.u ? '<a href="' + esc(lab.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(lab.tool) + '</a>' : esc(lab.tool)) + (lab.mins ? ' · about ' + esc(lab.mins) + ' min' : '') + '</p>' : '') +
       bullets(lab.steps, true) + (lab.check ? '<p class="result"><b>You got it right if:</b> ' + rich(lab.check) + '</p>' : '') +
       '<label class="labdone"><input type="checkbox" data-lab="' + esc(L0.id) + '"' + (S.lab[L0.id] ? ' checked' : '') + '> I did the lab</label>');
-    h += sec(5, 'best', 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span></a></div><p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
+    h += sec(5, 'best', L.turn ? 'Go deeper' : 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span></a></div><p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
     h += sec(6, 'field', 'FDE in the field', '<div class="callout fde"><span class="ic" aria-hidden="true">◆</span><div><h4>' + esc(fld.client || 'Client scenario') + '</h4><p>' + rich(fld.ask || '') + '</p></div></div>' +
       (fld.you ? '<p><b>What you do:</b></p>' + bullets(fld.you, true) : '') + (fld.say ? '<p class="say"><b>What you say:</b> “' + rich(fld.say) + '”</p>' : ''));
     h += sec(7, 'explain', 'Explain it back', '<div class="tb"><label for="xbx">' + rich(L.explain || 'Explain this lesson in your own words, like you are teaching a client.') + '</label>' +
@@ -344,6 +346,32 @@
     P.innerHTML = h;
     wireLesson(L0);
     paintAI();
+  }
+  /* "Your turn": the learner answers first. Hint only on request; the worked answer unlocks after 2 tries. Saved per lesson. */
+  function turnHtml(L0, T) {
+    var st = S.turn[L0.id] || {};
+    return '<p>' + rich(T.q) + '</p><div class="turn" data-turn="' + esc(L0.id) + '"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" id="turn-in" aria-label="Your answer" placeholder="Type your answer" value="' + esc(st.v || '') + '">' +
+      '<div class="xb-actions"><button type="button" class="btn" data-turn-act="check">Check</button><button type="button" class="btn ghost" data-turn-act="hint">Hint</button><button type="button" class="btn ghost" data-turn-act="sol"' + ((st.n || 0) >= 2 || st.ok ? '' : ' hidden') + '>Show the worked answer</button></div>' +
+      '<p class="turn-fb" id="turn-fb" aria-live="polite">' + (st.ok ? '<b>Right.</b> You solved it yourself.' : '') + '</p><div id="turn-more"></div></div>';
+  }
+  function normAns(x) { return String(x == null ? '' : x).toLowerCase().replace(/[\s$,]/g, '').replace(/\u2212/g, '-').replace(/\u00d7/g, '*'); }
+  function wireTurn(L0) {
+    var L = view(L0), T = L.turn; if (!T) return;
+    var root = $('[data-turn]'); if (!root) return;
+    var inp = $('#turn-in'), fb = $('#turn-fb'), more = $('#turn-more'), solb = $('[data-turn-act="sol"]', root);
+    root.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-turn-act]'); if (!b) return;
+      var st = S.turn[L0.id] || { n: 0 };
+      if (b.dataset.turnAct === 'hint') { more.innerHTML = '<p class="note"><b>Hint:</b> ' + rich(T.hint || 'Go back to the worked example and match each step.') + '</p>'; }
+      else if (b.dataset.turnAct === 'check') {
+        var v = inp.value, ok = (T.a || []).some(function (a) { return normAns(a) === normAns(v); });
+        if (!normAns(v)) { fb.textContent = 'Type your answer first.'; return; }
+        st.v = v; st.n = (st.n || 0) + (ok ? 0 : 1); if (ok) st.ok = true; S.turn[L0.id] = st; save();
+        fb.innerHTML = ok ? '<b>Right.</b> You solved it yourself.' : '<b>Not yet.</b> Try again, or tap Hint.' + (st.n >= 2 ? ' You can open the worked answer below.' : '');
+        if (ok || st.n >= 2) solb.hidden = false;
+        if (ok && T.sol) more.innerHTML = '<p class="note"><b>How it works:</b> ' + rich(T.sol) + '</p>';
+      } else if (b.dataset.turnAct === 'sol') { more.innerHTML = '<p class="note"><b>Worked answer:</b> ' + rich(T.sol || '') + '</p>'; }
+    });
   }
   function teacherBox(L0, L) {
     var T = L0.teacher || {};
@@ -381,6 +409,7 @@
     flushTeach = function () { if (tm) keep(); stopMic(); };
     $('#xchk').addEventListener('click', function () { if (tm) keep(); gradeExplain(L0, ta.value); });
     $('#xmic').addEventListener('click', function () { toggleMic(ta, keep); });
+    wireTurn(L0);
     /* lab */
     $$('[data-lab]').forEach(function (b) { b.addEventListener('change', function () { S.lab[L0.id] = b.checked; save(); }); });
     /* flashcards */
@@ -513,7 +542,11 @@
     S.seen[L.id] = seen.filter(function (k) { return keys.indexOf(k) < 0; }).concat(keys);
     if (S.seen[L.id].length >= all.length) S.seen[L.id] = keys; /* bank used up: start a new lap */
     save();
-    return { qs: shuffle(pick), fresh: fresh };
+    /* spaced review across lessons: one question missed in an EARLIER lesson comes back here */
+    var out = shuffle(pick), ord = LESSONS.indexOf(L), olds = [];
+    for (var oi = 0; oi < ord; oi++) { var OL = LESSONS[oi]; if (!ready(OL)) continue; (S.miss[OL.id] || []).forEach(function (k) { var oq = qByKey(OL, k); if (oq) { oq.from = 'Review · Lesson ' + OL._n; olds.push(oq); } }); }
+    if (olds.length && out.length >= PER_QUIZ) out[out.length - 1] = shuffle(olds)[0];
+    return { qs: out, fresh: fresh };
   }
   function moreQuestions(L, out) {
     if (!CAP.sample) return;

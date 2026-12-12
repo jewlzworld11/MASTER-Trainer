@@ -19,7 +19,7 @@
       blurb: 'Read code and say what it prints, then write code that prints the right thing. Real Python runs right in the page.',
       feeds: 'Software lane: the code an FDE writes',
       old: 'HePpKipEA5k1q8HB9PkWQA' },
-    { id: 'math', photo: 'card-math.jpg', file: 'math-placement.html', title: 'Math Placement Trainer', code: 'Placement test prep',
+    { id: 'math', photo: 'card-math.jpg', file: 'accuplacer.html', title: 'Math Placement Trainer', code: 'Placement test prep',
       color: '#FF9E45', icon: 'calc',
       blurb: 'Study plan, mock test, mixed practice and a cheat sheet to score into College Algebra.',
       feeds: 'The math base for data and AI work',
