@@ -22,3 +22,14 @@ Open every "Go deeper" link before it ships. Keep only links that load and come 
 
 ## Learning Path rule (added 2026-12-12)
 Every Learning Path card (`path`) that is a course gets `start: { u, t }`, the first lecture or week with its video (for example CS50P Week 0, Missing Semester Lecture 1). The card shows **Start the course** and **Course page** buttons. Every button on screen must do something, and anything that does nothing must not look like a button.
+
+## "Stuck? Refresh it" panel rule (added 2026-12-12)
+Every lesson of every trainer gets a collapsed gold **Stuck? Refresh it** panel (also reachable from the "Stuck? Refresh it" button at the top of the lesson). Build it once, use it everywhere:
+1. The lesson has `refresh: '<topic key>'` (for example `py.loops`). Everything else lives in the shared **`TOPIC_LINKS.json`** at the repo root. Every trainer reads that one file, so a broken link is fixed once for all of them. Add the file to `sw.js` so the recap works offline.
+2. A topic holds `title`, `recap { p, ex }` (a 30-second plain-English summary in our own words plus one tiny code example, shown inside the app first) and 2 to 4 `options`. Each option has `src` (Harvard CS50P, MIT Missing Semester, official docs…), `type` (`video` / `reading` / `practice`), `mins` (rough; `null` plus `timeNote` when unknown), `title`, `link`, `section` (the `#anchor`), `yt {id,start}` for videos, and `verified` (date).
+3. Deep links go to the exact spot: the heading `#anchor` on the page, and for official videos `&t=<seconds>` at the chapter the course itself lists in the video description. If a timestamp or section cannot be confirmed, link to the lecture start, set `partway: true` and the panel says "topic starts partway in". Never guess.
+4. Official course sites, official course YouTube channels and official docs only. Never copy their text and never re-upload videos; link only.
+5. The panel has a **Back to my lesson** button that returns to the same scroll spot. Opening any option saves `S.rf[lessonId]`, and one question from that lesson comes back in a later quiz ("Refresher review"), until it is answered right.
+6. Offline: the recap shows and the links carry a "needs internet" note.
+7. Open and confirm every link, anchor and timestamp before it goes into the file. Link health: every link in `TOPIC_LINKS.json` is re-checked each Sunday (see the weekly task) and any broken one is fixed or flagged.
+8. Same look as the rest: leather and gold, readable labels, every tap works, no pink or neon.

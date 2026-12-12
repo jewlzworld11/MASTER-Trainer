@@ -472,7 +472,8 @@ window.CT = {
        "Say out loud what each line prints before you check."
       ],
       "check": "You predict the output of 5 programs in a row."
-     }
+     },
+     "refresh": "py.vars"
     },
     {
      "id": "1-2",
@@ -643,7 +644,8 @@ window.CT = {
        "Retype any one you miss from scratch."
       ],
       "check": "You finish Level 4 with no hints."
-     }
+     },
+     "refresh": "py.strings"
     },
     {
      "id": "1-3",
@@ -814,7 +816,8 @@ window.CT = {
        "Work every answer on paper before you run it."
       ],
       "check": "You get Level 3 with no misses."
-     }
+     },
+     "refresh": "py.numbers"
     },
     {
      "id": "1-4",
@@ -966,7 +969,8 @@ window.CT = {
        "t": "CS50P - Lecture 0 - Functions, Variables",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.pseudocode"
     }
    ]
   },
@@ -1335,7 +1339,8 @@ window.CT = {
        "Trace each program by hand before you answer."
       ],
       "check": "You pass both levels with no misses."
-     }
+     },
+     "refresh": "py.conditionals"
     },
     {
      "id": "2-2",
@@ -1501,7 +1506,8 @@ window.CT = {
        "For each loop, write the value of the counter after every pass."
       ],
       "check": "You trace a loop by hand and match the output."
-     }
+     },
+     "refresh": "py.while"
     },
     {
      "id": "2-3",
@@ -1666,7 +1672,8 @@ window.CT = {
        "Draw the grid for any nested loop before you answer."
       ],
       "check": "You pass both levels with no misses."
-     }
+     },
+     "refresh": "py.for"
     },
     {
      "id": "2-4",
@@ -1835,7 +1842,8 @@ window.CT = {
        "Fix one thing at a time and re-run."
       ],
       "check": "You fix 3 broken programs by reading the error first."
-     }
+     },
+     "refresh": "py.debugging"
     }
    ]
   },
@@ -2183,7 +2191,8 @@ window.CT = {
        "For each function, say its inputs and output out loud first."
       ],
       "check": "You pass the three levels."
-     }
+     },
+     "refresh": "py.functions"
     },
     {
      "id": "3-2",
@@ -2359,7 +2368,8 @@ window.CT = {
        "Add a try/except for that one error type."
       ],
       "check": "The program survives bad input and tells the user what to fix."
-     }
+     },
+     "refresh": "py.exceptions"
     }
    ]
   },
@@ -2744,7 +2754,8 @@ window.CT = {
        "Write the list after each line on paper."
       ],
       "check": "You pass these levels with no misses."
-     }
+     },
+     "refresh": "py.lists"
     },
     {
      "id": "4-2",
@@ -2915,7 +2926,8 @@ window.CT = {
        "Retry each miss from scratch."
       ],
       "check": "You pass Levels 26 to 31."
-     }
+     },
+     "refresh": "py.dicts"
     },
     {
      "id": "4-3",
@@ -3091,7 +3103,8 @@ window.CT = {
        "Rewrite one loop as a comprehension on paper."
       ],
       "check": "You pass the three levels."
-     }
+     },
+     "refresh": "py.comprehensions"
     },
     {
      "id": "4-4",
@@ -3266,7 +3279,8 @@ window.CT = {
        "t": "CS50P - Lecture 4 - Libraries",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.modules"
     }
    ]
   },
@@ -3637,7 +3651,8 @@ window.CT = {
        "t": "CS50P - Lecture 6 - File I/O",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.files"
     },
     {
      "id": "5-2",
@@ -3797,7 +3812,8 @@ window.CT = {
        "t": "CS50P - Lecture 6 - File I/O",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.csv"
     },
     {
      "id": "5-3",
@@ -3959,7 +3975,8 @@ window.CT = {
        "t": "CS50P - Lecture 4 - Libraries",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.json"
     },
     {
      "id": "5-4",
@@ -4122,7 +4139,8 @@ window.CT = {
        "t": "CS50P - Lecture 7 - Regular Expressions",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.regex"
     }
    ]
   },
@@ -4500,7 +4518,8 @@ window.CT = {
        "Run them and read which line failed."
       ],
       "check": "You can name one edge case for each function."
-     }
+     },
+     "refresh": "py.testing"
     },
     {
      "id": "6-2",
@@ -4664,7 +4683,8 @@ window.CT = {
        "t": "CS50P - Lecture 5 - Unit Tests",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.testing-errors"
     },
     {
      "id": "6-3",
@@ -4830,7 +4850,8 @@ window.CT = {
        "t": "Lecture 1: Course Overview + Introduction to the Shell",
        "by": "Missing Semester on YouTube"
       }
-     }
+     },
+     "refresh": "py.shell"
     },
     {
      "id": "6-4",
@@ -4995,7 +5016,8 @@ window.CT = {
       "by": "git-scm.com",
       "tag": "Free book",
       "s": "The official Git book, free to read online."
-     }
+     },
+     "refresh": "py.git"
     },
     {
      "id": "6-5",
@@ -5156,7 +5178,8 @@ window.CT = {
       "by": "python.org",
       "tag": "Official docs",
       "s": "The official tutorial chapter on venv, pip and requirements files."
-     }
+     },
+     "refresh": "py.venv"
     }
    ]
   },
@@ -5526,7 +5549,8 @@ window.CT = {
        "t": "CS50P - Lecture 8 - Object-Oriented Programming",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.classes"
     },
     {
      "id": "7-2",
@@ -5690,7 +5714,8 @@ window.CT = {
        "t": "CS50P - Lecture 9 - Et Cetera",
        "by": "CS50 on YouTube"
       }
-     }
+     },
+     "refresh": "py.etc"
     },
     {
      "id": "7-3",
@@ -5870,7 +5895,8 @@ window.CT = {
        "Pull one field out of the JSON."
       ],
       "check": "You can explain a status code and read one field from a response."
-     }
+     },
+     "refresh": "py.requests"
     },
     {
      "id": "7-4",
@@ -6040,7 +6066,8 @@ window.CT = {
        "Compare your cases with your postgame-eval repo."
       ],
       "check": "You can explain your M2 pass rate and its failures in plain words."
-     }
+     },
+     "refresh": "py.api-ai"
     }
    ]
   },
@@ -6359,7 +6386,8 @@ window.CT = {
       "by": "python.org",
       "tag": "Official docs",
       "s": "Set up your project folder the standard way before you write code."
-     }
+     },
+     "refresh": "py.design"
     },
     {
      "id": "8-2",
@@ -6526,7 +6554,8 @@ window.CT = {
        "Commit on a branch and open a pull request."
       ],
       "check": "A stranger can install, run and test it in 5 minutes."
-     }
+     },
+     "refresh": "py.ship"
     }
    ]
   }

@@ -1,0 +1,1488 @@
+{
+ "version": 1,
+ "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
+ "lastVerified": "2026-12-12",
+ "topics": {
+  "py.vars": {
+   "title": "Variables, input and print",
+   "recap": {
+    "p": "A variable is a name for a value. input() asks the user and gives back text. A function runs when you write its name with parentheses.",
+    "ex": "name = input(\"Name? \")\nprint(\"Hello,\", name)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Return values and variables",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=736s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 736
+     },
+     "timestamp": "12:16",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Variables",
+     "link": "https://cs50.harvard.edu/python/notes/0/#variables",
+     "section": "variables",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 0",
+     "link": "https://cs50.harvard.edu/python/psets/0/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.strings": {
+   "title": "Strings and f-strings",
+   "recap": {
+    "p": "A string is text in quotes. An f-string puts values inside with braces. Methods like .strip(), .title() and .split() return a new string and leave the old one alone.",
+    "ex": "name = \"  ada  \"\nprint(f\"Hi {name.strip().title()}\")  # Hi Ada"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 12,
+     "title": "f-strings and string methods",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=2590s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 2590
+     },
+     "timestamp": "43:10",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Formatting strings",
+     "link": "https://cs50.harvard.edu/python/notes/0/#formatting-strings",
+     "section": "formatting-strings",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Formatted string literals",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals",
+     "section": "formatted-string-literals",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.numbers": {
+   "title": "Numbers, casting and operators",
+   "recap": {
+    "p": "int is a whole number and float has a decimal. / always gives a float, // drops the remainder, % gives the remainder. input() returns text, so wrap it in int() or float() before doing math.",
+    "ex": "x = int(input(\"x? \"))\nprint(x / 2, x // 2, x % 2)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 27,
+     "title": "Integers, floats and division",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=3575s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 3575
+     },
+     "timestamp": "59:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Integers",
+     "link": "https://cs50.harvard.edu/python/notes/0/#integers-or-int",
+     "section": "integers-or-int",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Numbers",
+     "link": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+     "section": "numbers",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.pseudocode": {
+   "title": "Pseudocode and breaking problems down",
+   "recap": {
+    "p": "Write the steps in plain words as comments, then replace each comment with code. If you cannot say a step in one sentence, break it down more.",
+    "ex": "# ask for a price\n# add 7% tax\n# print the total"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 5,
+     "title": "Comments and pseudocode",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=1196s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 1196
+     },
+     "timestamp": "19:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 3,
+     "title": "Notes: Pseudocode",
+     "link": "https://cs50.harvard.edu/python/notes/0/#pseudocode",
+     "section": "pseudocode",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.conditionals": {
+   "title": "if, elif, else and Boolean logic",
+   "recap": {
+    "p": "if runs a block when its test is True, elif tries the next test, else is the fallback. Combine tests with and, or, not. Use == to compare and = to store.",
+    "ex": "if score >= 90:\n    print(\"A\")\nelif score >= 80:\n    print(\"B\")\nelse:\n    print(\"Keep going\")"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 22,
+     "title": "if, elif, else, or",
+     "link": "https://www.youtube.com/watch?v=_b6NgY_pMdw&t=167s",
+     "yt": {
+      "id": "_b6NgY_pMdw",
+      "start": 167
+     },
+     "timestamp": "2:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: elif and else",
+     "link": "https://cs50.harvard.edu/python/notes/1/#control-flow-elif-and-else",
+     "section": "control-flow-elif-and-else",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: if statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+     "section": "if-statements",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 1",
+     "link": "https://cs50.harvard.edu/python/psets/1/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.while": {
+   "title": "while loops and input validation",
+   "recap": {
+    "p": "while repeats as long as its test is True, so something inside must change that test or it runs forever. To validate input, loop until the answer is good, then break.",
+    "ex": "while True:\n    n = int(input(\"1-10: \"))\n    if 1 <= n <= 10:\n        break"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 13,
+     "title": "while loops",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=204s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 204
+     },
+     "timestamp": "3:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Validating input",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=1620s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 1620
+     },
+     "timestamp": "27:00",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: while loops",
+     "link": "https://cs50.harvard.edu/python/notes/2/#while-loops",
+     "section": "while-loops",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.for": {
+   "title": "for loops and range",
+   "recap": {
+    "p": "for takes items one at a time. range(3) gives 0, 1, 2 and stops before 3. Use for when you know what to loop over and while when you do not.",
+    "ex": "for i in range(3):\n    print(i)  # 0 1 2"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "for loops",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=981s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 981
+     },
+     "timestamp": "16:21",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: for loops",
+     "link": "https://cs50.harvard.edu/python/notes/2/#for-loops",
+     "section": "for-loops",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: for statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+     "section": "for-statements",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 2",
+     "link": "https://cs50.harvard.edu/python/psets/2/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.debugging": {
+   "title": "Reading errors and debugging",
+   "recap": {
+    "p": "Read the last line of the error first: it names the kind of problem. The line above it shows where. Then print the values just before that line, or use a debugger, to see what is really there.",
+    "ex": "total = price * qty\nprint(f\"{total=}\")  # shows the name and the value"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 8,
+     "title": "Debugging: print debugging and debuggers",
+     "link": "https://www.youtube.com/watch?v=8VYT9TcUmKs&t=11s",
+     "yt": {
+      "id": "8VYT9TcUmKs",
+      "start": 11
+     },
+     "timestamp": "0:11",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: printf debugging and logging",
+     "link": "https://missing.csail.mit.edu/2026/debugging-profiling/#printf-debugging-and-logging",
+     "section": "printf-debugging-and-logging",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 2,
+     "title": "Bugs and debugging (short)",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=455s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 455
+     },
+     "timestamp": "7:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 3,
+     "title": "Notes: Bugs",
+     "link": "https://cs50.harvard.edu/python/notes/0/#bugs",
+     "section": "bugs",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.functions": {
+   "title": "Functions, parameters and return",
+   "recap": {
+    "p": "def names a block of steps. Parameters are the inputs and return hands a value back. A variable made inside a function is local and disappears afterward. print shows something; return gives it back.",
+    "ex": "def area(w, h):\n    return w * h\nprint(area(3, 4))  # 12"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 19,
+     "title": "Defining functions, return values, scope",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=5174s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 5174
+     },
+     "timestamp": "1:26:14",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: def",
+     "link": "https://cs50.harvard.edu/python/notes/0/#def",
+     "section": "def",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Defining functions",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+     "section": "defining-functions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.exceptions": {
+   "title": "Exceptions: try, except, else",
+   "recap": {
+    "p": "try runs risky code and except catches the named error so the program keeps going. else runs only when nothing went wrong. Catch the specific error, like ValueError, not everything.",
+    "ex": "try:\n    n = int(input(\"n? \"))\nexcept ValueError:\n    print(\"Numbers only\")"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 21,
+     "title": "try, except, else, reprompting",
+     "link": "https://www.youtube.com/watch?v=LW7g1169v7w&t=532s",
+     "yt": {
+      "id": "LW7g1169v7w",
+      "start": 532
+     },
+     "timestamp": "8:52",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: try",
+     "link": "https://cs50.harvard.edu/python/notes/3/#try",
+     "section": "try",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Handling exceptions",
+     "link": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+     "section": "handling-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 3",
+     "link": "https://cs50.harvard.edu/python/psets/3/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.lists": {
+   "title": "Lists, tuples and slicing",
+   "recap": {
+    "p": "A list is an ordered, changeable collection. Index from 0, and -1 is the last item. A slice x[1:3] makes a new list from index 1 up to, but not including, 3. append adds to the end.",
+    "ex": "x = [10, 20, 30, 40]\nprint(x[0], x[-1], x[1:3])  # 10 40 [20, 30]"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "Iterating over lists, len",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=2099s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 2099
+     },
+     "timestamp": "34:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 4,
+     "title": "Slices",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=2455s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 2455
+     },
+     "timestamp": "40:55",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: More about lists",
+     "link": "https://cs50.harvard.edu/python/notes/2/#more-about-lists",
+     "section": "more-about-lists",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on lists",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+     "section": "more-on-lists",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.dicts": {
+   "title": "Dictionaries and sets",
+   "recap": {
+    "p": "A dictionary maps keys to values. Look up with d[\"ada\"], add or change with d[\"bob\"] = 88, and use .get(key, default) to avoid an error on a missing key. A set keeps only unique items.",
+    "ex": "grades = {\"ada\": 95}\ngrades[\"bob\"] = 88\nprint(grades.get(\"cy\", 0))  # 0"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "Dictionaries",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=2747s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 2747
+     },
+     "timestamp": "45:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 6,
+     "title": "Sets",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=105s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 105
+     },
+     "timestamp": "1:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Dictionaries",
+     "link": "https://cs50.harvard.edu/python/notes/2/#dictionaries",
+     "section": "dictionaries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Dictionaries",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+     "section": "dictionaries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.comprehensions": {
+   "title": "Records and comprehensions",
+   "recap": {
+    "p": "A comprehension builds a list in one line: [expr for item in things if test]. The dictionary version uses {k: v for ...}. A list of dictionaries is how you hold a table of records.",
+    "ex": "nums = [1, 2, 3, 4]\nprint([n * n for n in nums if n % 2 == 0])  # [4, 16]"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 6,
+     "title": "List comprehensions",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=6397s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 6397
+     },
+     "timestamp": "1:46:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Lists of dictionaries",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=3422s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 3422
+     },
+     "timestamp": "57:02",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: List comprehensions",
+     "link": "https://cs50.harvard.edu/python/notes/9/#list-comprehensions",
+     "section": "list-comprehensions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: List comprehensions",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+     "section": "list-comprehensions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.modules": {
+   "title": "Libraries, modules and your own modules",
+   "recap": {
+    "p": "A module is a Python file you import. import random lets you write random.choice(), and from math import sqrt lets you write sqrt(). A file of your own, tools.py, imports the same way.",
+    "ex": "import random\nprint(random.choice([\"a\", \"b\"]))"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 16,
+     "title": "Modules, import, random",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=54s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 54
+     },
+     "timestamp": "0:54",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 7,
+     "title": "Making your own libraries",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=4206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 4206
+     },
+     "timestamp": "1:10:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Making your own libraries",
+     "link": "https://cs50.harvard.edu/python/notes/4/#making-your-own-libraries",
+     "section": "making-your-own-libraries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on modules",
+     "link": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+     "section": "more-on-modules",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.files": {
+   "title": "Reading and writing text files",
+   "recap": {
+    "p": "open() gives you a file, and with open(...) as f closes it for you. \"r\" reads, \"w\" replaces, \"a\" adds to the end. Loop with for line in f, and line.strip() removes the newline.",
+    "ex": "with open(\"names.txt\") as f:\n    for line in f:\n        print(line.strip())"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 16,
+     "title": "open and with",
+     "link": "https://www.youtube.com/watch?v=KD-Yoel6EVQ&t=354s",
+     "yt": {
+      "id": "KD-Yoel6EVQ",
+      "start": 354
+     },
+     "timestamp": "5:54",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: open",
+     "link": "https://cs50.harvard.edu/python/notes/6/#open",
+     "section": "open",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Reading and writing files",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+     "section": "reading-and-writing-files",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 6",
+     "link": "https://cs50.harvard.edu/python/psets/6/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.csv": {
+   "title": "CSV files",
+   "recap": {
+    "p": "Use the csv module, not split(\",\"): it handles quotes and commas inside values. DictReader gives each row as a dictionary by header name, so row[\"price\"] beats row[2]. Every value arrives as text.",
+    "ex": "import csv\nwith open(\"trades.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"symbol\"], float(row[\"price\"]))"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 26,
+     "title": "The csv library: reader, DictReader, writers",
+     "link": "https://www.youtube.com/watch?v=KD-Yoel6EVQ&t=3433s",
+     "yt": {
+      "id": "KD-Yoel6EVQ",
+      "start": 3433
+     },
+     "timestamp": "57:13",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: CSV",
+     "link": "https://cs50.harvard.edu/python/notes/6/#csv",
+     "section": "csv",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: csv module contents",
+     "link": "https://docs.python.org/3/library/csv.html#module-contents",
+     "section": "module-contents",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.json": {
+   "title": "JSON",
+   "recap": {
+    "p": "JSON is text that looks like a Python dictionary or list. json.loads(text) turns text into Python and json.dumps(obj) turns it back. json.load and json.dump do the same with a file.",
+    "ex": "import json\nd = json.loads('{\"a\": 1}')\nprint(d[\"a\"])  # 1"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 17,
+     "title": "APIs, requests and JSON",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=3206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 3206
+     },
+     "timestamp": "53:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Saving structured data with json",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#saving-structured-data-with-json",
+     "section": "saving-structured-data-with-json",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: json basic usage",
+     "link": "https://docs.python.org/3/library/json.html#basic-usage",
+     "section": "basic-usage",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.regex": {
+   "title": "Regular expressions",
+   "recap": {
+    "p": "A regular expression describes a text pattern. re.search(pattern, text) returns a match or None. \\d is a digit, + means one or more, ^ and $ mean start and end. Write the pattern as a raw string, r\"...\".",
+    "ex": "import re\nprint(bool(re.search(r\"^\\d{5}$\", \"33101\")))  # True"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 19,
+     "title": "Regular expression patterns",
+     "link": "https://www.youtube.com/watch?v=hy3sd9MOAcc&t=844s",
+     "yt": {
+      "id": "hy3sd9MOAcc",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Regular expressions",
+     "link": "https://cs50.harvard.edu/python/notes/7/#regular-expressions",
+     "section": "regular-expressions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Docs: Regular expression syntax",
+     "link": "https://docs.python.org/3/library/re.html#regular-expression-syntax",
+     "section": "regular-expression-syntax",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 7",
+     "link": "https://cs50.harvard.edu/python/psets/7/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.testing": {
+   "title": "Tests with assert and pytest",
+   "recap": {
+    "p": "A test calls your function and asserts the answer you expect. assert area(3, 4) == 12 does nothing when true and fails loudly when not. pytest finds functions named test_* and runs them all.",
+    "ex": "def test_area():\n    assert area(3, 4) == 12"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 18,
+     "title": "assert and pytest",
+     "link": "https://www.youtube.com/watch?v=tIrcxwLqzjQ&t=620s",
+     "yt": {
+      "id": "tIrcxwLqzjQ",
+      "start": 620
+     },
+     "timestamp": "10:20",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: pytest",
+     "link": "https://cs50.harvard.edu/python/notes/5/#pytest",
+     "section": "pytest",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "pytest docs: Create your first test",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#create-your-first-test",
+     "section": "create-your-first-test",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 5",
+     "link": "https://cs50.harvard.edu/python/psets/5/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.testing-errors": {
+   "title": "Test-first and testing for errors",
+   "recap": {
+    "p": "To test that bad input is rejected, use pytest.raises: the test passes only if that error happens. Write the test first, watch it fail, then make it pass.",
+    "ex": "import pytest\ndef test_bad():\n    with pytest.raises(ValueError):\n        area(-1, 2)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 2,
+     "title": "Testing for exceptions",
+     "link": "https://www.youtube.com/watch?v=tIrcxwLqzjQ&t=2153s",
+     "yt": {
+      "id": "tIrcxwLqzjQ",
+      "start": 2153
+     },
+     "timestamp": "35:53",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "pytest docs: Assert that an exception is raised",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#assert-that-a-certain-exception-is-raised",
+     "section": "assert-that-a-certain-exception-is-raised",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: pytest",
+     "link": "https://cs50.harvard.edu/python/notes/5/#pytest",
+     "section": "pytest",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.shell": {
+   "title": "The terminal and the command line",
+   "recap": {
+    "p": "The shell lets you type commands instead of clicking. pwd shows where you are, ls lists files, cd moves, mkdir makes a folder. A flag like ls -l changes what a command does, and --help explains it.",
+    "ex": "pwd\ncd projects\nls -l"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 14,
+     "title": "Navigating in the shell",
+     "link": "https://www.youtube.com/watch?v=MSgoeuMqUmU&t=844s",
+     "yt": {
+      "id": "MSgoeuMqUmU",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Navigating in the shell",
+     "link": "https://missing.csail.mit.edu/2026/course-shell/#navigating-in-the-shell",
+     "section": "navigating-in-the-shell",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 15,
+     "title": "The shell language (bash)",
+     "link": "https://www.youtube.com/watch?v=MSgoeuMqUmU&t=3530s",
+     "yt": {
+      "id": "MSgoeuMqUmU",
+      "start": 3530
+     },
+     "timestamp": "58:50",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.git": {
+   "title": "Git and GitHub",
+   "recap": {
+    "p": "Git saves snapshots of your project. git add stages changes, git commit -m \"message\" saves a snapshot, git push sends it to GitHub, and git status shows what is staged. Commit small, with clear messages.",
+    "ex": "git add .\ngit commit -m \"Add grade function\"\ngit push"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 10,
+     "title": "Git basics",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=2317s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 2317
+     },
+     "timestamp": "38:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Basics",
+     "link": "https://missing.csail.mit.edu/2026/version-control/#basics",
+     "section": "basics",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 5,
+     "title": "Pro Git: Committing changes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository#_committing_changes",
+     "section": "_committing_changes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 12,
+     "title": "Branching and merging",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=2904s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 2904
+     },
+     "timestamp": "48:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.venv": {
+   "title": "Virtual environments, packages and secrets",
+   "recap": {
+    "p": "A virtual environment is a private set of packages for one project. python -m venv .venv makes it, you activate it, and pip install then installs only into it. Secrets such as API keys go in environment variables or a .env file listed in .gitignore, never in your code.",
+    "ex": "python -m venv .venv\nsource .venv/bin/activate\npip install requests"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Creating virtual environments",
+     "link": "https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments",
+     "section": "creating-virtual-environments",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Managing packages with pip",
+     "link": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+     "section": "managing-packages-with-pip",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 9,
+     "title": "Packages, PyPI and pip",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=2681s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 2681
+     },
+     "timestamp": "44:41",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.classes": {
+   "title": "Classes and objects",
+   "recap": {
+    "p": "A class is a blueprint and an object is one thing made from it. __init__ sets up each object's data and methods are functions that use self. Use a class when data and the actions on it belong together.",
+    "ex": "class Student:\n    def __init__(self, name):\n        self.name = name\n    def hello(self):\n        return f\"Hi, {self.name}\""
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 33,
+     "title": "Classes, objects, instance methods",
+     "link": "https://www.youtube.com/watch?v=e4fwY9ZsxPw&t=1605s",
+     "yt": {
+      "id": "e4fwY9ZsxPw",
+      "start": 1605
+     },
+     "timestamp": "26:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Classes",
+     "link": "https://cs50.harvard.edu/python/notes/8/#classes",
+     "section": "classes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Docs: Class objects",
+     "link": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+     "section": "class-objects",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 8",
+     "link": "https://cs50.harvard.edu/python/psets/8/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.etc": {
+   "title": "Type hints, docstrings, *args and lambda",
+   "recap": {
+    "p": "Type hints (def f(x: int) -> str) document what goes in and out and do not change how code runs. A docstring explains a function. *args collects extra positional arguments, and lambda makes a tiny unnamed function.",
+    "ex": "def total(*nums: int) -> int:\n    return sum(nums)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 26,
+     "title": "Type hints and docstrings",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=1757s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 1757
+     },
+     "timestamp": "29:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: *args and **kwargs",
+     "link": "https://cs50.harvard.edu/python/notes/9/#args-and-kwargs",
+     "section": "args-and-kwargs",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: Lambda expressions",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions",
+     "section": "lambda-expressions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.requests": {
+   "title": "Calling a web API with requests",
+   "recap": {
+    "p": "requests.get(url) calls a web API. Check r.status_code (200 means OK), then r.json() turns the reply into a dictionary. Pass options with params={...}, and always set a timeout so a slow server cannot hang you.",
+    "ex": "import requests\nr = requests.get(\"https://example.com/api\", timeout=10)\nprint(r.status_code)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 17,
+     "title": "APIs and requests",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=3206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 3206
+     },
+     "timestamp": "53:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Make a request",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#make-a-request",
+     "section": "make-a-request",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: JSON response content",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#json-response-content",
+     "section": "json-response-content",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.api-ai": {
+   "title": "Calling an AI model and checking its answers",
+   "recap": {
+    "p": "An AI model call is an API call whose reply is text. Ask for JSON, parse it inside try/except, and check that the fields you need exist before you use them. Never trust the reply without checking it.",
+    "ex": "try:\n    data = json.loads(reply)\n    risk = data[\"risk\"]\nexcept (ValueError, KeyError):\n    risk = None"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: json basic usage",
+     "link": "https://docs.python.org/3/library/json.html#basic-usage",
+     "section": "basic-usage",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: Errors and exceptions",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#errors-and-exceptions",
+     "section": "errors-and-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Handling exceptions",
+     "link": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+     "section": "handling-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.design": {
+   "title": "Planning a program before you code",
+   "recap": {
+    "p": "List what the program takes in, what it does and what it gives back. Split it into small functions that each do one thing, then write a test for each one.",
+    "ex": "# load_grades(path) -> list of dicts\n# average(grades) -> float\n# report(grades) -> prints"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 5,
+     "title": "Comments and pseudocode",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=1196s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 1196
+     },
+     "timestamp": "19:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 7,
+     "title": "Making your own libraries",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=4206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 4206
+     },
+     "timestamp": "1:10:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on modules",
+     "link": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+     "section": "more-on-modules",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.ship": {
+   "title": "Testing and shipping a project",
+   "recap": {
+    "p": "Shipping means the tests pass, the README says how to run it, secrets are out of the repo, and the code is pushed to GitHub with clear commits. Run pytest one last time, then push.",
+    "ex": "pytest\ngit add .\ngit commit -m \"Finish gradebook\"\ngit push"
+   },
+   "options": [
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "pytest docs: Create your first test",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#create-your-first-test",
+     "section": "create-your-first-test",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 6,
+     "title": "Git remotes",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=3623s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 3623
+     },
+     "timestamp": "1:00:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 3,
+     "title": "Pro Git: Pushing to your remotes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes#_pushing_remotes",
+     "section": "_pushing_remotes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  }
+ }
+}

@@ -353,3 +353,27 @@ html.cc:not(#_z) .btn:not(.ghost):is(:hover, :focus-visible) { background: linea
 html.cc:not(#_z) .btn.ghost:is(:hover, :focus-visible) { background: rgba(60, 38, 14, .85); color: #FFE9A8; box-shadow: 0 3px 10px rgba(0, 0, 0, .55); }
 html.cc:not(#_z) .btn:focus-visible { outline: 2px solid #FFE9A8; outline-offset: 2px; }
 html.cc:not(#_z) .btn { text-decoration: none; }
+
+/* ---------- Stuck? Refresh it (leather and gold, no pink) ---------- */
+html.cc:not(#_z) .stuck { margin: 16px 0; border: 1px solid rgba(214,170,80,.6); border-radius: 16px; background: rgba(24,14,7,.78); overflow: hidden; }
+html.cc:not(#_z) .stuck > summary { list-style: none; cursor: pointer; min-height: 52px; display: flex; align-items: center; gap: 8px; padding: 12px 16px; font-weight: 800; letter-spacing: .03em; color: #1B1008; background: linear-gradient(180deg, #E4C26F, #B8873A); }
+html.cc:not(#_z) .stuck > summary::-webkit-details-marker { display: none; }
+html.cc:not(#_z) .stuck > summary::after { content: "▾"; margin-left: auto; font-size: 1.1em; transition: transform .2s; }
+html.cc:not(#_z) .stuck[open] > summary::after { transform: rotate(180deg); }
+html.cc:not(#_z) .stuck > summary:focus-visible { outline: 3px solid #FFE9A8; outline-offset: -3px; }
+.stuck .stuck-q { font-weight: 800; }
+.stuck .stuck-a { font-weight: 800; }
+.stuck-body { padding: 14px 16px 16px; }
+.stuck .recap { border-left: 3px solid #D6AA50; padding: 2px 0 2px 12px; margin-bottom: 14px; }
+.stuck h4 { margin: 0 0 6px; color: #F0D48A; font-size: 1rem; }
+.stuck .recap-ex { margin: 8px 0 0; padding: 10px 12px; border-radius: 10px; background: rgba(0,0,0,.5); border: 1px solid rgba(214,170,80,.35); color: #F6E7C1; overflow-x: auto; font-size: .92rem; line-height: 1.45; white-space: pre; }
+.stuck .recap-ex code { background: none; padding: 0; color: inherit; }
+.rf-list { list-style: none; margin: 8px 0 12px; padding: 0; display: grid; gap: 8px; }
+.rf-opt { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; align-items: center; padding: 11px 12px; min-height: 48px; border: 1px solid rgba(214,170,80,.5); border-radius: 12px; background: rgba(0,0,0,.35); color: #F6E7C1 !important; text-decoration: none !important; }
+.rf-opt:hover, .rf-opt:focus-visible { border-color: #F3DC9C; background: rgba(214,170,80,.14); outline: none; }
+.rf-opt b { color: #F6E7C1; font-weight: 700; }
+.rf-meta { grid-column: 2; font-size: .85rem; color: #E0C98F; }
+.rf-type { font-size: .72rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; color: #1B1008; background: #D9B766; }
+.rf-type.rf-reading { background: #C9A15A; }
+.rf-type.rf-practice { background: #E8D08A; }
+.rf-mark { margin-top: 4px; }

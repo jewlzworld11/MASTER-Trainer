@@ -28,7 +28,7 @@
   var LANES = { S: 'Software', A: 'AI engineering', I: 'Infrastructure', L: 'Liaison' };
   var MASTER = 100, PER_QUIZ = 5;
   var COLORS = ['#FF4FB0', '#FF9E45', '#2FE6C8', '#6FC3FF', '#B48CFF', '#FFD25A'];
-  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'];
+  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn', 'rf'];
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function fill(s) { MAPS.forEach(function (k) { if (!s[k] || typeof s[k] !== 'object') s[k] = {}; }); return s; }
@@ -120,7 +120,7 @@
       ['best', 'lb'].forEach(function (k) { var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (typeof a[id] === 'number' && !(S[k][id] >= a[id])) S[k][id] = a[id]; }); });
       ['mixed', 'final'].forEach(function (k) { if (typeof R[k] === 'number' && !(S[k] >= R[k])) S[k] = R[k]; });
       var newer = (R.upd || 0) > (S.upd || 0);
-      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'].forEach(function (k) {
+      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn', 'rf'].forEach(function (k) {
         var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (!(id in S[k]) || newer) S[k][id] = a[id]; });
       });
       if (!S.last && R.last) S.last = R.last;
@@ -335,6 +335,41 @@
   }
   function para(a) { return (a || []).map(function (p) { return '<p>' + rich(p) + '</p>'; }).join(''); }
   function bullets(a, ordered) { var t = ordered ? 'ol' : 'ul'; return a && a.length ? '<' + t + '>' + a.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</' + t + '>' : ''; }
+  /* ---------- "Stuck? Refresh it": shared TOPIC_LINKS.json (one file for every trainer) ---------- */
+  var TL = null, TLP = null;
+  function topics() { if (!TLP) TLP = fetch('TOPIC_LINKS.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { TL = j; return j; }).catch(function () { TL = { topics: {} }; return TL; }); return TLP; }
+  var TYPE_LBL = { video: 'Video', reading: 'Reading', practice: 'Practice' };
+  function clock(s) { s = s | 0; var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+  function stuckHtml(L0) { return L0.refresh ? '<details class="stuck" id="stuck" data-topic="' + esc(L0.refresh) + '"><summary><span class="stuck-q">Stuck?</span> <span class="stuck-a">Refresh it</span></summary><div class="stuck-body" id="stuck-body"><p class="note">Loading…</p></div></details>' : ''; }
+  function fillStuck(L0) {
+    var box = $('#stuck-body'); if (!box || !L0.refresh) return;
+    topics().then(function (j) {
+      var t = j.topics && j.topics[L0.refresh], b = $('#stuck-body'); if (!b) return;
+      if (!t) { var d = $('#stuck'); if (d) d.hidden = true; var bt = $('[data-act="stuck"]'); if (bt) bt.hidden = true; return; }
+      var off = navigator.onLine === false;
+      b.innerHTML = '<div class="recap"><h4>30-second recap · ' + esc(t.title) + '</h4><p>' + rich(t.recap.p) + '</p><pre class="recap-ex"><code>' + esc(t.recap.ex) + '</code></pre></div>' +
+        '<h4 class="rf-h">Hear it from another teacher</h4>' + (off ? '<p class="note">You are offline. These links need internet. The recap above works without it.</p>' : '') +
+        '<ul class="rf-list">' + t.options.map(function (o, i) {
+          var time = o.mins ? 'about ' + o.mins + ' min' : (o.timeNote || ''), at = o.type === 'video' && o.yt ? 'opens at ' + clock(o.yt.start) : (o.partway ? 'topic starts partway in' : (o.section ? 'jumps to the section' : ''));
+          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at].filter(Boolean).join(' · ')) + '</span></a></li>';
+        }).join('') + '</ul>' +
+        '<p class="note rf-mark" id="rf-mark">' + (S.rf[L0.id] ? 'Marked for review: a question from this lesson will come back in a later quiz.' : 'If you open one, this lesson is marked so a question from it comes back in a later quiz.') + '</p>' +
+        '<div class="actions"><button type="button" class="btn" data-act="stuck-back">Back to my lesson</button></div>';
+    });
+  }
+  var stuckY = null;
+  function wireStuck(L0) {
+    var d = $('#stuck'); if (!d) return;
+    fillStuck(L0);
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-rf]');
+      if (a) { S.rf[L0.id] = { t: Date.now() }; save(); var m = $('#rf-mark'); if (m) m.textContent = 'Marked for review: a question from this lesson will come back in a later quiz.'; return; }
+      var bk = e.target.closest('[data-act="stuck-back"]');
+      if (bk) { d.open = false; var y = stuckY; stuckY = null; if (y == null) { var l = $('#lp-learn'); y = l ? l.getBoundingClientRect().top + window.scrollY - 70 : 0; } window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
+    });
+    var open = $('[data-act="stuck"]');
+    if (open) open.addEventListener('click', function () { stuckY = window.scrollY; d.open = true; setTimeout(function () { d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); });
+  }
   function lessonView(P, L0) {
     var L = view(L0), u = L0._u, idx = u.lessons.indexOf(L0);
     var prev = u.lessons.slice(0, idx).reverse().filter(ready)[0], next = u.lessons.slice(idx + 1).filter(ready)[0];
@@ -346,7 +381,7 @@
       '<div class="chip-row">' + (L0.tags || []).map(function (t) { return '<span class="ltag ltag-' + esc(String(t).replace(/[^A-Za-z]/g, '').toLowerCase()) + '">' + esc(t) + '</span>'; }).join('') + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
       (esWait ? '<p class="note" id="es-note">' + (CAP.sample ? 'Traduciendo esta lección… (translating, about 20 seconds)' : 'Spanish needs the Claude connection. Open this on claude.ai.') + '</p>' : '') +
       '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ All lessons</button>' +
-      (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
+      (L0.refresh ? '<button type="button" class="btn" data-act="stuck">Stuck? Refresh it</button>' : '') + (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
 
     h += '<div class="lesson">';
     if (L0.links && L0.links.length) h += '<div class="xlinks"><b>Connects to</b>' + L0.links.map(function (x) {
@@ -357,6 +392,7 @@
     h += sec(2, 'learn', 'The lesson', (L.learn || []).map(function (c) {
       return '<div class="lchunk">' + (c.h ? '<h4>' + esc(c.h) + '</h4>' : '') + para(c.p) + bullets(c.list) + (c.ex ? '<span class="ex good"><span class="lbl good">Example</span>' + rich(c.ex) + '</span>' : '') + '</div>';
     }).join('') + (L.analogy ? '<div class="callout ana"><span class="ic" aria-hidden="true">≈</span><div><h4>Think of it like this</h4><p>' + rich(L.analogy) + '</p></div></div>' : ''));
+    h += stuckHtml(L0);
     h += sec(3, 'worked', 'Worked example', (wk.setup ? '<p>' + rich(wk.setup) + '</p>' : '') + (wk.steps ? '<ol class="steps">' + wk.steps.map(function (s) { return '<li><b>' + rich(s.do || s) + '</b>' + (s.why ? '<span class="whyline">Why: ' + rich(s.why) + '</span>' : '') + '</li>'; }).join('') + '</ol>' : '') + (wk.result ? '<p class="result">' + rich(wk.result) + '</p>' : ''));
     if (L.turn) h += sec(4, 'turn', 'Your turn', turnHtml(L0, L.turn));
     if (L.lab) h += sec(4, 'lab', 'Hands-on lab', (lab.tool ? '<p class="meta">Tool · ' + (lab.u ? '<a href="' + esc(lab.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(lab.tool) + '</a>' : esc(lab.tool)) + (lab.mins ? ' · about ' + esc(lab.mins) + ' min' : '') + '</p>' : '') +
@@ -379,6 +415,7 @@
     h += '</div>';
     P.innerHTML = h;
     wireLesson(L0);
+    wireStuck(L0);
     paintAI();
   }
   /* "Your turn": the learner answers first. Hint only on request; the worked answer unlocks after 2 tries. Saved per lesson. */
@@ -579,7 +616,10 @@
     /* spaced review across lessons: one question missed in an EARLIER lesson comes back here */
     var out = shuffle(pick), ord = LESSONS.indexOf(L), olds = [];
     for (var oi = 0; oi < ord; oi++) { var OL = LESSONS[oi]; if (!ready(OL)) continue; (S.miss[OL.id] || []).forEach(function (k) { var oq = qByKey(OL, k); if (oq) { oq.from = 'Review · Lesson ' + OL._n; olds.push(oq); } }); }
-    if (olds.length && out.length >= PER_QUIZ) out[out.length - 1] = shuffle(olds)[0];
+    /* refreshed lessons (Stuck? Refresh it) come back too, ahead of ordinary misses */
+    var rfq = [];
+    Object.keys(S.rf || {}).forEach(function (rid) { if (rid === L.id) return; var RL = LESSONS.filter(function (x) { return x.id === rid; })[0]; if (!RL || !ready(RL)) return; var bq = shuffle(bank(RL))[0]; if (bq) { bq.from = 'Refresher review · Lesson ' + RL._n; bq.rf = 1; rfq.push(bq); } });
+    if ((rfq.length || olds.length) && out.length >= PER_QUIZ) out[out.length - 1] = shuffle(rfq.length ? rfq : olds)[0];
     return { qs: out, fresh: fresh };
   }
   function moreQuestions(L, out) {
@@ -602,7 +642,7 @@
   var quiz = null;
   function runQuiz(pane, qs, ctx) {
     if (!qs || !qs.length) { pane.innerHTML = '<p>No questions yet.</p>'; return; }
-    quiz = { qs: qs.map(function (q) { return { key: q.key, lid: q.lid, q: q.q, o: shuffle(q.o), why: q.why, from: q.from }; }), i: 0, right: 0, missed: [], got: [], ctx: ctx, pane: pane };
+    quiz = { qs: qs.map(function (q) { return { key: q.key, lid: q.lid, q: q.q, o: shuffle(q.o), why: q.why, from: q.from, rf: q.rf }; }), i: 0, right: 0, missed: [], got: [], ctx: ctx, pane: pane };
     askQ();
   }
   function askQ() {
@@ -628,6 +668,7 @@
   }
   function track() {
     quiz.missed.forEach(function (q) { if (!q.lid) return; var m = S.miss[q.lid] || []; if (m.indexOf(q.key) < 0) m.push(q.key); S.miss[q.lid] = m; });
+    quiz.got.forEach(function (q) { if (q.rf && q.lid && S.rf[q.lid]) delete S.rf[q.lid]; });
     quiz.got.forEach(function (q) { if (!q.lid || !S.miss[q.lid]) return; S.miss[q.lid] = S.miss[q.lid].filter(function (k) { return k !== q.key; }); if (!S.miss[q.lid].length) delete S.miss[q.lid]; });
   }
   function finishQ() {
