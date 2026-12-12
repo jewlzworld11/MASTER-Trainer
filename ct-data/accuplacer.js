@@ -59,19 +59,22 @@ window.CT = {
    "t": "College Board · QAS sample questions (official)",
    "u": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
    "s": "Real sample items. Take them with no help, then mark each by topic.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open sample questions ›"
   },
   {
    "t": "College Board · Next-Gen test specifications (official)",
    "u": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-test-specifications-manual.pdf",
    "s": "The official topic list this trainer follows.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open test spec ›"
   },
   {
    "t": "MDC · placement criteria",
    "u": "https://www.mdc.edu/aet/placement-criteria/degree-and-college-credit-certificate-programs/",
    "s": "The college's own score table. Check it before you rely on any number.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open MDC page ›"
   },
   {
    "t": "Khan Academy · Pre-algebra (full course)",
@@ -80,7 +83,7 @@ window.CT = {
    "tag": "Free",
    "start": {
     "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples",
-    "t": "Start the course: Unit 1 ›"
+    "t": "Start Unit 1 ›"
    }
   },
   {
@@ -90,7 +93,7 @@ window.CT = {
    "tag": "Free",
    "start": {
     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra",
-    "t": "Start the course: Unit 1 ›"
+    "t": "Start Unit 1 ›"
    }
   },
   {
@@ -100,14 +103,15 @@ window.CT = {
    "tag": "Free video",
    "start": {
     "u": "https://www.3blue1brown.com/lessons/vectors/",
-    "t": "Start: Chapter 1 ›"
+    "t": "Start Chapter 1 ›"
    }
   },
   {
    "t": "Drill lab (in this app)",
    "u": "math-placement.html",
    "s": "Endless generated practice problems with step-by-step answers.",
-   "tag": "In app"
+   "tag": "In app",
+   "open": "Open Drill Lab ›"
   }
  ],
  "units": [

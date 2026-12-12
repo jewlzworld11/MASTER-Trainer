@@ -62,7 +62,7 @@ window.CT = {
    "u": "https://cs50.harvard.edu/python/",
    "start": {
     "u": "https://cs50.harvard.edu/python/weeks/0/",
-    "t": "Start the course: Week 0 ›"
+    "t": "Start Week 0 ›"
    },
    "s": "The full free course. Week 0 opens the first lecture with its video. The Go deeper link in each lesson points to the matching week.",
    "tag": "Free"
@@ -72,7 +72,7 @@ window.CT = {
    "u": "https://missing.csail.mit.edu/2026/",
    "start": {
     "u": "https://missing.csail.mit.edu/2026/course-shell/",
-    "t": "Start the course: Lecture 1 ›"
+    "t": "Start Lecture 1 ›"
    },
    "s": "The shell, Git, debugging and shipping code, from MIT. Lecture 1 opens with its video.",
    "tag": "Free"
@@ -82,7 +82,7 @@ window.CT = {
    "u": "https://docs.python.org/3/tutorial/",
    "start": {
     "u": "https://docs.python.org/3/tutorial/introduction.html",
-    "t": "Start the tutorial: Chapter 3 ›"
+    "t": "Start the tutorial ›"
    },
    "s": "The official tutorial. Use it as your reference.",
    "tag": "Official docs"
@@ -90,6 +90,7 @@ window.CT = {
   {
    "t": "pytest · Get Started",
    "u": "https://docs.pytest.org/en/stable/getting-started.html",
+   "open": "Get started ›",
    "s": "Install pytest and write your first test.",
    "tag": "Official docs"
   },
@@ -98,7 +99,7 @@ window.CT = {
    "u": "https://git-scm.com/book/en/v2",
    "start": {
     "u": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
-    "t": "Start the book: What is Git? ›"
+    "t": "Read Chapter 1 ›"
    },
    "s": "The official free Git book.",
    "tag": "Free book"
@@ -106,6 +107,7 @@ window.CT = {
   {
    "t": "Drill lab (in this app): Levels 1 to 35",
    "u": "python-output.html",
+   "open": "Open Drill Lab ›",
    "s": "The original 35-level practice lab with in-page Python, missions and the M2 eval lesson.",
    "tag": "In app"
   }

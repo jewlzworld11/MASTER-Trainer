@@ -158,7 +158,7 @@ h1 span { color: var(--violet); }
 .path li::before { content: counter(st); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font: 900 15px/1 var(--head); background: var(--c); color: var(--on-neon); }
 .path b { display: block; font: 800 15px/1.25 var(--head); }
 .path span { color: var(--muted); font-size: 15px; }
-.path a { color: var(--c); }
+.path a:not(.btn) { color: var(--c); }
 .box { margin-top: 26px; border: 1.5px solid var(--c); border-radius: 16px; padding: 18px 18px 16px; background: rgba(21,16,51,.9); }
 .box > h3 { margin: 0 0 6px; font: 800 18px/1.2 var(--head); text-transform: uppercase; letter-spacing: .04em; color: var(--c); }
 .box > p { margin: 0 0 10px; color: var(--muted); }
@@ -344,3 +344,12 @@ html.ct-teacher .opt.key::after { content: 'Answer'; margin-left: auto; font-siz
 .vid-row small { color: var(--muted); font-size: 13px; flex: 1 1 220px; }
 .path-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .path-acts .btn { min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; }
+
+/* Buttons: leather and gold (12/12). Gold plate with dark leather text; ghost = dark leather with gold text. No neon, no glow. */
+html.cc:not(#_z) .btn, .btn { --btn-gold-hi: #E4C26F; --btn-gold-lo: #B8873A; --btn-ink: #1B1008; }
+html.cc:not(#_z) .btn:not(.ghost) { background: linear-gradient(180deg, #E4C26F 0%, #B8873A 100%); color: #1B1008; border: 1px solid #F3DC9C; text-shadow: 0 1px 0 rgba(255, 240, 200, .35); box-shadow: 0 3px 8px rgba(0, 0, 0, .55), inset 0 1px 0 rgba(255, 245, 210, .55); }
+html.cc:not(#_z) .btn.ghost { background: rgba(24, 14, 7, .72); color: #F0D48A; border: 1.5px solid rgba(214, 170, 80, .75); text-shadow: none; box-shadow: 0 2px 6px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 240, 200, .12); }
+html.cc:not(#_z) .btn:not(.ghost):is(:hover, :focus-visible) { background: linear-gradient(180deg, #F0D07E 0%, #C99743 100%); box-shadow: 0 4px 12px rgba(0, 0, 0, .6), inset 0 1px 0 rgba(255, 245, 210, .7); }
+html.cc:not(#_z) .btn.ghost:is(:hover, :focus-visible) { background: rgba(60, 38, 14, .85); color: #FFE9A8; box-shadow: 0 3px 10px rgba(0, 0, 0, .55); }
+html.cc:not(#_z) .btn:focus-visible { outline: 2px solid #FFE9A8; outline-offset: 2px; }
+html.cc:not(#_z) .btn { text-decoration: none; }

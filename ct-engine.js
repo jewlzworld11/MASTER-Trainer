@@ -741,7 +741,7 @@
       (D.path || []).map(function (p) {
         var ln = function (u, label, cls) { var ext = /^https?:/.test(u); return '<a class="btn ' + cls + '" href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener" data-mt-ext' : '') + '>' + esc(label) + '</a>'; };
         return '<li><div><b>' + esc(p.t) + '</b><span>' + rich(p.s) + (p.tag ? ' · <i>' + esc(p.tag) + '</i>' : '') + '</span>' +
-          '<span class="path-acts">' + (p.start ? ln(p.start.u, p.start.t || 'Start the course ›', '') + ln(p.u, 'Course page', 'ghost') : ln(p.u, 'Open ›', '')) + '</span></div></li>'; }).join('') + '</ol>';
+          '<span class="path-acts">' + (p.start ? ln(p.start.u, p.start.t || 'Start the course ›', '') + ln(p.u, 'Course page', 'ghost') : ln(p.u, p.open || 'Open ›', '')) + '</span></div></li>'; }).join('') + '</ol>';
     var M = D.mission;
     if (M) {
       var done = S.ms || {};
