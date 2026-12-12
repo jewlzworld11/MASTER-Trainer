@@ -1,0 +1,34 @@
+/* Semester 1 Refresher · leather and gold, same family as the trainers (ct.css + study-skin + cc-skin) */
+html.cc body { color: var(--cc-text, #f6eedf); }
+.rf-hero { padding-top: 26px; }
+.rf-hero h1 { font-family: var(--cc-head, 'Cinzel', Georgia, serif); font-style: normal; letter-spacing: .02em; text-shadow: none; }
+.rf-hero h1 span { color: #f0c75e; }
+.rf-meta { margin: 12px 0 0; color: var(--cc-muted, #cbb99b); font-size: 16px; }
+.rf-meta code { font-size: 14px; }
+.rf-chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 10px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+.rf-chip { all: unset; box-sizing: border-box; cursor: pointer; flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 8px; border-radius: 22px; border: 1.5px solid var(--cc-line, #4a3820); background: rgba(23,17,12,.86); color: var(--cc-text, #f6eedf); font: 600 15px/1 var(--cc-ui, system-ui); }
+.rf-chip .n { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--cc-line, #4a3820); font: 700 14px/1 var(--mono); }
+.rf-chip.on { border-color: #f0c75e; box-shadow: 0 0 0 1px #f0c75e inset; }
+.rf-chip.done .n { background: #f0c75e; color: #17110c; }
+.rf-chip:focus-visible { outline: 2px solid #f0c75e; outline-offset: 2px; }
+.rf-block { background: rgba(23,17,12,.9); border-color: color-mix(in srgb, var(--c) 70%, #f0c75e); margin-top: 10px; }
+.rf-block > h3 { font-family: var(--cc-head, 'Cinzel', Georgia, serif); color: #f0c75e; }
+.rf-step .tag { display: inline-block; margin-bottom: 8px; font: 700 12px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cc-muted, #cbb99b); }
+.rf-step h3 { margin: 0 0 8px; font: 700 20px/1.25 var(--cc-head, Georgia, serif); color: var(--cc-text, #f6eedf); text-transform: none; letter-spacing: 0; }
+.rf-why { margin: 0 0 12px; }
+.rf-chunk { border-left: 3px solid color-mix(in srgb, var(--c) 60%, #f0c75e); padding: 2px 0 2px 12px; margin: 10px 0; }
+.rf-chunk h4 { margin: 0 0 4px; font: 700 16px/1.3 var(--cc-ui, system-ui); color: #f0c75e; }
+.rf-chunk p { margin: 0 0 4px; }
+.rf-ex { color: var(--cc-muted, #cbb99b); font-size: 15px; }
+.rf-field { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: rgba(240,199,94,.08); border: 1px solid rgba(240,199,94,.35); }
+.rf-step .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.rf-step .btn, .rf-pending a.btn { min-height: 48px; }
+.rf-block .qcard { background: rgba(12,9,7,.7); }
+.rf-block .opt { min-height: 48px; }
+.rf-all { margin-top: 18px; }
+.rf-pending a { color: #f0c75e; }
+@media (max-width: 700px) { .rf-hero h1 { font-size: clamp(32px, 11vw, 48px); } .rf-step .actions .btn { flex: 1 1 100%; justify-content: center; } }
+.rf-hero { background: rgba(12,9,7,.78); border: 1px solid var(--cc-line, #4a3820); border-radius: 16px; padding: 22px 18px 18px; margin-top: 14px; }
+#cmap.sec-h { background: rgba(12,9,7,.78); border-radius: 12px; padding: 10px 14px; margin-top: 18px; }
+#cmap.sec-h h2 { color: #f6eedf; } #cmap.sec-h h2 em { color: #f0c75e; text-shadow: none; }
+.rf-block .qcard .kind { white-space: normal; line-height: 1.4; display: block; }
