@@ -43,6 +43,11 @@ body.phone #stage video{top:8.789%;height:80.566%;-webkit-mask-image:url(media/l
    without dark side bars. The real desk photo sits on top with soft edges that melt into it. */
 #stage #wide{left:-36.523%;right:auto;width:173.047%;top:-31.029%;bottom:auto;height:131.029%;max-width:none;max-height:none;opacity:0;transition:opacity .3s}
 body.phone #stage #wide{display:none}
+/* phones: when the picture is a little narrower than the screen (short screens with browser bars showing), the room continues
+   on each side as a mirror of the picture's own edge, so there are never empty bands. Not tappable, desktop never shows it. */
+#stage img.mir{display:none;pointer-events:none;width:100%;max-width:none}
+body.phone #stage img.mir{display:block;transform:scaleX(-1)}
+#stage #mirL{left:-100%;right:auto}#stage #mirR{left:100%;right:auto}
 body.wideok #stage #wide{opacity:1}
 body.wideok:not(.phone) #still{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent)}
 body.wideok:not(.phone) #stage video{-webkit-mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:url(media/loop-mask-desk.png),linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-composite:source-in;mask-composite:intersect}
@@ -69,6 +74,8 @@ body.phone #tags{display:none}
 #brand{top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));padding:10px 14px;border-radius:12px;background:rgba(8,6,10,.62);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 #brand b{display:block;font:700 16px Cinzel,serif;letter-spacing:.16em;color:var(--gold)}
 #brand small{display:block;margin-top:5px;color:var(--dim);font-size:12.5px}
+/* phone: the two buttons sit under the title panel, so they never cover the sign at the top right */
+body.phone #actions{top:calc(max(12px,env(safe-area-inset-top)) + 62px);left:max(12px,env(safe-area-inset-left));right:auto;justify-content:flex-start}
 .meter{height:5px;border-radius:3px;background:rgba(255,255,255,.14);margin-top:6px;overflow:hidden;width:200px}
 .meter i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--cyan))}
 #actions{top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:60vw}
@@ -299,6 +306,7 @@ body.reading #notes,body.reading #tags{opacity:0;pointer-events:none}
 </head>
 <body>
 <div id="view"><div id="ambient" aria-hidden="true"></div><div id="stage">
+  <img id="mirL" class="mir" alt="" aria-hidden="true"><img id="mirR" class="mir" alt="" aria-hidden="true">
   <img id="wide" alt="" aria-hidden="true" decoding="async"><img id="still" src="media/desk.jpg" alt="A night study above the city: a half human, half AI brain floats inside a gold ring over a glowing FDE chip set in a circuit-board desk, with six books plugged into dock stations: Semester 1 to Semester 5 and Business. A neon sign reads AI is the future.">
   <video id="loop" muted loop playsinline preload="none" poster="media/desk.jpg" aria-hidden="true" src="media/desk-loop5.mp4"></video>
   <svg id="glowP" class="phoneonly" viewBox="0 0 720 1589" preserveAspectRatio="none" aria-hidden="true">
@@ -538,8 +546,11 @@ function allDues() {
     return { ...x, note: x.n || '', o, n, nEnd, done: !!DONE[x.id] };
   });
 }
-/* open = not done and not long past (2 days of grace for anything you forgot to tick) */
-const isOpen = x => !x.done && (x.nodate || x.nEnd >= -2);
+/* the class's semester is over (uses the 'ends' date in jw-config.js) */
+const semOver = x => { const k = x.o && x.o.cls, sm = k && (CFG.semesters || []).find(m => m.id === k.semester); return !!(sm && sm.ends && daysTo(sm.ends) < 0); };
+/* Deadlines from the list drop off by themselves once their date passes or their semester ends (even a 'TBA' one).
+   Tasks you add yourself keep a 2-day grace so a forgotten one doesn't vanish. Done ones always leave. */
+const isOpen = x => !x.done && (x.nodate || (x.mine ? x.nEnd >= -2 : x.nEnd >= 0 && !semOver(x)));
 const byDate = (a, b) => (a.nodate ? 1e9 : a.n) - (b.nodate ? 1e9 : b.n) || String(a.t).localeCompare(b.t);
 function whenText(x, long) {
   if (x.nodate) return 'No date yet';
@@ -563,7 +574,7 @@ const NOTE_SLOTS = {
 let notesPhone = null;
 function noteHTML(x, slot, i, IWx, IHx) {
   const [px, py] = PAPERS[i % PAPERS.length], hot = !x.nodate && x.n <= 1;
-  return '<button type="button" class="note' + (hot ? ' hot' : '') + '" data-due="' + esc(x.id) + '" style="left:' + (slot[0] / IWx * 100) + '%;top:' + (slot[1] / IHx * 100) + '%;--r:' + slot[2] + 'deg;--k:' + esc(x.o.color) + ';--p1:' + px + ';--p2:' + py + '" aria-label="' + esc(x.t + ', ' + x.o.name + ', due ' + whenText(x, true)) + '">' +
+  return '<button type="button" class="note' + (hot ? ' hot' : '') + '" data-due="' + esc(x.id) + '" data-slot="' + slot.join(',') + '" style="left:' + (slot[0] / IWx * 100) + '%;top:' + (slot[1] / IHx * 100) + '%;--r:' + slot[2] + 'deg;--k:' + esc(x.o.color) + ';--p1:' + px + ';--p2:' + py + '" aria-label="' + esc(x.t + ', ' + x.o.name + ', due ' + whenText(x, true)) + '">' +
     '<span class="nd">' + esc(whenText(x)) + '</span><span class="nt">' + esc(x.t) + '</span><span class="nc"><i></i>' + esc(x.o.name) + '</span></button>';
 }
 function renderNotes() {
@@ -578,29 +589,64 @@ function renderNotes() {
   const week = open.filter(x => !x.nodate && x.n <= 7).length;
   let html = pick.map((x, i) => noteHTML(x, slots[i], i, W, H)).join('');
   const ps = slots[slots.length - 1];
-  html += '<button type="button" class="note pad" data-board="1" style="left:' + (ps[0] / W * 100) + '%;top:' + (ps[1] / H * 100) + '%;--r:' + ps[2] + 'deg" aria-label="All deadlines: ' + open.length + ' open, ' + week + ' this week">' +
+  html += '<button type="button" class="note pad" data-board="1" data-slot="' + ps.join(',') + '" style="left:' + (ps[0] / W * 100) + '%;top:' + (ps[1] / H * 100) + '%;--r:' + ps[2] + 'deg" aria-label="All deadlines: ' + open.length + ' open, ' + week + ' this week">' +
     '<span class="nd">' + (week ? week + ' due this week' : 'All clear this week') + '</span><span class="nt">All deadlines</span><span class="lines"></span><span class="nc">' + open.length + ' open · tap to see all ›</span></button>';
   box.innerHTML = html;
   placeNotes();
 }
-/* keep every sticky note fully visible: never under the JEWLZ WORLD panel or the top buttons
-   (short or narrow screens crop the top of the picture), and on phones never under the search bar */
-function placeNotes() {
-  const nb = $('#notes'), sb = $('#search'); if (!nb || !sb) return;
-  nb.style.setProperty('--nshift', '0px');
-  const notes = [...nb.querySelectorAll('.note')]; notes.forEach(n => { n.style.marginTop = '0px'; });
-  const blocks = ['#brand', '#actions'].map(q => $(q)).filter(Boolean).map(el => el.getBoundingClientRect());
-  let push = 0;
-  notes.forEach(n => {
-    const r = n.getBoundingClientRect();
-    blocks.forEach(b => { if (r.left < b.right && r.right > b.left && r.top < b.bottom + 6) push = Math.max(push, b.bottom + 8 - r.top); });
+/* Sticky notes never cover anything tappable. Each note tries its own spot on the picture first. If that spot would sit on a
+   book, the brain, the chip, a button, the search bar or another note, it slides to the nearest free spot on screen.
+   If nothing is free (a very small window), that note hides instead of covering something. Runs on every resize and rotation. */
+function noteObstacles() {
+  const phone = document.body.classList.contains('phone'), svg = document.getElementById(phone ? 'hotP' : 'hot'), out = [];
+  if (svg) svg.querySelectorAll('.hs').forEach(el => {
+    if (el.tagName.toLowerCase() === 'path') (el.getAttribute('d').match(/M[^M]+/g) || []).forEach(d => {
+      const p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); p.setAttribute('d', d); svg.appendChild(p);
+      out.push(p.getBoundingClientRect()); p.remove();
+    });
+    else out.push(el.getBoundingClientRect());
   });
-  /* move the whole column together so the notes keep their spacing */
-  if (push > 0) notes.forEach(n => { n.style.marginTop = Math.ceil(push) + 'px'; });
-  if (!document.body.classList.contains('phone')) return;
-  let low = 0; notes.forEach(n => { low = Math.max(low, n.getBoundingClientRect().bottom); });
-  const over = low - (sb.getBoundingClientRect().top - 12);
-  if (over > 0) nb.style.setProperty('--nshift', (-Math.ceil(over)) + 'px');
+  ['#brand', '#actions', '#search', '#hint'].forEach(q => { const e = $(q); if (e && !e.hidden) { const r = e.getBoundingClientRect(); if (r.width > 0) out.push(r); } });
+  return out;
+}
+function placeNotes() {
+  const nb = $('#notes'); if (!nb) return;
+  const notes = [...nb.querySelectorAll('.note')]; if (!notes.length) return;
+  nb.style.setProperty('--nshift', '0px');
+  const box = nb.getBoundingClientRect(), k = box.width / (document.body.classList.contains('phone') ? LAY.phone.w : LAY.desk.w);
+  const vw = innerWidth, vh = innerHeight, M = 5, obst = noteObstacles();
+  /* the neon sign on the phone picture isn't tappable, but a note over it hides it, so keep that clear too (picture units) */
+  if (document.body.classList.contains('phone')) obst.push({ left: box.left + 530 * k, right: box.left + 700 * k, top: box.top + 40 * k, bottom: box.top + 222 * k });
+  /* the box a tilted note really covers (it hangs from its top middle), plus the tape above and the pad's lip below */
+  const area = (x, y, w, h, deg) => {
+    const r = deg * Math.PI / 180, c = Math.cos(r), s = Math.sin(r), px = x + w / 2, xs = [], ys = [];
+    [[-w / 2, -h * .06], [w / 2, -h * .06], [w / 2, h * 1.04], [-w / 2, h * 1.04]].forEach(([dx, dy]) => { xs.push(px + dx * c - dy * s); ys.push(y + dx * s + dy * c); });
+    return { l: Math.min(...xs) - M, r: Math.max(...xs) + M, t: Math.min(...ys) - M, b: Math.max(...ys) + M };
+  };
+  const hit = (a, b) => a.l < b.right && a.r > b.left && a.t < b.bottom && a.b > b.top;
+  const placed = [];
+  notes.forEach(n => {
+    n.style.visibility = ''; n.style.pointerEvents = '';
+    const [sx, sy, deg] = n.dataset.slot.split(',').map(Number);
+    const bx = box.left + sx * k, by = box.top + sy * k;
+    let best = null, w = 0, h = 0;
+    /* full size first; if the screen is too crowded, shrink the note a step at a time (down to about 60%) before giving up */
+    for (const sc of [1, .88, .78, .68, .6]) {
+      n.style.fontSize = sc === 1 ? '' : 'calc(var(--nf, 12px) * ' + sc + ')';
+      w = n.offsetWidth; h = n.offsetHeight;
+      const ok = (x, y) => { const a = area(x, y, w, h, deg); return a.l >= 2 && a.r <= vw - 2 && a.t >= 2 && a.b <= vh - 2 && !obst.some(o => hit(a, o)) && !placed.some(o => hit(a, o)); };
+      if (ok(bx, by)) { best = [bx, by]; break; }
+      let d2 = Infinity;
+      for (let y = 4; y < vh - 20; y += 8) for (let x = 4; x < vw - 20; x += 8) {
+        const d = (x - bx) * (x - bx) + (y - by) * (y - by);
+        if (d < d2 && ok(x, y)) { d2 = d; best = [x, y]; }
+      }
+      if (best) break;
+    }
+    if (!best) { n.style.visibility = 'hidden'; n.style.pointerEvents = 'none'; return; }
+    n.style.left = (best[0] - box.left) + 'px'; n.style.top = (best[1] - box.top) + 'px'; n.style.marginTop = '0px';
+    const a = area(best[0], best[1], w, h, deg); placed.push({ left: a.l, right: a.r, top: a.t, bottom: a.b });
+  });
 }
 if (document.fonts) document.fonts.ready.then(() => placeNotes());
 $('#notes').addEventListener('click', e => {
@@ -1017,6 +1063,8 @@ const VIS_H = 1318, BOTTOM_Y = 1008, WIDE_X = 748 * .75, WIDE_W = 1536 + 2 * 748
 const LAY = { desk: { w: 1536, h: 1020, img: 'media/desk.jpg', focus: [768, 473] }, phone: { w: 720, h: 1589, img: 'media/desk-phone.jpg', focus: [360, 790] } };
 let IW = 1536, IH = 1020, PHONE = false; let S = 1, ox = 0, oy = 0, tiltX = 0, tiltY = 0, raf = 0;
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* phone picture (720 x 1589 units): the neon sign starts near y 50, the lower books end near y 1380; the search bar needs PH_BAR px at the bottom */
+const PH_TOP = 50, PH_BOTTOM = 1380, PH_BAR = 70, PH_EDGE = 8;
 function fit() {
   const vw = innerWidth, vh = innerHeight, portrait = vh / vw > 1.05;
   /* phones get the vertical desk; computers get the wide desk */
@@ -1032,6 +1080,18 @@ function fit() {
   /* computers: pull back to the whole room, from the circuit ceiling light down to the front of the desk, with the
      keyboard just above the search bar. Ultrawide screens fill edge to edge and trim some ceiling instead. */
   if (!PHONE) S = Math.max(vh / VIS_H, vw / (WIDE_W - 4));
+  /* phones: the whole span from the top of the neon sign to the bottom of the lower books must fit on screen, with the
+     bottom books clear of the search bar. Short screens (browser bars showing) shrink the picture a little instead of
+     cropping the sign or the books; the blurred ambient picture fills the thin side gaps. */
+  let phoneTop = null;
+  if (PHONE) {
+    $('#mirL').src = $('#mirR').src = L.img;
+    const need = PH_BOTTOM - PH_TOP, room = vh - PH_BAR - PH_EDGE;
+    S = Math.max(Math.min(S, room / need), vw / IW * .72);
+    const lo = Math.max(PH_EDGE - PH_TOP * S, vh - IH * S), hi = Math.min(vh - PH_BAR - PH_BOTTOM * S, 0);
+    const mid = (vh - IH * S) / 2 + (IH / 2 - L.focus[1]) * S;
+    phoneTop = lo > hi ? (lo + hi) / 2 : Math.max(lo, Math.min(hi, mid));
+  }
   const st = $('#stage'); st.style.width = IW * S + 'px'; st.style.height = IH * S + 'px';
   const ext = PHONE ? 0 : WIDE_X * S;   /* extra room on each side, in screen px */
   if (!PHONE && !$('#wide').getAttribute('src')) {
@@ -1040,7 +1100,7 @@ function fit() {
   const mx = Math.max(0, (IW * S + 2 * ext - vw) / 2), my = Math.max(0, (IH * S - vh) / 2), cl = (v, m) => Math.max(-m, Math.min(m, v));
   /* desk: the bottom of the view lands at the front edge of the desk (layout y ~1008), so the keyboard clears the search bar */
   const fy = PHONE ? L.focus[1] : Math.max(CEIL_Y + vh / S / 2, BOTTOM_Y - vh / S / 2);
-  ox = cl((IW / 2 - L.focus[0]) * S, mx); oy = PHONE ? cl((IH / 2 - fy) * S, my) : (IH / 2 - fy) * S;
+  ox = cl((IW / 2 - L.focus[0]) * S, mx); oy = PHONE ? phoneTop - vh / 2 + IH * S / 2 : (IH / 2 - fy) * S;
   apply(); placeTags();
   const nb = $('#notes'); if (nb) nb.style.setProperty('--nf', (S * (PHONE ? 11.6 : 11.4)).toFixed(2) + 'px');
   if (notesPhone !== PHONE) renderNotes(); else placeNotes();
