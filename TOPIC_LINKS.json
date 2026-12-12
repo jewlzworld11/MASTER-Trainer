@@ -6447,6 +6447,1979 @@
      "verified": "2026-12-12"
     }
    ]
+  },
+  "cts1145.whatiscloud": {
+   "title": "What the cloud means",
+   "recap": {
+    "p": "Cloud computing is renting computing power over the internet and getting more or less of it on request, paying for what you use. NIST describes it with five characteristics, three service models and four deployment models.",
+    "ex": "own the machine, fixed size, fixed cost -> not cloud\nrented, resizable in minutes, pay for use -> cloud"
+   },
+   "options": [
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.fivechars": {
+   "title": "The five essential characteristics",
+   "recap": {
+    "p": "On-demand self-service, broad network access, resource pooling, rapid elasticity and measured service. Together they mean you can get capacity yourself, from anywhere, shared with others, that grows and shrinks quickly, and is metered.",
+    "ex": "need 10x capacity for a sale -> rapid elasticity\nbill by hour of use -> measured service"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 36,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Concepts",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=530s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 530
+     },
+     "timestamp": "08:50",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    }
+   ]
+  },
+  "cts1145.iaaspaassaas": {
+   "title": "IaaS, PaaS and SaaS",
+   "recap": {
+    "p": "IaaS rents you raw servers, storage and networks (you manage the most). PaaS gives you a platform to run your code (the provider manages the servers). SaaS is a finished application you just use (the provider manages almost everything).",
+    "ex": "virtual server -> IaaS\napp hosting platform -> PaaS\nhosted email -> SaaS"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 4,
+     "title": "SaaS Explained: the IaaS, PaaS and SaaS stack on the lightboard",
+     "link": "https://www.youtube.com/watch?v=20QUNgFIrK0&t=94s",
+     "yt": {
+      "id": "20QUNgFIrK0",
+      "start": 94
+     },
+     "timestamp": "1:34",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "PaaS vs IaaS vs SaaS: what's the difference?",
+     "link": "https://cloud.google.com/learn/paas-vs-iaas-vs-saas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.deploymodels": {
+   "title": "Public, private, hybrid and community clouds",
+   "recap": {
+    "p": "Public cloud is shared infrastructure run by a provider. Private cloud is for one organization. Hybrid mixes private and public. Community cloud is shared by a group with common needs.",
+    "ex": "regulated records stay private; the public website runs in public cloud -> hybrid"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "SP 800-145, The NIST Definition of Cloud Computing",
+     "link": "https://csrc.nist.gov/pubs/sp/800/145/final",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 36,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Concepts",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=530s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 530
+     },
+     "timestamp": "08:50",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vmcontainers": {
+   "title": "Virtual machines and containers",
+   "recap": {
+    "p": "A virtual machine is a whole pretend computer with its own operating system. A container packages an app and its needs but shares the host's operating system, so it is smaller and starts faster.",
+    "ex": "VM: heavy, strong separation\ncontainer: light, fast to start"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 8,
+     "title": "Containers vs VMs: What's the difference?",
+     "link": "https://www.youtube.com/watch?v=cjXI-yxqGTI",
+     "yt": {
+      "id": "cjXI-yxqGTI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "Docker",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is a container?",
+     "link": "https://docs.docker.com/learn/content/what-is-a-container/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is virtualization?",
+     "link": "https://aws.amazon.com/what-is/virtualization/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.benefitscosts": {
+   "title": "Benefits and costs of the cloud",
+   "recap": {
+    "p": "Benefits: fast start, scale up and down, pay for use, global reach, less hardware work. Costs and risks: bills that grow when unwatched, skills to learn, lock-in, rules about where data may live.",
+    "ex": "benefit: launch in a day\nrisk: forgotten test servers keep billing"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 4,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: The Benefits of Cloud",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5001s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5001
+     },
+     "timestamp": "1:23:21",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cost optimization pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html",
+     "section": "expenditure-and-usage-awareness",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Azure Well-Architected Framework",
+     "link": "https://learn.microsoft.com/en-us/azure/well-architected/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.capextco": {
+   "title": "CapEx, OpEx and total cost of ownership",
+   "recap": {
+    "p": "CapEx is a big up-front purchase of something long-lived. OpEx is paying as you go. Total cost of ownership counts every cost over the whole life, including power, space, staff time and replacement.",
+    "ex": "TCO = purchase + running costs + staff time over N months"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cost optimization pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html",
+     "section": "expenditure-and-usage-awareness",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Pricing overview (pay as you go, savings, calculator)",
+     "link": "https://aws.amazon.com/pricing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.pricing": {
+   "title": "Pricing models and billing basics",
+   "recap": {
+    "p": "Most cloud services bill by use: compute by time, storage by amount, data leaving the provider by volume. Discounts exist for commitments. Set a budget alert before creating anything that bills.",
+    "ex": "monthly bill = compute hours x rate + storage GB x rate + data out GB x rate"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 55,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Billing, Pricing and Support",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=42476s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 42476
+     },
+     "timestamp": "11:47:56",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Pricing overview (pay as you go, savings, calculator)",
+     "link": "https://aws.amazon.com/pricing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "AWS Free Tier (read the current terms)",
+     "link": "https://aws.amazon.com/free/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.migration": {
+   "title": "Migration: why, how and risks",
+   "recap": {
+    "p": "Moving to the cloud starts with an inventory, then a plan in a sensible order. Two risks to check every time: rules about data (compliance) and delays between users and the data (latency).",
+    "ex": "inventory -> sort -> pilot move -> measure -> next batch"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 5,
+     "title": "What is Cloud Migration?",
+     "link": "https://www.youtube.com/watch?v=yWByEVB0VJE",
+     "yt": {
+      "id": "yWByEVB0VJE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is cloud migration?",
+     "link": "https://aws.amazon.com/what-is/cloud-migration/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Cloud Adoption Framework: migration readiness and discovery",
+     "link": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.sevenrs": {
+   "title": "The 7 Rs of migration",
+   "recap": {
+    "p": "Retain, retire, rehost, relocate, repurchase, replatform and refactor. Each system gets one of them. Cheap safe moves go first.",
+    "ex": "unused system -> retire\nemail server -> repurchase (SaaS)"
+   },
+   "options": [
+    {
+     "src": "AWS Prescriptive Guidance",
+     "type": "reading",
+     "mins": 12,
+     "title": "About the migration strategies (7 Rs)",
+     "link": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html#rehost",
+     "section": "rehost",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 5,
+     "title": "What is Cloud Migration?",
+     "link": "https://www.youtube.com/watch?v=yWByEVB0VJE",
+     "yt": {
+      "id": "yWByEVB0VJE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.drplan": {
+   "title": "Business continuity and disaster recovery",
+   "recap": {
+    "p": "RTO is how long you can be down, RPO is how much data you can lose. The cheapest-to-fastest patterns are backup and restore, pilot light, warm standby and multi-site active/active. Test your restores.",
+    "ex": "RPO 1 hour -> back up at least hourly"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 10,
+     "title": "Disaster Recovery vs. Backup: What's the difference?",
+     "link": "https://www.youtube.com/watch?v=07EHsPuKXc0",
+     "yt": {
+      "id": "07EHsPuKXc0",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS Whitepaper",
+     "type": "reading",
+     "mins": 15,
+     "title": "Disaster recovery options in the cloud",
+     "link": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html#backup-and-restore",
+     "section": "backup-and-restore",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Architecture strategies for disaster recovery",
+     "link": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/disaster-recovery",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.lockin": {
+   "title": "Vendor lock-in and exit plans",
+   "recap": {
+    "p": "Lock-in means leaving would cost too much. It is a trade-off to accept on purpose. Keep data in open formats, keep provider-specific code in one place, and write an exit plan with steps, time and cost.",
+    "ex": "nightly export to CSV or JSON + one module for provider calls"
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Embracing risk",
+     "link": "https://sre.google/sre-book/embracing-risk/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Reliability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: TCO and Migration",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=41662s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 41662
+     },
+     "timestamp": "11:34:22",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.proposal": {
+   "title": "Writing a one-page migration proposal",
+   "recap": {
+    "p": "Lead with the recommendation. Then why, cost range, main risk with your plan, timeline and the decision you need. One page, plain words.",
+    "ex": "Recommendation / Why / Cost / Risk / Timeline / Decision needed"
+   },
+   "options": [
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "The framework overview (all pillars)",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Cloud Adoption Framework: migration readiness and discovery",
+     "link": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/migration/readiness-discovery-inventory",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vendors": {
+   "title": "Who the big vendors are",
+   "recap": {
+    "p": "The three largest general providers are Amazon Web Services, Microsoft Azure and Google Cloud. All offer compute, storage, networking, databases and AI. Choose on fit, price, skills and rules, not on a single feature.",
+    "ex": "same need, three names: virtual server = EC2 / Azure VM / Compute Engine"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: AWS Global Infrastructure",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5214s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5214
+     },
+     "timestamp": "1:26:54",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.coreservices": {
+   "title": "Compute, storage, networking and databases",
+   "recap": {
+    "p": "Four building blocks: compute runs code, storage keeps files and data, networking connects things safely, databases organize data for queries. Serverless runs code without you managing servers.",
+    "ex": "web app = compute + database + storage for images + network rules"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon EC2?",
+     "link": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon S3?",
+     "link": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 52,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Compute",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=15629s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 15629
+     },
+     "timestamp": "4:20:29",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 41,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Storage",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=18736s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 18736
+     },
+     "timestamp": "5:12:16",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.regionsazs": {
+   "title": "Regions and availability zones",
+   "recap": {
+    "p": "A region is a geographic area with several isolated availability zones. Run across two or more zones to survive one location failing. Choose a region for distance, rules and service availability.",
+    "ex": "Miami customers -> a nearby region, app in two zones"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: AWS Global Infrastructure",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5214s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5214
+     },
+     "timestamp": "1:26:54",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Global infrastructure (regions, zones, edge)",
+     "link": "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "Global locations: regions and zones",
+     "link": "https://cloud.google.com/about/locations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.choosevendor": {
+   "title": "Choosing a vendor",
+   "recap": {
+    "p": "Compare vendors in a table of the things that matter to this client: price for their workload, services they need, skills on the team, compliance, support and exit cost. Write the reasons down.",
+    "ex": "score 1-5 per criterion, then discuss the biggest gaps"
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Shared responsibility in the cloud (Azure)",
+     "link": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.supportbilling": {
+   "title": "Support plans and billing tools",
+   "recap": {
+    "p": "Providers sell support plans with different response times and prices, and give billing tools: cost explorers, budgets and alerts. Read the current plan page before recommending one.",
+    "ex": "budget alert at 80% of the monthly limit"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Compare AWS Support plans (check the current page)",
+     "link": "https://aws.amazon.com/premiumsupport/plans/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Analyzing costs with AWS Cost Explorer",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/ce-what-is.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overview of Microsoft Cost Management",
+     "link": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.slas": {
+   "title": "SLAs: what an uptime promise means",
+   "recap": {
+    "p": "An SLA is the provider's written uptime promise for one service and the credit you get if it misses. 99.9% allows about 44 minutes of downtime a month. Read the exclusions and design for failures yourself.",
+    "ex": "downtime allowed = (100% - promise) x minutes in the month"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is an SLA?",
+     "link": "https://aws.amazon.com/what-is/sla/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Amazon Compute Service Level Agreement",
+     "link": "https://aws.amazon.com/compute/sla/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 20,
+     "title": "Service level objectives",
+     "link": "https://sre.google/sre-book/service-level-objectives/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "Google Cloud Platform Service Level Agreements",
+     "link": "https://cloud.google.com/terms/sla",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.aiservices": {
+   "title": "AI services in the cloud",
+   "recap": {
+    "p": "Three ways to get AI from a cloud: call a hosted model through a managed service, build and host your own, or use SaaS with AI built in. Ask about data handling, cost per use and region first.",
+    "ex": "managed model API + secrets manager for the key + budget alert"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon Bedrock?",
+     "link": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Foundry Models sold directly by Azure",
+     "link": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 42,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: ML and AI and Big Data",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=37870s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 37870
+     },
+     "timestamp": "10:31:10",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.sharedresp": {
+   "title": "The shared responsibility model",
+   "recap": {
+    "p": "The provider secures the cloud itself (buildings, hardware, core services). You secure what you put in it (accounts, settings, data). The line moves with the service model.",
+    "ex": "provider: data center locks; you: who can open the storage bucket"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 19,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Shared Responsibility Model",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=14492s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 14492
+     },
+     "timestamp": "4:01:32",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Shared Responsibility Model",
+     "link": "https://aws.amazon.com/compliance/shared-responsibility-model/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 12,
+     "title": "Shared responsibility in the cloud (Azure)",
+     "link": "https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.iam": {
+   "title": "Identity and least privilege",
+   "recap": {
+    "p": "Give each person or program only the permissions it needs. Turn on multi-factor authentication, do not use the root account for daily work, and prefer roles over long-lived keys.",
+    "ex": "allow: read one bucket; deny everything else"
+   },
+   "options": [
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 45,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Identity",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=28860s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 28860
+     },
+     "timestamp": "8:01:00",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Grant least privilege",
+     "link": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege",
+     "section": "grant-least-privilege",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Require MFA",
+     "link": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#enable-mfa-for-privileged-users",
+     "section": "enable-mfa-for-privileged-users",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.secretsmgmt": {
+   "title": "Secrets and keys: never in code",
+   "recap": {
+    "p": "A secret is a password, key or token. Keep it in a secrets service or environment setting, never in code or Git. If one leaks, rotate it (make a new one and disable the old).",
+    "ex": "key = read from environment variable, not typed into the file"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Secrets Manager?",
+     "link": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "The Twelve-Factor App",
+     "type": "reading",
+     "mins": 5,
+     "title": "III. Config: store config in the environment",
+     "link": "https://12factor.net/config",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "OWASP",
+     "type": "reading",
+     "mins": 8,
+     "title": "Secrets Management Cheat Sheet: automate secrets management",
+     "link": "https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html#24-automate-secrets-management",
+     "section": "24-automate-secrets-management",
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.compliance": {
+   "title": "Compliance and data protection basics",
+   "recap": {
+    "p": "Compliance means following rules about data, such as privacy laws or industry standards. Basics: know what data you hold, collect less, encrypt it, limit access, log access and have a breach plan. Providers publish compliance reports you can request.",
+    "ex": "list data types -> rule that applies -> control that proves it"
+   },
+   "options": [
+    {
+     "src": "US Federal Trade Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Cloud compliance programs",
+     "link": "https://aws.amazon.com/compliance/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "AWS Artifact (compliance reports on demand)",
+     "link": "https://aws.amazon.com/artifact/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.datacenter": {
+   "title": "Data center parts and design",
+   "recap": {
+    "p": "A data center holds servers, storage and network gear, with power (grid, batteries, generators), cooling, security and monitoring. Design aims for no single point of failure.",
+    "ex": "two power feeds + two network paths + backup generator"
+   },
+   "options": [
+    {
+     "src": "Google Cloud Tech",
+     "type": "video",
+     "mins": 2,
+     "title": "What is a Data Center? (opens at 'What Exactly is a Data Center?')",
+     "link": "https://www.youtube.com/watch?v=Amow8BJm5Go&t=38s",
+     "yt": {
+      "id": "Amow8BJm5Go",
+      "start": 38
+     },
+     "timestamp": "0:38",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Global infrastructure (regions, zones, edge)",
+     "link": "https://aws.amazon.com/about-aws/global-infrastructure/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 15,
+     "title": "Reliability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.powercooling": {
+   "title": "Power, cooling and the energy cost of AI",
+   "recap": {
+    "p": "Computers turn nearly all power into heat, so cooling is a major cost. PUE is total facility energy divided by computing energy; closer to 1.0 is better. AI hardware raises power and cooling needs.",
+    "ex": "PUE = 1,300 kWh / 1,000 kWh = 1.3"
+   },
+   "options": [
+    {
+     "src": "International Energy Agency",
+     "type": "reading",
+     "mins": 15,
+     "title": "Energy and AI (data centre electricity demand)",
+     "link": "https://www.iea.org/reports/energy-and-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Sustainable cloud computing",
+     "link": "https://aws.amazon.com/sustainability/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "Sustainability pillar",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/sustainability.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 6,
+     "title": "Carbon free energy for Google Cloud regions",
+     "link": "https://cloud.google.com/sustainability/region-carbon",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.vnet": {
+   "title": "Virtual networking and storage",
+   "recap": {
+    "p": "A virtual private cloud is your own private network section with subnets, route tables and firewalls (security groups). Storage comes as block (disks), file (shared folders) and object (buckets).",
+    "ex": "public subnet: web server; private subnet: database"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon VPC?",
+     "link": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 22,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Networking",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=23311s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 23311
+     },
+     "timestamp": "6:28:31",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 41,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Storage",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=18736s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 18736
+     },
+     "timestamp": "5:12:16",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 7,
+     "title": "What is cloud storage?",
+     "link": "https://aws.amazon.com/what-is/cloud-storage/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.dnslb": {
+   "title": "DNS and load balancers",
+   "recap": {
+    "p": "DNS turns names into IP addresses. A load balancer spreads requests across healthy servers and stops sending to failed ones. Lower the DNS TTL before a move.",
+    "ex": "name -> DNS -> load balancer -> server 1 / server 2"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 8,
+     "title": "What is a Load Balancer?",
+     "link": "https://www.youtube.com/watch?v=sCR3SAVdyCc",
+     "yt": {
+      "id": "sCR3SAVdyCc",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon Route 53?",
+     "link": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Elastic Load Balancing?",
+     "link": "https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Azure Load Balancer?",
+     "link": "https://learn.microsoft.com/en-us/azure/load-balancer/load-balancer-overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.haautoscale": {
+   "title": "High availability and auto-scaling",
+   "recap": {
+    "p": "High availability means no single point of failure, usually servers in two zones behind a load balancer. Auto-scaling adds and removes servers by rule; set a minimum and a maximum.",
+    "ex": "min 2 servers, max 12, add one when CPU stays above 60%"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is high availability?",
+     "link": "https://aws.amazon.com/what-is/high-availability/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon EC2 Auto Scaling?",
+     "link": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 10,
+     "title": "Azure Virtual Machine Scale Sets overview",
+     "link": "https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 23,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Cloud Architecture",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=7930s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 7930
+     },
+     "timestamp": "2:12:10",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.serverless": {
+   "title": "Serverless",
+   "recap": {
+    "p": "Serverless runs your small functions only when triggered and bills for run time. Great for light, bursty work; watch time limits and cold starts.",
+    "ex": "form submitted -> function runs -> answer returned -> function stops"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 7,
+     "title": "What is Serverless?",
+     "link": "https://www.youtube.com/watch?v=vxJobGtqKVM",
+     "yt": {
+      "id": "vxJobGtqKVM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Lambda?",
+     "link": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is serverless computing?",
+     "link": "https://aws.amazon.com/what-is/serverless-computing/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 8,
+     "title": "Azure Functions overview",
+     "link": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.monitoring": {
+   "title": "Monitoring, scripting, ITIL and troubleshooting",
+   "recap": {
+    "p": "Monitoring collects metrics, logs and alarms so you hear about problems first. Scripts and configuration tools make routine work repeatable. A troubleshooting routine: define the problem, check what changed, test one thing at a time, document.",
+    "ex": "alarm: error rate above 5% for 5 minutes -> notify on-call"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is Amazon CloudWatch?",
+     "link": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 25,
+     "title": "Monitoring distributed systems",
+     "link": "https://sre.google/sre-book/monitoring-distributed-systems/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 14,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: Logging",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=37037s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 37037
+     },
+     "timestamp": "10:17:17",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.devopsiac": {
+   "title": "DevOps, CI/CD and infrastructure as code",
+   "recap": {
+    "p": "DevOps joins building and running software with shared automation. CI/CD tests and releases changes through a pipeline. Infrastructure as code describes servers and networks in files so setups are repeatable.",
+    "ex": "commit -> tests pass -> pipeline deploys -> files rebuild the same setup"
+   },
+   "options": [
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 9,
+     "title": "What is Infrastructure as Code?",
+     "link": "https://www.youtube.com/watch?v=zWw2wuiKd5o",
+     "yt": {
+      "id": "zWw2wuiKd5o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "IBM Technology",
+     "type": "video",
+     "mins": 6,
+     "title": "What is DevOps?",
+     "link": "https://www.youtube.com/watch?v=UbtB4sMaaNM",
+     "yt": {
+      "id": "UbtB4sMaaNM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is CloudFormation?",
+     "link": "https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "What is CI/CD?",
+     "link": "https://aws.amazon.com/what-is/ci-cd/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.incidentlog": {
+   "title": "Incident logging and documentation",
+   "recap": {
+    "p": "Record what happened, when, who noticed, the impact, what you tried, what fixed it and what will prevent it next time. Write blameless, factual and in plain words.",
+    "ex": "10:42 alarm / 10:50 rollback / 11:05 recovered / cause: bad config"
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Postmortem culture: learning from failure",
+     "link": "https://sre.google/sre-book/postmortem-culture/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Managing incidents",
+     "link": "https://sre.google/sre-book/managing-incidents/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.licensing": {
+   "title": "Licensing, IP and codes of conduct",
+   "recap": {
+    "p": "Software and content come with licenses that say what you may do. Copyright protects original work automatically. Professional codes of conduct set expectations on honesty, privacy and avoiding harm.",
+    "ex": "before reusing code: find the license, check it allows your use, keep the notice"
+   },
+   "options": [
+    {
+     "src": "GitHub (Choose a License)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Choose an open source license",
+     "link": "https://choosealicense.com/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "US Copyright Office",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is copyright?",
+     "link": "https://www.copyright.gov/what-is-copyright/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "ACM",
+     "type": "reading",
+     "mins": 15,
+     "title": "ACM Code of Ethics and Professional Conduct",
+     "link": "https://www.acm.org/code-of-ethics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.explainplain": {
+   "title": "Explaining cloud to non-technical people",
+   "recap": {
+    "p": "Answer first, then why in their terms, then cost and main risk, then the one decision you need. Use everyday pictures and skip jargon.",
+    "ex": "I recommend X. Because Y. It costs Z and the main risk is R. May I proceed?"
+   },
+   "options": [
+    {
+     "src": "Google for Developers",
+     "type": "reading",
+     "mins": 60,
+     "title": "Technical Writing courses",
+     "link": "https://developers.google.com/tech-writing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "timeNote": "The first course is about an hour.",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "freeCodeCamp (ExamPro)",
+     "type": "video",
+     "mins": 4,
+     "title": "AWS Cloud Practitioner (CLF-C02) course, chapter: The Benefits of Cloud",
+     "link": "https://www.youtube.com/watch?v=7HKot-brXFE&t=5001s",
+     "yt": {
+      "id": "7HKot-brXFE",
+      "start": 5001
+     },
+     "timestamp": "1:23:21",
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Amazon Web Services",
+     "type": "video",
+     "mins": 3,
+     "title": "What is Cloud Computing? (AWS)",
+     "link": "https://www.youtube.com/watch?v=mxT233EdY5c",
+     "yt": {
+      "id": "mxT233EdY5c",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": true
+    }
+   ]
+  },
+  "cts1145.deployplan": {
+   "title": "Plan the deploy",
+   "recap": {
+    "p": "Before building, write a one-page plan: the app, the service, the region, who gets access, where secrets live, estimated cost with a budget alert, and how to roll back.",
+    "ex": "service / region / access / secrets / cost / rollback"
+   },
+   "options": [
+    {
+     "src": "AWS Well-Architected",
+     "type": "reading",
+     "mins": 10,
+     "title": "The framework overview (all pillars)",
+     "link": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 6,
+     "title": "AWS Free Tier (read the current terms)",
+     "link": "https://aws.amazon.com/free/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.deployapp": {
+   "title": "Deploy one real app with secrets stored safely",
+   "recap": {
+    "p": "Create the account safely with MFA, set a budget alert, make a limited deployment role, deploy the simplest option, keep secrets out of code, test live, price it and tear down what you do not need.",
+    "ex": "aws --version, then deploy, then search the repo for any key"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 10,
+     "title": "Installing or updating the AWS CLI",
+     "link": "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Secrets Manager?",
+     "link": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "Managing your costs with AWS Budgets",
+     "link": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cts1145.examprep": {
+   "title": "CLF-C02 practice by domain",
+   "recap": {
+    "p": "The AWS Cloud Practitioner exam covers four domains: cloud concepts, security and compliance, cloud technology and services, billing, pricing and support. Read the current exam guide before booking.",
+    "ex": "weak domain -> re-read its lessons -> practice questions again"
+   },
+   "options": [
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 15,
+     "title": "AWS Certified Cloud Practitioner (CLF-C02) exam guide",
+     "link": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "AWS Certified Cloud Practitioner (certification page)",
+     "link": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "CompTIA",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Essentials (course and exam page)",
+     "link": "https://www.comptia.org/certifications/cloud-essentials",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 5,
+     "title": "Cloud Practitioner learning path (links to free Skill Builder)",
+     "link": "https://aws.amazon.com/training/learn-about/cloud-practitioner/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
   }
  }
 }
