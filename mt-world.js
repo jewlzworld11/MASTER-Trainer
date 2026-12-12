@@ -11,12 +11,14 @@
   var ID = host && host.dataset.id;
   var CLASSES = {
     fde:      { color: '#F0C75E', name: 'FDE Lab',        code: 'Forward Deployed Engineer', unit: 'lesson',      done: 'passed' },
-    python:   { color: '#E39A7F', name: 'Python Output',  code: 'COP 1047C · Intro to Python', unit: 'level',     done: 'cleared' },
+    python:   { color: '#E39A7F', name: 'Intro to Python', code: 'COP 1047C · Fall 2026',   unit: 'unit',        done: 'mastered (100%)' },
     math:     { color: '#E8A33D', name: 'Math Placement', code: 'Placement test prep',      unit: 'unit',        done: 'test-ready' },
     business: { color: '#4CC9A0', name: 'AI Business',    code: 'GEB 1432',                 unit: 'chapter',     done: 'mastered' },
     ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · AI Ethics',     unit: 'philosopher', done: 'mastered' },
     english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'skill',       done: 'mastered (90%+)' }
   };
+  /* a class whose trainer moved onto the ct engine (python, math): use the engine's own unit list and clicks */
+  if (CLASSES[ID] && window.CT && window.CT.id === ID) CLASSES[ID].ct = true;
   /* class trainers built on ct-engine.js (Semesters 2–6) describe themselves in window.CT */
   if (!CLASSES[ID] && window.CT && window.CT.id === ID) {
     var JW = { '#ff4fb0': '#E39A7F', '#ff9e45': '#E8A33D', '#2fe6c8': '#4CC9A0', '#6fc3ff': '#74A9F0', '#b48cff': '#B08AE8', '#ffd25a': '#F0C75E', '#e84bff': '#C98AE0', '#4f7bff': '#7F9CE8', '#9df7ff': '#8FD3CF', '#ff6b6b': '#E0605A' };
@@ -90,6 +92,7 @@
   }
   var marked = null, pulsed = false;
   function mark() {
+    if (C.ct) return; /* ct trainers draw their own Up next card with a real button */
     var el = findEl(nextU);
     if (marked && marked !== el) { marked.classList.remove('mt-upnext', 'mt-pulse'); var old = marked.querySelector(':scope > .mt-upnext-tag, :scope > .mt-sr'); while (old) { old.remove(); old = marked.querySelector(':scope > .mt-upnext-tag, :scope > .mt-sr'); } }
     marked = el; if (!el) return;
@@ -102,6 +105,7 @@
     if (!pulsed) { pulsed = true; el.classList.add('mt-pulse'); }
   }
   function openNext() {
+    if (C.ct && window.CT_NEXT) { var nl = window.CT_NEXT(nextU && nextU.key); if (nl) { window.CT_OPEN(nl); return; } }
     var el = findEl(nextU);
     if (!el) { if (nextU) go(nextU.go); return; }
     el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -200,7 +204,7 @@
         line += ' · ' + 'SAIL'.split('').map(function (k) { return LANE_NAMES[k] + ' ' + lanes[k][0] + '/' + lanes[k][1]; }).join(' · '); }
       sum.innerHTML = line + (nextU ? '<br>Up next: <b>' + esc(nextU.label) + (nextU.title && nextU.title !== nextU.label ? ' · ' + esc(nextU.title) : '') + '</b>' + (nextU.due ? ' <span class="mtp-due">for ' + esc(nextU.due.t) + ', ' + esc(dueWord(nextU.due)) + '</span>' : '') : '<br><b>Every section complete.</b>');
     }
-    var gb = document.getElementById('mtp-go'); if (gb) gb.hidden = !nextU;
+    var gb = document.getElementById('mtp-go'); if (gb) { gb.hidden = !nextU; if (C.ct) gb.textContent = 'Start next lesson ›'; }
     mark();
     var fill = document.getElementById('mtp-fill'); if (fill) fill.style.width = (n ? Math.round(done / n * 100) : 0) + '%';
     var box = document.getElementById('mtp-units');

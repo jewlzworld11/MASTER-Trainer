@@ -14,9 +14,9 @@
   };
 
   var CLASSES = [
-    { id: 'python', photo: 'card-python.jpg', file: 'python-output.html', title: 'Python Output Trainer', code: 'Intro to Python',
+    { id: 'python', photo: 'card-python.jpg', file: 'cop1047c.html', title: 'Python Trainer', code: 'COP 1047C',
       color: '#FF4FB0', icon: 'code',
-      blurb: 'Read code and say what it prints, then write code that prints the right thing. Real Python runs right in the page.',
+      blurb: '29 lessons from first print to tests, Git, APIs and an AI eval, each with a type-in turn and a quiz. The 35-level drill lab is inside.',
       feeds: 'Software lane: the code an FDE writes',
       old: 'HePpKipEA5k1q8HB9PkWQA' },
     { id: 'math', photo: 'card-math.jpg', file: 'accuplacer.html', title: 'Math Placement Trainer', code: 'Placement test prep',

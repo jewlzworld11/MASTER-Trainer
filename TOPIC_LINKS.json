@@ -1,0 +1,4834 @@
+{
+ "version": 1,
+ "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
+ "lastVerified": "2026-12-12",
+ "topics": {
+  "py.vars": {
+   "title": "Variables, input and print",
+   "recap": {
+    "p": "A variable is a name for a value. input() asks the user and gives back text. A function runs when you write its name with parentheses.",
+    "ex": "name = input(\"Name? \")\nprint(\"Hello,\", name)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Return values and variables",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=736s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 736
+     },
+     "timestamp": "12:16",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Variables",
+     "link": "https://cs50.harvard.edu/python/notes/0/#variables",
+     "section": "variables",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 0",
+     "link": "https://cs50.harvard.edu/python/psets/0/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.strings": {
+   "title": "Strings and f-strings",
+   "recap": {
+    "p": "A string is text in quotes. An f-string puts values inside with braces. Methods like .strip(), .title() and .split() return a new string and leave the old one alone.",
+    "ex": "name = \"  ada  \"\nprint(f\"Hi {name.strip().title()}\")  # Hi Ada"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 12,
+     "title": "f-strings and string methods",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=2590s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 2590
+     },
+     "timestamp": "43:10",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Formatting strings",
+     "link": "https://cs50.harvard.edu/python/notes/0/#formatting-strings",
+     "section": "formatting-strings",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Formatted string literals",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals",
+     "section": "formatted-string-literals",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.numbers": {
+   "title": "Numbers, casting and operators",
+   "recap": {
+    "p": "int is a whole number and float has a decimal. / always gives a float, // drops the remainder, % gives the remainder. input() returns text, so wrap it in int() or float() before doing math.",
+    "ex": "x = int(input(\"x? \"))\nprint(x / 2, x // 2, x % 2)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 27,
+     "title": "Integers, floats and division",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=3575s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 3575
+     },
+     "timestamp": "59:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Integers",
+     "link": "https://cs50.harvard.edu/python/notes/0/#integers-or-int",
+     "section": "integers-or-int",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Numbers",
+     "link": "https://docs.python.org/3/tutorial/introduction.html#numbers",
+     "section": "numbers",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.pseudocode": {
+   "title": "Pseudocode and breaking problems down",
+   "recap": {
+    "p": "Write the steps in plain words as comments, then replace each comment with code. If you cannot say a step in one sentence, break it down more.",
+    "ex": "# ask for a price\n# add 7% tax\n# print the total"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 5,
+     "title": "Comments and pseudocode",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=1196s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 1196
+     },
+     "timestamp": "19:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 3,
+     "title": "Notes: Pseudocode",
+     "link": "https://cs50.harvard.edu/python/notes/0/#pseudocode",
+     "section": "pseudocode",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.conditionals": {
+   "title": "if, elif, else and Boolean logic",
+   "recap": {
+    "p": "if runs a block when its test is True, elif tries the next test, else is the fallback. Combine tests with and, or, not. Use == to compare and = to store.",
+    "ex": "if score >= 90:\n    print(\"A\")\nelif score >= 80:\n    print(\"B\")\nelse:\n    print(\"Keep going\")"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 22,
+     "title": "if, elif, else, or",
+     "link": "https://www.youtube.com/watch?v=_b6NgY_pMdw&t=167s",
+     "yt": {
+      "id": "_b6NgY_pMdw",
+      "start": 167
+     },
+     "timestamp": "2:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: elif and else",
+     "link": "https://cs50.harvard.edu/python/notes/1/#control-flow-elif-and-else",
+     "section": "control-flow-elif-and-else",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: if statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+     "section": "if-statements",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 1",
+     "link": "https://cs50.harvard.edu/python/psets/1/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.while": {
+   "title": "while loops and input validation",
+   "recap": {
+    "p": "while repeats as long as its test is True, so something inside must change that test or it runs forever. To validate input, loop until the answer is good, then break.",
+    "ex": "while True:\n    n = int(input(\"1-10: \"))\n    if 1 <= n <= 10:\n        break"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 13,
+     "title": "while loops",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=204s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 204
+     },
+     "timestamp": "3:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Validating input",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=1620s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 1620
+     },
+     "timestamp": "27:00",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: while loops",
+     "link": "https://cs50.harvard.edu/python/notes/2/#while-loops",
+     "section": "while-loops",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.for": {
+   "title": "for loops and range",
+   "recap": {
+    "p": "for takes items one at a time. range(3) gives 0, 1, 2 and stops before 3. Use for when you know what to loop over and while when you do not.",
+    "ex": "for i in range(3):\n    print(i)  # 0 1 2"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "for loops",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=981s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 981
+     },
+     "timestamp": "16:21",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: for loops",
+     "link": "https://cs50.harvard.edu/python/notes/2/#for-loops",
+     "section": "for-loops",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: for statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+     "section": "for-statements",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 2",
+     "link": "https://cs50.harvard.edu/python/psets/2/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.debugging": {
+   "title": "Reading errors and debugging",
+   "recap": {
+    "p": "Read the last line of the error first: it names the kind of problem. The line above it shows where. Then print the values just before that line, or use a debugger, to see what is really there.",
+    "ex": "total = price * qty\nprint(f\"{total=}\")  # shows the name and the value"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 8,
+     "title": "Debugging: print debugging and debuggers",
+     "link": "https://www.youtube.com/watch?v=8VYT9TcUmKs&t=11s",
+     "yt": {
+      "id": "8VYT9TcUmKs",
+      "start": 11
+     },
+     "timestamp": "0:11",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: printf debugging and logging",
+     "link": "https://missing.csail.mit.edu/2026/debugging-profiling/#printf-debugging-and-logging",
+     "section": "printf-debugging-and-logging",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 2,
+     "title": "Bugs and debugging (short)",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=455s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 455
+     },
+     "timestamp": "7:35",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 3,
+     "title": "Notes: Bugs",
+     "link": "https://cs50.harvard.edu/python/notes/0/#bugs",
+     "section": "bugs",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.functions": {
+   "title": "Functions, parameters and return",
+   "recap": {
+    "p": "def names a block of steps. Parameters are the inputs and return hands a value back. A variable made inside a function is local and disappears afterward. print shows something; return gives it back.",
+    "ex": "def area(w, h):\n    return w * h\nprint(area(3, 4))  # 12"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 19,
+     "title": "Defining functions, return values, scope",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=5174s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 5174
+     },
+     "timestamp": "1:26:14",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: def",
+     "link": "https://cs50.harvard.edu/python/notes/0/#def",
+     "section": "def",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Defining functions",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+     "section": "defining-functions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.exceptions": {
+   "title": "Exceptions: try, except, else",
+   "recap": {
+    "p": "try runs risky code and except catches the named error so the program keeps going. else runs only when nothing went wrong. Catch the specific error, like ValueError, not everything.",
+    "ex": "try:\n    n = int(input(\"n? \"))\nexcept ValueError:\n    print(\"Numbers only\")"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 21,
+     "title": "try, except, else, reprompting",
+     "link": "https://www.youtube.com/watch?v=LW7g1169v7w&t=532s",
+     "yt": {
+      "id": "LW7g1169v7w",
+      "start": 532
+     },
+     "timestamp": "8:52",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: try",
+     "link": "https://cs50.harvard.edu/python/notes/3/#try",
+     "section": "try",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Handling exceptions",
+     "link": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+     "section": "handling-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 3",
+     "link": "https://cs50.harvard.edu/python/psets/3/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.lists": {
+   "title": "Lists, tuples and slicing",
+   "recap": {
+    "p": "A list is an ordered, changeable collection. Index from 0, and -1 is the last item. A slice x[1:3] makes a new list from index 1 up to, but not including, 3. append adds to the end.",
+    "ex": "x = [10, 20, 30, 40]\nprint(x[0], x[-1], x[1:3])  # 10 40 [20, 30]"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "Iterating over lists, len",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=2099s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 2099
+     },
+     "timestamp": "34:59",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 4,
+     "title": "Slices",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=2455s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 2455
+     },
+     "timestamp": "40:55",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: More about lists",
+     "link": "https://cs50.harvard.edu/python/notes/2/#more-about-lists",
+     "section": "more-about-lists",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on lists",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#more-on-lists",
+     "section": "more-on-lists",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.dicts": {
+   "title": "Dictionaries and sets",
+   "recap": {
+    "p": "A dictionary maps keys to values. Look up with d[\"ada\"], add or change with d[\"bob\"] = 88, and use .get(key, default) to avoid an error on a missing key. A set keeps only unique items.",
+    "ex": "grades = {\"ada\": 95}\ngrades[\"bob\"] = 88\nprint(grades.get(\"cy\", 0))  # 0"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 11,
+     "title": "Dictionaries",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=2747s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 2747
+     },
+     "timestamp": "45:47",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 6,
+     "title": "Sets",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=105s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 105
+     },
+     "timestamp": "1:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Dictionaries",
+     "link": "https://cs50.harvard.edu/python/notes/2/#dictionaries",
+     "section": "dictionaries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Dictionaries",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+     "section": "dictionaries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.comprehensions": {
+   "title": "Records and comprehensions",
+   "recap": {
+    "p": "A comprehension builds a list in one line: [expr for item in things if test]. The dictionary version uses {k: v for ...}. A list of dictionaries is how you hold a table of records.",
+    "ex": "nums = [1, 2, 3, 4]\nprint([n * n for n in nums if n % 2 == 0])  # [4, 16]"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 6,
+     "title": "List comprehensions",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=6397s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 6397
+     },
+     "timestamp": "1:46:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 8,
+     "title": "Lists of dictionaries",
+     "link": "https://www.youtube.com/watch?v=-7xg8pGcP6w&t=3422s",
+     "yt": {
+      "id": "-7xg8pGcP6w",
+      "start": 3422
+     },
+     "timestamp": "57:02",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: List comprehensions",
+     "link": "https://cs50.harvard.edu/python/notes/9/#list-comprehensions",
+     "section": "list-comprehensions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: List comprehensions",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions",
+     "section": "list-comprehensions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.modules": {
+   "title": "Libraries, modules and your own modules",
+   "recap": {
+    "p": "A module is a Python file you import. import random lets you write random.choice(), and from math import sqrt lets you write sqrt(). A file of your own, tools.py, imports the same way.",
+    "ex": "import random\nprint(random.choice([\"a\", \"b\"]))"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 16,
+     "title": "Modules, import, random",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=54s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 54
+     },
+     "timestamp": "0:54",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 7,
+     "title": "Making your own libraries",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=4206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 4206
+     },
+     "timestamp": "1:10:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Making your own libraries",
+     "link": "https://cs50.harvard.edu/python/notes/4/#making-your-own-libraries",
+     "section": "making-your-own-libraries",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on modules",
+     "link": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+     "section": "more-on-modules",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.files": {
+   "title": "Reading and writing text files",
+   "recap": {
+    "p": "open() gives you a file, and with open(...) as f closes it for you. \"r\" reads, \"w\" replaces, \"a\" adds to the end. Loop with for line in f, and line.strip() removes the newline.",
+    "ex": "with open(\"names.txt\") as f:\n    for line in f:\n        print(line.strip())"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 16,
+     "title": "open and with",
+     "link": "https://www.youtube.com/watch?v=KD-Yoel6EVQ&t=354s",
+     "yt": {
+      "id": "KD-Yoel6EVQ",
+      "start": 354
+     },
+     "timestamp": "5:54",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: open",
+     "link": "https://cs50.harvard.edu/python/notes/6/#open",
+     "section": "open",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Reading and writing files",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files",
+     "section": "reading-and-writing-files",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 6",
+     "link": "https://cs50.harvard.edu/python/psets/6/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.csv": {
+   "title": "CSV files",
+   "recap": {
+    "p": "Use the csv module, not split(\",\"): it handles quotes and commas inside values. DictReader gives each row as a dictionary by header name, so row[\"price\"] beats row[2]. Every value arrives as text.",
+    "ex": "import csv\nwith open(\"trades.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"symbol\"], float(row[\"price\"]))"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 26,
+     "title": "The csv library: reader, DictReader, writers",
+     "link": "https://www.youtube.com/watch?v=KD-Yoel6EVQ&t=3433s",
+     "yt": {
+      "id": "KD-Yoel6EVQ",
+      "start": 3433
+     },
+     "timestamp": "57:13",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: CSV",
+     "link": "https://cs50.harvard.edu/python/notes/6/#csv",
+     "section": "csv",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: csv module contents",
+     "link": "https://docs.python.org/3/library/csv.html#module-contents",
+     "section": "module-contents",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.json": {
+   "title": "JSON",
+   "recap": {
+    "p": "JSON is text that looks like a Python dictionary or list. json.loads(text) turns text into Python and json.dumps(obj) turns it back. json.load and json.dump do the same with a file.",
+    "ex": "import json\nd = json.loads('{\"a\": 1}')\nprint(d[\"a\"])  # 1"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 17,
+     "title": "APIs, requests and JSON",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=3206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 3206
+     },
+     "timestamp": "53:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Saving structured data with json",
+     "link": "https://docs.python.org/3/tutorial/inputoutput.html#saving-structured-data-with-json",
+     "section": "saving-structured-data-with-json",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: json basic usage",
+     "link": "https://docs.python.org/3/library/json.html#basic-usage",
+     "section": "basic-usage",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.regex": {
+   "title": "Regular expressions",
+   "recap": {
+    "p": "A regular expression describes a text pattern. re.search(pattern, text) returns a match or None. \\d is a digit, + means one or more, ^ and $ mean start and end. Write the pattern as a raw string, r\"...\".",
+    "ex": "import re\nprint(bool(re.search(r\"^\\d{5}$\", \"33101\")))  # True"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 19,
+     "title": "Regular expression patterns",
+     "link": "https://www.youtube.com/watch?v=hy3sd9MOAcc&t=844s",
+     "yt": {
+      "id": "hy3sd9MOAcc",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Regular expressions",
+     "link": "https://cs50.harvard.edu/python/notes/7/#regular-expressions",
+     "section": "regular-expressions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Docs: Regular expression syntax",
+     "link": "https://docs.python.org/3/library/re.html#regular-expression-syntax",
+     "section": "regular-expression-syntax",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 7",
+     "link": "https://cs50.harvard.edu/python/psets/7/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.testing": {
+   "title": "Tests with assert and pytest",
+   "recap": {
+    "p": "A test calls your function and asserts the answer you expect. assert area(3, 4) == 12 does nothing when true and fails loudly when not. pytest finds functions named test_* and runs them all.",
+    "ex": "def test_area():\n    assert area(3, 4) == 12"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 18,
+     "title": "assert and pytest",
+     "link": "https://www.youtube.com/watch?v=tIrcxwLqzjQ&t=620s",
+     "yt": {
+      "id": "tIrcxwLqzjQ",
+      "start": 620
+     },
+     "timestamp": "10:20",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: pytest",
+     "link": "https://cs50.harvard.edu/python/notes/5/#pytest",
+     "section": "pytest",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "pytest docs: Create your first test",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#create-your-first-test",
+     "section": "create-your-first-test",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 5",
+     "link": "https://cs50.harvard.edu/python/psets/5/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.testing-errors": {
+   "title": "Test-first and testing for errors",
+   "recap": {
+    "p": "To test that bad input is rejected, use pytest.raises: the test passes only if that error happens. Write the test first, watch it fail, then make it pass.",
+    "ex": "import pytest\ndef test_bad():\n    with pytest.raises(ValueError):\n        area(-1, 2)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 2,
+     "title": "Testing for exceptions",
+     "link": "https://www.youtube.com/watch?v=tIrcxwLqzjQ&t=2153s",
+     "yt": {
+      "id": "tIrcxwLqzjQ",
+      "start": 2153
+     },
+     "timestamp": "35:53",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "pytest docs: Assert that an exception is raised",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#assert-that-a-certain-exception-is-raised",
+     "section": "assert-that-a-certain-exception-is-raised",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: pytest",
+     "link": "https://cs50.harvard.edu/python/notes/5/#pytest",
+     "section": "pytest",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.shell": {
+   "title": "The terminal and the command line",
+   "recap": {
+    "p": "The shell lets you type commands instead of clicking. pwd shows where you are, ls lists files, cd moves, mkdir makes a folder. A flag like ls -l changes what a command does, and --help explains it.",
+    "ex": "pwd\ncd projects\nls -l"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 14,
+     "title": "Navigating in the shell",
+     "link": "https://www.youtube.com/watch?v=MSgoeuMqUmU&t=844s",
+     "yt": {
+      "id": "MSgoeuMqUmU",
+      "start": 844
+     },
+     "timestamp": "14:04",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Navigating in the shell",
+     "link": "https://missing.csail.mit.edu/2026/course-shell/#navigating-in-the-shell",
+     "section": "navigating-in-the-shell",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 15,
+     "title": "The shell language (bash)",
+     "link": "https://www.youtube.com/watch?v=MSgoeuMqUmU&t=3530s",
+     "yt": {
+      "id": "MSgoeuMqUmU",
+      "start": 3530
+     },
+     "timestamp": "58:50",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.git": {
+   "title": "Git and GitHub",
+   "recap": {
+    "p": "Git saves snapshots of your project. git add stages changes, git commit -m \"message\" saves a snapshot, git push sends it to GitHub, and git status shows what is staged. Commit small, with clear messages.",
+    "ex": "git add .\ngit commit -m \"Add grade function\"\ngit push"
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 10,
+     "title": "Git basics",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=2317s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 2317
+     },
+     "timestamp": "38:37",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Basics",
+     "link": "https://missing.csail.mit.edu/2026/version-control/#basics",
+     "section": "basics",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 5,
+     "title": "Pro Git: Committing changes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository#_committing_changes",
+     "section": "_committing_changes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 12,
+     "title": "Branching and merging",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=2904s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 2904
+     },
+     "timestamp": "48:24",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.venv": {
+   "title": "Virtual environments, packages and secrets",
+   "recap": {
+    "p": "A virtual environment is a private set of packages for one project. python -m venv .venv makes it, you activate it, and pip install then installs only into it. Secrets such as API keys go in environment variables or a .env file listed in .gitignore, never in your code.",
+    "ex": "python -m venv .venv\nsource .venv/bin/activate\npip install requests"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Creating virtual environments",
+     "link": "https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments",
+     "section": "creating-virtual-environments",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Managing packages with pip",
+     "link": "https://docs.python.org/3/tutorial/venv.html#managing-packages-with-pip",
+     "section": "managing-packages-with-pip",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 9,
+     "title": "Packages, PyPI and pip",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=2681s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 2681
+     },
+     "timestamp": "44:41",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "py.classes": {
+   "title": "Classes and objects",
+   "recap": {
+    "p": "A class is a blueprint and an object is one thing made from it. __init__ sets up each object's data and methods are functions that use self. Use a class when data and the actions on it belong together.",
+    "ex": "class Student:\n    def __init__(self, name):\n        self.name = name\n    def hello(self):\n        return f\"Hi, {self.name}\""
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 33,
+     "title": "Classes, objects, instance methods",
+     "link": "https://www.youtube.com/watch?v=e4fwY9ZsxPw&t=1605s",
+     "yt": {
+      "id": "e4fwY9ZsxPw",
+      "start": 1605
+     },
+     "timestamp": "26:45",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Classes",
+     "link": "https://cs50.harvard.edu/python/notes/8/#classes",
+     "section": "classes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Docs: Class objects",
+     "link": "https://docs.python.org/3/tutorial/classes.html#class-objects",
+     "section": "class-objects",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "practice",
+     "mins": null,
+     "title": "Practice: Problem Set 8",
+     "link": "https://cs50.harvard.edu/python/psets/8/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "py.etc": {
+   "title": "Type hints, docstrings, *args and lambda",
+   "recap": {
+    "p": "Type hints (def f(x: int) -> str) document what goes in and out and do not change how code runs. A docstring explains a function. *args collects extra positional arguments, and lambda makes a tiny unnamed function.",
+    "ex": "def total(*nums: int) -> int:\n    return sum(nums)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 26,
+     "title": "Type hints and docstrings",
+     "link": "https://www.youtube.com/watch?v=6pgodt1mezg&t=1757s",
+     "yt": {
+      "id": "6pgodt1mezg",
+      "start": 1757
+     },
+     "timestamp": "29:17",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: *args and **kwargs",
+     "link": "https://cs50.harvard.edu/python/notes/9/#args-and-kwargs",
+     "section": "args-and-kwargs",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: Lambda expressions",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#lambda-expressions",
+     "section": "lambda-expressions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.requests": {
+   "title": "Calling a web API with requests",
+   "recap": {
+    "p": "requests.get(url) calls a web API. Check r.status_code (200 means OK), then r.json() turns the reply into a dictionary. Pass options with params={...}, and always set a timeout so a slow server cannot hang you.",
+    "ex": "import requests\nr = requests.get(\"https://example.com/api\", timeout=10)\nprint(r.status_code)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 17,
+     "title": "APIs and requests",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=3206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 3206
+     },
+     "timestamp": "53:26",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Make a request",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#make-a-request",
+     "section": "make-a-request",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: JSON response content",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#json-response-content",
+     "section": "json-response-content",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.api-ai": {
+   "title": "Calling an AI model and checking its answers",
+   "recap": {
+    "p": "An AI model call is an API call whose reply is text. Ask for JSON, parse it inside try/except, and check that the fields you need exist before you use them. Never trust the reply without checking it.",
+    "ex": "try:\n    data = json.loads(reply)\n    risk = data[\"risk\"]\nexcept (ValueError, KeyError):\n    risk = None"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: json basic usage",
+     "link": "https://docs.python.org/3/library/json.html#basic-usage",
+     "section": "basic-usage",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Requests docs",
+     "type": "reading",
+     "mins": 3,
+     "title": "Docs: Errors and exceptions",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/#errors-and-exceptions",
+     "section": "errors-and-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: Handling exceptions",
+     "link": "https://docs.python.org/3/tutorial/errors.html#handling-exceptions",
+     "section": "handling-exceptions",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.design": {
+   "title": "Planning a program before you code",
+   "recap": {
+    "p": "List what the program takes in, what it does and what it gives back. Split it into small functions that each do one thing, then write a test for each one.",
+    "ex": "# load_grades(path) -> list of dicts\n# average(grades) -> float\n# report(grades) -> prints"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 5,
+     "title": "Comments and pseudocode",
+     "link": "https://www.youtube.com/watch?v=JP7ITIXGpHk&t=1196s",
+     "yt": {
+      "id": "JP7ITIXGpHk",
+      "start": 1196
+     },
+     "timestamp": "19:56",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50P",
+     "type": "video",
+     "mins": 7,
+     "title": "Making your own libraries",
+     "link": "https://www.youtube.com/watch?v=MztLZWibctI&t=4206s",
+     "yt": {
+      "id": "MztLZWibctI",
+      "start": 4206
+     },
+     "timestamp": "1:10:06",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: More on modules",
+     "link": "https://docs.python.org/3/tutorial/modules.html#more-on-modules",
+     "section": "more-on-modules",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "py.ship": {
+   "title": "Testing and shipping a project",
+   "recap": {
+    "p": "Shipping means the tests pass, the README says how to run it, secrets are out of the repo, and the code is pushed to GitHub with clear commits. Run pytest one last time, then push.",
+    "ex": "pytest\ngit add .\ngit commit -m \"Finish gradebook\"\ngit push"
+   },
+   "options": [
+    {
+     "src": "pytest docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "pytest docs: Create your first test",
+     "link": "https://docs.pytest.org/en/stable/getting-started.html#create-your-first-test",
+     "section": "create-your-first-test",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "video",
+     "mins": 6,
+     "title": "Git remotes",
+     "link": "https://www.youtube.com/watch?v=9K8lB61dl3Y&t=3623s",
+     "yt": {
+      "id": "9K8lB61dl3Y",
+      "start": 3623
+     },
+     "timestamp": "1:00:23",
+     "section": null,
+     "partway": false,
+     "lectureStart": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 3,
+     "title": "Pro Git: Pushing to your remotes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes#_pushing_remotes",
+     "section": "_pushing_remotes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "math.fractions": {
+   "title": "Fractions, decimals and negatives",
+   "recap": {
+    "p": "To add fractions, give them the same bottom number first. A decimal is a fraction with 10, 100 or 1000 on the bottom. A negative sign flips direction: subtracting a negative adds.",
+    "ex": "1/2 + 1/3 = 3/6 + 2/6 = 5/6\n-3 - (-5) = -3 + 5 = 2"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Rational number word problems",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percent-rational-number-word-problems/xb4832e56:rational-number-word-problems/v/multistep-word-problems-example-1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Rational number word problems",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percent-rational-number-word-problems/xb4832e56:rational-number-word-problems/e/multistep-equations-without-variables",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.abs": {
+   "title": "Absolute value",
+   "recap": {
+    "p": "Absolute value is the distance from zero, so it is never negative. |-7| = 7. To solve |x| = 5, x can be 5 or -5, so check both.",
+    "ex": "|-7| = 7\n|x - 2| = 5  ->  x = 7 or x = -3"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Absolute value graphs",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:absolute-value-piecewise-functions/x2f8bb11595b61c86:graphs-of-absolute-value-functions/v/shifting-absolute-value-graphs",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Absolute value graphs",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:absolute-value-piecewise-functions/x2f8bb11595b61c86:graphs-of-absolute-value-functions/e/shift-absolute-value-graphs",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.percents": {
+   "title": "Percents and percent change",
+   "recap": {
+    "p": "Percent means out of 100. Part = percent x whole. Percent change = (new - old) / old x 100.",
+    "ex": "15% of 80 = 0.15 x 80 = 12\n50 to 60: (60 - 50) / 50 = 20% increase"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Percents",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percentages/xb4832e56:intro-to-percents/v/describing-the-meaning-of-percent",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Percents",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percentages/xb4832e56:intro-to-percents/e/intro-to-percents",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.ratios": {
+   "title": "Ratios, rates and unit conversion",
+   "recap": {
+    "p": "A ratio compares two amounts. A rate compares different units, and a unit rate is \"per 1\". To convert units, multiply by a fraction that equals 1.",
+    "ex": "300 miles / 5 hours = 60 miles per hour\n2 hours x 60 min/1 hour = 120 minutes"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Ratios",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates/pre-algebra-ratios-intro/v/ratios-intro",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Ratios",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates/pre-algebra-ratios-intro/e/representing-ratios",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.proportions": {
+   "title": "Proportions",
+   "recap": {
+    "p": "A proportion says two ratios are equal. Cross-multiply to find the missing value.",
+    "ex": "3/4 = x/20  ->  4x = 60  ->  x = 15"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Proportions",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:proportional-relationships/xb4832e56:writing-solving-proportions/v/find-an-unknown-in-a-proportion",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Proportions",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:proportional-relationships/xb4832e56:writing-solving-proportions/e/proportions_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.exponents": {
+   "title": "Exponent rules",
+   "recap": {
+    "p": "Same base, multiply: add the exponents. Divide: subtract. Power of a power: multiply. Anything to the power 0 is 1, and a negative exponent means flip it to the bottom.",
+    "ex": "x^2 * x^3 = x^5\n(x^2)^3 = x^6\n2^-3 = 1/8"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Exponent properties",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals/pre-algebra-exponent-properties/v/exponent-properties-involving-products",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Exponent properties",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals/pre-algebra-exponent-properties/e/multiply-powers",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.radicals": {
+   "title": "Square roots and simplifying radicals",
+   "recap": {
+    "p": "The square root of n asks: what times itself makes n? To simplify, pull out the biggest perfect square.",
+    "ex": "sqrt(50) = sqrt(25 * 2) = 5 * sqrt(2)"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Simplifying square roots",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:simplifying-square-roots/v/simplifying-square-roots-1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Simplifying square roots",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:simplifying-square-roots/e/simplifying_radicals",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.fracexp": {
+   "title": "Fractional exponents",
+   "recap": {
+    "p": "A fractional exponent is a root: x^(1/2) is the square root of x, and x^(m/n) is the nth root of x, raised to the power m. The ordinary exponent rules still work on them.",
+    "ex": "9^(1/2) = 3\n8^(2/3) = (cube root of 8)^2 = 2^2 = 4"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Exponent properties review (rules you use with fractional exponents)",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:exponent-properties-review/v/multiplying-and-dividing-powers-with-integer-exponents",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Exponent properties review (rules you use with fractional exponents)",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals/x2f8bb11595b61c86:exponent-properties-review/e/exponent_rules",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.sci": {
+   "title": "Scientific notation",
+   "recap": {
+    "p": "Scientific notation writes a number as a x 10^n with a between 1 and 10. Big numbers have a positive n and small numbers have a negative n.",
+    "ex": "45,000 = 4.5 x 10^4\n0.003 = 3 x 10^-3"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Scientific notation",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals/pre-algebra-scientific-notation/v/scientific-notation-i",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Scientific notation",
+     "link": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals/pre-algebra-scientific-notation/e/scientific_notation",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.expressions": {
+   "title": "Algebraic expressions",
+   "recap": {
+    "p": "An expression has no equals sign. To evaluate it, put in a number for the letter and follow the order of operations. Only like terms combine.",
+    "ex": "3x + 2 when x = 4:  3(4) + 2 = 14\n2x + 5x = 7x"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Evaluating expressions",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra/x2f8bb11595b61c86:substitute-evaluate-expression/v/evaluating-expressions-in-two-variables",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Evaluating expressions",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra/x2f8bb11595b61c86:substitute-evaluate-expression/e/evaluating_expressions_2",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.lineareq": {
+   "title": "Solving linear equations",
+   "recap": {
+    "p": "Do the same thing to both sides until the variable is alone. Undo adding and subtracting first, then multiplying and dividing.",
+    "ex": "3x + 5 = 20\n3x = 15\nx = 5"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Linear equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities/x2f8bb11595b61c86:linear-equations-variables-both-sides/v/why-we-do-the-same-thing-to-both-sides-multi-step-equations",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Linear equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities/x2f8bb11595b61c86:linear-equations-variables-both-sides/e/linear_equations_3",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.ineq": {
+   "title": "Linear inequalities",
+   "recap": {
+    "p": "Solve it like an equation, but flip the inequality sign when you multiply or divide by a negative number.",
+    "ex": "-2x > 6  ->  x < -3"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Multi-step inequalities",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities/x2f8bb11595b61c86:multistep-inequalities/v/multi-step-inequalities-3",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Multi-step inequalities",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities/x2f8bb11595b61c86:multistep-inequalities/e/linear_inequalities",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.systems": {
+   "title": "Systems of two equations",
+   "recap": {
+    "p": "Two equations, two unknowns. Substitution: solve one equation for a letter and plug it into the other. Elimination: add the equations so one letter cancels.",
+    "ex": "x + y = 10 and x - y = 2\nadd: 2x = 12, so x = 6 and y = 4"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Systems of equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:systems-of-equations/x2f8bb11595b61c86:introduction-to-systems-of-equations/v/trolls-tolls-and-systems-of-equations",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Systems of equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:systems-of-equations/x2f8bb11595b61c86:introduction-to-systems-of-equations/e/verifying-solutions-to-systems-of-equations",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.slope": {
+   "title": "Slope and graphing lines",
+   "recap": {
+    "p": "Slope is rise over run: (y2 - y1) / (x2 - x1). Lines that rise left to right have positive slope. A horizontal line has slope 0 and a vertical line has undefined slope.",
+    "ex": "(1, 2) and (3, 8):  (8 - 2) / (3 - 1) = 3"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Slope",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs/x2f8bb11595b61c86:slope/v/introduction-to-slope",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Slope",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs/x2f8bb11595b61c86:slope/e/slope-from-a-graph",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.lines": {
+   "title": "Equations of lines",
+   "recap": {
+    "p": "Slope-intercept form is y = mx + b, where m is the slope and b is where the line crosses the y-axis. Point-slope form is y - y1 = m(x - x1).",
+    "ex": "slope 2 through (0, 3):  y = 2x + 3"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Writing slope-intercept equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:forms-of-linear-equations/x2f8bb11595b61c86:writing-slope-intercept-equations/v/graphs-using-slope-intercept-form",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Writing slope-intercept equations",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:forms-of-linear-equations/x2f8bb11595b61c86:writing-slope-intercept-equations/e/slope-intercept-equation-from-graph",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.linmodels": {
+   "title": "Linear models and word problems",
+   "recap": {
+    "p": "A linear model has a starting value and a constant rate of change: y = mx + b. Read the rate from the word \"per\" and the start from the fixed fee.",
+    "ex": "$20 fee + $5 per hour:  cost = 5h + 20"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Linear models",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:functions-and-linear-models/xb4832e56:linear-models/v/interpreting-linear-graphs",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Linear models",
+     "link": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:functions-and-linear-models/xb4832e56:linear-models/e/interpreting-linear-graphs",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.graphineq": {
+   "title": "Graphing inequalities and systems",
+   "recap": {
+    "p": "Graph the boundary line first: dashed for < or >, solid for <= or >=. Then test a point such as (0, 0) and shade the side where it is true.",
+    "ex": "y > 2x + 1, test (0, 0): 0 > 1 is false,\nso shade the side without (0, 0)"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Graphing two-variable inequalities",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:inequalities-systems-graphs/x2f8bb11595b61c86:graphing-two-variable-inequalities/v/graphing-inequalities",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Graphing two-variable inequalities",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:inequalities-systems-graphs/x2f8bb11595b61c86:graphing-two-variable-inequalities/e/graphing_inequalities_2",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.sets": {
+   "title": "Sets and set notation",
+   "recap": {
+    "p": "A set is a collection of items. Union means everything in either set. Intersection means only what is in both.",
+    "ex": "A = {1, 2, 3}, B = {2, 3, 4}\nA union B = {1, 2, 3, 4}\nA intersect B = {2, 3}"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Sets",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-set-ops/v/intersection-and-union-of-sets",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Sets",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-set-ops/e/basic_set_notation",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.prob": {
+   "title": "Probability",
+   "recap": {
+    "p": "Probability = favorable outcomes / total outcomes, always between 0 and 1. For independent events, multiply. For \"or\" with no overlap, add.",
+    "ex": "P(rolling a 5) = 1/6\nP(two heads in a row) = 1/2 x 1/2 = 1/4"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Probability",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/v/basic-probability",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Probability",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/e/probability_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.stats": {
+   "title": "Mean, median, mode and spread",
+   "recap": {
+    "p": "Mean = sum / count. Median = the middle value when sorted. Mode = the most common. Range = biggest minus smallest.",
+    "ex": "2, 3, 3, 9, 13\nmean 6, median 3, mode 3, range 11"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Mean, median and mode",
+     "link": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/v/statistics-intro-mean-median-and-mode",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Mean, median and mode",
+     "link": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/e/mean_median_and_mode",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.plots": {
+   "title": "Reading histograms, box plots and scatterplots",
+   "recap": {
+    "p": "A histogram counts values in bins. A box plot shows the minimum, Q1, median, Q3 and maximum. A scatterplot shows how two things move together.",
+    "ex": "Dots rising left to right = positive relationship"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Data displays",
+     "link": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/v/ways-to-represent-data",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Data displays",
+     "link": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/e/creating-frequency-tables",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.geom": {
+   "title": "Perimeter, area, circles and volume",
+   "recap": {
+    "p": "Perimeter is the distance around and area is the space inside. For a circle, C = 2 x pi x r and A = pi x r^2. Volume of a box = length x width x height.",
+    "ex": "r = 3:  C = 6 pi = 18.85,  A = 9 pi = 28.27"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Circles",
+     "link": "https://www.khanacademy.org/math/geometry-home/geometry-area-perimeter/circum-area-circles/v/circles-radius-diameter-and-circumference",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Circles",
+     "link": "https://www.khanacademy.org/math/geometry-home/geometry-area-perimeter/circum-area-circles/e/radius_diameter_and_circumference",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.pyth": {
+   "title": "Pythagorean theorem and distance",
+   "recap": {
+    "p": "In a right triangle, a^2 + b^2 = c^2, where c is the longest side. The distance between two points uses the same idea.",
+    "ex": "legs 3 and 4:  c^2 = 9 + 16 = 25,  c = 5"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Pythagorean theorem",
+     "link": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem/pythagorean-theorem-basic-geo/v/the-pythagorean-theorem",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Pythagorean theorem",
+     "link": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem/pythagorean-theorem-basic-geo/e/pythagorean_theorem_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.transf": {
+   "title": "Transformations",
+   "recap": {
+    "p": "A translation slides, a reflection flips, a rotation turns, and a dilation scales. The first three keep the size and shape.",
+    "ex": "translate (2, 3) right 4 and down 1  ->  (6, 2)"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Transformations",
+     "link": "https://www.khanacademy.org/math/geometry-home/transformations/rigid-transformations-intro/v/introduction-to-transformations",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Transformations",
+     "link": "https://www.khanacademy.org/math/geometry-home/transformations/rigid-transformations-intro/e/identify-transformations",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.factor": {
+   "title": "Factoring and quadratics",
+   "recap": {
+    "p": "Factoring undoes multiplying. For x^2 + bx + c, find two numbers that multiply to c and add to b.",
+    "ex": "x^2 + 5x + 6 = (x + 2)(x + 3)"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Factoring quadratics",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring/x2f8bb11595b61c86:factor-quadratics-intro/v/factoring-simple-quadratic-expression",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Factoring quadratics",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring/x2f8bb11595b61c86:factor-quadratics-intro/e/factoring_polynomials_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.functions": {
+   "title": "Functions and function notation",
+   "recap": {
+    "p": "A function gives exactly one output for each input. f(x) = 2x + 1 means \"double x, then add 1\", so f(3) = 7.",
+    "ex": "f(x) = 2x + 1\nf(3) = 2(3) + 1 = 7"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Functions",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions/x2f8bb11595b61c86:evaluating-functions/v/what-is-a-function",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Functions",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions/x2f8bb11595b61c86:evaluating-functions/e/functions_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.expo": {
+   "title": "Exponential growth and logarithms",
+   "recap": {
+    "p": "Exponential growth multiplies by the same factor each step: y = a x b^x. If b > 1 it grows, and if 0 < b < 1 it decays. A logarithm asks \"what exponent?\": log base 2 of 8 is 3.",
+    "ex": "start 100, doubling each year:  y = 100 x 2^x\nlog2(8) = 3 because 2^3 = 8"
+   },
+   "options": [
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Exponential growth graphs",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:exponential-growth-decay/x2f8bb11595b61c86:graphs-of-exponential-growth/v/graphing-exponential-functions",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Exponential growth graphs",
+     "link": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:exponential-growth-decay/x2f8bb11595b61c86:graphs-of-exponential-growth/e/graphing-exponential-growth-intro",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.vectors": {
+   "title": "Vectors: the idea behind AI math",
+   "recap": {
+    "p": "A vector is a list of numbers that gives a direction and a length, like (3, 4). You add vectors piece by piece and scale one by multiplying every piece. AI turns words and images into long vectors so it can compare them.",
+    "ex": "(1, 2) + (3, 4) = (4, 6)\n2 x (1, 2) = (2, 4)"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Vectors, chapter 1 of Essence of Linear Algebra",
+     "link": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+     "yt": {
+      "id": "fNk_zzaMoSs",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lesson page",
+     "title": "Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "math.mock": {
+   "title": "Mock test and score plan",
+   "recap": {
+    "p": "Take a timed practice set, mark every miss by topic, and study the weakest topic first. A mock score is an estimate, not your real placement. Ask the testing center about the calculator rule.",
+    "ex": "Missed 4 of 5 percent questions  ->  redo the percents lesson first"
+   },
+   "options": [
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Official ACCUPLACER sample questions (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "College Board ACCUPLACER",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Next-Generation test specifications (PDF)",
+     "link": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-test-specifications-manual.pdf",
+     "timestamp": null,
+     "section": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "MDC placement criteria",
+     "link": "https://www.mdc.edu/aet/placement-criteria/degree-and-college-credit-certificate-programs/",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.defs": {
+   "title": "AI, machine learning and deep learning",
+   "recap": {
+    "p": "AI is software doing tasks that need judgment. Machine learning is AI that finds its own rules from examples. Deep learning is machine learning with many-layer neural networks.",
+    "ex": "Rule: if amount > 10000 then flag.\nLearned: train on 5,000 flagged and fine transfers, then predict."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 0: What is AI (intro)",
+     "link": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=15s",
+     "yt": {
+      "id": "WbzNRTTrX0g",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "How should we define AI?",
+     "link": "https://course.elementsofai.com/1/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 0: Artificial Intelligence",
+     "link": "https://cs50.harvard.edu/ai/notes/0/#artificial-intelligence",
+     "section": "artificial-intelligence",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.history": {
+   "title": "A short history of AI",
+   "recap": {
+    "p": "AI began as a 1950s research field with the question \"can machines think?\" Progress came in waves of hype and disappointment (AI winters) until data, GPUs and better methods arrived.",
+    "ex": "1950 Turing test idea -> 1956 field named -> winters -> 2012 deep learning wave."
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Philosophy of AI (Turing test, general vs narrow AI)",
+     "link": "https://course.elementsofai.com/1/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 40,
+     "title": "The Turing Test",
+     "link": "https://plato.stanford.edu/entries/turing-test/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.history2": {
+   "title": "Deep learning to generative AI and agents",
+   "recap": {
+    "p": "Since 2012 deep networks on GPUs, the 2017 transformer and huge text data produced models that write, code and use tools. Agents are models that call tools and take actions.",
+    "ex": "2012 AlexNet -> 2017 transformer -> 2022 chat assistants -> tools and agents."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 27,
+     "title": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "yt": {
+      "id": "wjZofJX0v4M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": 60,
+     "title": "Intro to Large Language Models (1 hr talk)",
+     "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+     "yt": {
+      "id": "zjkBMFhNj_g",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.cycle": {
+   "title": "The AI project cycle",
+   "recap": {
+    "p": "A project runs: define the problem, get and clean data, train, test on held-out data, deploy and monitor. It loops back when results are weak. Most time goes to data.",
+    "ex": "Problem -> data -> train -> test -> deploy -> monitor -> back to data."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.paradigms": {
+   "title": "Supervised, unsupervised and reinforcement learning",
+   "recap": {
+    "p": "Supervised learning learns from labeled examples. Unsupervised learning finds structure with no labels. Reinforcement learning learns by trying actions and getting rewards.",
+    "ex": "Labeled emails -> spam filter. Unlabeled customers -> groups. Game moves -> reward."
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The types of machine learning",
+     "link": "https://course.elementsofai.com/4/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.literacy": {
+   "title": "Judging sources and AI output",
+   "recap": {
+    "p": "Do not judge a claim by how confident it sounds. Open a new tab, search who is behind it (lateral reading), and check a second source. AI answers need the same check.",
+    "ex": "Claim seen -> new tab -> who runs this site? -> do two others agree?"
+   },
+   "options": [
+    {
+     "src": "Stanford Civic Online Reasoning",
+     "type": "reading",
+     "mins": 15,
+     "title": "Intro to Lateral Reading",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/intro-to-lateral-reading/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Civic Online Reasoning",
+     "type": "reading",
+     "mins": 15,
+     "title": "Click Restraint",
+     "link": "https://cor.inquirygroup.org/curriculum/lessons/click-restraint/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.sources": {
+   "title": "Where data comes from",
+   "recap": {
+    "p": "Data comes from sensors, logs, forms, purchases and public datasets. Ask who collected it, when, how, and what is missing before you trust it.",
+    "ex": "Phone sensors -> logs; web forms -> structured rows; photos -> unstructured."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: data characteristics",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.getdata": {
+   "title": "Datasets, APIs, licenses and consent",
+   "recap": {
+    "p": "Before using data check the license (what you may do with it), the consent behind it, and the terms of any API. A public file is not always free to use commercially.",
+    "ex": "CC BY: use with credit. CC BY-NC: no commercial use."
+   },
+   "options": [
+    {
+     "src": "Creative Commons",
+     "type": "reading",
+     "mins": 8,
+     "title": "About CC licenses",
+     "link": "https://creativecommons.org/cc-licenses/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Requests docs",
+     "type": "practice",
+     "mins": "make-a-request",
+     "title": "Quickstart: make a request",
+     "link": "https://requests.readthedocs.io/en/latest/user/quickstart/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.clean": {
+   "title": "Cleaning and transforming data",
+   "recap": {
+    "p": "Real data has missing values, duplicates, wrong types and outliers. Clean it, then transform it (scale, encode) so a model can use it. Keep a copy of the raw file.",
+    "ex": "df = df.dropna()\ndf[\"price\"] = df[\"price\"].astype(float)"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Working with missing data: dropping",
+     "link": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "section": "dropping-missing-data",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Cleaning: handling missing values",
+     "link": "https://www.kaggle.com/code/alexisbcook/handling-missing-values",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.viz": {
+   "title": "Visualizing data",
+   "recap": {
+    "p": "Pick the chart for the question: lines for change over time, bars for comparing groups, scatter for relationships, histograms for spread. Label axes and units.",
+    "ex": "plt.plot(x, y)\nplt.xlabel(\"Day\")\nplt.ylabel(\"Sales\")"
+   },
+   "options": [
+    {
+     "src": "Matplotlib docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Quick start: labelling plots",
+     "link": "https://matplotlib.org/stable/users/explain/quick_start.html#labelling-plots",
+     "section": "labelling-plots",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Visualization: hello seaborn",
+     "link": "https://www.kaggle.com/code/alexisbcook/hello-seaborn",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Chart visualization",
+     "link": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.split": {
+   "title": "Splitting data into train and test",
+   "recap": {
+    "p": "Hold some data back. Train on one part and test on the part the model never saw. Testing on training data hides overfitting.",
+    "ex": "X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: dividing the original dataset",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "Machine Learning Fundamentals: Cross Validation",
+     "link": "https://www.youtube.com/watch?v=fSytzGwwBVw",
+     "yt": {
+      "id": "fSytzGwwBVw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "train_test_split",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "Model validation",
+     "link": "https://www.kaggle.com/code/dansbecker/model-validation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.classifier": {
+   "title": "What a classifier does",
+   "recap": {
+    "p": "A classifier puts each example in a category using its features. Train with labeled examples, then predict labels for new ones. Accuracy alone can hide mistakes.",
+    "ex": "model.fit(X_train, y_train)\nmodel.predict(X_test)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classification: thresholds and the confusion matrix",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.judging": {
+   "title": "Accuracy, confusion matrix, precision and recall",
+   "recap": {
+    "p": "The confusion matrix counts true and false positives and negatives. Precision = TP / (TP + FP). Recall = TP / (TP + FN). Choose which error costs more.",
+    "ex": "TP=8, FP=2, FN=4 -> precision 0.8, recall 0.67"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Classification metrics",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics",
+     "section": "classification-metrics",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.regression": {
+   "title": "Classification versus regression",
+   "recap": {
+    "p": "Classification predicts a category. Regression predicts a number. Same training idea, different kind of answer and different error measure.",
+    "ex": "Spam or not -> classification. House price -> regression."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 4: Regression",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=2371s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 2371
+     },
+     "timestamp": "39:31",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Regression",
+     "link": "https://course.elementsofai.com/4/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.gradient": {
+   "title": "Loss, gradient descent and overfitting",
+   "recap": {
+    "p": "Loss measures how wrong the model is. Gradient descent changes the weights a small step in the direction that lowers loss. Too much training on one set causes overfitting.",
+    "ex": "w = w - learning_rate * gradient"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression: gradient descent",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 24,
+     "title": "Gradient Descent, Step-by-Step",
+     "link": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+     "yt": {
+      "id": "sDv4f4s2SB8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.linear": {
+   "title": "Linear classifiers and logistic regression",
+   "recap": {
+    "p": "A linear classifier splits the data with a straight boundary. The perceptron updates weights after each mistake. Logistic regression turns a score into a probability.",
+    "ex": "LogisticRegression().fit(X_train, y_train)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 20,
+     "title": "Lecture 4: Perceptron learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=750s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 750
+     },
+     "timestamp": "12:30",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.knn": {
+   "title": "k-nearest neighbors",
+   "recap": {
+    "p": "To classify a new point, find its k closest training points and take a vote. Scale features first. Small k is noisy, large k is smooth.",
+    "ex": "KNeighborsClassifier(n_neighbors=5)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "StatQuest: K-nearest neighbors",
+     "link": "https://www.youtube.com/watch?v=HVXime0nQeI",
+     "yt": {
+      "id": "HVXime0nQeI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 4,
+     "title": "Lecture 4: Nearest-neighbor classification",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=491s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 491
+     },
+     "timestamp": "8:11",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Nearest neighbors classification",
+     "link": "https://scikit-learn.org/stable/modules/neighbors.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The nearest neighbor classifier",
+     "link": "https://course.elementsofai.com/4/2",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.trees": {
+   "title": "Decision trees and random forests",
+   "recap": {
+    "p": "A decision tree asks yes/no questions that split the data. Deep trees overfit. A random forest averages many trees to be steadier.",
+    "ex": "DecisionTreeClassifier(max_depth=3)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 18,
+     "title": "Decision and Classification Trees, Clearly Explained",
+     "link": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+     "yt": {
+      "id": "_L39rN6gz7Y",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Decision trees: classification",
+     "link": "https://scikit-learn.org/stable/modules/tree.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "How models work (decision trees)",
+     "link": "https://www.kaggle.com/code/dansbecker/how-models-work",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.svm": {
+   "title": "Support vector machines and quadratic classifiers",
+   "recap": {
+    "p": "An SVM picks the boundary with the widest margin between classes. A quadratic classifier allows a curved boundary by letting each class have its own spread.",
+    "ex": "SVC(kernel=\"rbf\")\nQuadraticDiscriminantAnalysis()"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 21,
+     "title": "Support Vector Machines Part 1: Main Ideas",
+     "link": "https://www.youtube.com/watch?v=efR1C6CvhmE",
+     "yt": {
+      "id": "efR1C6CvhmE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 4: Support vector machines",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=1999s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 1999
+     },
+     "timestamp": "33:19",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SVM classification",
+     "link": "https://scikit-learn.org/stable/modules/svm.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear and quadratic discriminant analysis",
+     "link": "https://scikit-learn.org/stable/modules/lda_qda.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.nn": {
+   "title": "Neural networks, first look",
+   "recap": {
+    "p": "A neural network stacks layers of simple units. Each unit weights its inputs, adds them and applies an activation. Training adjusts the weights to cut loss.",
+    "ex": "MLPClassifier(hidden_layer_sizes=(16, 8))"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Neural network basics",
+     "link": "https://course.elementsofai.com/5/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 5: Neural networks",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=15s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.compare": {
+   "title": "Comparing models fairly",
+   "recap": {
+    "p": "Compare models on the same split and the same metric. A simpler model that scores about the same is usually the better choice. Watch bias and variance.",
+    "ex": "for m in models: print(m, m.fit(X_tr, y_tr).score(X_te, y_te))"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classifier comparison example",
+     "link": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.vision": {
+   "title": "Computer vision basics",
+   "recap": {
+    "p": "An image is a grid of numbers. Convolutional networks slide small filters over it to find edges, then shapes, then objects. Tasks differ: classify, detect, segment.",
+    "ex": "Classify: \"cat\". Detect: box around cat. Segment: label every cat pixel."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": 30,
+     "title": "Convolutional neural networks",
+     "link": "https://cs231n.github.io/convolutional-networks/#convolutional-neural-networks-cnns--convnets",
+     "section": "convolutional-neural-networks-cnns--convnets",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford CS231n (2025)",
+     "type": "video",
+     "mins": 74,
+     "title": "Lecture 9: Object detection and segmentation",
+     "link": "https://www.youtube.com/watch?v=PTypu6GqEd4",
+     "yt": {
+      "id": "PTypu6GqEd4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai1001c.faces": {
+   "title": "Face recognition and its limits",
+   "recap": {
+    "p": "Face recognition detects a face, turns it into numbers and matches it. Verification asks \"is this the same person?\". Identification searches a gallery. Error rates differ by group and image quality.",
+    "ex": "Verify 1:1 (phone unlock). Identify 1:N (find a face in a database)."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "FRVT Part 3: Demographic Effects (NISTIR 8280)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.nlp": {
+   "title": "Natural language processing basics",
+   "recap": {
+    "p": "Text is split into tokens and turned into numbers (counts or embeddings). Simple models like Naive Bayes then classify sentiment. Translation and speech use bigger neural networks.",
+    "ex": "tokens = text.lower().split()"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 6: Naive Bayes",
+     "link": "https://cs50.harvard.edu/ai/notes/6/#naive-bayes",
+     "section": "naive-bayes",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.transformers": {
+   "title": "Attention and transformers",
+   "recap": {
+    "p": "Attention scores how much each word should look at every other word. A transformer stacks attention layers and reads all tokens in parallel. This is the design behind modern chat models.",
+    "ex": "score(it, trophy) high, score(it, suitcase) low"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6: Attention and transformers",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=2918s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 2918
+     },
+     "timestamp": "48:38",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.speech": {
+   "title": "Speech recognition and synthesis",
+   "recap": {
+    "p": "Speech recognition turns audio into text and is scored by word error rate. Speech synthesis turns text into audio. Test with real, noisy audio.",
+    "ex": "WER = (substitutions + deletions + insertions) / words in the correct transcript"
+   },
+   "options": [
+    {
+     "src": "Stanford CS224S",
+     "type": "video",
+     "mins": 77,
+     "title": "Lecture 12: End-to-end models for speech processing",
+     "link": "https://www.youtube.com/watch?v=3MjIkWxXigM",
+     "yt": {
+      "id": "3MjIkWxXigM",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Hugging Face Audio Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Evaluation metrics for ASR",
+     "link": "https://huggingface.co/learn/audio-course/chapter5/evaluation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Audio Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Unit 6: From text to speech",
+     "link": "https://huggingface.co/learn/audio-course/chapter6/introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.chatbot": {
+   "title": "A rule-based chatbot in Python",
+   "recap": {
+    "p": "A rule-based bot loops: read input, match keywords to replies, print, repeat until the user quits. It is predictable but cannot handle new phrasing.",
+    "ex": "while True:\n    text = input(\"> \").lower()\n    if text == \"quit\":\n        break"
+   },
+   "options": [
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tutorial: more control flow tools",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+     "section": "for-statements",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Tutorial: data structures (dictionaries)",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html#dictionaries",
+     "section": "dictionaries",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.robotics": {
+   "title": "Robotics: sensing, planning and acting",
+   "recap": {
+    "p": "A robot senses with cameras and range sensors, plans a motion or path, and acts with motors. Errors in sensing mean the plan must be checked and repeated.",
+    "ex": "loop: sense -> plan -> act"
+   },
+   "options": [
+    {
+     "src": "Northwestern Modern Robotics",
+     "type": "reading",
+     "mins": 60,
+     "title": "Foundations of Robot Motion (course video lessons)",
+     "link": "https://modernrobotics.northwestern.edu/nu-gm-book-resource/foundations-of-robot-motion/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Search and problem solving",
+     "link": "https://course.elementsofai.com/2/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.astar": {
+   "title": "Search and A* path planning",
+   "recap": {
+    "p": "Model the map as a graph. A* picks the square with the lowest f = g + h, where g is the cost so far and h is a guess of the cost left. A never-overestimating guess gives the cheapest path.",
+    "ex": "f = g + h = 4 + 3 = 7"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 0: A* search",
+     "link": "https://www.youtube.com/watch?v=WbzNRTTrX0g&t=3915s",
+     "yt": {
+      "id": "WbzNRTTrX0g",
+      "start": 3915
+     },
+     "timestamp": "1:05:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS221",
+     "type": "video",
+     "mins": 82,
+     "title": "Search 2: A*",
+     "link": "https://www.youtube.com/watch?v=HEs1ZCvLH2s",
+     "yt": {
+      "id": "HEs1ZCvLH2s",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 15,
+     "title": "Notes 0: Search",
+     "link": "https://cs50.harvard.edu/ai/notes/0/#search",
+     "section": "search",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Python docs",
+     "type": "practice",
+     "mins": "basic-examples",
+     "title": "heapq: priority queue examples",
+     "link": "https://docs.python.org/3/library/heapq.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.qlearn": {
+   "title": "Q-learning",
+   "recap": {
+    "p": "Q-learning keeps a table of how good each action is in each state. After every step it nudges the value toward reward plus the best future value, scaled by a learning rate.",
+    "ex": "Q += alpha * (r + gamma * maxQ_next - Q)"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 22,
+     "title": "Lecture 4: Q-learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 4796
+     },
+     "timestamp": "1:19:56",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 4: Q-learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#q-learning",
+     "section": "q-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Deep RL Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "A Q-Learning example",
+     "link": "https://huggingface.co/learn/deep-rl-course/unit2/q-learning-example",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.hri": {
+   "title": "Humans and robots working together",
+   "recap": {
+    "p": "Collaborative robots share space with people using force limits and sensors. Good design makes the robot predictable, easy to stop, and trusted the right amount.",
+    "ex": "Too little trust: ignored. Too much: unchecked."
+   },
+   "options": [
+    {
+     "src": "Henny Admoni (talk)",
+     "type": "video",
+     "mins": 41,
+     "title": "Understanding people for better human-robot interaction",
+     "link": "https://www.youtube.com/watch?v=D7mhIlojD1s",
+     "yt": {
+      "id": "D7mhIlojD1s",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: human-robot interaction",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#HumRobInt",
+     "section": "HumRobInt",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.selfdriving": {
+   "title": "Self-driving cars and autonomy levels",
+   "recap": {
+    "p": "SAE levels 0 to 5 say who is responsible for driving. At level 2 the human watches at all times. Level 4 needs no human only inside a limited area. Level 5 does not exist yet.",
+    "ex": "L2: human supervises. L3: human takes over when asked. L4: no human in zone."
+   },
+   "options": [
+    {
+     "src": "SAE International",
+     "type": "reading",
+     "mins": 10,
+     "title": "SAE Levels of Driving Automation",
+     "link": "https://www.sae.org/news/blog/sae-levels-driving-automation-clarity-refinements",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT 6.S094 (Lex Fridman)",
+     "type": "video",
+     "mins": 91,
+     "title": "Introduction to deep learning and self-driving cars",
+     "link": "https://www.youtube.com/watch?v=1L0TKZQcUtA",
+     "yt": {
+      "id": "1L0TKZQcUtA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: autonomous systems",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#AutAISys",
+     "section": "AutAISys",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.privacy": {
+   "title": "Privacy, fairness and bias",
+   "recap": {
+    "p": "Privacy is control over personal data. Fairness asks whether groups are treated equally. Bias can enter at collection, labeling, modeling or use.",
+    "ex": "Photos mostly of one group -> worse accuracy on others."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: privacy and data protection",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#PriDatPro",
+     "section": "PriDatPro",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.ethics3": {
+   "title": "Ethics at build, rollout and run",
+   "recap": {
+    "p": "Check ethics at every stage: data and design while building, testing and notice at rollout, monitoring and human oversight while running. Write down who is accountable.",
+    "ex": "Build: audit data. Roll out: pilot. Run: monitor and review."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: mitigating bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/mitigating-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.law": {
+   "title": "AI law: NIST AI RMF, EU AI Act, US states",
+   "recap": {
+    "p": "NIST AI RMF is a voluntary US framework (Govern, Map, Measure, Manage). The EU AI Act is a binding law sorted by risk. The US has no single AI law, only existing laws and state rules. Ask counsel.",
+    "ex": "Hiring AI: high risk in the EU. Check state hiring-tool rules too."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Act: risk-based approach and timeline",
+     "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.enterprise": {
+   "title": "Enterprise readiness, scale and pipelines",
+   "recap": {
+    "p": "A production system needs a data pipeline, monitoring, retraining plans and owners. Plan for cost at scale and for what happens when inputs change.",
+    "ex": "ingest -> clean -> predict -> log -> monitor"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.scoping": {
+   "title": "Scoping an AI project",
+   "recap": {
+    "p": "Turn \"we want AI\" into one problem, one user, one measurable success number with a baseline, the data available, the risks and a two-week pilot.",
+    "ex": "Typing quotes: 2 hours a day -> 30 minutes."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.buildbuy": {
+   "title": "Build, buy or rent",
+   "recap": {
+    "p": "Buy a product for common tasks, rent a model through an API for custom workflows, and train your own only when you have unique data and a team. Count maintenance and switching costs.",
+    "ex": "Common task -> buy. Custom flow -> rent. Unique model -> train."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Automated machine learning (AutoML)",
+     "link": "https://developers.google.com/machine-learning/crash-course/automl",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.handoff": {
+   "title": "Measuring success and handing off",
+   "recap": {
+    "p": "Measure the same thing before and after. Watch for drift. Hand over a readme, a runbook, a named owner and a check-in date.",
+    "ex": "Baseline 2 hours -> 35 minutes; check edit rate weekly."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Monitoring",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#monitoring",
+     "section": "monitoring",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Human analysis of the system",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#human_analysis_of_the_system",
+     "section": "human_analysis_of_the_system",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.api": {
+   "title": "Your first Claude API request",
+   "recap": {
+    "p": "A request sends a model name, a max token limit and a list of messages, and returns a message with content blocks. Keep the key in an environment variable, never in code. Multi-turn chat means you resend the whole history.",
+    "ex": "client.messages.create(model=MODEL, max_tokens=300, messages=[{\"role\":\"user\",\"content\":\"Hi\"}])"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making a request",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Getting an API key",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/getting-an-api-key",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Multi-turn conversations",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/multi-turn-conversations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.sysprompt": {
+   "title": "System prompts, temperature and structured output",
+   "recap": {
+    "p": "A system prompt sets the role and rules. Temperature controls randomness (low for facts, higher for ideas). Ask for JSON and validate it before using it.",
+    "ex": "system=\"You are a polite support agent. Reply in two sentences.\""
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "System prompts",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/system-prompts",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Temperature",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/temperature",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Structured data",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/structured-data",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Response streaming",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/response-streaming",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.prompting": {
+   "title": "Prompt engineering techniques",
+   "recap": {
+    "p": "Be clear and direct, be specific about format and length, put structure in XML-style tags, and show a few examples. Change one thing at a time and re-test.",
+    "ex": "<email>...</email> Summarize in 2 bullets."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Being clear and direct",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Structure with XML tags",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/structure-with-xml-tags",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Providing examples",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.evals": {
+   "title": "Prompt evals",
+   "recap": {
+    "p": "An eval is a fixed set of test cases plus a way to grade each answer. Code grading checks exact facts. Model grading uses a rubric. Track the score when you change the prompt.",
+    "ex": "score = passed / total"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.tools": {
+   "title": "Tool use: schemas and message blocks",
+   "recap": {
+    "p": "You describe a tool with a name, description and JSON schema. The model replies with a tool_use block. You run the tool and send back a tool_result with the same id.",
+    "ex": "{\"type\":\"tool_result\",\"tool_use_id\":\"toolu_1\",\"content\":\"42\"}"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Tool schemas",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/tool-schemas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Handling message blocks",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/handling-message-blocks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Sending tool results",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/sending-tool-results",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.tools2": {
+   "title": "Multiple tools, parallel calls and strict schemas",
+   "recap": {
+    "p": "A model can call several tools, even in one turn. Run every tool_use block, answer each by id, validate inputs, and return errors as text instead of crashing.",
+    "ex": "for block in response.content: if block.type == \"tool_use\": ..."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Using multiple tools",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/using-multiple-tools",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fine-grained tool calling",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/fine-grained-tool-calling",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Implementing multiple turns",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/implementing-multiple-turns",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.rag": {
+   "title": "RAG basics",
+   "recap": {
+    "p": "Retrieval-augmented generation finds relevant text first, then puts it in the prompt so the model answers from it. Split documents into chunks, search them by meaning or keywords, and check the answer against the source.",
+    "ex": "chunks -> embed -> top 3 matches -> prompt"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing retrieval augmented generation",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.mcp": {
+   "title": "Model Context Protocol",
+   "recap": {
+    "p": "MCP is an open standard for connecting models to tools and data. A server offers tools, resources and prompts; a client inside an app connects to it. Write a tool once, use it in many apps.",
+    "ex": "server: tools + resources + prompts; client: calls them"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing MCP",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-mcp",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "MCP clients",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/mcp-clients",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Model Context Protocol",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is MCP?",
+     "link": "https://modelcontextprotocol.io/docs/getting-started/intro",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.agents": {
+   "title": "Agents versus workflows",
+   "recap": {
+    "p": "A workflow follows steps you wrote (chain, route, parallelize). An agent decides its own steps with tools. Use a workflow when the steps are known, an agent when they are not, and bound every loop.",
+    "ex": "max_steps = 6"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Agents and workflows",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-workflows",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Workflows vs agents",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": 20,
+     "title": "Building effective AI agents",
+     "link": "https://www.anthropic.com/research/building-effective-agents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.m3plan": {
+   "title": "Planning a tool-using agent",
+   "recap": {
+    "p": "Write the job in one sentence, list the tools, set a step limit, and write the eval cases and ship bar before any code.",
+    "ex": "Job: answer questions about one day of trades."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Agents and tools",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-tools",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai1001c.m3build": {
+   "title": "Building and scoring the agent",
+   "recap": {
+    "p": "Run the eval, group failures by cause, fix one cause, re-run, and report both scores. Compute expected answers in code, not with the model.",
+    "ex": "first pass 70% -> fix tool description -> 90%"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Environment inspection",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/environment-inspection",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  }
+ }
+}

@@ -28,7 +28,7 @@
   var LANES = { S: 'Software', A: 'AI engineering', I: 'Infrastructure', L: 'Liaison' };
   var MASTER = 100, PER_QUIZ = 5;
   var COLORS = ['#FF4FB0', '#FF9E45', '#2FE6C8', '#6FC3FF', '#B48CFF', '#FFD25A'];
-  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'];
+  var MAPS = ['best', 'tb', 'tbc', 'ms', 'lb', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn', 'rf'];
 
   function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
   function fill(s) { MAPS.forEach(function (k) { if (!s[k] || typeof s[k] !== 'object') s[k] = {}; }); return s; }
@@ -120,7 +120,7 @@
       ['best', 'lb'].forEach(function (k) { var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (typeof a[id] === 'number' && !(S[k][id] >= a[id])) S[k][id] = a[id]; }); });
       ['mixed', 'final'].forEach(function (k) { if (typeof R[k] === 'number' && !(S[k] >= R[k])) S[k] = R[k]; });
       var newer = (R.upd || 0) > (S.upd || 0);
-      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn'].forEach(function (k) {
+      ['tb', 'tbc', 'ms', 'seen', 'miss', 'gen', 'lab', 'xg', 'fc', 'cap', 'exams', 'turn', 'rf'].forEach(function (k) {
         var a = R[k] || {}; Object.keys(a).forEach(function (id) { if (!(id in S[k]) || newer) S[k][id] = a[id]; });
       });
       if (!S.last && R.last) S.last = R.last;
@@ -156,6 +156,7 @@
   var root = document.getElementById('ct'); if (!root) return;
   var tt = D.title || [D.name, ''];
   root.innerHTML =
+    '<nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>' +
     '<header class="hero">' +
       '<div class="kicker">' + esc(D.code) + ' · ' + esc(D.term || '') + '</div>' +
       '<h1>' + esc(tt[0]) + (tt[1] ? ' <span>' + esc(tt[1]) + '</span>' : '') + '</h1>' +
@@ -164,7 +165,8 @@
     '</header>' +
     '<div class="ctbar" id="ctbar" role="toolbar" aria-label="Trainer tools"></div>' +
     '<section class="examcd" id="examcd" aria-label="Exam countdown"></section>' +
-    '<div class="sec-h"><h2>Pick your <em>unit</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
+    '<div class="sec-h" id="cmap"><h2>Course <em>Map</em></h2><p>' + (LESSONS.length ? LESSONS.length + ' lessons · ' : '') + '100% = mastered</p></div>' +
+    '<section class="upnext-wrap" id="upnext" aria-label="Up next"></section>' +
     '<section class="levels" id="levels" aria-label="Units"></section>' +
     '<section class="panel" id="panel" aria-live="polite"></section>' +
     '<section class="box radar-box" id="radar" aria-label="FDE skill radar"></section>' +
@@ -206,29 +208,104 @@
         '<span class="row"><span class="n">' + (i + 1) + '</span><strong>' + esc(u.title) + '</strong></span>' +
         '<small>' + rich(u.sum) + '</small>' + lanePills(u.lanes) +
         '<span class="bar"><i style="width:' + Math.round(f * 100) + '%"></i></span>' +
-        '<span class="tag">' + esc(tag) + '</span></button>';
+        '<span class="tag"><span>' + esc(tag) + '</span><span class="go" aria-hidden="true">Open ›</span></span></button>';
     }).join('') +
     '<button type="button" class="lv' + (cur === 'mixed' ? ' on' : '') + '" data-id="mixed" style="--c:#FFD25A"><span class="row"><span class="n">★</span><strong>Mixed test</strong></span><small>10 random questions from every unit. Exam warm-up.</small><span class="tag">' + (typeof S.mixed === 'number' ? 'Best ' + S.mixed + '%' : 'Any time') + '</span></button>' +
     (LESSONS.length ? '<button type="button" class="lv' + (cur === 'final' ? ' on' : '') + '" data-id="final" style="--c:#F0C75E"><span class="row"><span class="n">◆</span><strong>Practice final</strong></span><small>30 questions across the whole class, timed like the real thing.</small><span class="tag">' + (typeof S.final === 'number' ? 'Best ' + S.final + '%' : 'When you\'re ready') + '</span></button>' : '');
+    upnext(); crumbs();
   }
 
+  /* ---------- Up next card: the next lesson to do, with a real button ---------- */
+  function nextLesson(uid) {
+    var pool = (uid && unitOf(uid) && unitOf(uid).lessons || []).filter(ready);
+    var fresh = function (L) { return typeof S.lb[L.id] !== 'number'; };
+    return pool.filter(fresh)[0] || LESSONS.filter(ready).filter(fresh)[0] || LESSONS.filter(ready).filter(function (L) { return lfrac(L) < 1; })[0] || null;
+  }
+  function upnext() {
+    var box = $('#upnext'); if (!box) return;
+    if (!LESSONS.filter(ready).length) { box.innerHTML = ''; box.hidden = true; return; }
+    box.hidden = false;
+    var L = nextLesson();
+    if (!L) { box.innerHTML = '<div class="upnext done"><div class="un-main"><span class="un-k">All lessons done</span><strong>Take the practice final</strong><small>30 questions across the whole class, built from what you missed.</small></div><button type="button" class="btn un-go" data-act="final">Start the final ›</button></div>'; return; }
+    var u = L._u, tried = typeof S.lb[L.id] === 'number';
+    box.innerHTML = '<div class="upnext" data-lesson="' + esc(L.id) + '" style="--c:' + esc(COLORS[D.units.indexOf(u) % COLORS.length]) + '"><div class="un-main"><span class="un-k">' + (tried ? 'Keep going' : 'Up next') + '</span>' +
+      '<strong>' + esc(L._n) + ' · ' + esc(L.t) + '</strong>' +
+      '<small>Unit ' + (D.units.indexOf(u) + 1) + ' · ' + esc(u.title) + (L.mins ? ' · about ' + esc(L.mins) + ' min' : '') + '</small></div>' +
+      '<button type="button" class="btn un-go" data-lesson="' + esc(L.id) + '">' + (tried ? 'Continue lesson' : 'Start lesson') + ' ›</button></div>';
+  }
+  window.CT_NEXT = function (uid) { var L = nextLesson(uid); return L ? L.id : null; };
+  window.CT_OPEN = function (lid) { openLesson(lid); };
+
   /* ---------- navigation ---------- */
-  function scrollPanel() { var p = $('#panel'); if (p) p.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  /* Unit/lesson tap -> scroll so the title sits just under the sticky breadcrumb bar. Driven by our own animation that re-measures
+     every frame and re-checks after layout settles, so late layout shifts (images, fonts, re-render) cannot leave you short. */
+  var scrollAnim = 0;
+  function crumbOffset() { var c = $('#crumbs'); return (c ? c.getBoundingClientRect().height : 0) + 14; }
+  function scrollToEl(el) {
+    var id = ++scrollAnim, stop = false, from = scrollY, t0 = performance.now(), D = 600;
+    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function abort() { stop = true; }
+    addEventListener('touchstart', abort, { once: true, passive: true }); addEventListener('wheel', abort, { once: true, passive: true });
+    function target() { return Math.max(0, el.getBoundingClientRect().top + scrollY - crumbOffset()); }
+    function settle(n) { if (stop || id !== scrollAnim) return; var tg = target(); if (Math.abs(tg - scrollY) > 3) scrollTo(0, tg); if (n < 5) setTimeout(function () { settle(n + 1); }, 300); }
+    function step(now) { if (stop || id !== scrollAnim) return; var k = reduce ? 1 : Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3); scrollTo(0, from + (target() - from) * e); if (k < 1) requestAnimationFrame(step); else settle(0); }
+    requestAnimationFrame(step);
+  }
+  function flash(el) { if (!el) return; el.classList.remove('hl-flash'); void el.offsetWidth; el.classList.add('hl-flash'); setTimeout(function () { el.classList.remove('hl-flash'); }, 2300); }
+  function scrollPanel() {
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      var p = $('#panel'); if (!p) return;
+      scrollToEl(p); flash($('.panel-head', p) || p); flash($('#levels .lv.on'));
+    }); });
+  }
+  /* breadcrumb trail + one-step-at-a-time history (added 2026-12-12; see LESSON_STANDARD.md "Navigation rule") */
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  var RET = null; try { RET = JSON.parse(sessionStorage.getItem('mt.restore')); sessionStorage.removeItem('mt.restore'); } catch (e) {}
+  function setHash(h) {
+    if (!h || location.hash === h) return;
+    try { history.replaceState(Object.assign({}, history.state, { y: Math.round(scrollY) }), ''); history.pushState({ y: 0 }, '', h); } catch (e) { location.hash = h; }
+  }
+  var yTimer = 0;
+  addEventListener('scroll', function () { clearTimeout(yTimer); yTimer = setTimeout(function () { try { history.replaceState(Object.assign({}, history.state, { y: Math.round(scrollY) }), ''); } catch (e) {} }, 150); }, { passive: true });
+  function wantY() {
+    if (RET && RET.h === location.hash && typeof RET.y === 'number' && Date.now() - (RET.at || 0) < 6e5) { var y = RET.y; RET = null; return y; }
+    var st = history.state; return st && typeof st.y === 'number' && st.y > 0 ? st.y : null;
+  }
+  function trail() {
+    var t = [{ t: D.crumb || D.name || 'Trainer', k: 'top' }, { t: 'Course Map', k: 'map', h: '#map' }];
+    if (cur === 'mixed' || cur === 'final') { t.push({ t: cur === 'mixed' ? 'Mixed test' : 'Practice final', h: '#' + cur }); return t; }
+    var u = unitOf(cur); if (!u) return t;
+    t.push({ t: 'Unit ' + (D.units.indexOf(u) + 1), full: u.title, h: '#u-' + u.id });
+    if (curL && LBYID[curL]) t.push({ t: LBYID[curL]._n + ' ' + LBYID[curL].t, h: '#l-' + curL });
+    return t;
+  }
+  function crumbs() {
+    var b = $('#crumbs'); if (!b) return; var tr = trail();
+    b.innerHTML = '<ol>' + tr.map(function (c, i) {
+      return '<li><button type="button" data-crumb="' + esc(c.k || c.h) + '"' + (c.full ? ' title="' + esc(c.full) + '"' : '') + (i === tr.length - 1 ? ' aria-current="location"' : '') + '>' + esc(c.t) + '</button></li>';
+    }).join('') + '</ol>';
+  }
+  function goMap() { var h = $('#cmap'); if (h) { scrollToEl(h); flash(h); } }
+  function unitLabel(u) { return 'Unit ' + (D.units.indexOf(u) + 1); }
+  function saveReturn(el) {
+    /* from the Course Map (Learning Path etc.) the way back is the Course Map; from a lesson or unit panel it is that exact place */
+    var tr = trail(); if (!(el && el.closest && el.closest('#panel'))) tr = tr.slice(0, 2);
+    try { sessionStorage.setItem('mt.ret', JSON.stringify({ page: location.pathname.split('/').pop() || '', h: location.hash, y: Math.round(scrollY), trail: tr.filter(function (c) { return c.k !== 'top'; }), name: tr[0].t, at: Date.now() })); } catch (e) {}
+  }
   function openUnit(id, t2, noScroll) {
     flushTeach(); stopTutor();
     cur = id; curL = null; tab = t2 || 'learn'; S.last = id; save();
-    levels(); panel();
+    levels(); panel(); crumbs();
     if (!noScroll) scrollPanel();
-    var h = (id === 'mixed' || id === 'final') ? '' : '#u-' + id;
-    if (h && location.hash !== h) history.replaceState(null, '', h);
+    setHash((id === 'mixed' || id === 'final') ? '#' + id : '#u-' + id);
   }
   function openLesson(lid, noScroll) {
     var L = LBYID[lid]; if (!ready(L)) return;
     flushTeach();
     cur = L._u.id; curL = lid; S.last = cur; S.lastL = lid; save();
-    levels(); panel();
+    levels(); panel(); crumbs();
     if (!noScroll) scrollPanel();
-    if (location.hash !== '#l-' + lid) history.replaceState(null, '', '#l-' + lid);
+    setHash('#l-' + lid);
   }
   function rerender() { paintBar(); levels(); panel(); boxes(); weak(); radar(); exams(); }
 
@@ -246,7 +323,7 @@
   /* ---------- v2: unit home (lesson list) ---------- */
   function unitHome(P, u) {
     var i = D.units.indexOf(u);
-    P.innerHTML = '<div class="panel-head"><span class="tag">Unit ' + (i + 1) + ' of ' + D.units.length + ' · ' + mastered(u) + ' of ' + u.lessons.length + ' lessons mastered</span><h2>' + esc(u.title) + '</h2><p>' + rich(u.sum) + '</p>' +
+    P.innerHTML = '<div class="panel-head"><div class="lesson-nav"><button type="button" class="btn ghost" data-act="map">‹ Back to Course Map</button></div><span class="tag">Unit ' + (i + 1) + ' of ' + D.units.length + ' · ' + mastered(u) + ' of ' + u.lessons.length + ' lessons mastered</span><h2>' + esc(u.title) + '</h2><p>' + rich(u.sum) + '</p>' +
       '<div class="chip-row">' + (u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + '</div></div>' +
       '<ol class="lessons">' + u.lessons.map(function (L) {
         var f = lfrac(L), b = S.lb[L.id];
@@ -265,7 +342,7 @@
     (u.quiz || []).forEach(function (q, k) { pool.push(norm(q, 'u' + k, null, 'Unit overview')); });
     var P = $('#panel');
     P.innerHTML = '<div class="panel-head"><span class="tag">Unit checkpoint</span><h2>' + esc(u.title) + '</h2><p>Ten questions from every lesson in this unit. 100% marks the unit mastered.</p></div><div class="pane" id="pane"></div>' +
-      '<div class="actions"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to the unit</button></div>';
+      '<div class="actions"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to ' + unitLabel(u) + '</button></div>';
     runQuiz($('#pane'), shuffle(pool).slice(0, 10), { kind: 'unit', u: u });
   }
 
@@ -299,8 +376,54 @@
   }
 
   function secRaw(n, id, title, body, cls) { return '<section class="lp chunk' + (cls ? ' ' + cls : '') + '" id="lp-' + id + '"><h3><span class="pn">' + n + '</span>' + esc(title) + '</h3>' + body + '</section>'; }
+  /* official course video (YouTube id from the course's own page): plays in place when online, link only when offline */
+  var YT_OK = /^[A-Za-z0-9_-]{11}$/;
+  function videoHtml(best) {
+    var v = best && best.yt; if (!v || !YT_OK.test(v.id || '')) return '';
+    var off = navigator.onLine === false, watch = 'https://www.youtube.com/watch?v=' + v.id + (v.start ? '&t=' + v.start + 's' : '');
+    return '<div class="vid" data-vid-box="' + esc(v.id) + '"><div class="vid-stage">' +
+      (off ? '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'
+        : '<button type="button" class="btn vid-play" data-vid="' + esc(v.id) + '" data-vt="' + esc(v.t || best.t) + '" data-vs="' + (+v.start || 0) + '">▶ Watch the lecture here</button>') +
+      '</div><div class="vid-row"><a class="btn ghost" href="' + esc(watch) + '" target="_blank" rel="noopener" data-mt-ext>Watch on YouTube</a>' +
+      '<small>Official video from ' + esc(v.by || best.by || 'the course') + (v.t ? ' · ' + esc(v.t) : '') + '. Plays only with internet.</small></div></div>';
+  }
   function para(a) { return (a || []).map(function (p) { return '<p>' + rich(p) + '</p>'; }).join(''); }
   function bullets(a, ordered) { var t = ordered ? 'ol' : 'ul'; return a && a.length ? '<' + t + '>' + a.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</' + t + '>' : ''; }
+  /* ---------- "Stuck? Refresh it": shared TOPIC_LINKS.json (one file for every trainer) ---------- */
+  var TL = null, TLP = null;
+  function topics() { if (!TLP) TLP = fetch('TOPIC_LINKS.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { TL = j; return j; }).catch(function () { TL = { topics: {} }; return TL; }); return TLP; }
+  var TYPE_LBL = { video: 'Video', reading: 'Reading', practice: 'Practice' };
+  function clock(s) { s = s | 0; var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
+  function stuckHtml(L0) { return L0.refresh ? '<details class="stuck" id="stuck" data-topic="' + esc(L0.refresh) + '"><summary><span class="stuck-q">Stuck?</span> <span class="stuck-a">Refresh it</span></summary><div class="stuck-body" id="stuck-body"><p class="note">Loading…</p></div></details>' : ''; }
+  function fillStuck(L0) {
+    var box = $('#stuck-body'); if (!box || !L0.refresh) return;
+    topics().then(function (j) {
+      var t = j.topics && j.topics[L0.refresh], b = $('#stuck-body'); if (!b) return;
+      if (!t) { var d = $('#stuck'); if (d) d.hidden = true; var bt = $('[data-act="stuck"]'); if (bt) bt.hidden = true; return; }
+      var off = navigator.onLine === false;
+      b.innerHTML = '<div class="recap"><h4>30-second recap · ' + esc(t.title) + '</h4><p>' + rich(t.recap.p) + '</p><pre class="recap-ex"><code>' + esc(t.recap.ex) + '</code></pre></div>' +
+        '<h4 class="rf-h">Hear it from another teacher</h4>' + (off ? '<p class="note">You are offline. These links need internet. The recap above works without it.</p>' : '') +
+        '<ul class="rf-list">' + t.options.map(function (o, i) {
+          var time = o.mins ? 'about ' + o.mins + ' min' : (o.timeNote || ''), at = o.type === 'video' && o.yt ? 'opens at ' + clock(o.yt.start) : (o.partway ? 'topic starts partway in' : (o.section ? 'jumps to the section' : ''));
+          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at].filter(Boolean).join(' · ')) + '</span></a></li>';
+        }).join('') + '</ul>' +
+        '<p class="note rf-mark" id="rf-mark">' + (S.rf[L0.id] ? 'Marked for review: a question from this lesson will come back in a later quiz.' : 'If you open one, this lesson is marked so a question from it comes back in a later quiz.') + '</p>' +
+        '<div class="actions"><button type="button" class="btn" data-act="stuck-back">Back to my lesson</button></div>';
+    });
+  }
+  var stuckY = null;
+  function wireStuck(L0) {
+    var d = $('#stuck'); if (!d) return;
+    fillStuck(L0);
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-rf]');
+      if (a) { S.rf[L0.id] = { t: Date.now() }; save(); var m = $('#rf-mark'); if (m) m.textContent = 'Marked for review: a question from this lesson will come back in a later quiz.'; return; }
+      var bk = e.target.closest('[data-act="stuck-back"]');
+      if (bk) { d.open = false; var y = stuckY; stuckY = null; if (y == null) { var l = $('#lp-learn'); y = l ? l.getBoundingClientRect().top + window.scrollY - 70 : 0; } window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' }); }
+    });
+    var open = $('[data-act="stuck"]');
+    if (open) open.addEventListener('click', function () { stuckY = window.scrollY; d.open = true; setTimeout(function () { d.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 30); });
+  }
   function lessonView(P, L0) {
     var L = view(L0), u = L0._u, idx = u.lessons.indexOf(L0);
     var prev = u.lessons.slice(0, idx).reverse().filter(ready)[0], next = u.lessons.slice(idx + 1).filter(ready)[0];
@@ -311,8 +434,8 @@
     var h = '<div class="panel-head lesson-head"><span class="tag">Lesson ' + esc(L0._n) + ' · ' + esc(u.title) + '</span><h2>' + esc(L.t) + '</h2>' +
       '<div class="chip-row">' + (L0.tags || []).map(function (t) { return '<span class="ltag ltag-' + esc(String(t).replace(/[^A-Za-z]/g, '').toLowerCase()) + '">' + esc(t) + '</span>'; }).join('') + (L0.lanes || u.lanes || []).map(function (l) { return '<span>FDE · ' + esc(LANES[l]) + '</span>'; }).join('') + (L0.skill ? '<span>Skill · ' + esc(L0.skill) + '</span>' : '') + (L0.mins ? '<span>' + esc(L0.mins) + ' min</span>' : '') + '</div>' +
       (esWait ? '<p class="note" id="es-note">' + (CAP.sample ? 'Traduciendo esta lección… (translating, about 20 seconds)' : 'Spanish needs the Claude connection. Open this on claude.ai.') + '</p>' : '') +
-      '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ All lessons</button>' +
-      (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
+      '<div class="lesson-nav"><button type="button" class="btn ghost" data-unit-home="' + esc(u.id) + '">‹ Back to ' + unitLabel(u) + '</button>' +
+      (L0.refresh ? '<button type="button" class="btn" data-act="stuck">Stuck? Refresh it</button>' : '') + (D.drill ? '<a class="btn ghost" href="' + esc(D.drill.u) + '" data-ret="1">' + esc(D.drill.t || 'Drill Lab') + ' ›</a>' : '') + (CAP.sample ? '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>' : '') + '</div></div>';
 
     h += '<div class="lesson">';
     if (L0.links && L0.links.length) h += '<div class="xlinks"><b>Connects to</b>' + L0.links.map(function (x) {
@@ -323,12 +446,13 @@
     h += sec(2, 'learn', 'The lesson', (L.learn || []).map(function (c) {
       return '<div class="lchunk">' + (c.h ? '<h4>' + esc(c.h) + '</h4>' : '') + para(c.p) + bullets(c.list) + (c.ex ? '<span class="ex good"><span class="lbl good">Example</span>' + rich(c.ex) + '</span>' : '') + '</div>';
     }).join('') + (L.analogy ? '<div class="callout ana"><span class="ic" aria-hidden="true">≈</span><div><h4>Think of it like this</h4><p>' + rich(L.analogy) + '</p></div></div>' : ''));
+    h += stuckHtml(L0);
     h += sec(3, 'worked', 'Worked example', (wk.setup ? '<p>' + rich(wk.setup) + '</p>' : '') + (wk.steps ? '<ol class="steps">' + wk.steps.map(function (s) { return '<li><b>' + rich(s.do || s) + '</b>' + (s.why ? '<span class="whyline">Why: ' + rich(s.why) + '</span>' : '') + '</li>'; }).join('') + '</ol>' : '') + (wk.result ? '<p class="result">' + rich(wk.result) + '</p>' : ''));
     if (L.turn) h += sec(4, 'turn', 'Your turn', turnHtml(L0, L.turn));
     if (L.lab) h += sec(4, 'lab', 'Hands-on lab', (lab.tool ? '<p class="meta">Tool · ' + (lab.u ? '<a href="' + esc(lab.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(lab.tool) + '</a>' : esc(lab.tool)) + (lab.mins ? ' · about ' + esc(lab.mins) + ' min' : '') + '</p>' : '') +
       bullets(lab.steps, true) + (lab.check ? '<p class="result"><b>You got it right if:</b> ' + rich(lab.check) + '</p>' : '') +
       '<label class="labdone"><input type="checkbox" data-lab="' + esc(L0.id) + '"' + (S.lab[L0.id] ? ' checked' : '') + '> I did the lab</label>');
-    h += sec(5, 'best', L.turn ? 'Go deeper' : 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span></a></div><p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
+    h += sec(5, 'best', L.turn ? 'Go deeper' : 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span></a></div>' + videoHtml(best) + '<p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
     h += sec(6, 'field', 'FDE in the field', '<div class="callout fde"><span class="ic" aria-hidden="true">◆</span><div><h4>' + esc(fld.client || 'Client scenario') + '</h4><p>' + rich(fld.ask || '') + '</p></div></div>' +
       (fld.you ? '<p><b>What you do:</b></p>' + bullets(fld.you, true) : '') + (fld.say ? '<p class="say"><b>What you say:</b> “' + rich(fld.say) + '”</p>' : ''));
     h += sec(7, 'explain', 'Explain it back', '<div class="tb"><label for="xbx">' + rich(L.explain || 'Explain this lesson in your own words, like you are teaching a client.') + '</label>' +
@@ -345,6 +469,7 @@
     h += '</div>';
     P.innerHTML = h;
     wireLesson(L0);
+    wireStuck(L0);
     paintAI();
   }
   /* "Your turn": the learner answers first. Hint only on request; the worked answer unlocks after 2 tries. Saved per lesson. */
@@ -545,7 +670,10 @@
     /* spaced review across lessons: one question missed in an EARLIER lesson comes back here */
     var out = shuffle(pick), ord = LESSONS.indexOf(L), olds = [];
     for (var oi = 0; oi < ord; oi++) { var OL = LESSONS[oi]; if (!ready(OL)) continue; (S.miss[OL.id] || []).forEach(function (k) { var oq = qByKey(OL, k); if (oq) { oq.from = 'Review · Lesson ' + OL._n; olds.push(oq); } }); }
-    if (olds.length && out.length >= PER_QUIZ) out[out.length - 1] = shuffle(olds)[0];
+    /* refreshed lessons (Stuck? Refresh it) come back too, ahead of ordinary misses */
+    var rfq = [];
+    Object.keys(S.rf || {}).forEach(function (rid) { if (rid === L.id) return; var RL = LESSONS.filter(function (x) { return x.id === rid; })[0]; if (!RL || !ready(RL)) return; var bq = shuffle(bank(RL))[0]; if (bq) { bq.from = 'Refresher review · Lesson ' + RL._n; bq.rf = 1; rfq.push(bq); } });
+    if ((rfq.length || olds.length) && out.length >= PER_QUIZ) out[out.length - 1] = shuffle(rfq.length ? rfq : olds)[0];
     return { qs: out, fresh: fresh };
   }
   function moreQuestions(L, out) {
@@ -568,7 +696,7 @@
   var quiz = null;
   function runQuiz(pane, qs, ctx) {
     if (!qs || !qs.length) { pane.innerHTML = '<p>No questions yet.</p>'; return; }
-    quiz = { qs: qs.map(function (q) { return { key: q.key, lid: q.lid, q: q.q, o: shuffle(q.o), why: q.why, from: q.from }; }), i: 0, right: 0, missed: [], got: [], ctx: ctx, pane: pane };
+    quiz = { qs: qs.map(function (q) { return { key: q.key, lid: q.lid, q: q.q, o: shuffle(q.o), why: q.why, from: q.from, rf: q.rf }; }), i: 0, right: 0, missed: [], got: [], ctx: ctx, pane: pane };
     askQ();
   }
   function askQ() {
@@ -594,6 +722,7 @@
   }
   function track() {
     quiz.missed.forEach(function (q) { if (!q.lid) return; var m = S.miss[q.lid] || []; if (m.indexOf(q.key) < 0) m.push(q.key); S.miss[q.lid] = m; });
+    quiz.got.forEach(function (q) { if (q.rf && q.lid && S.rf[q.lid]) delete S.rf[q.lid]; });
     quiz.got.forEach(function (q) { if (!q.lid || !S.miss[q.lid]) return; S.miss[q.lid] = S.miss[q.lid].filter(function (k) { return k !== q.key; }); if (!S.miss[q.lid].length) delete S.miss[q.lid]; });
   }
   function finishQ() {
@@ -704,7 +833,10 @@
     $('#fde').innerHTML = '<h3>How this class makes you an FDE</h3><p>' + rich(F.big || '') + '</p>' +
       (F.lanes ? '<div class="fde-strip">' + Object.keys(F.lanes).map(function (k) { return '<div><b>' + esc(LANES[k] || k) + '</b><span>' + rich(F.lanes[k]) + '</span></div>'; }).join('') + '</div>' : '');
     $('#path').innerHTML = '<h3>Learning path</h3><p>The best free material for this class, in the order to use it. Your professor\'s readings go on top once the syllabus is in.</p><ol class="path">' +
-      (D.path || []).map(function (p) { return '<li><div><b><a href="' + esc(p.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(p.t) + '</a></b><span>' + rich(p.s) + (p.tag ? ' · <i>' + esc(p.tag) + '</i>' : '') + '</span></div></li>'; }).join('') + '</ol>';
+      (D.path || []).map(function (p) {
+        var ln = function (u, label, cls) { var ext = /^https?:/.test(u); return '<a class="btn ' + cls + '" href="' + esc(u) + '"' + (ext ? ' target="_blank" rel="noopener" data-mt-ext' : ' data-ret="1"') + '>' + esc(label) + '</a>'; };
+        return '<li><div><b>' + esc(p.t) + '</b><span>' + rich(p.s) + (p.tag ? ' · <i>' + esc(p.tag) + '</i>' : '') + '</span>' +
+          '<span class="path-acts">' + (p.start ? ln(p.start.u, p.start.t || 'Start the course ›', '') + ln(p.u, 'Course page', 'ghost') : ln(p.u, p.open || 'Open ›', '')) + '</span></div></li>'; }).join('') + '</ol>';
     var M = D.mission;
     if (M) {
       var done = S.ms || {};
@@ -849,6 +981,7 @@
       if (a === 'teacher') { S.teacher = !S.teacher; save(); paintBar(); return; }
       if (a === 'lang') { S.lang = S.lang === 'es' ? 'en' : 'es'; save(); paintBar(); panel(); boxes(); return; }
       if (a === 'final') { openUnit('final'); return; }
+      if (a === 'map') { goMap(); return; }
       if (a === 'exprac') { examPractice(act.dataset.k); return; }
       if (a === 'exdel') { delete S.exams[act.dataset.k]; save(); exams(); return; }
       if (a === 'student') { studentCopy(act); return; }
@@ -857,6 +990,17 @@
       if (a === 'checkpoint') { var u = unitOf(cur); if (u && u.lessons) { curL = null; checkpoint(u); scrollPanel(); } return; }
       if (a === 'overview') { var u2 = unitOf(cur), box = $('#uov'); if (u2 && box) { if (box.innerHTML) box.innerHTML = ''; else v1Learn(box, u2, true); } return; }
     }
+    var vp = t.closest('[data-vid]');
+    if (vp) {
+      var vb = vp.closest('.vid-stage');
+      if (navigator.onLine === false) { vb.innerHTML = '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'; return; }
+      var ifr = document.createElement('iframe'); ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vp.dataset.vid) + '?rel=0' + (+vp.dataset.vs ? '&start=' + (+vp.dataset.vs) : '');
+      ifr.title = vp.dataset.vt || 'Official course video'; ifr.setAttribute('allow', 'accelerometer; encrypted-media; picture-in-picture; fullscreen'); ifr.setAttribute('allowfullscreen', ''); ifr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); ifr.loading = 'lazy';
+      vb.innerHTML = ''; vb.appendChild(ifr); return;
+    }
+    var cb = t.closest('[data-crumb]');
+    if (cb) { var ck = cb.dataset.crumb; if (ck === 'top') { scrollTo({ top: 0, behavior: 'smooth' }); } else if (ck === 'map') { goMap(); } else if (ck === location.hash) { scrollPanel(); } else if (ck.indexOf('#l-') === 0) openLesson(ck.slice(3)); else if (ck === '#mixed' || ck === '#final') openUnit(ck.slice(1)); else openUnit(ck.slice(3)); return; }
+    var rt = t.closest('[data-ret]'); if (rt) saveReturn(rt);
     var ls = t.closest('[data-lesson]'); if (ls) { openLesson(ls.dataset.lesson); return; }
     var uh = t.closest('[data-unit-home]'); if (uh) { stopTutor(); openUnit(uh.dataset.unitHome); return; }
     var lv = t.closest('.lv[data-id]'); if (lv) { openUnit(lv.dataset.id); return; }
@@ -864,11 +1008,17 @@
     var ah = t.closest('a[href^="#u-"], a[href^="#l-"]');
     if (ah) { e.preventDefault(); var h = ah.getAttribute('href'); if (h.indexOf('#l-') === 0) openLesson(h.slice(3)); else openUnit(h.slice(3)); }
   });
+  function later() {
+    setTimeout(function () { var y = wantY(); if (y != null) { scrollTo(0, y); setTimeout(function () { scrollTo(0, y); }, 500); } else { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); } }, 250);
+  }
   function fromHash(scroll) {
     var m = /^#l-([\w-]+)$/.exec(location.hash);
-    if (m && ready(LBYID[m[1]])) { openLesson(m[1], true); if (scroll) setTimeout(function () { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); }, 250); return true; }
+    if (m && ready(LBYID[m[1]])) { openLesson(m[1], true); if (scroll) later(); return true; }
     m = /^#u-([\w-]+)$/.exec(location.hash);
-    if (m && unitOf(m[1])) { openUnit(m[1], 'learn', true); if (scroll) setTimeout(function () { var p = $('#panel'); if (p) p.scrollIntoView({ block: 'start' }); }, 250); return true; }
+    if (m && unitOf(m[1])) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
+    if (location.hash === '#map') { if (!cur || (!unitOf(cur) && cur !== 'final')) cur = defaultCur(); levels(); panel(); crumbs(); if (scroll) setTimeout(function () { var y = wantY(); if (y != null) scrollTo(0, y); else goMap(); }, 250); return true; }
+    m = /^#(mixed|final)$/.exec(location.hash);
+    if (m && (m[1] === 'mixed' || LESSONS.length)) { openUnit(m[1], 'learn', true); if (scroll) later(); return true; }
     return false;
   }
   addEventListener('hashchange', function () { fromHash(true); });
@@ -876,7 +1026,9 @@
 
   paintBar();
   cur = null;
-  if (!fromHash(true)) { cur = S.last && (unitOf(S.last) || S.last === 'final') ? S.last : D.units[0].id; if (S.last === 'final') cur = D.units[0].id; }
-  levels(); panel(); boxes(); weak(); radar(); feeds(); exams(); certPlan();
+  function defaultCur() { var c = S.last && (unitOf(S.last) || S.last === 'final') ? S.last : D.units[0].id; return c === 'final' ? D.units[0].id : c; }
+  if (!fromHash(true)) cur = defaultCur();
+  if (!location.hash && cur && unitOf(cur)) { try { history.replaceState(history.state, '', '#u-' + cur); } catch (e) {} }
+  levels(); panel(); crumbs(); boxes(); weak(); radar(); feeds(); exams(); certPlan();
   sync.start();
 })();

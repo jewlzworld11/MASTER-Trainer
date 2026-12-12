@@ -59,43 +59,59 @@ window.CT = {
    "t": "College Board · QAS sample questions (official)",
    "u": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-sample-questions-quantitative-reasoning.pdf",
    "s": "Real sample items. Take them with no help, then mark each by topic.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open sample questions ›"
   },
   {
    "t": "College Board · Next-Gen test specifications (official)",
    "u": "https://accuplacer.collegeboard.org/accuplacer/pdf/next-generation-test-specifications-manual.pdf",
    "s": "The official topic list this trainer follows.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open test spec ›"
   },
   {
    "t": "MDC · placement criteria",
    "u": "https://www.mdc.edu/aet/placement-criteria/degree-and-college-credit-certificate-programs/",
    "s": "The college's own score table. Check it before you rely on any number.",
-   "tag": "Official"
+   "tag": "Official",
+   "open": "Open MDC page ›"
   },
   {
    "t": "Khan Academy · Pre-algebra (full course)",
    "u": "https://www.khanacademy.org/math/pre-algebra",
    "s": "Free videos and practice for units 1 to 2.",
-   "tag": "Free"
+   "tag": "Free",
+   "start": {
+    "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-factors-multiples",
+    "t": "Start Unit 1 ›"
+   }
   },
   {
    "t": "Khan Academy · Algebra 1 (full course)",
    "u": "https://www.khanacademy.org/math/algebra",
    "s": "Free videos and practice for units 2 to 4 and 7.",
-   "tag": "Free"
+   "tag": "Free",
+   "start": {
+    "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra",
+    "t": "Start Unit 1 ›"
+   }
   },
   {
    "t": "3Blue1Brown · Essence of Linear Algebra: Vectors",
-   "u": "https://www.3blue1brown.com/lessons/vectors/",
+   "u": "https://www.3blue1brown.com/topics/linear-algebra",
    "s": "The best plain-English picture of vectors.",
-   "tag": "Free video"
+   "tag": "Free video",
+   "start": {
+    "u": "https://www.3blue1brown.com/lessons/vectors/",
+    "t": "Start Chapter 1 ›"
+   }
   },
   {
    "t": "Drill lab (in this app)",
    "u": "math-placement.html",
    "s": "Endless generated practice problems with step-by-step answers.",
-   "tag": "In app"
+   "tag": "In app",
+   "open": "Open Drill Lab ›"
   }
  ],
  "units": [
@@ -184,15 +200,21 @@ window.CT = {
    "fde": "You add up daily wins and losses with decimals and negatives, and the total has to be right to the cent.",
    "res": [
     {
-     "t": "Khan Academy · Pre-algebra (full course)",
-     "u": "https://www.khanacademy.org/math/pre-algebra",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Pre-algebra · Unit 8: Percent & rational number word problems",
+     "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percent-rational-number-word-problems",
+     "s": "The official Khan Academy unit \"Percent & rational number word problems\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "Khan Academy · Pre-algebra: Ratios and rates",
-     "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 10: Absolute value & piecewise functions",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:absolute-value-piecewise-functions",
+     "s": "The official Khan Academy unit \"Absolute value & piecewise functions\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Pre-algebra · Unit 4: Percentages",
+     "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percentages",
+     "s": "The official Khan Academy unit \"Percentages\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -384,7 +406,7 @@ window.CT = {
       "check": "You get 5 in a row right without opening a hint."
      },
      "field": {
-      "client": "Weekly P&amp;L for a trading client",
+      "client": "Weekly P&L for a trading client",
       "ask": "You add up daily wins and losses with decimals and negatives, and the total has to be right to the cent."
      },
      "explain": "In your own words: why do you need a common denominator to add fractions, but not to multiply them?",
@@ -467,16 +489,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra (full course)",
-      "u": "https://www.khanacademy.org/math/pre-algebra",
+      "t": "Khan Academy · Pre-algebra · Unit 8: Percent & rational number word problems",
+      "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percent-rational-number-word-problems",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Percent & rational number word problems\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.fractions"
     },
     {
      "id": "1-2",
@@ -629,16 +652,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra (full course)",
-      "u": "https://www.khanacademy.org/math/pre-algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 10: Absolute value & piecewise functions",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:absolute-value-piecewise-functions",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Absolute value & piecewise functions\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.abs"
     },
     {
      "id": "1-3",
@@ -788,16 +812,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra: Ratios and rates",
-      "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates",
+      "t": "Khan Academy · Pre-algebra · Unit 4: Percentages",
+      "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percentages",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Percentages\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.percents"
     },
     {
      "id": "1-4",
@@ -951,16 +976,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra: Ratios and rates",
+      "t": "Khan Academy · Pre-algebra · Unit 3: Ratios and rates",
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Ratios and rates\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.ratios"
     },
     {
      "id": "1-5",
@@ -1113,16 +1139,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra: Ratios and rates",
-      "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates",
+      "t": "Khan Academy · Pre-algebra · Unit 9: Proportional relationships",
+      "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:proportional-relationships",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Proportional relationships\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.proportions"
     }
    ]
   },
@@ -1196,15 +1223,15 @@ window.CT = {
    "fde": "A client's sign-ups double every month. You show that after 6 months it is 2⁶ = 64 times bigger, not 12 times.",
    "res": [
     {
-     "t": "Khan Academy · Pre-algebra: Roots, exponents, and scientific notation",
+     "t": "Khan Academy · Pre-algebra · Unit 11: Roots, exponents, & scientific notation",
      "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "Khan Academy · Algebra 1: Exponents and radicals",
+     "t": "Khan Academy · Algebra 1 · Unit 11: Exponents & radicals",
      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -1448,16 +1475,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra: Roots, exponents, and scientific notation",
+      "t": "Khan Academy · Pre-algebra · Unit 11: Roots, exponents, & scientific notation",
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.exponents"
     },
     {
      "id": "2-2",
@@ -1610,16 +1638,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1: Exponents and radicals",
+      "t": "Khan Academy · Algebra 1 · Unit 11: Exponents & radicals",
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.radicals"
     },
     {
      "id": "2-3",
@@ -1766,16 +1795,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1: Exponents and radicals",
+      "t": "Khan Academy · Algebra 1 · Unit 11: Exponents & radicals",
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.fracexp"
     },
     {
      "id": "2-4",
@@ -1926,16 +1956,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Pre-algebra: Roots, exponents, and scientific notation",
+      "t": "Khan Academy · Pre-algebra · Unit 11: Roots, exponents, & scientific notation",
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.sci"
     }
    ]
   },
@@ -2009,21 +2040,21 @@ window.CT = {
    "fde": "You write \"$50 setup plus $30 an hour\" as 50 + 30h so the client can plug in any number of hours.",
    "res": [
     {
-     "t": "Khan Academy · Algebra 1 (full course)",
-     "u": "https://www.khanacademy.org/math/algebra",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 1: Algebra foundations",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra",
+     "s": "The official Khan Academy unit \"Algebra foundations\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "Khan Academy · Algebra 1: Linear equations and graphs",
-     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 2: Solving equations & inequalities",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities",
+     "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "Khan Academy · Algebra 1: Systems of equations",
+     "t": "Khan Academy · Algebra 1 · Unit 6: Systems of equations",
      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:systems-of-equations",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "s": "The official Khan Academy unit \"Systems of equations\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -2266,16 +2297,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 1: Algebra foundations",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Algebra foundations\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Algebraic expressions",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.expressions"
     },
     {
      "id": "3-2",
@@ -2428,16 +2460,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1: Linear equations and graphs",
-      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs",
+      "t": "Khan Academy · Algebra 1 · Unit 2: Solving equations & inequalities",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.lineareq"
     },
     {
      "id": "3-3",
@@ -2584,16 +2617,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 2: Solving equations & inequalities",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.ineq"
     },
     {
      "id": "3-4",
@@ -2746,16 +2780,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1: Systems of equations",
+      "t": "Khan Academy · Algebra 1 · Unit 6: Systems of equations",
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:systems-of-equations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Systems of equations\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.systems"
     }
    ]
   },
@@ -2830,9 +2865,21 @@ window.CT = {
    "fde": "You tell a client sign-ups grew from 120 to 180 over 3 weeks: slope 20, so about 20 more sign-ups each week.",
    "res": [
     {
-     "t": "Khan Academy · Algebra 1 (full course)",
-     "u": "https://www.khanacademy.org/math/algebra",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 4: Linear equations & graphs",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs",
+     "s": "The official Khan Academy unit \"Linear equations & graphs\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Algebra 1 · Unit 5: Forms of linear equations",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:forms-of-linear-equations",
+     "s": "The official Khan Academy unit \"Forms of linear equations\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Pre-algebra · Unit 14: Functions and linear models",
+     "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:functions-and-linear-models",
+     "s": "The official Khan Academy unit \"Functions and linear models\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -3079,16 +3126,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 4: Linear equations & graphs",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Linear equations & graphs\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.slope"
     },
     {
      "id": "4-2",
@@ -3241,16 +3289,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 5: Forms of linear equations",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:forms-of-linear-equations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Forms of linear equations\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.lines"
     },
     {
      "id": "4-3",
@@ -3403,16 +3452,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Pre-algebra · Unit 14: Functions and linear models",
+      "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:functions-and-linear-models",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Functions and linear models\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.linmodels"
     },
     {
      "id": "4-4",
@@ -3561,16 +3611,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 7: Inequalities (systems & graphs)",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:inequalities-systems-graphs",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Inequalities (systems & graphs)\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.graphineq"
     }
    ]
   },
@@ -3644,9 +3695,21 @@ window.CT = {
    "fde": "A client has 800 email subscribers and 500 customers, with 200 on both lists. You tell them they reach 1,100 different people, not 1,300.",
    "res": [
     {
-     "t": "Khan Academy · Statistics and probability (full course)",
-     "u": "https://www.khanacademy.org/math/statistics-probability",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Statistics and probability · Unit 7: Probability",
+     "u": "https://www.khanacademy.org/math/statistics-probability/probability-library",
+     "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Statistics and probability · Unit 3: Summarizing quantitative data",
+     "u": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data",
+     "s": "The official Khan Academy unit \"Summarizing quantitative data\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Statistics and probability · Unit 2: Displaying and comparing quantitative data",
+     "u": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data",
+     "s": "The official Khan Academy unit \"Displaying and comparing quantitative data\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -3888,16 +3951,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Statistics and probability (full course)",
-      "u": "https://www.khanacademy.org/math/statistics-probability",
+      "t": "Khan Academy · Statistics and probability · Unit 7: Probability",
+      "u": "https://www.khanacademy.org/math/statistics-probability/probability-library",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.sets"
     },
     {
      "id": "5-2",
@@ -4050,16 +4114,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Statistics and probability (full course)",
-      "u": "https://www.khanacademy.org/math/statistics-probability",
+      "t": "Khan Academy · Statistics and probability · Unit 7: Probability",
+      "u": "https://www.khanacademy.org/math/statistics-probability/probability-library",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.prob"
     },
     {
      "id": "5-3",
@@ -4207,16 +4272,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Statistics and probability (full course)",
-      "u": "https://www.khanacademy.org/math/statistics-probability",
+      "t": "Khan Academy · Statistics and probability · Unit 3: Summarizing quantitative data",
+      "u": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Summarizing quantitative data\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.stats"
     },
     {
      "id": "5-4",
@@ -4365,16 +4431,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Statistics and probability (full course)",
-      "u": "https://www.khanacademy.org/math/statistics-probability",
+      "t": "Khan Academy · Statistics and probability · Unit 2: Displaying and comparing quantitative data",
+      "u": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Displaying and comparing quantitative data\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.plots"
     }
    ]
   },
@@ -4434,9 +4501,21 @@ window.CT = {
    "fde": "A client asks how much banner material to order. You find the area, add a small margin, and say the number in square feet.",
    "res": [
     {
-     "t": "Khan Academy · Geometry (full course)",
-     "u": "https://www.khanacademy.org/math/geometry-home",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Geometry · Unit 7: Area and perimeter",
+     "u": "https://www.khanacademy.org/math/geometry-home/geometry-area-perimeter",
+     "s": "The official Khan Academy unit \"Area and perimeter\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Geometry · Unit 9: Pythagorean theorem",
+     "u": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem",
+     "s": "The official Khan Academy unit \"Pythagorean theorem\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
+    },
+    {
+     "t": "Khan Academy · Geometry · Unit 10: Transformations",
+     "u": "https://www.khanacademy.org/math/geometry-home/transformations",
+     "s": "The official Khan Academy unit \"Transformations\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     }
    ],
@@ -4655,16 +4734,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Geometry (full course)",
-      "u": "https://www.khanacademy.org/math/geometry-home",
+      "t": "Khan Academy · Geometry · Unit 7: Area and perimeter",
+      "u": "https://www.khanacademy.org/math/geometry-home/geometry-area-perimeter",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Area and perimeter\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.geom"
     },
     {
      "id": "6-2",
@@ -4816,16 +4896,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Geometry (full course)",
-      "u": "https://www.khanacademy.org/math/geometry-home",
+      "t": "Khan Academy · Geometry · Unit 9: Pythagorean theorem",
+      "u": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Pythagorean theorem\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.pyth"
     },
     {
      "id": "6-3",
@@ -4974,16 +5055,17 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Geometry (full course)",
-      "u": "https://www.khanacademy.org/math/geometry-home",
+      "t": "Khan Academy · Geometry · Unit 10: Transformations",
+      "u": "https://www.khanacademy.org/math/geometry-home/transformations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Transformations\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.transf"
     }
    ]
   },
@@ -5057,22 +5139,22 @@ window.CT = {
    "fde": "When cost grows faster than a straight line, you factor or solve the quadratic to find the two sales levels where profit is zero.",
    "res": [
     {
-     "t": "Khan Academy · Algebra 1 (full course)",
-     "u": "https://www.khanacademy.org/math/algebra",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 13: Quadratics: Multiplying & factoring",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring",
+     "s": "The official Khan Academy unit \"Quadratics: Multiplying & factoring\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "Khan Academy · Algebra 2 (full course)",
-     "u": "https://www.khanacademy.org/math/algebra2",
-     "s": "Free videos and practice. Open the matching unit inside the course after this lesson.",
+     "t": "Khan Academy · Algebra 1 · Unit 8: Functions",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions",
+     "s": "The official Khan Academy unit \"Functions\" with videos and practice. Use it after this lesson.",
      "tag": "Free"
     },
     {
-     "t": "3Blue1Brown · Essence of Linear Algebra: Vectors",
-     "u": "https://www.3blue1brown.com/lessons/vectors/",
-     "s": "A plain-English animated intro. Watch it after this lesson.",
-     "tag": "Free video"
+     "t": "Khan Academy · Algebra 1 · Unit 12: Exponential growth & decay",
+     "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:exponential-growth-decay",
+     "s": "The official Khan Academy unit \"Exponential growth & decay\" with videos and practice. Use it after this lesson.",
+     "tag": "Free"
     }
    ],
    "quiz": [
@@ -5316,11 +5398,11 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 13: Quadratics: Multiplying & factoring",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Quadratics: Multiplying & factoring\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
@@ -5332,7 +5414,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.factor"
     },
     {
      "id": "7-2",
@@ -5480,11 +5563,11 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 2 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra2",
+      "t": "Khan Academy · Algebra 1 · Unit 8: Functions",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Functions\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
@@ -5496,7 +5579,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.functions"
     },
     {
      "id": "7-3",
@@ -5649,11 +5733,11 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "Khan Academy · Algebra 1 (full course)",
-      "u": "https://www.khanacademy.org/math/algebra",
+      "t": "Khan Academy · Algebra 1 · Unit 12: Exponential growth & decay",
+      "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:exponential-growth-decay",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "Free videos and practice. Open the matching unit inside the course after this lesson."
+      "s": "The official Khan Academy unit \"Exponential growth & decay\" with videos and practice. Use it after this lesson."
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
@@ -5665,7 +5749,8 @@ window.CT = {
        "t": "College Algebra trainer",
        "code": "MAC 1105"
       }
-     ]
+     ],
+     "refresh": "math.expo"
     },
     {
      "id": "7-4",
@@ -5813,16 +5898,22 @@ window.CT = {
       ]
      ],
      "best": {
-      "t": "3Blue1Brown · Essence of Linear Algebra: Vectors",
+      "t": "3Blue1Brown · Essence of Linear Algebra, Chapter 1: Vectors",
       "u": "https://www.3blue1brown.com/lessons/vectors/",
-      "by": "Grant Sanderson (3Blue1Brown)",
+      "by": "3Blue1Brown",
       "tag": "Free video",
-      "s": "A plain-English animated intro. Watch it after this lesson."
+      "s": "The official lesson page with the video, from 3Blue1Brown.",
+      "yt": {
+       "id": "fNk_zzaMoSs",
+       "t": "Vectors | Chapter 1, Essence of linear algebra",
+       "by": "3Blue1Brown on YouTube"
+      }
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
       "tip": "Check your MAC 1105 syllabus for the exact outcomes. This lesson is a head start, not a promise of what the course covers."
-     }
+     },
+     "refresh": "math.vectors"
     }
    ]
   },
@@ -6048,7 +6139,8 @@ window.CT = {
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
       "tip": "The test adapts to your answers: get the early ones right and later ones get harder. Show your work on paper first."
-     }
+     },
+     "refresh": "math.mock"
     }
    ]
   }
@@ -6066,5 +6158,10 @@ window.CT = {
   "deliver": "A short Python script plus your CSV, saved on GitHub, and your 2-sentence plan.",
   "stretch": "Add a second CSV for a retest and print how much each topic improved."
  },
- "learner": "Juelz"
+ "learner": "Juelz",
+ "drill": {
+  "u": "math-placement.html",
+  "t": "Drill Lab"
+ },
+ "crumb": "Math"
 };
