@@ -461,7 +461,7 @@
     h += sec(7, 'explain', 'Explain it back', '<div class="tb"><label for="xbx">' + rich(L.explain || 'Explain this lesson in your own words, like you are teaching a client.') + '</label>' +
       '<textarea id="xbx" placeholder="Type it in your own words (or tap the mic)…">' + esc(S.tb['l:' + L0.id] || '') + '</textarea>' +
       '<div class="xb-actions">' + '<button type="button" class="btn ghost" id="xmic" hidden aria-pressed="false">🎙 Say it</button>' +
-      '<button type="button" class="btn" id="xchk" hidden>Check it with the tutor</button>' + (D.aiNote ? '<span class="ai-note" id="xchk-note" hidden>' + esc(D.aiNote) + '</span>' : '') + '<span class="saved" id="tbs">' + (S.tb['l:' + L0.id] ? 'Saved' : 'Saves as you type') + '</span></div>' +
+      '<button type="button" class="btn" id="xchk" hidden>Check it with the tutor</button><span class="saved" id="tbs">' + (S.tb['l:' + L0.id] ? 'Saved' : 'Saves as you type') + '</span></div>' +
       '<div id="xfb">' + xgHtml(S.xg[L0.id]) + '</div></div>');
     h += sec(8, 'quiz', 'Quiz', '<p>' + PER_QUIZ + ' questions, different ones each time you come back. 5 of 5 masters the lesson.' + (typeof S.lb[L0.id] === 'number' ? ' Best so far: <b>' + S.lb[L0.id] + '%</b>.' : '') + '</p><div id="lq"><div class="actions"><button type="button" class="btn" data-act="lquiz">Start the quiz</button></div></div>');
     h += sec(9, 'cards', 'Flashcards', cardsHtml(L0, L));
@@ -615,7 +615,7 @@
       el.innerHTML = '<div class="tutor-h"><b>Tutor</b><span id="tut-l"></span><button type="button" class="tclose" aria-label="Close the tutor">✕</button></div>' +
         '<div class="tutor-log" id="tut-log" aria-live="polite"></div>' +
         '<div class="tutor-quick" id="tut-q"></div>' +
-        '' + (D.aiNote ? '<p class="ai-note">' + esc(D.aiNote) + '</p>' : '') + '<form class="tutor-f" id="tut-f"><textarea id="tut-in" rows="2" placeholder="Ask anything about this lesson…"></textarea><button type="submit" class="btn">Ask</button></form>';
+        '<form class="tutor-f" id="tut-f"><textarea id="tut-in" rows="2" placeholder="Ask anything about this lesson…"></textarea><button type="submit" class="btn">Ask</button></form>';
       document.body.appendChild(el); tutor.el = el;
       el.querySelector('.tclose').addEventListener('click', stopTutor);
       el.querySelector('#tut-f').addEventListener('submit', function (e) { e.preventDefault(); var i = $('#tut-in'); var q = i.value.trim(); if (!q) return; i.value = ''; ask(q); });
@@ -645,7 +645,7 @@
   }
   function paintAI() {
     var on = !!CAP.sample;
-    var c = $('#xchk'); if (c) c.hidden = !on; var cn = $('#xchk-note'); if (cn) cn.hidden = !on;
+    var c = $('#xchk'); if (c) c.hidden = !on;
     var m = $('#xmic'); if (m) m.hidden = !CAP.dict;
     if (on && curL && !$('[data-act="tutor"]')) { var n = $('.lesson-head .lesson-nav'); if (n) n.insertAdjacentHTML('beforeend', '<button type="button" class="btn" data-act="tutor">Ask the tutor</button>'); }
   }

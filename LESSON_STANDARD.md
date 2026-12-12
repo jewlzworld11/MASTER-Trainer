@@ -51,6 +51,3 @@ Allowed: university lecture videos and open courses, the Stanford Encyclopedia o
 4. **Tapping a unit scrolls to its lesson list.** `scrollToEl()` runs our own ~0.6 s animation that re-measures the target every frame and re-checks for about 1.5 s afterwards, so late layout shifts can never leave you short (native smooth scroll did, on the S25). The unit title lands just under the sticky breadcrumb bar (`crumbOffset()`), the unit head and the tile you tapped flash gold (`.hl-flash`), a touch or wheel cancels the animation, and reduced-motion users jump with an outline instead. Desktop uses the same code.
 5. Breadcrumb and back buttons are at least 44 px tall with 1 rem text on phones.
 6. Test by measuring the real scroll position (title below the bar, lessons visible) in a screenshot at S25 portrait, S25 landscape and desktop, including a late layout shift, not just that the tap fired.
-
-## AI-limit note rule (added 2026-12-12)
-A class with an AI limit keeps the tutor buttons and shows a small note beside them instead of hiding them, unless the owner says otherwise after reading that class's syllabus. Set `aiNote` in the class data (ENC 1101: "Practice only. If a class limits AI, follow its policy for graded work."). The engine shows it under "Check it with the tutor" and inside the tutor panel.

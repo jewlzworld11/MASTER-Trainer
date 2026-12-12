@@ -6439,7 +6439,6 @@ window.CT = {
   }
  ],
  "learner": "Juelz",
- "aiNote": "Practice only. If a class limits AI, follow its policy for graded work.",
  "drill": {
   "u": "english-writing.html",
   "t": "Drill Lab"
