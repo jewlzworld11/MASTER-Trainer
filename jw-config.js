@@ -242,12 +242,14 @@ window.JW_CONFIG = {
     { id: 'cai2820c', name: "AI Application Solutions", code: 'CAI 2820C', semester: 'sp28', color: '#FFD25A', status: 'active', engine: 'ct',
       trainer: 'cai2820c.html',
       units: [
-        { id: "team", name: "Unit 1 \u00b7 Team Setup & Communication" },
-        { id: "scope", name: "Unit 2 \u00b7 Scoping & Acceptance Criteria" },
-        { id: "lifecycle", name: "Unit 3 \u00b7 The AI Lifecycle in Practice" },
-        { id: "ship", name: "Unit 4 \u00b7 Dashboards, Deployment & Security" },
-        { id: "report", name: "Unit 5 \u00b7 Formal Report & Presentation" },
-        { id: "issues", name: "Unit 6 \u00b7 Issues in AI" }
+        { id: "team", name: "Unit 1 \u00b7 Team Setup & Requirements" },
+        { id: "scope", name: "Unit 2 \u00b7 Client Discovery & Scoping" },
+        { id: "life", name: "Unit 3 \u00b7 The AI Lifecycle in Practice" },
+        { id: "evals", name: "Unit 4 \u00b7 Evals & Reliability" },
+        { id: "ship", name: "Unit 5 \u00b7 Deploy & Run" },
+        { id: "risk", name: "Unit 6 \u00b7 Responsibility & Risk" },
+        { id: "comm", name: "Unit 7 \u00b7 Report, Handoff & Presentation" },
+        { id: "cap", name: "Unit 8 \u00b7 Capstone: One Real Client System" }
       ] },
     { id: 'mad2104', name: "Discrete Mathematics", code: 'MAD 2104', semester: 'sp28', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'mad2104.html',
