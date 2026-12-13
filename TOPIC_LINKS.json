@@ -19238,6 +19238,1051 @@
      "timestamp": null
     }
    ]
+  },
+  "cai2840c.1_1": {
+   "title": "What computer vision is and where it is used",
+   "recap": {
+    "p": "A camera gives a computer a grid of numbers, nothing more. CV is the set of methods that turns those numbers into an answer: a label, a box around an object, or a yes/no. Reading text on documents, sorting photos, checking parts on a factory line, reading medical scans, and sorting inventory photos. In FDE work, the client usually already has photos and a slow human process. Your job is to find the narrow question a model can answer reliably.",
+    "ex": "A photo of one floor board needs a single answer: oak or maple. Task: image classification with 2 classes."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS231n (2025)",
+     "type": "video",
+     "mins": 74,
+     "title": "Lecture 9: Object detection and segmentation",
+     "link": "https://www.youtube.com/watch?v=PTypu6GqEd4",
+     "yt": {
+      "id": "PTypu6GqEd4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.1_2": {
+   "title": "Images as numbers: pixels and channels",
+   "recap": {
+    "p": "A pixel is one dot in the image. A grayscale pixel is one number, usually from 0 (black) to 255 (white). A picture is a grid of those numbers: rows by columns. A color image has 3 channels: red, green and blue (RGB). Each pixel is three numbers, so the image is height × width × 3. Some libraries (OpenCV) store them as BGR, blue first. Mixing that up swaps your colors, a classic bug.",
+    "ex": "How many numbers are in a 200 × 150 RGB image? 90,000 numbers."
+   },
+   "options": [
+    {
+     "src": "OpenCV",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenCV docs · Basic Operations on Images",
+     "link": "https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.1_3": {
+   "title": "Math you need: vectors, matrices and the convolution idea",
+   "recap": {
+    "p": "A vector is a list of numbers, like [2, 5, 1]. A matrix is a grid of numbers. A grayscale image is a matrix. Multiply two lists item by item, then add. [1, 2, 3] · [4, 5, 6] = 4 + 10 + 18 = 32. A neuron does this: inputs times weights, summed.",
+    "ex": "Patch [[1,2],[3,4]] with filter [[1,0],[0,1]]. Output = 5."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "title": "3Blue1Brown · Linear algebra",
+     "link": "https://www.3blue1brown.com/topics/linear-algebra",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lesson page",
+     "title": "Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Vectors, chapter 1 of Essence of Linear Algebra",
+     "link": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+     "yt": {
+      "id": "fNk_zzaMoSs",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.1_4": {
+   "title": "A short history and social impact",
+   "recap": {
+    "p": "Early CV used rules a person wrote: find edges, match shapes. Around the early 2010s, deep networks trained on big labeled image sets (ImageNet is the famous one) started beating rule-based methods at classification, and learned features became the default. Models copy their training data. If the photos leave out certain people, places or lighting, the model does worse there. That is a technical problem with human consequences.",
+    "ex": "A client wants to tag staff photos. What question comes before any code? Decide consent and necessity before building."
+   },
+   "options": [
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.2_1": {
+   "title": "Steps of a computer vision project",
+   "recap": {
+    "p": "1. Define the question and what counts as success. 2. Collect images. 3. Label them. 4. Preprocess (resize, clean). 5. Train a model. 6. Evaluate on images it never saw. 7. Deploy and watch it. 8. Improve from mistakes. Most of the effort is steps 2 to 4 (data), not training. A clean small dataset beats a messy big one.",
+    "ex": "Client: \"Sort my floor photos.\" Which step comes first? Define the question and success target first."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.2_2": {
+   "title": "Collecting and labeling data, with ethics",
+   "recap": {
+    "p": "Client-owned photos, public datasets, licensed stock, and new photos you take. Use only what the client owns or has permission to use. A photo being online does not make it free to use. A label is the right answer attached to an image, like \"oak\". Write a short rule (\"if more than half the board is covered, label it \"covered\"\") so two people label the same way. Check a sample of labels for mistakes.",
+    "ex": "The client's folder has 50 photos from a stock website. Can you train on them? Only after the license or ownership is confirmed."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.2_3": {
+   "title": "Preprocessing and augmentation",
+   "recap": {
+    "p": "Resize every image to one size (like 224 × 224). Normalize pixel values to a smaller range (like 0 to 1) so training is stable. Crop to the part that matters. Augmentation makes new training images by changing existing ones: flip, rotate a little, shift, change brightness. The label stays the same. It teaches the model that small changes do not change the answer.",
+    "ex": "Normalize a pixel value of 51 to the 0-to-1 range (max 255). 0.2."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "torchvision docs · Transforming images, videos, boxes and more",
+     "link": "https://docs.pytorch.org/vision/stable/transforms.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.2_4": {
+   "title": "Imbalanced data",
+   "recap": {
+    "p": "Imbalanced data means some classes have far more examples than others. Accuracy then hides failure on the rare class. Collect more of the rare class. Give rare examples more weight in training. Repeat or augment rare images. Reduce the common class. Judge the model by how it does on the rare class, not just overall accuracy.",
+    "ex": "100 photos: 97 fine, 3 cracked. The model always says \"fine\". Accuracy? 97% accuracy, 0% of cracks caught."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.2_5": {
+   "title": "Segmentation: image versus color",
+   "recap": {
+    "p": "Color segmentation picks pixels by color range, like \"all pixels that are brownish\". Simple and fast, but breaks when lighting changes. Image segmentation uses a trained model to label each pixel by what it belongs to, which copes better with shadows and texture. A mask: a grid the same size as the image where each cell says what that pixel is.",
+    "ex": "Mask for a 4 × 4 image: 6 pixels are tile. What fraction is tile? 6/16 = 0.375, or 37.5%."
+   },
+   "options": [
+    {
+     "src": "OpenCV",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenCV docs · OpenCV-Python Tutorials",
+     "link": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.3_1": {
+   "title": "From pixels to features",
+   "recap": {
+    "p": "A feature is a pattern in the image that helps answer the question: an edge, a texture, a corner, a shape. A filter like [−1, +1] subtracts a pixel from its neighbor. Where the brightness jumps, the result is large: that is an edge. Where it is flat, the result is 0.",
+    "ex": "Row of pixels [10, 10, 10, 50, 50] with filter [−1, +1] (previous pixel subtracted from the next). Output [0, 0, 40, 0]. The 40 marks the edge."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Convolutional Neural Networks",
+     "link": "https://cs231n.github.io/convolutional-networks/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 5: Neural networks",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=15s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.3_2": {
+   "title": "Convolution and pooling",
+   "recap": {
+    "p": "Slide a filter over the image with a step called stride. Padding adds a border of zeros so edges get used and size is preserved. Each filter makes one output map. Output size = (W − F + 2P) ÷ S + 1, where W is input width, F filter size, P padding, S stride.",
+    "ex": "Input 32 wide, filter 3, padding 0, stride 1. Output width 30."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Convolutional Neural Networks",
+     "link": "https://cs231n.github.io/convolutional-networks/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 10,
+     "title": "Lecture 5: Computer vision",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=3181s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 3181
+     },
+     "timestamp": "53:01",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.3_3": {
+   "title": "Activation functions",
+   "recap": {
+    "p": "After each layer's multiply-and-add, an activation function reshapes the number. Without it, many layers would act like one. ReLU: keep positive numbers, turn negatives into 0. Sigmoid: squash to between 0 and 1. Softmax: turn a list of scores into probabilities that add up to 1; used at the end for classification.",
+    "ex": "ReLU on [−4, 2, 0, 7]. [0, 2, 0, 7]."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Convolutional Neural Networks",
+     "link": "https://cs231n.github.io/convolutional-networks/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.3_4": {
+   "title": "Building a CNN",
+   "recap": {
+    "p": "Convolution → ReLU → pooling, repeated a few times. Then flatten the maps into one long list and pass it through one or more fully connected layers, ending in softmax with one output per class. The weights the model learns are parameters. A conv layer has (F × F × input channels + 1) × number of filters. The +1 is each filter's bias.",
+    "ex": "Conv layer: 3 × 3 filter, 3 input channels, 16 filters. Parameters? 448 parameters."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "PyTorch · Learn the Basics",
+     "link": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.3_5": {
+   "title": "Hyperparameters and training",
+   "recap": {
+    "p": "Settings you choose before training: learning rate (size of each adjustment), batch size (images per step), epochs (passes through the data), number of layers and filters. The model guesses, a loss number measures how wrong, and weights are nudged to lower it. Repeat.",
+    "ex": "1,000 training images, batch size 100. Steps per epoch? 10 steps per epoch."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "title": "Karpathy · Neural Networks: Zero to Hero",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "lectureStart": false
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.3_6": {
+   "title": "Famous architectures (overview)",
+   "recap": {
+    "p": "LeNet: an early small CNN for digits. AlexNet: a deeper CNN trained on GPUs that stood out in the ImageNet competition. VGG: many stacked 3 × 3 convolutions. Inception/GoogLeNet: runs filters of several sizes side by side. ResNet: adds skip connections so very deep networks train well. A skip connection adds a layer's input to its output, so each block only learns a small correction. That made much deeper networks trainable.",
+    "ex": "Which architecture would you try first for a small client dataset? A pretrained ResNet-style model is a reasonable first try."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Convolutional Neural Networks",
+     "link": "https://cs231n.github.io/convolutional-networks/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Stanford CS231n (2025)",
+     "type": "video",
+     "mins": 74,
+     "title": "Lecture 9: Object detection and segmentation",
+     "link": "https://www.youtube.com/watch?v=PTypu6GqEd4",
+     "yt": {
+      "id": "PTypu6GqEd4",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.3_7": {
+   "title": "Reading a confusion matrix",
+   "recap": {
+    "p": "TP: said yes and was right. FP: said yes but wrong. FN: said no but it was yes (a miss). TN: said no and was right. Precision = TP ÷ (TP + FP): when it says yes, how often is it right? Recall = TP ÷ (TP + FN): of the real yes cases, how many did it find?",
+    "ex": "TP = 8, FP = 2, FN = 4, TN = 86. Find precision and recall. Precision 80%, recall about 67%."
+   },
+   "options": [
+    {
+     "src": "scikit-learn",
+     "type": "reading",
+     "mins": null,
+     "title": "scikit-learn docs · confusion_matrix",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classification: thresholds and the confusion matrix",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/thresholding",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.4_1": {
+   "title": "What transfer learning is",
+   "recap": {
+    "p": "A pretrained model has already learned edges, textures and shapes from millions of images. Those early features are useful for almost any photo task. You reuse them and train only what is new. The first layers are general (edges). Only the last layers are specific to the original task. You keep the general part.",
+    "ex": "A client has 300 floor photos and wants a classifier. Train from scratch or transfer? Use transfer learning."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Transfer Learning",
+     "link": "https://cs231n.github.io/transfer-learning/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.4_2": {
+   "title": "Fine-tuning a pretrained model",
+   "recap": {
+    "p": "The head is the last layer(s) that give the answer. Swap it for a new one with your number of classes. Freezing means a layer's weights are locked and not updated. Start by freezing the base and training only the new head. If there is enough data, unfreeze some later layers and train them with a small learning rate. This is fine-tuning.",
+    "ex": "Pretrained head: 1,000 outputs. You need 4 classes. Swap to a 4-output head and train it."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "PyTorch · Transfer Learning for Computer Vision Tutorial",
+     "link": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.4_3": {
+   "title": "Small-data tricks",
+   "recap": {
+    "p": "Augment training images. Freeze most of the pretrained model. Use a small model. Stop early when validation stops improving. Reuse pretrained features. Keep a test set the model never sees, and keep a split by source (photos from the same job should not appear in both train and test, or you only measure memorizing the job).",
+    "ex": "40 photos per class, 3 classes = 120. Split 80% train, 20% test. How many test photos? 24 test photos."
+   },
+   "options": [
+    {
+     "src": "Stanford CS231n",
+     "type": "reading",
+     "mins": null,
+     "title": "Stanford CS231n notes · Transfer Learning",
+     "link": "https://cs231n.github.io/transfer-learning/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.5_1": {
+   "title": "OpenCV-style library tour",
+   "recap": {
+    "p": "Read and write images, convert color, resize, crop, draw boxes, blur, find edges, and read video frames. OpenCV is the best-known open-source one; Pillow is a lighter Python option. import cv2, img = cv2.imread(\"floor.jpg\"), small = cv2.resize(img, (224, 224)), gray = cv2.cvtColor(small, cv2.COLOR_BGR2GRAY). Remember OpenCV reads BGR.",
+    "ex": "Shrink every photo to 224 × 224. One loop standardizes the folder."
+   },
+   "options": [
+    {
+     "src": "OpenCV",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenCV docs · OpenCV-Python Tutorials",
+     "link": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.5_2": {
+   "title": "Deep learning libraries",
+   "recap": {
+    "p": "PyTorch (with torchvision for images) and TensorFlow/Keras are the two big ones. This course's links use PyTorch, which is also what fast.ai builds on. Do not assume your class will require one; wait for the syllabus. Tensors (arrays that run on GPU), layers, loss functions, optimizers, datasets and pretrained models.",
+    "ex": "Choose a library for your capstone. PyTorch unless told otherwise."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "PyTorch · Learn the Basics",
+     "link": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 5: Neural networks",
+     "link": "https://www.youtube.com/watch?v=J1QD9hLDEDY&t=15s",
+     "yt": {
+      "id": "J1QD9hLDEDY",
+      "start": 15
+     },
+     "timestamp": "0:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.5_3": {
+   "title": "Vendor vision APIs and Claude's image input",
+   "recap": {
+    "p": "Cloud vendors offer ready-made vision services (classify, detect, read text) you call over the internet. MDC's course sheet mentions vendor solutions but names no vendor, so wait for the syllabus before learning one in depth. Claude can accept an image along with a question and describe, extract or compare what it sees. It is flexible and needs no training set, but it is slower and costlier per image than a small trained model, and answers can vary, so you must test it on labeled examples first.",
+    "ex": "Client: 10,000 floor photos a month, one fixed question. Prototype with an API, then train a small model if the volume justifies it."
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "title": "Claude Academy (home)",
+     "link": "https://academy.claude.com/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making a request",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is Amazon Bedrock?",
+     "link": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.6_1": {
+   "title": "GANs: two networks that compete",
+   "recap": {
+    "p": "A generative adversarial network has two networks. The generator makes fake images from random noise. The discriminator looks at an image and says real or fake. They train against each other: the generator learns to fool, the discriminator learns to catch. Making synthetic training images, image style changes, filling in missing parts, and art. Newer diffusion models (next lesson) have taken over many of these jobs.",
+    "ex": "Walk through one training round. After many rounds the fakes look plausible."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "PyTorch · DCGAN Tutorial",
+     "link": "https://docs.pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.6_2": {
+   "title": "Diffusion models: a first look (Bachelor's+)",
+   "recap": {
+    "p": "During training, a real image is slowly turned into noise in many small steps. The model learns to undo one step of noise at a time. To make a new image, start from pure noise and remove noise step by step until a picture appears. Diffusion tends to train more steadily than a GAN and gives more varied results, but needs many steps to produce one image, so it is slower.",
+    "ex": "Explain diffusion in two lines for a client. Start with noise, remove it step by step."
+   },
+   "options": [
+    {
+     "src": "fast.ai",
+     "type": "reading",
+     "mins": null,
+     "title": "fast.ai · Practical Deep Learning for Coders",
+     "link": "https://course.fast.ai/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.6_3": {
+   "title": "Edge AI and IoT deployment",
+   "recap": {
+    "p": "Faster answers (no round trip), works offline, and photos never leave the site, which helps privacy. Costs: small memory, slow chips, limited power. Pick a small model. Quantize it: store weights with fewer bits (for example 8 instead of 32), which shrinks size and speeds it up with a small accuracy cost. Always re-test accuracy after.",
+    "ex": "Model has 5 million weights stored as 32-bit numbers (4 bytes each). Size? About 20 MB. At 8-bit it would be about 5 MB."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "AWS",
+     "type": "reading",
+     "mins": 8,
+     "title": "What is AWS Lambda?",
+     "link": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.7_1": {
+   "title": "Face recognition, bias and surveillance",
+   "recap": {
+    "p": "Detecting that a face exists is different from identifying who it is. Identifying people is far riskier. Error rates can differ across groups when training data underrepresents them. A system can look 95% accurate overall and fail much more often for some people. Always ask for results per group.",
+    "ex": "Retailer: \"Identify repeat shoplifters by face.\" Push back or add human review and consent."
+   },
+   "options": [
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "FRVT Part 3: Demographic Effects (NISTIR 8280)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.7_2": {
+   "title": "Where CV is going, and its limits",
+   "recap": {
+    "p": "General models that handle images and language together, better generation, and smaller models on devices. Models can be wrong with high confidence, break on unusual lighting or angles, need labeled data for new tasks, can be fooled on purpose by tiny image changes, and cost real compute and energy.",
+    "ex": "A client wants the model to run unattended forever. Monitor and keep a human fallback."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT 6.S094 (Lex Fridman)",
+     "type": "video",
+     "mins": 91,
+     "title": "Introduction to deep learning and self-driving cars",
+     "link": "https://www.youtube.com/watch?v=1L0TKZQcUtA",
+     "yt": {
+      "id": "1L0TKZQcUtA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.8_1": {
+   "title": "Capstone 1: plan the image tagger",
+   "recap": {
+    "p": "Write: the question (\"label each photo with one of N classes\"), the classes, where images come from, who owns them, how many photos per class, how you will label, your success target, and your risks. At least 40 photos per class to start, from different jobs or sessions, with an even-ish count. Keep 20% untouched for the test set, split by job.",
+    "ex": "4 classes, 60 photos each, 20% held out for testing. 48 test photos, 192 for training."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2840c.8_2": {
+   "title": "Capstone 2: build and train on a small set",
+   "recap": {
+    "p": "1. Put photos in one folder per class. 2. Resize and normalize as the model expects. 3. Split train/validation/test by job. 4. Load a pretrained model and replace the head with N outputs. 5. Freeze the base, train the head. 6. Check validation scores. 7. If needed, unfreeze later layers with a small learning rate. Training on a laptop CPU is slow but works for small sets. A GPU speeds it up. I did not verify any free hosted notebook service, so check availability yourself.",
+    "ex": "Pretrained model, 3 classes, your photos. A baseline model and a log entry."
+   },
+   "options": [
+    {
+     "src": "PyTorch",
+     "type": "reading",
+     "mins": null,
+     "title": "PyTorch · Transfer Learning for Computer Vision Tutorial",
+     "link": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2840c.8_3": {
+   "title": "Capstone 3: evaluate, deploy, document",
+   "recap": {
+    "p": "Run the held-out test photos once. Build a confusion matrix. Report accuracy, plus precision and recall for the class the client cares about. Show 5 wrong answers and explain likely causes. Simplest: a script that takes a folder of photos and writes a CSV of file, label and confidence. Mark low-confidence rows for human review.",
+    "ex": "41 of 48 test photos correct. About 85% on the test set."
+   },
+   "options": [
+    {
+     "src": "scikit-learn",
+     "type": "reading",
+     "mins": null,
+     "title": "scikit-learn docs · confusion_matrix",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
   }
  }
 }

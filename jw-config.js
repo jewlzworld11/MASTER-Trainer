@@ -204,12 +204,14 @@ window.JW_CONFIG = {
     { id: 'cai2840c', name: "Computer Vision", code: 'CAI 2840C', semester: 'fa27', color: '#2FE6C8', status: 'active', engine: 'ct',
       trainer: 'cai2840c.html',
       units: [
-        { id: "found", name: "Unit 1 \u00b7 Vision Foundations" },
-        { id: "data", name: "Unit 2 \u00b7 Image Data & Preprocessing" },
-        { id: "cnn", name: "Unit 3 \u00b7 Convolutional Neural Networks" },
-        { id: "transfer", name: "Unit 4 \u00b7 Transfer Learning & Libraries" },
-        { id: "gan", name: "Unit 5 \u00b7 Generative Models (GANs)" },
-        { id: "vendor", name: "Unit 6 \u00b7 Vendor Tools, Edge AI & the Future" }
+        { id: "u1", name: "Unit 1 \u00b7 Seeing as math" },
+        { id: "u2", name: "Unit 2 \u00b7 Data" },
+        { id: "u3", name: "Unit 3 \u00b7 CNNs" },
+        { id: "u4", name: "Unit 4 \u00b7 Transfer learning" },
+        { id: "u5", name: "Unit 5 \u00b7 Tools" },
+        { id: "u6", name: "Unit 6 \u00b7 Generative and edge" },
+        { id: "u7", name: "Unit 7 \u00b7 Ethics and future" },
+        { id: "u8", name: "Unit 8 \u00b7 Capstone: image tagger" }
       ] },
     { id: 'sta2023', name: "Statistical Methods", code: 'STA 2023', semester: 'fa27', color: '#FFD25A', status: 'active', engine: 'ct',
       trainer: 'sta2023.html',
