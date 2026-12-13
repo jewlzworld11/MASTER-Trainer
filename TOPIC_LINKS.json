@@ -20283,6 +20283,708 @@
      "verified": "2026-12-12"
     }
    ]
+  },
+  "sta2023.1_1": {
+   "title": "Terms: population, sample, variable",
+   "recap": {
+    "p": "The population is the whole group you care about: all 40,000 tickets. The sample is the smaller group you really measured: the 200 tickets. Statistics is the craft of using the sample to say something honest about the population. A number that describes the whole population is a parameter. A number that describes only the sample is a statistic. Memory trick: Population goes with Parameter, Sample goes with Statistic.",
+    "ex": "A bank has 50,000 customers. You email a survey to 400 of them and 120 say they would use a new app. Name the population, the sample, and the statistic. The 30% is a statistic. The true share for all 50,000 customers is an unknown parameter."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 1: Intro to Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.1_2": {
+   "title": "Types of data and good sampling",
+   "recap": {
+    "p": "Categorical data puts things in groups (ticker, yes/no, color). Numerical data is a real quantity you can add and average (price, minutes, profit). Numerical data splits in two. Discrete counts whole things (number of trades: 0, 1, 2…). Continuous can take any value in a range (time to load a page: 1.37 seconds).",
+    "ex": "A client emails an app survey to everyone, and the 150 people who reply say 85% love it. Is that trustworthy? Classify the data and the sampling. Report it as \"85% of the people who replied\", not \"85% of users\", and ask for a random sample."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 1: Intro to Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.1_3": {
+   "title": "Tables and graphs",
+   "recap": {
+    "p": "A frequency table counts how many cases fall in each category or range. Relative frequency is the count divided by the total, so it shows a share: 12 out of 40 = 0.30, or 30%. Bar chart: categories (gaps between bars). Pie chart: parts of one whole that add to 100%. Histogram: numerical data grouped into ranges (bars touch). Stem-and-leaf plot: a small data set split into stems (leading digits) and leaves (last digit), so you keep every value and still see the shape.",
+    "ex": "Stem-and-leaf for the scores 52, 58, 61, 63, 63, 67, 70, 74. Eight values, longest row is the 60s, shape roughly symmetric."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 2: Summarizing Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Data displays",
+     "link": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/v/ways-to-represent-data",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Data displays",
+     "link": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data/quantitative-data-graphs/e/creating-frequency-tables",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "sta2023.1_4": {
+   "title": "Spotting misleading charts",
+   "recap": {
+    "p": "If a bar chart's axis does not start at zero, bar heights stop being proportional. The picture shows a bigger difference than the numbers do. Always read the axis labels first. Cherry-picked window: showing only the good weeks. Pie chart that adds to more than 100%. Area or 3D effects that make a small change look big. No source or sample size. Dual axes that make two lines seem related.",
+    "ex": "Bars show 95 and 100, with the axis starting at 90. How much bigger does the second bar look? The chart makes a 5% gap look like 100%. Start the axis at zero or label the cut."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 1: Intro to Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.2_1": {
+   "title": "Center: mean, median, mode",
+   "recap": {
+    "p": "The mean is the average: add everything and divide by how many. It uses every value, so one huge value drags it. The median is the middle value after sorting. With an even count, average the two middle values. A big outlier barely moves it, so it is the safer center for skewed data like profits or salaries.",
+    "ex": "Find the mean, median and mode of −45, −45, 30, 80, 120 (already sorted). Mean 28, median 30, mode −45."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 2: Summarizing Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Mean, median and mode",
+     "link": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/v/statistics-intro-mean-median-and-mode",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Mean, median and mode",
+     "link": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data/mean-median-basics/e/mean_median_and_mode",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "sta2023.2_2": {
+   "title": "Spread: range, variance, standard deviation",
+   "recap": {
+    "p": "Range = largest − smallest. Quick, but it only uses two values. The standard deviation (SD) is the typical distance of values from the mean. Steps for a sample: (1) find the mean, (2) subtract it from each value, (3) square each difference, (4) add them, (5) divide by n − 1, which gives the variance, (6) take the square root, which gives the SD.",
+    "ex": "Sample SD of 4, 8, 6, 5, 2. Variance 5, SD ≈ 2.24."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 2: Summarizing Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.2_3": {
+   "title": "z-scores and position",
+   "recap": {
+    "p": "z = (value − mean) ÷ SD. It says how many standard deviations a value is from the mean. Positive means above, negative means below. Because z removes the units, you can compare a test score to a trade profit. Both traders above: z = (900 − 600) ÷ 200 = 1.5, and z = (90 − 50) ÷ 20 = 2.0. The second did better for their own scale.",
+    "ex": "A score of 85 where the mean is 70 and SD is 10. z = 1.5: one and a half SDs above average."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 2: Summarizing Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.2_4": {
+   "title": "The empirical rule and Chebyshev",
+   "recap": {
+    "p": "For data that is roughly bell-shaped: about 68% of values fall within 1 SD of the mean, about 95% within 2 SDs, and about 99.7% within 3 SDs. For any shape, at least 1 − 1/k² of the values lie within k SDs of the mean (k above 1). With k = 2 that is at least 75%. With k = 3 it is at least 8/9, about 88.9%. It is weaker than the empirical rule, but it never fails.",
+    "ex": "Bell-shaped times, mean 2.0 s, SD 0.3 s. What range holds about 95%? About 95% of loads take between 1.4 and 2.6 seconds, and 2.9 seconds is exactly 3 SDs above the mean, so it is rare (well under 1% of loads if the shape is bell-like)."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 4: Distributions (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.3_1": {
+   "title": "The counting principle",
+   "recap": {
+    "p": "If one choice can be made in a ways and a second choice in b ways, together there are a × b outcomes. It extends to any number of choices: multiply them all. Use it when you make a series of independent choices (the options at one step do not remove options at the next). If choices use up items, you need permutations (next lesson).",
+    "ex": "3 models × 4 prompt styles × 5 temperature settings. 60 test runs in the full grid."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.3_2": {
+   "title": "Permutations and combinations",
+   "recap": {
+    "p": "n! means n × (n−1) × … × 1. For example 4! = 24. By definition 0! = 1. Choosing r items out of n and arranging them: nPr = n! ÷ (n−r)!. 5P2 = 5 × 4 = 20.",
+    "ex": "A team of 5 people. How many ways to pick a president and a vice president, and how many ways to pick a committee of 2? 20 ordered pairs, 10 unordered pairs."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.3_3": {
+   "title": "Sample spaces and events",
+   "recap": {
+    "p": "The sample space is the set of all possible outcomes. An event is a group of outcomes you care about. Rolling two dice has 6 × 6 = 36 outcomes. The event \"sum is 7\" contains 6 of them. If outcomes are equally likely, P(event) = (outcomes in the event) ÷ (outcomes in the sample space). Probability is always between 0 and 1.",
+    "ex": "Two fair dice. P(sum = 7)? P(sum 7) = 1/6 ≈ 0.167."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Khan Academy",
+     "type": "video",
+     "mins": null,
+     "timeNote": "short video",
+     "title": "Video: Probability",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/v/basic-probability",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Khan Academy",
+     "type": "practice",
+     "mins": null,
+     "timeNote": "practice set",
+     "title": "Practice: Probability",
+     "link": "https://www.khanacademy.org/math/statistics-probability/probability-library/basic-theoretical-probability/e/probability_1",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "sta2023.3_4": {
+   "title": "Compound probability",
+   "recap": {
+    "p": "P(A or B) = P(A) + P(B) − P(A and B). You subtract the overlap so it is not counted twice. If A and B are mutually exclusive (cannot both happen), the overlap is 0. P(A and B) = P(A) × P(B) when A and B are independent (one does not change the other). For dependent events it is P(A) × P(B given A), next lesson.",
+    "ex": "Draw one card from 52. P(heart or king)? P(heart or king) = 4/13 ≈ 0.308."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.3_5": {
+   "title": "Conditional probability and Bayes-style thinking",
+   "recap": {
+    "p": "P(A | B) is read \"the probability of A given B\". It is P(A and B) ÷ P(B): you shrink the world to only the cases where B happened. Imagine 1,000 people instead of probabilities. Say 1% have a condition (10 people). A test catches 90% of them (9 people) and wrongly flags 10% of the healthy 990 (99 people). Everyone flagged: 9 + 99 = 108. The share of flagged people who really have it: 9 ÷ 108 ≈ 8.3%.",
+    "ex": "1,000 transactions. 1% are fraud. The model catches 90% of fraud and falsely flags 10% of good transactions. Given a flag, how likely is fraud? About 8.3%. Over 9 in 10 flags are false alarms."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.4_1": {
+   "title": "Discrete distributions",
+   "recap": {
+    "p": "A random variable turns an outcome into a number. Discrete ones take countable values (bad answers: 0, 1, 2). Continuous ones take any value in a range (time, price). A discrete distribution lists each value x with its probability P(x). Rules: every P(x) is between 0 and 1, and all of them add to 1.",
+    "ex": "X = number of bad answers: 0, 1, 2 with probabilities 0.2, 0.5, 0.3. Find the expected value. E(X) = 1.1 bad answers per run, on average."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 4: Distributions (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.4_2": {
+   "title": "The binomial distribution",
+   "recap": {
+    "p": "Four conditions: a fixed number of trials n; each trial is success or failure; the probability of success p is the same each time; trials are independent. P(X = k) = nCk × p^k × (1−p)^(n−k). The nCk counts which trials succeed. The rest is the probability of one such pattern.",
+    "ex": "n = 3, p = 0.8. P(exactly 2 pass)? P(X = 2) = 0.384."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 3: Probability (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.4_3": {
+   "title": "The normal distribution",
+   "recap": {
+    "p": "A normal distribution is symmetric around its mean μ, with spread set by its SD σ. The total area under the curve is 1, and area means probability. Convert any value with z = (x − μ) ÷ σ. The result follows the standard normal (mean 0, SD 1). Then use a z-table, a calculator or software to read the area to the left.",
+    "ex": "IQ-style scores: mean 100, SD 15. What fraction score below 115? About 84% score below 115."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 4: Distributions (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.4_4": {
+   "title": "The central limit theorem and the normal approximation",
+   "recap": {
+    "p": "Take many samples of size n and compute the mean of each. Those means form the sampling distribution of the mean. It is centered at the population mean μ, and its SD, called the standard error, is σ ÷ √n. For large enough n (a common guide is 30 or more, less for symmetric data, more for heavily skewed data), the sampling distribution of the mean is approximately normal, whatever the shape of the original data.",
+    "ex": "Test scores have σ = 20. What is the standard error of the mean for n = 100, and for n = 400? SE falls from 2 to 1: quadruple the sample to halve the error."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 4: Distributions (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.5_1": {
+   "title": "The confidence interval idea",
+   "recap": {
+    "p": "A point estimate is your single best guess (the sample statistic). A confidence interval is estimate ± margin of error. The margin of error is how far the interval reaches on each side. If you repeated the whole study many times, about 95% of the intervals built this way would capture the true value. It is a statement about the method. Do not say \"there is a 95% probability the true value is in this one interval\" in a class that grades wording strictly, though many textbooks allow a looser version.",
+    "ex": "An interval is 48 to 56. What are the estimate and the margin of error? 52 ± 4."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.5_2": {
+   "title": "Confidence interval for a mean (z and t)",
+   "recap": {
+    "p": "x̄ ± z* × σ ÷ √n. z* is the critical value: 1.645 for 90%, 1.96 for 95%, 2.576 for 99%. In real life you rarely know σ, so use the sample SD s and a t critical value: x̄ ± t* × s ÷ √n, with degrees of freedom = n − 1. The t curve is a bit wider than the normal, more so for small n. For n = 25 (df = 24) and 95%, t* ≈ 2.064.",
+    "ex": "x̄ = 80, σ = 12, n = 36. 95% interval. (76.08, 83.92)."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.5_3": {
+   "title": "Confidence interval for a proportion",
+   "recap": {
+    "p": "With sample proportion p̂ (read \"p-hat\"): p̂ ± z* × √(p̂ (1 − p̂) ÷ n). The square root is the standard error for a proportion. Random sample and enough data: at least 10 successes and 10 failures in the sample (one common check).",
+    "ex": "120 of 400 pass. 95% interval. (0.255, 0.345): the true pass rate is plausibly between about 25.5% and 34.5%."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 6: Inference for Categorical Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.5_4": {
+   "title": "Confidence interval for a difference of means",
+   "recap": {
+    "p": "(x̄₁ − x̄₂) ± critical × √(s₁²/n₁ + s₂²/n₂). The square-root part is the standard error of the difference. For small samples use t, with software or a calculator giving the degrees of freedom. If the whole interval is above 0, group 1 is higher. If it is entirely below 0, group 1 is lower. If it contains 0, the data are consistent with no difference.",
+    "ex": "x̄₁ = 80, x̄₂ = 75, s₁ = s₂ = 10, n₁ = n₂ = 50. 95% interval for the difference (use 1.96 since n is large). The interval is above 0, so group 1 is higher, by roughly 1 to 9 points."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 7: Inference for Numerical Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.6_1": {
+   "title": "The logic of a hypothesis test",
+   "recap": {
+    "p": "The null hypothesis H₀ is the boring \"nothing is going on\" claim (no difference, no effect). It always contains the equals sign. The alternative Hₐ is what you suspect: higher, lower, or just different. 1) State H₀ and Hₐ. 2) Choose the significance level α (often 0.05). 3) Compute a test statistic (how far the sample is from H₀, in standard errors). 4) Find the p-value. 5) Decide: reject H₀ or fail to reject it. 6) Say it in plain words.",
+    "ex": "A prompt change should raise the average score above the old average of 70. Write the hypotheses. H₀: μ = 70 versus Hₐ: μ > 70."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.6_2": {
+   "title": "Type I and Type II errors",
+   "recap": {
+    "p": "Type I error: reject H₀ when H₀ is actually true (a false alarm). Its probability is α. Type II error: fail to reject H₀ when H₀ is actually false (a miss). Its probability is β. Power = 1 − β: the chance a test catches a real effect. More data and bigger real effects raise power.",
+    "ex": "A fraud team tests \"this new rule catches more fraud\". Describe each error. The costs differ: wasted engineering time versus missed fraud. That should guide α."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.6_3": {
+   "title": "p-values: read them correctly",
+   "recap": {
+    "p": "The p-value is the probability of seeing results at least as extreme as yours if H₀ were true. Small p means your data would be surprising under H₀. If p ≤ α, reject H₀ (the result is called statistically significant). If p > α, fail to reject.",
+    "ex": "p = 0.03 with α = 0.05. Decide and state it. Reject H₀: statistically significant at the 5% level."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.6_4": {
+   "title": "Tests of means",
+   "recap": {
+    "p": "t = (x̄ − μ₀) ÷ (s ÷ √n), where μ₀ is the value in H₀. Notice it is the distance from H₀ measured in standard errors. With σ known you use z; otherwise use t with df = n − 1. Look up or compute the tail area. For a two-sided test, double the one tail. The tools may be a table, a TI-84 or software, so ask your class.",
+    "ex": "H₀: μ = 50, x̄ = 52, s = 8, n = 64. Find t and read the result (two-sided, α = 0.05). t = 2.0, p ≈ 0.05: borderline. Report the number honestly, not just \"significant\"."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 7: Inference for Numerical Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.6_5": {
+   "title": "Tests of proportions and A/B tests",
+   "recap": {
+    "p": "z = (p̂ − p₀) ÷ √(p₀(1 − p₀) ÷ n). In a test, use p₀ from H₀ for the standard error. H₀: p₁ = p₂. Pool the groups: p̂ = (x₁ + x₂) ÷ (n₁ + n₂). Then z = (p̂₁ − p̂₂) ÷ √(p̂(1 − p̂)(1/n₁ + 1/n₂)).",
+    "ex": "A: 200/2,000 convert. B: 250/2,000. Test H₀: p_A = p_B (two-sided). p ≈ 0.012: unlikely if both buttons were equal. B looks better, by about 2.5 points; give an interval on that."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 6: Inference for Categorical Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.7_1": {
+   "title": "Scatter plots and correlation",
+   "recap": {
+    "p": "Plot each case as a point: one variable on the x axis, one on the y axis. Look for direction (up or down), form (straight or curved), strength (tight or loose), and outliers. r runs from −1 to +1. Positive means both rise together, negative means one rises as the other falls, near 0 means no straight-line pattern. The closer to ±1, the tighter the line. It only measures straight-line relationships, and one outlier can swing it.",
+    "ex": "x = 1, 2, 3, 4, 5 and y = 2, 4, 5, 4, 5. Describe the relationship (software gives r ≈ 0.77). A fairly strong positive straight-line relationship."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 8: Introduction to Linear Regression (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.7_2": {
+   "title": "Linear regression: a first look",
+   "recap": {
+    "p": "The least-squares line is ŷ = b₀ + b₁x. It is the line that makes the sum of squared vertical errors as small as possible. Slope b₁ = r × (s_y ÷ s_x). Intercept b₀ = ȳ − b₁ x̄. The line always passes through (x̄, ȳ). A residual is actual y − predicted ŷ. Plot residuals: if they show a pattern, a straight line is the wrong model.",
+    "ex": "x = 1..5, y = 2, 4, 5, 4, 5. Fit the line, then predict at x = 4. ŷ = 2.2 + 0.6x, and the residual at x = 4 is −0.6."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 8: Introduction to Linear Regression (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.8_1": {
+   "title": "Plan: how many cases before a pass rate means something",
+   "recap": {
+    "p": "Each case passes or fails, so the pass rate is p̂ = passes ÷ n, and unit 5's interval applies: p̂ ± 1.96 × √(p̂(1−p̂) ÷ n). With p̂ = 0.5 the margin is 1.96 × 0.5 ÷ √n ≈ 0.98 ÷ √n. That gives: n = 10 → ±31 points. n = 30 → ±18. n = 100 → ±10. n = 385 → ±5. n = 1,068 → ±3.",
+    "ex": "M2-style eval: 8 of 10 pass. How many cases would give a margin of about ±5 points at 95%? About 385 cases. With 10 cases, the pass rate cannot support a precise claim."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 5: Foundations for Inference (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "sta2023.8_2": {
+   "title": "Upgrade M2 with confidence intervals",
+   "recap": {
+    "p": "Three small pieces of code in the M2 eval: (1) a function that takes passes and total and returns the pass rate with a 95% interval, (2) a ship check that compares the lower end to the bar, (3) a compare function for two prompt versions (two-proportion z-test or an interval on the difference). Print one line like: pass rate 84.0% (95% CI 79.6% to 87.7%), n = 250, bar 90%: NOT MET. Then list failures grouped by cause.",
+    "ex": "Plan the function before writing it. You can now write it yourself and test it against 120 of 400."
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenIntro Statistics · Chapter 6: Inference for Categorical Data (free book)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
   }
  }
 }

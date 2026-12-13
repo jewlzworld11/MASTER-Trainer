@@ -216,13 +216,14 @@ window.JW_CONFIG = {
     { id: 'sta2023', name: "Statistical Methods", code: 'STA 2023', semester: 'fa27', color: '#FFD25A', status: 'active', engine: 'ct',
       trainer: 'sta2023.html',
       units: [
-        { id: "desc", name: "Unit 1 \u00b7 Describing Data" },
-        { id: "z", name: "Unit 2 \u00b7 Z-Scores & the Normal Curve" },
-        { id: "prob", name: "Unit 3 \u00b7 Probability & Counting" },
-        { id: "dist", name: "Unit 4 \u00b7 Random Variables & the CLT" },
-        { id: "ci", name: "Unit 5 \u00b7 Confidence Intervals" },
-        { id: "tests", name: "Unit 6 \u00b7 Hypothesis Testing" },
-        { id: "reg", name: "Unit 7 \u00b7 Correlation & Regression" }
+        { id: "data", name: "Unit 1 \u00b7 Data" },
+        { id: "desc", name: "Unit 2 \u00b7 Describing Data" },
+        { id: "prob", name: "Unit 3 \u00b7 Counting and Probability" },
+        { id: "dist", name: "Unit 4 \u00b7 Distributions" },
+        { id: "ci", name: "Unit 5 \u00b7 Estimating" },
+        { id: "tests", name: "Unit 6 \u00b7 Testing" },
+        { id: "rel", name: "Unit 7 \u00b7 Relationships (Bachelor's+)" },
+        { id: "cap", name: "Unit 8 \u00b7 Capstone: Is the Pass Rate Real?" }
       ] },
     { id: 'cts1800', name: "Web Page Development", code: 'CTS 1800', semester: 'fa27', color: '#FF4FB0', status: 'active', engine: 'ct',
       trainer: 'cts1800.html',
