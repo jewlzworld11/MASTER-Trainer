@@ -13,11 +13,11 @@
     fde:      { color: '#F0C75E', name: 'FDE Lab',        code: 'Forward Deployed Engineer', unit: 'lesson',      done: 'passed' },
     python:   { color: '#E39A7F', name: 'Intro to Python', code: 'COP 1047C · Fall 2026',   unit: 'unit',        done: 'mastered (100%)' },
     math:     { color: '#E8A33D', name: 'Math Placement', code: 'Placement test prep',      unit: 'unit',        done: 'test-ready' },
-    business: { color: '#4CC9A0', name: 'AI Business',    code: 'GEB 1432',                 unit: 'chapter',     done: 'mastered' },
+    business: { color: '#4CC9A0', name: 'AI in Business', code: 'GEB 1432 · Fall 2026',   unit: 'unit',        done: 'mastered (100%)' },
     ethics:   { color: '#74A9F0', name: 'Ethics Octagon', code: 'PHI 2680 · Fall 2026',     unit: 'unit',        done: 'mastered (100%)' },
     english:  { color: '#B08AE8', name: 'Writing Room',   code: 'ENC 1101 · English Comp',  unit: 'unit',        done: 'mastered (100%)' }
   };
-  /* a class whose trainer moved onto the ct engine (python, math, ethics): use the engine's own unit list and clicks */
+  /* a class whose trainer moved onto the ct engine (python, math, ethics, business): use the engine's own unit list and clicks */
   if (CLASSES[ID] && window.CT && window.CT.id === ID) CLASSES[ID].ct = true;
   /* class trainers built on ct-engine.js (Semesters 2–6) describe themselves in window.CT */
   if (!CLASSES[ID] && window.CT && window.CT.id === ID) {

@@ -423,7 +423,7 @@ const esc = s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;
 const KEY = 'mt.galaxy.v1', STATES = ['locked', 'progress', 'mastered'];
 let PROG = store.get(KEY, null); if (!PROG || typeof PROG !== 'object' || !PROG.moons) PROG = { v: 1, moons: {} };
 const SYNC = (() => { const v = store.get('mt.units', {}); return v && typeof v === 'object' ? v : {}; })();
-const GOMAP = { python: k => ({ h: '#' + k }), math: k => ({ h: '#u-' + k }), business: k => ({ set: { k: 'geb1432-trainer-v1', f: 'level', v: k } }), ethics: k => ({ h: '#f-' + k }), english: k => ({ set: { k: 'writing-room-v1', f: 'last', v: k } }) };
+const GOMAP = { python: k => ({ h: '#' + k }), math: k => ({ h: '#u-' + k }), business: k => ({ h: '#u-' + k }), ethics: k => ({ h: '#f-' + k }), english: k => ({ set: { k: 'writing-room-v1', f: 'last', v: k } }) };
 const CLASSES = CFG.classes.map(c => {
   const soon = c.status !== 'active' || !c.trainer;
   let units = (c.units || []).map((u, i) => typeof u === 'string' ? { id: 'u' + (i + 1), name: u } : { id: String(u.id || 'u' + (i + 1)), name: u.name || 'Unit ' + (i + 1) });

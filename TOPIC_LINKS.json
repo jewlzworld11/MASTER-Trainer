@@ -13403,6 +13403,1200 @@
      "verified": "2026-12-12"
     }
    ]
+  },
+  "biz.1-1": {
+   "title": "Industry 4.0 and the workforce",
+   "recap": {
+    "p": "Industry 4.0 is the period of smart machines, big data and AI working alongside people. Upskilling means better skills for the same job. Reskilling means skills for a different job. Industry 5.0 puts people back at the center.",
+    "ex": "Spark (2.0) -> Chip (3.0) -> Smart (4.0) -> Synergy (5.0)"
+   },
+   "options": [
+    {
+     "src": "World Economic Forum",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Fourth Industrial Revolution: what it means and how to respond",
+     "link": "https://www.weforum.org/stories/2016/01/the-fourth-industrial-revolution-what-it-means-and-how-to-respond/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 8,
+     "title": "Industry 5.0 (what it is and why)",
+     "link": "https://research-and-innovation.ec.europa.eu/research-area/industrial-research-and-innovation/industry-50_en",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.1-2": {
+   "title": "AI: stages and branches",
+   "recap": {
+    "p": "AI is a field of study, not one technology. It runs on algorithms, which are step-by-step rules. There are three stages: narrow (today), general (not yet) and super (nobody knows). The five branches are machine learning, natural language processing, robotics, speech and vision, and generative AI.",
+    "ex": "ANI = Now, AGI = Not yet, ASI = Nobody knows"
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "How should we define AI?",
+     "link": "https://course.elementsofai.com/1/1",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Philosophy of AI (general vs narrow AI)",
+     "link": "https://course.elementsofai.com/1/3",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Stanford GSB",
+     "type": "video",
+     "mins": 88,
+     "title": "Andrew Ng: Artificial Intelligence is the New Electricity",
+     "link": "https://www.youtube.com/watch?v=21EiKfQYZXc",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "21EiKfQYZXc",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.1-3": {
+   "title": "The 7 patterns of AI",
+   "recap": {
+    "p": "Seven patterns describe what AI does for a business: hyperpersonalization, autonomous systems, predictive analytics and decisions, patterns and anomalies, conversation and human interaction, recognition, and goal-driven systems. Name the pattern first, then pick the tool.",
+    "ex": "Fraud alert = patterns and anomalies. Netflix row = hyperpersonalization."
+   },
+   "options": [
+    {
+     "src": "Stanford GSB",
+     "type": "video",
+     "mins": 88,
+     "title": "Andrew Ng: Artificial Intelligence is the New Electricity",
+     "link": "https://www.youtube.com/watch?v=21EiKfQYZXc",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "21EiKfQYZXc",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "How should we define AI?",
+     "link": "https://course.elementsofai.com/1/1",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.1-4": {
+   "title": "Agentic AI and why businesses use AI",
+   "recap": {
+    "p": "Agentic AI works toward a goal by deciding and taking actions itself, not just answering. Businesses adopt AI to be more efficient (less time and money) and more effective (goal achieved). More autonomy means more guardrails.",
+    "ex": "Chatbot: \"Here is how to book.\" Agent: books it."
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": 15,
+     "title": "Building effective agents",
+     "link": "https://www.anthropic.com/research/building-effective-agents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Anthropic",
+     "type": "video",
+     "mins": 19,
+     "title": "Building more effective AI agents",
+     "link": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "uhJJgc-0iTQ",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.2-1": {
+   "title": "Managers and the four functions (POLC)",
+   "recap": {
+    "p": "A manager plans, organizes, leads and controls. The skill shift: less technical, more human and conceptual. AI helps each function: forecasting for planning, scheduling for organizing, coaching for leading, monitoring for controlling.",
+    "ex": "Plan -> Organize -> Lead -> Control"
+   },
+   "options": [
+    {
+     "src": "MIT Sloan",
+     "type": "video",
+     "mins": 4,
+     "title": "Leading digital transformation (George Westerman)",
+     "link": "https://www.youtube.com/watch?v=3OTu5KB7qNU",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "3OTu5KB7qNU",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "MIT Corporate Relations",
+     "type": "video",
+     "mins": 51,
+     "title": "Integrating Generative AI Into Business Strategy (Westerman talk)",
+     "link": "https://www.youtube.com/watch?v=9RvWcXVaAng",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "9RvWcXVaAng",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.2-2": {
+   "title": "Strategy: Porter's four strategies",
+   "recap": {
+    "p": "Competitive advantage comes from a strategy. Porter's four: cost leadership, differentiation, cost focus, differentiation focus. Focus means a narrow market segment. AI helps each only if the culture is AI-ready, meaning employees accept and use it.",
+    "ex": "Wide + low cost = cost leadership. Narrow + unique = differentiation focus."
+   },
+   "options": [
+    {
+     "src": "Harvard Business Review",
+     "type": "video",
+     "mins": 13,
+     "title": "The Five Competitive Forces That Shape Strategy (Porter)",
+     "link": "https://www.youtube.com/watch?v=mYF2_FBCvXw",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "mYF2_FBCvXw",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "MIT Corporate Relations",
+     "type": "video",
+     "mins": 51,
+     "title": "Integrating Generative AI Into Business Strategy (Westerman talk)",
+     "link": "https://www.youtube.com/watch?v=9RvWcXVaAng",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "9RvWcXVaAng",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.2-3": {
+   "title": "Decisions, big data and the balanced approach",
+   "recap": {
+    "p": "Decisions moved from gut feel to AI plus big data. Big data has four Vs: volume, velocity, variety, veracity. Bad data gives bad decisions (garbage in, garbage out). The best approach is balanced: AI, data and human judgment together.",
+    "ex": "Volume, Velocity, Variety, Veracity"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data collection and evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.3-1": {
+   "title": "Business ethics and the triple bottom line",
+   "recap": {
+    "p": "Ethics asks what is right. Business ethics applies it to company decisions. The triple bottom line measures people, planet and profit. Stakeholders are anyone the decision can help or hurt.",
+    "ex": "People + Planet + Profit"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    }
+   ]
+  },
+  "biz.3-2": {
+   "title": "AI bias and how to prevent it",
+   "recap": {
+    "p": "Bias is an unfair lean toward or against someone. AI picks it up from the data it learns from. Prevent it by choosing data carefully, testing each group, explaining decisions and keeping a human in charge. Opacity (hiding how AI decides) makes it worse.",
+    "ex": "Train on past hires -> repeat past bias"
+   },
+   "options": [
+    {
+     "src": "TED",
+     "type": "video",
+     "mins": 9,
+     "title": "How I'm fighting bias in algorithms (Joy Buolamwini)",
+     "link": "https://www.youtube.com/watch?v=UG_X_7g63rY",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "UG_X_7g63rY",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Fairness: Types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 8,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.3-3": {
+   "title": "Responsible use, IP and hidden costs",
+   "recap": {
+    "p": "Unethical design and use includes deepfakes and IP infringement. Hidden costs include data-center energy and ghost workers who label data. Responsible AI practices: fairness, transparency, accountability, privacy, data integrity, reliability. Governments set the rules businesses must follow.",
+    "ex": "Fair, Transparent, Accountable, Private, Data integrity, Reliable"
+   },
+   "options": [
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.3-4": {
+   "title": "NIST AI Risk Management Framework",
+   "recap": {
+    "p": "The NIST AI RMF has four functions: Govern (policy and roles), Map (context and impact), Measure (test and track), Manage (act and monitor). It is voluntary guidance, not a law, and it gives you a shared language for client risk notes.",
+    "ex": "Govern -> Map -> Measure -> Manage"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 45,
+     "title": "AI RMF 1.0 (NIST AI 100-1, the framework itself)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "NIST",
+     "type": "practice",
+     "mins": null,
+     "title": "AI RMF Playbook",
+     "link": "https://www.nist.gov/itl/si-risk-management-framework/nist-ai-rmf-10-playbook",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    }
+   ]
+  },
+  "biz.4-1": {
+   "title": "HR: six functions and AI",
+   "recap": {
+    "p": "HRM covers six functions: planning, recruitment and selection, compensation and benefits, performance management, compliance, and training and development. AI helps each one, and each needs a human check when it affects a person.",
+    "ex": "Plan - Hire - Pay - Grade - Comply - Grow"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Mental models",
+     "link": "https://pair.withgoogle.com/chapter/mental-models/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Fairness: Types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.4-2": {
+   "title": "AI in HR: advantages and risks",
+   "recap": {
+    "p": "AI in HR speeds hiring and analysis but brings bias, surveillance, privacy and over-reliance risks. Governments act: New York City Local Law 144 requires bias audits for AI hiring tools. Always keep a human decision on people.",
+    "ex": "AI ranks -> person decides"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Fairness: Types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "TED",
+     "type": "video",
+     "mins": 9,
+     "title": "How I'm fighting bias in algorithms (Joy Buolamwini)",
+     "link": "https://www.youtube.com/watch?v=UG_X_7g63rY",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "UG_X_7g63rY",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.4-3": {
+   "title": "ATS and resume basics",
+   "recap": {
+    "p": "An applicant tracking system scores resumes against the job description before a person looks. Use true keywords from the post, quantify achievements, and write bullets as X-Y-Z. Never invent numbers; an AI assistant's output must be checked against your real story.",
+    "ex": "Accomplished X, as measured by Y, by doing Z"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 240,
+     "title": "AI Fluency: Framework and foundations (course)",
+     "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 4 hours, take one lesson at a time"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 210,
+     "title": "AI capabilities and limitations (course)",
+     "link": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 3.5 hours, take one lesson at a time"
+    }
+   ]
+  },
+  "biz.4-4": {
+   "title": "Marketing mix and personalization",
+   "recap": {
+    "p": "Marketing connects a business to customers through the 4Ps: Product, Price, Place, Promotion. Big data and AI personalize and predict each P. Personalization needs privacy care because it uses customer data.",
+    "ex": "Product - Price - Place - Promotion"
+   },
+   "options": [
+    {
+     "src": "HBS Online",
+     "type": "video",
+     "mins": 48,
+     "title": "Leveraging AI for Marketing",
+     "link": "https://www.youtube.com/watch?v=YQvBScJGoEI",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "YQvBScJGoEI",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "HBS Online",
+     "type": "video",
+     "mins": 43,
+     "title": "Sunil Gupta on Marketing in the Age of AI",
+     "link": "https://www.youtube.com/watch?v=mxRlMcC6WsQ",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "mxRlMcC6WsQ",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.4-5": {
+   "title": "Digital channels and social intelligence",
+   "recap": {
+    "p": "Digital marketing uses channels such as social media, email, content, websites and influencers. Social intelligence is monitoring, listening and sentiment analysis. Risks include manipulation, data misuse and accountability, and governments are writing rules.",
+    "ex": "Listen -> measure sentiment -> adjust message"
+   },
+   "options": [
+    {
+     "src": "HBS Online",
+     "type": "video",
+     "mins": 43,
+     "title": "Sunil Gupta on Marketing in the Age of AI",
+     "link": "https://www.youtube.com/watch?v=mxRlMcC6WsQ",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "mxRlMcC6WsQ",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "HBS Online",
+     "type": "video",
+     "mins": 48,
+     "title": "Leveraging AI for Marketing",
+     "link": "https://www.youtube.com/watch?v=YQvBScJGoEI",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "YQvBScJGoEI",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.5-1": {
+   "title": "Operations and supply chain",
+   "recap": {
+    "p": "Operations management turns raw materials into goods and moves them to customers through a supply chain: purchasing, inventory, warehousing, routing and scheduling, logistics, and quality. AI forecasts demand, optimizes routes and inspects quality.",
+    "ex": "Forecast -> reorder -> inspect"
+   },
+   "options": [
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    },
+    {
+     "src": "Stanford GSB",
+     "type": "video",
+     "mins": 88,
+     "title": "Andrew Ng: Artificial Intelligence is the New Electricity",
+     "link": "https://www.youtube.com/watch?v=21EiKfQYZXc",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "21EiKfQYZXc",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.5-2": {
+   "title": "AI in operations: pros and risks",
+   "recap": {
+    "p": "AI in operations brings efficiency, fewer breakdowns and better quality. Risks include safety, job displacement, data security and energy use. The lists differ from HR and marketing, so do not mix them. OSHA and ISO 10218 are named in the class for safety.",
+    "ex": "Predictive maintenance: fix before it breaks"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    }
+   ]
+  },
+  "biz.5-3": {
+   "title": "Corporate finance and AI",
+   "recap": {
+    "p": "Corporate finance manages one company's money through planning, analysis and reporting, risk management and compliance. AI plans faster and flags odd numbers, but people confirm and keep records. Its pros, cons and ethics lists differ from the financial industry's.",
+    "ex": "AI flags -> person checks -> record"
+   },
+   "options": [
+    {
+     "src": "Stanford GSB",
+     "type": "video",
+     "mins": 88,
+     "title": "Andrew Ng: Artificial Intelligence is the New Electricity",
+     "link": "https://www.youtube.com/watch?v=21EiKfQYZXc",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "21EiKfQYZXc",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    }
+   ]
+  },
+  "biz.5-4": {
+   "title": "The financial industry and AI",
+   "recap": {
+    "p": "The U.S. financial industry has seven sectors. AI is used for fraud detection, trading, lending and service. Regulators such as the Fed, OCC, FDIC, SEC, CFPB and FINRA watch it. Explainability and records are essential, and the pros, cons and ethics lists differ from corporate finance.",
+    "ex": "Loan denied -> be ready to explain why"
+   },
+   "options": [
+    {
+     "src": "Stanford HAI",
+     "type": "reading",
+     "mins": null,
+     "title": "The AI Index (yearly report on AI and business)",
+     "link": "https://hai.stanford.edu/ai-index",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "reference, time varies"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.6-1": {
+   "title": "Prompts: RCCF",
+   "recap": {
+    "p": "A strong prompt has a Role, Context, Constraints and Format. Add tone, negative constraints (what not to do) and chaining when needed. Start vague, then refine. Generic in, generic out.",
+    "ex": "\"Act as a consultant. Food truck, $30K. Exactly 5 steps. Numbered list.\""
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "video",
+     "mins": 25,
+     "title": "Prompting 101 (Code w/ Claude)",
+     "link": "https://www.youtube.com/watch?v=ysPbXH0LpIE",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "ysPbXH0LpIE",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 240,
+     "title": "AI Fluency: Framework and foundations (course)",
+     "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 4 hours, take one lesson at a time"
+    }
+   ]
+  },
+  "biz.6-2": {
+   "title": "Review, Verify, Refine, Repeat",
+   "recap": {
+    "p": "Never take AI output blindly. Review it, verify facts and sources yourself, refine the prompt, and repeat. Graded AI tasks need the prompt, the AI response and your own evaluation. Use a new chat per topic and remember free tools take your data.",
+    "ex": "Prompt -> Response -> My evaluation"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 240,
+     "title": "AI Fluency: Framework and foundations (course)",
+     "link": "https://academy.claude.com/courses/ai-fluency-framework-foundations/introduction-to-ai-fluency",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 4 hours, take one lesson at a time"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 210,
+     "title": "AI capabilities and limitations (course)",
+     "link": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 3.5 hours, take one lesson at a time"
+    }
+   ]
+  },
+  "biz.6-3": {
+   "title": "Predictive vs generative AI",
+   "recap": {
+    "p": "Predictive AI outputs a number or class from past data. Generative AI (an LLM) predicts the next word piece, so it can hallucinate. A token is a small chunk of text and the unit cost is counted in. Use deterministic tools for exact math.",
+    "ex": "LLM reads the invoice. Code calculates the fee."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 210,
+     "title": "AI capabilities and limitations (course)",
+     "link": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "about 3.5 hours, take one lesson at a time"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Philosophy of AI (general vs narrow AI)",
+     "link": "https://course.elementsofai.com/1/3",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems: Monitoring",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.6-4": {
+   "title": "Westerman's Law and the Zero Value Axiom",
+   "recap": {
+    "p": "Westerman's Law: technology changes exponentially but organizations change step by step. Zero Value Axiom: technology alone creates no value; value comes from fixing a real problem and redesigning how people work. Start with the friction, not the tool.",
+    "ex": "Friction first, tool second"
+   },
+   "options": [
+    {
+     "src": "MIT Sloan",
+     "type": "video",
+     "mins": 4,
+     "title": "Leading digital transformation (George Westerman)",
+     "link": "https://www.youtube.com/watch?v=3OTu5KB7qNU",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "3OTu5KB7qNU",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "MIT Corporate Relations",
+     "type": "video",
+     "mins": 51,
+     "title": "Integrating Generative AI Into Business Strategy (Westerman talk)",
+     "link": "https://www.youtube.com/watch?v=9RvWcXVaAng",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "9RvWcXVaAng",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.7-1": {
+   "title": "Three-tier design",
+   "recap": {
+    "p": "Tier 1 an LLM reads messy text. Tier 2 deterministic rules, a database or Python do exact math and compliance. Tier 3 a human signs off on exceptions. Workflows follow fixed code paths; agents choose their own steps. Start simple.",
+    "ex": "LLM reads -> rules decide -> human reviews exceptions"
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": 15,
+     "title": "Building effective agents",
+     "link": "https://www.anthropic.com/research/building-effective-agents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Anthropic",
+     "type": "video",
+     "mins": 19,
+     "title": "Building more effective AI agents",
+     "link": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "uhJJgc-0iTQ",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.7-2": {
+   "title": "RAG",
+   "recap": {
+    "p": "RAG: chunk your documents, embed the chunks as vectors, retrieve the best ones for a question, make the model answer only from them, and cite the source. It lowers hallucination risk and makes answers checkable.",
+    "ex": "Question -> retrieve chunks -> answer + cite"
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": 15,
+     "title": "Building effective agents",
+     "link": "https://www.anthropic.com/research/building-effective-agents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data collection and evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.7-3": {
+   "title": "Cost of Being Wrong",
+   "recap": {
+    "p": "Cost of Being Wrong decides AI autonomy. Low: high autonomy (marketing copy). Medium: AI drafts and a human signs (email routing). High: AI advises only and two humans sign (lending, medical). Decide it before you build.",
+    "ex": "Copy: spot check. Email: human signs. Loan: two humans sign."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 45,
+     "title": "AI RMF 1.0 (NIST AI 100-1, the framework itself)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.7-4": {
+   "title": "Unit economics of AI",
+   "recap": {
+    "p": "Net savings = (hours freed x burdened wage) minus (API cost + infrastructure + human oversight). Burdened wage includes taxes and benefits. Payback is how fast net savings repay the build. Always count oversight.",
+    "ex": "(40 x 30) - (60 + 40 + 300) = 800"
+   },
+   "options": [
+    {
+     "src": "Stanford GSB",
+     "type": "video",
+     "mins": 88,
+     "title": "Andrew Ng: Artificial Intelligence is the New Electricity",
+     "link": "https://www.youtube.com/watch?v=21EiKfQYZXc",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "21EiKfQYZXc",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "MIT Corporate Relations",
+     "type": "video",
+     "mins": 51,
+     "title": "Integrating Generative AI Into Business Strategy (Westerman talk)",
+     "link": "https://www.youtube.com/watch?v=9RvWcXVaAng",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "9RvWcXVaAng",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.7-5": {
+   "title": "Small t change and Kotter's 8 steps",
+   "recap": {
+    "p": "Small t is a 30-day pilot on one bounded workflow, proving savings before expanding. Big T is a multi-year overhaul. Kotter's 8 steps: urgency, coalition, vision, volunteers, remove barriers, short-term wins, sustain, anchor in culture.",
+    "ex": "30-day pilot -> number -> expand"
+   },
+   "options": [
+    {
+     "src": "Kotter",
+     "type": "video",
+     "mins": 4,
+     "title": "Kotter's 8 Steps for Leading Change",
+     "link": "https://www.youtube.com/watch?v=SGYmPMcgDPg",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "SGYmPMcgDPg",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    },
+    {
+     "src": "MIT Corporate Relations",
+     "type": "video",
+     "mins": 51,
+     "title": "Integrating Generative AI Into Business Strategy (Westerman talk)",
+     "link": "https://www.youtube.com/watch?v=9RvWcXVaAng",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "9RvWcXVaAng",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.8-1": {
+   "title": "The client discovery template",
+   "recap": {
+    "p": "Four boxes: Problem (who is stuck, doing what), Data (what exists and how clean), Success metric (one number, a target and a window), ROI (net savings minus cost). Add Cost of Being Wrong and a list of unknowns. If a box is empty, ask more questions before building.",
+    "ex": "Problem | Data | Metric | ROI"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data collection and evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.8-2": {
+   "title": "Case file: David Banegas gallery",
+   "recap": {
+    "p": "Facts in the project files: a gallery site with a 3D walk-through tour and a talking AI David, sections Works, Impact Editions, Art Lab and Visit the studio. Not recorded: his goal, image ownership, consent for the AI, any metric or price. Ask, do not guess.",
+    "ex": "Known: tour + talking AI. Unknown: goal, metric, consent."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.8-3": {
+   "title": "Case file: Mr. Wood",
+   "recap": {
+    "p": "Planned in the curriculum: a customer and job database queried by Claude via MCP (Databases class) and a floor-type image tagger (Computer Vision class). Everything else, such as his problem, data, metric and consent, is not in the files and must be asked.",
+    "ex": "Known: two planned builds. Unknown: nearly everything else."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data collection and evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "biz.8-4": {
+   "title": "Case file: Twin Capture Kit",
+   "recap": {
+    "p": "The project files describe Twin Capture Kit as an AI-twin capture app with clients, consent, photo/voice/video checks and client packs. Gaps: client list, consent wording, retention, metrics, pricing. Cost of being wrong is high, so consent and human review come first.",
+    "ex": "Consent first, capture second"
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "AI Risk Management Framework (overview page)",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "TED",
+     "type": "video",
+     "mins": 9,
+     "title": "How I'm fighting bias in algorithms (Joy Buolamwini)",
+     "link": "https://www.youtube.com/watch?v=UG_X_7g63rY",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "UG_X_7g63rY",
+      "start": 0
+     },
+     "lectureStart": true,
+     "partway": false
+    }
+   ]
+  },
+  "biz.8-5": {
+   "title": "Capstone: discovery template",
+   "recap": {
+    "p": "Fill Problem, Data, Success metric and ROI for one real client, mark unknowns, add Cost of Being Wrong, a Map-Measure-Manage line, and a 30-day pilot with one number. One page, your own words, no private data.",
+    "ex": "UNKNOWN beats a guess"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Fluency collection",
+     "link": "https://academy.claude.com/collections/ai-fluency",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "timeNote": "course list"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "User needs and defining success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
   }
  }
 }
