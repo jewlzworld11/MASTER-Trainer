@@ -494,7 +494,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "KN8YgJnShPM",
+       "t": "Files & File Systems: Crash Course Computer Science #20",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cgs1060c.1_2"
     },
@@ -643,7 +648,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "26QPDBe-NB8",
+       "t": "Operating Systems: Crash Course Computer Science #18",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cgs1060c.1_3"
     },
@@ -770,7 +780,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "AEaKrq3SpW8",
+       "t": "The Internet: Crash Course Computer Science #29",
+       "by": "CrashCourse"
+      }
      },
      "cards": [
       [
@@ -1023,7 +1038,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "guvsH5OFizE",
+       "t": "The World Wide Web: Crash Course Computer Science #30",
+       "by": "CrashCourse"
+      }
      },
      "cards": [
       [
@@ -1161,7 +1181,12 @@ window.CT = {
       "by": "Google Cloud",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "kzKFuHk8ovk",
+       "t": "What is Google Cloud?",
+       "by": "Google Cloud Tech"
+      }
      },
      "cards": [
       [
@@ -1699,7 +1724,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "1XctnF7C74s",
+       "t": "8 Email Etiquette Tips - How to Write Better Emails",
+       "by": "Harvard Business Review"
+      }
      },
      "refresh": "cgs1060c.3_2"
     },
@@ -2062,7 +2092,12 @@ window.CT = {
       "by": "US Federal Trade Commission",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "bPVaOlJ6ln0",
+       "t": "Cybersecurity: Crash Course Computer Science #31",
+       "by": "CrashCourse"
+      }
      },
      "cards": [],
      "refresh": "cgs1060c.4_1"
@@ -2213,7 +2248,12 @@ window.CT = {
       "by": "U.S. Federal Trade Commission",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 25
+      "mins": 25,
+      "yt": {
+       "id": "_GzE99AmAQU",
+       "t": "Hackers & Cyber Attacks: Crash Course Computer Science #32",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cgs1060c.4_2"
     },
@@ -2608,7 +2648,12 @@ window.CT = {
       "by": "Harvard CS50 SQL",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 6
+      "mins": 6,
+      "yt": {
+       "id": "OqjJjpjDRLc",
+       "t": "What is a Relational Database?",
+       "by": "IBM Technology"
+      }
      },
      "cards": [
       [
@@ -2768,7 +2813,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "HRfR4dJoKDc",
+       "t": "Big Data Explained",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1060c.5_2"
     },
@@ -3467,7 +3517,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "ZwiQ0W5lTEg",
+       "t": "Excel Formulas and Functions - Tutorial for Beginners",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_2"
     },
@@ -3617,7 +3672,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "eHtZrIb0oWY",
+       "t": "Excel Charts and Graphs Tutorial",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_3"
     },
@@ -3746,7 +3806,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "zcITARGg3CQ",
+       "t": "PowerPoint Tips & Tricks",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_4"
     }
@@ -4373,7 +4438,14 @@ window.CT = {
       "by": "MIT Missing Semester",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 5
+      "mins": 5,
+      "yt": {
+       "id": "MSgoeuMqUmU",
+       "start": 426,
+       "end": 3530,
+       "t": "Lecture 1: Course Overview + Introduction to the Shell",
+       "by": "Missing Semester"
+      }
      },
      "cards": [
       [
@@ -4515,7 +4587,14 @@ window.CT = {
       "by": "MIT Missing Semester",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 5
+      "mins": 5,
+      "yt": {
+       "id": "9K8lB61dl3Y",
+       "start": 2270,
+       "end": 3994,
+       "t": "Lecture 5: Version Control and Git",
+       "by": "Missing Semester"
+      }
      },
      "cards": [
       [
@@ -4662,7 +4741,14 @@ window.CT = {
       "by": "MIT Missing Semester",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "KBMiB-8P4Ns",
+       "start": 775,
+       "end": 1853,
+       "t": "Lecture 6: Packaging and Shipping Code",
+       "by": "Missing Semester"
+      }
      },
      "cards": [
       [

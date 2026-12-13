@@ -336,7 +336,12 @@ window.CT = {
       "by": "NumPy docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 25
+      "mins": 25,
+      "yt": {
+       "id": "QUT1VHiLmmI",
+       "t": "Python NumPy Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "img": "media/lesson-cai2100c-1-1.jpg",
      "imgAlt": "Brass abacus and ruler on a desk",
@@ -468,7 +473,12 @@ window.CT = {
       "by": "pandas docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "ZyhVh-qRZPA",
+       "t": "Python Pandas Tutorial (Part 1): Getting Started with Data Analysis",
+       "by": "Corey Schafer"
+      }
      },
      "img": "media/lesson-cai2100c-1-2.jpg",
      "imgAlt": "Open card-catalog drawer",
@@ -604,7 +614,12 @@ window.CT = {
       "by": "pandas docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "KdmPHEnPJPs",
+       "t": "Python Pandas Tutorial (Part 9): Cleaning Data",
+       "by": "Corey Schafer"
+      }
      },
      "img": "media/lesson-cai2100c-1-3.jpg",
      "imgAlt": "Sieve separating stones from coins",
@@ -888,7 +903,12 @@ window.CT = {
       "by": "Matplotlib docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "UO98lJQ3QGI",
+       "t": "Matplotlib Tutorial (Part 1): Creating and Customizing Our First Plots",
+       "by": "Corey Schafer"
+      }
      },
      "img": "media/lesson-cai2100c-1-5.jpg",
      "imgAlt": "Pantograph drawing on graph paper",
@@ -1286,7 +1306,12 @@ window.CT = {
       "by": "Elements of AI (Univ. of Helsinki)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "Gv9_4yMHFhI",
+       "t": "A Gentle Introduction to Machine Learning",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-2-2.jpg",
      "imgAlt": "Brass track fork with signal lamps",
@@ -1778,7 +1803,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "PaFPbb66DxQ",
+       "t": "The Main Ideas of Fitting a Line to Data",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-3-1.jpg",
      "imgAlt": "Taut wire across scattered beads",
@@ -2046,7 +2076,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "sDv4f4s2SB8",
+       "t": "Gradient Descent, Step-by-Step",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-3-3.jpg",
      "imgAlt": "Brass ball rolling down wooden ramp",
@@ -3526,7 +3561,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "fSytzGwwBVw",
+       "t": "Machine Learning Fundamentals: Cross Validation",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-5-1.jpg",
      "imgAlt": "Three trays, smallest with brass padlock",
@@ -3666,7 +3706,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "EuBBz3bI-aA",
+       "t": "Machine Learning Fundamentals: Bias and Variance",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-5-2.jpg",
      "imgAlt": "Tight-fit jacket on a mannequin",
@@ -3956,7 +4001,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "Kdsp6soqA7o",
+       "t": "Machine Learning Fundamentals: The Confusion Matrix",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-5-4.jpg",
      "imgAlt": "Sorting tray with coins and stones",
@@ -4318,7 +4368,12 @@ window.CT = {
       "by": "scikit-learn docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "4b5d3muPQmA",
+       "t": "StatQuest: K-means clustering",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-6-1.jpg",
      "imgAlt": "Brass compass circling groups of beads",
@@ -4452,7 +4507,12 @@ window.CT = {
       "u": "https://www.deeplearning.ai/specializations/machine-learning",
       "by": "DeepLearning.AI",
       "tag": "Free",
-      "s": "Official page for this topic (course outline, starts partway in)."
+      "s": "Official page for this topic (course outline, starts partway in).",
+      "yt": {
+       "id": "gEdePRsDACc",
+       "t": "What is an AI Recommendation Engine?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2100c-6-2.jpg",
      "imgAlt": "Fanned cards with one lifted",
@@ -4840,7 +4900,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-cai2100c-7-1.jpg",
      "imgAlt": "Tipped brass scale with coin stacks",
@@ -5475,7 +5540,12 @@ window.CT = {
       "by": "scikit-learn docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "FgakZw6K1QQ",
+       "t": "StatQuest: Principal Component Analysis (PCA), Step-by-Step",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-8-2.jpg",
      "imgAlt": "Lamp casting shadow of wire sculpture",
