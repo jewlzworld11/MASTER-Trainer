@@ -1,6 +1,6 @@
 /* SPC 2608 · Intro to Public Speaking · Summer 2028 (optional extra, not required for the AS). */
 window.CT = {
-  id: 'spc2608', name: 'Public Speaking', code: 'SPC 2608', term: 'Summer 2028', color: '#FF6B6B', bg: 'english',
+  id: 'spc2608', name: 'Public Speaking', code: 'SPC 2608', term: 'Summer 2028', color: '#FF6B6B', bg: 'spc2608',
   title: ['The', 'Podium'],
   lede: 'An optional Summer 2028 extra, and a <b>top pick for FDE work</b>: half the job is pitching, demoing and presenting to clients. You\'ll learn delivery, structure, slides, reading an audience and active listening. (Not required for the AS; check whether financial aid covers it after graduation.)',
   why: [
