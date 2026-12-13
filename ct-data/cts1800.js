@@ -632,7 +632,12 @@ window.CT = {
       "u": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
       "by": "W3C Web Accessibility Initiative",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "20SHvU2PKsM",
+       "t": "Introduction to Web Accessibility and W3C Standards",
+       "by": "W3C Web Accessibility Initiative"
+      }
      },
      "refresh": "cts1800.1_3",
      "cards": [
@@ -2445,7 +2450,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Official page for this topic (covers it partway)."
+      "s": "Official page for this topic (covers it partway).",
+      "yt": {
+       "id": "yU7jJ3NbPdA",
+       "t": "Learn CSS Media Query In 7 Minutes",
+       "by": "Web Dev Simplified"
+      }
      },
      "refresh": "cts1800.3_5",
      "cards": [
@@ -2961,7 +2971,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "y17RuWkWdn8",
+       "t": "Learn DOM Manipulation In 18 Minutes",
+       "by": "Web Dev Simplified"
+      }
      },
      "refresh": "cts1800.4_2",
      "cards": [
@@ -3090,7 +3105,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "XF1_MlZ5l6M",
+       "t": "Learn JavaScript Event Listeners In 18 Minutes",
+       "by": "Web Dev Simplified"
+      }
      },
      "refresh": "cts1800.4_3",
      "cards": [
@@ -3357,7 +3377,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "cuEtnrL9-H0",
+       "t": "Learn Fetch API In 6 Minutes",
+       "by": "Web Dev Simplified"
+      }
      },
      "refresh": "cts1800.4_5",
      "cards": [
@@ -4112,7 +4137,19 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-1.jpg",
-     "imgAlt": "A brass magnifying glass over an open leather notebook of sketched page layouts beside a small brass toolbox"
+     "imgAlt": "A brass magnifying glass over an open leather notebook of sketched page layouts beside a small brass toolbox",
+     "best": {
+      "t": "Fun and powerful: Intro to Chrome DevTools",
+      "u": "https://www.youtube.com/watch?v=t1c5tNPpXjs",
+      "by": "Chrome for Developers",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "t1c5tNPpXjs",
+       "t": "Fun and powerful: Intro to Chrome DevTools",
+       "by": "Chrome for Developers"
+      }
+     }
     },
     {
      "id": "9-2",
@@ -4848,7 +4885,19 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-6.jpg",
-     "imgAlt": "A small wooden box with a brass latch holding a few index cards, on a leather desk"
+     "imgAlt": "A small wooden box with a brass latch holding a few index cards, on a leather desk",
+     "best": {
+      "t": "How to use Local Storage in JavaScript for Beginners",
+      "u": "https://www.youtube.com/watch?v=NQMs0rn6kwM",
+      "by": "Web Dev Tutorial",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "NQMs0rn6kwM",
+       "t": "How to use Local Storage in JavaScript for Beginners",
+       "by": "Web Dev Tutorial"
+      }
+     }
     }
    ]
   },
@@ -5396,7 +5445,12 @@ window.CT = {
       "u": "https://react.dev/learn/your-first-component",
       "by": "React",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "Tn6-PIqc4UM",
+       "t": "React in 100 Seconds",
+       "by": "Fireship"
+      }
      },
      "refresh": "cts1800.7_1",
      "cards": [

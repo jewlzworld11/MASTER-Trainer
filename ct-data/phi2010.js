@@ -395,7 +395,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/socrates/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "1A_CAkYt3GY",
+       "t": "What is Philosophy?: Crash Course Philosophy #1",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-1-1.jpg",
      "imgAlt": "A pair of hands setting a brass compass on a map of unmarked islands",
@@ -1180,7 +1185,19 @@ window.CT = {
      ],
      "refresh": "phi2010.1_6",
      "img": "media/lesson-phi2010-1-6.jpg",
-     "imgAlt": "A glass bell jar on a walnut desk holding a tiny paper ship and a miniature brass trolley on a short curved rail"
+     "imgAlt": "A glass bell jar on a walnut desk holding a tiny paper ship and a miniature brass trolley on a short curved rail",
+     "best": {
+      "t": "Would you sacrifice one person to save five?",
+      "u": "https://www.youtube.com/watch?v=yg16u_bzjPE",
+      "by": "TED-Ed",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "yg16u_bzjPE",
+       "t": "Would you sacrifice one person to save five?",
+       "by": "TED-Ed"
+      }
+     }
     },
     {
      "id": "1-7",
@@ -3156,7 +3173,19 @@ window.CT = {
      ],
      "refresh": "phi2010.3_4",
      "img": "media/lesson-phi2010-3-4.jpg",
-     "imgAlt": "An old brass music box, closed, beside a small brass model of a human head with one lamp behind it"
+     "imgAlt": "An old brass music box, closed, beside a small brass model of a human head with one lamp behind it",
+     "best": {
+      "t": "Neuroscience and Philosophy 2",
+      "u": "https://www.youtube.com/watch?v=ocuYOawo_14",
+      "by": "Wireless Philosophy",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "ocuYOawo_14",
+       "t": "Neuroscience and Philosophy 2",
+       "by": "Wireless Philosophy"
+      }
+     }
     },
     {
      "id": "3-5",

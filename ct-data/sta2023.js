@@ -344,7 +344,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "Mb9BuEkbaHQ",
+       "t": "Statistic vs Parameter and Population vs Sample",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "sta2023.1_1",
      "img": "media/lesson-sta2023-1-1.jpg",
@@ -795,7 +800,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "E91bGT9BjYk",
+       "t": "How to spot a misleading graph",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "sta2023.1_4",
      "img": "media/lesson-sta2023-1-4.jpg",
@@ -1513,7 +1523,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "OhRr26AfFBU",
+       "t": "Normal distribution problems: Empirical rule",
+       "by": "Khan Academy"
+      }
      },
      "refresh": "sta2023.2_4",
      "img": "media/lesson-sta2023-2-4.jpg",
@@ -4174,7 +4189,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "7mE-K_w1v90",
+       "t": "Type I Errors, Type II Errors, and the Power of the Test",
+       "by": "jbstatistics"
+      }
      },
      "refresh": "sta2023.6_2",
      "img": "media/lesson-sta2023-6-2.jpg",
@@ -4606,7 +4626,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "76VruarGn2Q",
+       "t": "Hypothesis Testing: Solving Problems With Proportions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "sta2023.6_5",
      "img": "media/lesson-sta2023-6-5.jpg",
