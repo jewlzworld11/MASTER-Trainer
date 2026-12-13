@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (70)
+## Video search: none found yet (63)
 - CAI 1001C 1-6 Digital literacy: judging sources and AI output
 - CAI 1001C 2-1 Where data comes from
 - CAI 1001C 2-2 Getting data: datasets, APIs, licenses and consent
@@ -57,24 +57,17 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - COP 2664 / COP 2658 1-2 Variables, types and optionals
 - COP 2664 / COP 2658 1-3 Control flow and functions
 - COP 2664 / COP 2658 1-4 Structs, classes and enums
-- COP 2664 / COP 2658 1-5 Protocols and generics
-- COP 2664 / COP 2658 1-6 Closures and error handling
-- COP 2664 / COP 2658 2-3 State and bindings
-- COP 2664 / COP 2658 2-4 Lists and navigation
 - COP 2664 / COP 2658 2-5 Sheets, alerts and pickers
 - COP 2664 / COP 2658 3-1 Model-view separation (MVVM)
-- COP 2664 / COP 2658 3-2 Data flow end to end
 - COP 2664 / COP 2658 3-3 App lifecycle
 - COP 2664 / COP 2658 4-2 Searching and predicates
-- COP 2664 / COP 2658 4-3 Calling an API with async/await
 - COP 2664 / COP 2658 4-4 Secrets and privacy on a phone
 - COP 2664 / COP 2658 5-1 Inheritance, polymorphism and object-oriented design
 - COP 2664 / COP 2658 5-2 Files, saving data and the pasteboard
 - COP 2664 / COP 2658 5-3 Page control, progress indicators and custom controls
 - COP 2664 / COP 2658 6-1 Capstone 1: plan the iPhone app
-- COP 2664 / COP 2658 6-3 Capstone 3: test on a device and write the README
 
-## Video found, no verified start time yet (68)
+## Video found, no verified start time yet (76)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - CAI 1001C 1-2 A short history of AI (The History of AI Explained: Crash Course Futures, CrashCourse)
 - CAI 1001C 1-3 AI history II: deep learning, transformers, generative AI and agents (2012 to now) (Transformers, the tech behind LLMs (Deep Learning Ch. 5), 3Blue1Brown)
@@ -140,8 +133,16 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - POS 2041 8-4 Equal protection and the civil rights movement (Equal Protection, Crash Course Government and Politics)
 - POS 2041 8-6 How policy is made, and the range of political views (Political Ideology, Crash Course Government and Politics)
 - COP 2664 / COP 2658 1-1 Setup: Xcode and the simulator (WWDC24: Xcode essentials, Apple Developer)
+- COP 2664 / COP 2658 1-5 Protocols and generics (WWDC22: Embrace Swift generics, Apple Developer)
+- COP 2664 / COP 2658 1-6 Closures and error handling (Swift Closures Explained, Sean Allen)
+- COP 2664 / COP 2658 2-2 Stacks and layout (A guide to layout in SwiftUI - Meet with Apple, Apple Developer)
+- COP 2664 / COP 2658 2-3 State and bindings (Flow data through SwiftUI - Meet with Apple, Apple Developer)
+- COP 2664 / COP 2658 2-4 Lists and navigation (WWDC22: Explore navigation design for iOS, Apple Developer)
+- COP 2664 / COP 2658 3-2 Data flow end to end (WWDC23: Discover Observation in SwiftUI, Apple Developer)
 - COP 2664 / COP 2658 3-4 Animation (SwiftUI in motion - Meet with Apple, Apple Developer)
 - COP 2664 / COP 2658 3-5 Orientation, iPad and accessibility (Prepare your app for Accessibility Nutrition Labels, Apple Developer)
 - COP 2664 / COP 2658 4-1 Persistence with SwiftData (WWDC23: Meet SwiftData, Apple Developer)
+- COP 2664 / COP 2658 4-3 Calling an API with async/await (WWDC21: Meet async/await in Swift, Apple Developer)
 - COP 2664 / COP 2658 6-2 Capstone 2: build the core screens (Code-along: Start building with Swift and SwiftUI, Apple Developer)
+- COP 2664 / COP 2658 6-3 Capstone 3: test on a device and write the README (WWDC24: Meet Swift Testing, Apple Developer)
 
