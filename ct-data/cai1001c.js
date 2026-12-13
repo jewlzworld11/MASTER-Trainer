@@ -5652,7 +5652,12 @@ window.CT = {
       "by": "Northwestern Modern Robotics",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 60
+      "mins": 60,
+      "yt": {
+       "id": "_U21fT8VLp0",
+       "t": "Robotics: Crash Course AI #11",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai1001c.robotics"
     },
@@ -6325,7 +6330,12 @@ window.CT = {
       "by": "SAE International",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "PRg5RNU_JLk",
+       "t": "How do self-driving cars \"see\"? - Sajan Saini",
+       "by": "TED-Ed"
+      }
      }
     }
    ]
@@ -6586,7 +6596,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "aGwYtUzMQUk",
+       "t": "What is AI Ethics?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai1001c.privacy"
     },
@@ -8672,7 +8687,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "r0Dciuq0knU",
+       "t": "Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai1001c.rag"
     },

@@ -1674,7 +1674,12 @@ window.CT = {
       "by": "National Constitution Center (Interactive Constitution)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "bO7FQsCcbD8",
+       "t": "The Constitution, the Articles, and Federalism: Crash Course Government and Politics #4",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "pos2041.readcon"
     },
@@ -1973,7 +1978,12 @@ window.CT = {
       "by": "National Archives",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 5
+      "mins": 5,
+      "yt": {
+       "id": "yYEfLm5dLMQ",
+       "t": "A 3-minute guide to the Bill of Rights - Belinda Stutzman",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "pos2041.billrights"
     },
@@ -2293,7 +2303,12 @@ window.CT = {
       "by": "National Constitution Center (case library)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "J0gosGXSgsI",
+       "t": "Federalism: Crash Course Government and Politics",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "pos2041.mcculloch"
     },

@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (81)
+## Video search: none found yet (70)
 - CAI 1001C 1-6 Digital literacy: judging sources and AI output
 - CAI 1001C 2-1 Where data comes from
 - CAI 1001C 2-2 Getting data: datasets, APIs, licenses and consent
@@ -14,9 +14,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 1001C 3-10 A neural network classifier in Python, then compare every model
 - CAI 1001C 4-2 Face recognition and its limits
 - CAI 1001C 4-6 Build a small chatbot in Python
-- CAI 1001C 5-1 Robotics: sensing, planning, reinforcement learning and self-driving
-- CAI 1001C 5-5 Self-driving cars: levels of autonomy and the impact on society
-- CAI 1001C 6-1 Privacy, fairness and bias
 - CAI 1001C 6-2 Ethics at build, rollout and run
 - CAI 1001C 6-3 AI law: NIST AI RMF, the EU AI Act and US state laws
 - CAI 1001C 6-4 Enterprise readiness: scale, trade-offs and data pipelines
@@ -28,18 +25,13 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 1001C 7-4 Prompt evals: datasets and grading
 - CAI 1001C 7-5 Tool use: schemas and message blocks
 - CAI 1001C 7-6 Multiple tools, parallel calls and strict schemas
-- CAI 1001C 7-7 RAG basics: chunking, embeddings and search
 - CAI 1001C 8-2 Capstone M3, part 2: build and score it
-- CGS 1540C 1-3 Database models compared
 - CGS 1540C 1-4 Transactions in plain words
 - CGS 1540C 5-1 Storage, pages and the buffer pool
 - CGS 1540C 5-2 Hash tables and index structures
 - CGS 1540C 5-3 How joins and sorts really run
 - CGS 1540C 5-4 Logging, recovery and distributed databases
-- CGS 1540C 6-1 OLAP, warehouses, data marts and dimensions
 - CGS 1540C 6-2 Data mining in one lesson
-- CGS 1540C 6-3 ETL, ELT and dashboards
-- CGS 1540C 6-4 NoSQL and vector databases for AI
 - CGS 1540C 6-5 Databases in the cloud, and who works with them
 - CGS 1540C 7-2 Capstone part 2: load, query and expose it to Claude through MCP
 - CTS 1145 2-7 Vendor lock-in and exit plans
@@ -54,9 +46,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CTS 1145 6-3 Explaining cloud to non-technical people
 - CTS 1145 7-2 Deploy one real app with secrets stored safely
 - POS 2041 2-1 The Declaration of Independence
-- POS 2041 3-1 Reading the Constitution, article by article
-- POS 2041 3-3 The Bill of Rights and later amendments
-- POS 2041 3-5 Federalism in court: McCulloch and the Commerce Clause
 - POS 2041 3-6 State and local government in Florida
 - POS 2041 8-5 Privacy and data rights
 - POS 2041 8-7 AI policy in the U.S.
@@ -85,7 +74,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - COP 2664 / COP 2658 6-1 Capstone 1: plan the iPhone app
 - COP 2664 / COP 2658 6-3 Capstone 3: test on a device and write the README
 
-## Video found, no verified start time yet (57)
+## Video found, no verified start time yet (68)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - CAI 1001C 1-2 A short history of AI (The History of AI Explained: Crash Course Futures, CrashCourse)
 - CAI 1001C 1-3 AI history II: deep learning, transformers, generative AI and agents (2012 to now) (Transformers, the tech behind LLMs (Deep Learning Ch. 5), 3Blue1Brown)
@@ -99,11 +88,19 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - CAI 1001C 3-8 Support vector machines and quadratic classifiers (Support Vector Machines Part 1: Main Ideas, StatQuest)
 - CAI 1001C 3-9 Neural networks, first look (But what is a neural network? (Ch. 1), 3Blue1Brown)
 - CAI 1001C 4-5 Speech recognition and speech synthesis (Lecture 12: End-to-end models for speech processing, Stanford CS224S)
+- CAI 1001C 5-1 Robotics: sensing, planning, reinforcement learning and self-driving (Robotics: Crash Course AI #11, CrashCourse)
 - CAI 1001C 5-4 Humans and robots working together (Understanding people for better human-robot interaction, Henny Admoni (talk))
+- CAI 1001C 5-5 Self-driving cars: levels of autonomy and the impact on society (How do self-driving cars "see"? - Sajan Saini, TED-Ed)
+- CAI 1001C 6-1 Privacy, fairness and bias (What is AI Ethics?, IBM Technology)
 - CAI 1001C 7-3 Prompt engineering techniques (Behind the prompt: Prompting tips for Claude.ai, Anthropic)
+- CAI 1001C 7-7 RAG basics: chunking, embeddings and search (Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid, IBM Technology)
 - CAI 1001C 7-8 Model Context Protocol: servers, clients and the three primitives (The Model Context Protocol (MCP), Anthropic)
 - CAI 1001C 7-9 Agents versus workflows: chain, route and parallelize (Building more effective AI agents, Anthropic)
 - CAI 1001C 8-1 Capstone M3, part 1: plan the tool-using agent (Tips for building AI agents, Anthropic)
+- CGS 1540C 1-3 Database models compared (Relational vs. Non-Relational Databases, IBM Technology)
+- CGS 1540C 6-1 OLAP, warehouses, data marts and dimensions (Data Lake vs. Data Warehouse vs. Data Lakehouse, IBM Technology)
+- CGS 1540C 6-3 ETL, ELT and dashboards (ETL vs ELT: Powering Data Pipelines for AI & Analytics, IBM Technology)
+- CGS 1540C 6-4 NoSQL and vector databases for AI (What is a Vector Database? Powering Semantic Search, IBM Technology)
 - CTS 1145 1-1 What "the cloud" means (What is Cloud Computing? (AWS), Amazon Web Services)
 - CTS 1145 1-5 Virtual machines vs containers (Containers vs VMs: What's the difference?, IBM Technology)
 - CTS 1145 2-4 Migration: why, how, risks (What is Cloud Migration?, IBM Technology)
@@ -116,8 +113,11 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - POS 2041 2-2 The Articles of Confederation, and why they failed (The Constitution, the Articles, and Federalism, Crash Course U.S. History)
 - POS 2041 2-3 The Philadelphia Convention and its compromises (Constitutional Compromises, Crash Course Government and Politics)
 - POS 2041 2-4 Federalists and Anti-Federalists (Where US Politics Came From, Crash Course U.S. History)
+- POS 2041 3-1 Reading the Constitution, article by article (The Constitution, the Articles, and Federalism: Crash Course Government and Politics #4, CrashCourse)
 - POS 2041 3-2 Federalism, separation of powers, checks and balances (Separation of Powers and Checks and Balances, Crash Course Government and Politics)
+- POS 2041 3-3 The Bill of Rights and later amendments (A 3-minute guide to the Bill of Rights - Belinda Stutzman, TED-Ed)
 - POS 2041 3-4 Enumerated, implied and reserved powers (Federalism, Crash Course Government and Politics)
+- POS 2041 3-5 Federalism in court: McCulloch and the Commerce Clause (Federalism: Crash Course Government and Politics, CrashCourse)
 - POS 2041 4-1 Congress (The Bicameral Congress, Crash Course Government and Politics)
 - POS 2041 4-2 Committees and leadership (Congressional Committees, Crash Course Government and Politics)
 - POS 2041 4-3 Representation and redistricting (Gerrymandering, Crash Course Government and Politics)
