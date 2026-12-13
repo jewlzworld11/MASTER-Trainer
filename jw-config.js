@@ -137,6 +137,16 @@ window.JW_CONFIG = {
         { id: "fcle", name: "Unit 9 \u00b7 Florida Civic Literacy Exam prep" },
         { id: "cap", name: "Unit 10 \u00b7 Capstone: AI Rules Brief" }
       ] },
+    { id: 'ios', name: "iPhone Apps", code: 'COP 2664 / COP 2658', semester: 'sp27', color: '#D4A34B', status: 'active', engine: 'ct',
+      trainer: 'cop2664.html',
+      units: [
+        { id: "swift", name: "Unit 1 \u00b7 The Swift language" },
+        { id: "ui", name: "Unit 2 \u00b7 SwiftUI basics" },
+        { id: "app", name: "Unit 3 \u00b7 App structure" },
+        { id: "data", name: "Unit 4 \u00b7 Data and the network" },
+        { id: "plus", name: "Unit 5 \u00b7 Bachelor\u0027s+: school-sheet topics in Swift (check syllabus)" },
+        { id: "cap", name: "Unit 6 \u00b7 Capstone: an iPhone app for a client tool" }
+      ] },
     /* Summer 2027 */
     { id: 'cai2100c', name: "Machine Learning Foundations", code: 'CAI 2100C', semester: 'su27', color: '#FF4FB0', status: 'active', engine: 'ct',
       trainer: 'cai2100c.html',

@@ -14597,6 +14597,750 @@
      "timestamp": null
     }
    ]
+  },
+  "ios.1-1": {
+   "title": "Setup: Xcode and the simulator",
+   "recap": {
+    "p": "Xcode is the editor and toolbox. It comes with the Simulator, a pretend iPhone that runs on your Mac screen, so you can test without a real phone. Your phone cannot run Xcode. On this trainer you learn the ideas and quiz yourself anywhere, and you do the actual builds on your MacBook. Swift is the programming language. SwiftUI is the toolkit for describing screens in Swift code. You will learn Swift first (unit 1), then SwiftUI (unit 2). A project is the folder Xcode keeps for one app. A target is one thing it builds, like the app itself.",
+    "ex": "Change one word of text, press Run, see the change. That is the whole loop."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Xcode",
+     "link": "https://developer.apple.com/documentation/xcode",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · App",
+     "link": "https://developer.apple.com/documentation/swiftui/app",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.1-2": {
+   "title": "Variables, types and optionals",
+   "recap": {
+    "p": "let makes a constant, a name whose value never changes. var makes a variable, a name whose value can change. Use let unless you need to change it. Swift works out the type from the value (type inference). You can also write it: var age: Int = 20. Int whole numbers, Double decimals, String text, Bool true or false. Swift never mixes them silently. To add an Int and a Double, convert one: Double(visits).",
+    "ex": "let city = \"Miami\"  // constant\nvar visits = 3     // variable"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Swift Programming Language · The Basics",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Optional",
+     "link": "https://developer.apple.com/documentation/swift/optional",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.1-3": {
+   "title": "Control flow and functions",
+   "recap": {
+    "p": "if picks a branch. switch compares one value to several patterns, and Swift makes you cover every case so nothing is forgotten (it must be exhaustive). for n in 1...3 repeats for 1, 2 and 3 (the ... range includes the last number). while repeats while a condition is true. A function is a named recipe. func double(_ n: Int) -> Int { n * 2 }. The part after -> is what it gives back. Argument labels make calls read like English: move(from: a, to: b). The _ means \"no label\".",
+    "ex": "switch total {\ncase ..<0: print(\"loss\")\ncase 0: print(\"flat\")\ndefault: print(\"gain\")\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Swift Programming Language · Functions",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Array",
+     "link": "https://developer.apple.com/documentation/swift/array",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.1-4": {
+   "title": "Structs, classes and enums",
+   "recap": {
+    "p": "A struct bundles named values (properties) and actions (methods). struct Trade { var symbol: String; var pnl: Double }. Structs are value types: when you assign one to another name, you get an independent copy. A class looks similar but is a reference type: two names can point at the same object, so a change through one shows up in the other. Classes can inherit from other classes. Rule of thumb for this course: start with a struct. Use a class when you need shared, changing state (you will meet this in unit 3).",
+    "ex": "var a = Trade(symbol: \"EURUSD\", pnl: 12)\nvar b = a\nb.pnl = 0   // a.pnl is still 12"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Swift Programming Language · Structures and Classes",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Choosing Between Structures and Classes",
+     "link": "https://developer.apple.com/documentation/swift/choosing-between-structures-and-classes",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.1-5": {
+   "title": "Protocols and generics",
+   "recap": {
+    "p": "A protocol is a list of requirements. A type that meets them conforms to the protocol: struct Trade: Identifiable { let id: UUID }. Many things in SwiftUI are protocols. View requires a body. Identifiable requires an id so lists can tell rows apart. A generic uses a placeholder type: func first(_ items: [T]) -> T? works for arrays of anything. T stands for \"some type, decided at the call\". You already use generics: [Int] and Optional are generic types.",
+    "ex": "A tiny protocol."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Swift Programming Language · Protocols",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/protocols/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Equatable",
+     "link": "https://developer.apple.com/documentation/swift/equatable",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.1-6": {
+   "title": "Closures and error handling",
+   "recap": {
+    "p": "A closure is a block of code you can pass around, like a function without a name: { n in n * 2 }. [1,2,3].map { $0 * 2 } gives [2,4,6]. $0 means \"the first thing passed in\". When the closure is the last argument you can write it after the parentheses (a trailing closure). SwiftUI uses this everywhere. A function that can fail is marked throws. You call it with try inside do { } catch { }. try? turns failure into nil. Use try! never, unless a crash is acceptable.",
+    "ex": "do {\n  let data = try load()\n} catch {\n  print(\"Failed: \\(error)\")\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Swift Programming Language · Closures",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Error",
+     "link": "https://developer.apple.com/documentation/swift/error",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.2-1": {
+   "title": "Views and modifiers",
+   "recap": {
+    "p": "A view is a struct that conforms to View and has a body that says what to show. Text(\"Hello\") is a view. Views can hold other views. some View means \"some kind of view; SwiftUI figures out which\". A modifier is a method that changes a view and gives back a new one: Text(\"Hi\").font(.title).padding(). Order matters. .padding().background(.blue) colors the padded area. .background(.blue).padding() colors only the text and adds space outside.",
+    "ex": "struct JobCard: View {\n  var body: some View {\n    Text(\"Roof repair\")\n  }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · View fundamentals",
+     "link": "https://developer.apple.com/documentation/swiftui/view-fundamentals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · View",
+     "link": "https://developer.apple.com/documentation/swiftui/view",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.2-2": {
+   "title": "Stacks and layout",
+   "recap": {
+    "p": "VStack puts views top to bottom. HStack left to right. ZStack layers views on top of each other (back to front). Spacer() grows to push things apart. .padding() adds room around a view. .frame(width:height:) asks for a size.",
+    "ex": "HStack {\n  Image(systemName: \"wrench\")\n  VStack(alignment: .leading) {\n    Text(\"Roof repair\")\n    Text(\"Due Friday\")\n  }\n  Spacer()\n  Text(\"Open\")\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Layout fundamentals",
+     "link": "https://developer.apple.com/documentation/swiftui/layout-fundamentals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · VStack",
+     "link": "https://developer.apple.com/documentation/swiftui/vstack",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.2-3": {
+   "title": "State and bindings",
+   "recap": {
+    "p": "@State marks a value that a view owns and that, when it changes, makes the view redraw: @State private var count = 0. You never tell the screen to update. You change the value. A binding is a two-way link to a value that lives somewhere else. Writing $name gives a binding to name. TextField(\"Name\", text: $name) reads and writes name. A child view that edits its parent's value takes it as @Binding var value.",
+    "ex": "struct Counter: View {\n  @State private var count = 0\n  var body: some View {\n    Button(\"Taps: \\(count)\") { count += 1 }\n  }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · State",
+     "link": "https://developer.apple.com/documentation/swiftui/state",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Binding",
+     "link": "https://developer.apple.com/documentation/swiftui/binding",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.2-4": {
+   "title": "Lists and navigation",
+   "recap": {
+    "p": "List(jobs) { job in Text(job.name) } makes scrolling rows from an array. The items must be Identifiable (each has a unique id) so SwiftUI can tell rows apart when data changes. ForEach does the same inside other views. Wrap your screen in NavigationStack. A NavigationLink inside a row moves to a detail view, and the back button appears automatically.",
+    "ex": "NavigationStack {\n  List(jobs) { job in\n    NavigationLink(job.name, value: job)\n  }\n  .navigationDestination(for: Job.self) { job in\n    JobDetail(job: job)\n  }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · NavigationStack",
+     "link": "https://developer.apple.com/documentation/swiftui/navigationstack",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · List",
+     "link": "https://developer.apple.com/documentation/swiftui/list",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.2-5": {
+   "title": "Sheets, alerts and pickers",
+   "recap": {
+    "p": "A sheet slides up over the current screen. Control it with a Bool state: .sheet(isPresented: $showForm) { AddJobForm() }. Set showForm = true to open it. An alert asks a short question: .alert(\"Delete job?\", isPresented: $confirm) { Button(\"Delete\", role: .destructive) { ... } Button(\"Cancel\", role: .cancel) { } }. Use it before anything that cannot be undone.",
+    "ex": "Confirm a delete."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Picker",
+     "link": "https://developer.apple.com/documentation/swiftui/picker",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Alert",
+     "link": "https://developer.apple.com/documentation/swiftui/alert",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.3-1": {
+   "title": "Model-view separation (MVVM)",
+   "recap": {
+    "p": "Model: the data and the rules (a Job, and \"is it overdue?\"). View: how it looks. ViewModel: the middle piece that holds the state for a screen and prepares data for the view. This pattern is called MVVM (Model, View, ViewModel). A ViewModel is usually a class marked @Observable. Views that read its properties redraw when those properties change. The view stays simple: it shows values and calls methods like vm.add(job).",
+    "ex": "@Observable class JobsViewModel {\n  var jobs: [Job] = []\n  func add(_ job: Job) { jobs.append(job) }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Managing model data in your app",
+     "link": "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Observable",
+     "link": "https://developer.apple.com/documentation/observation/observable",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.3-2": {
+   "title": "Data flow end to end",
+   "recap": {
+    "p": "The view that creates the ViewModel owns it with @State: @State private var vm = JobsViewModel(). Children receive it as a plain property: JobList(vm: vm). To make a TextField edit a property of an observable object you were given, wrap it with @Bindable: @Bindable var job: Job, then TextField(\"Name\", text: $job.name).",
+    "ex": "Share one list."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Model data",
+     "link": "https://developer.apple.com/documentation/swiftui/model-data",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Environment",
+     "link": "https://developer.apple.com/documentation/swiftui/environment",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.3-3": {
+   "title": "App lifecycle",
+   "recap": {
+    "p": "Every SwiftUI app starts at a type marked @main that conforms to App. Its body holds a Scene, usually a WindowGroup that shows your first view. The app moves between active (in front), inactive (transitioning) and background (not visible). Read it with @Environment(\\.scenePhase) and react with .onChange(of: scenePhase).",
+    "ex": "@main\nstruct JobsApp: App {\n  var body: some Scene {\n    WindowGroup { ContentView() }\n  }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · App",
+     "link": "https://developer.apple.com/documentation/swiftui/app",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · ScenePhase",
+     "link": "https://developer.apple.com/documentation/swiftui/scenephase",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.3-4": {
+   "title": "Animation",
+   "recap": {
+    "p": ".animation(.easeInOut, value: isDone) animates changes to the view whenever isDone changes. The value: says what to watch. withAnimation { isDone.toggle() } animates every change caused inside the braces.",
+    "ex": "Button(\"Done\") {\n  withAnimation { isDone.toggle() }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Animation",
+     "link": "https://developer.apple.com/documentation/swiftui/animation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · View fundamentals",
+     "link": "https://developer.apple.com/documentation/swiftui/view-fundamentals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.3-5": {
+   "title": "Orientation, iPad and accessibility",
+   "recap": {
+    "p": "Avoid hard-coded sizes. Stacks, Spacers and flexible frames adapt. On iPad, NavigationSplitView shows a list and a detail side by side, and collapses to a stack on a small phone. People choose a text size in Settings. Use built-in fonts like .font(.body) and your text scales with it. Check that your layout still works at large sizes.",
+    "ex": "Check a screen."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Accessibility fundamentals",
+     "link": "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · DynamicTypeSize",
+     "link": "https://developer.apple.com/documentation/swiftui/dynamictypesize",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.4-1": {
+   "title": "Persistence with SwiftData",
+   "recap": {
+    "p": "SwiftData is Apple's framework for storing your app's objects on the device. You mark a class with @Model, and SwiftData saves and loads it. Add .modelContainer(for: Job.self) to your scene. Then in a view, @Query var jobs: [Job] fetches the saved jobs and keeps the view up to date. Read the context with @Environment(\\.modelContext), then context.insert(job) to add and context.delete(job) to remove.",
+    "ex": "@Model\nclass Job {\n  var name: String\n  var done: Bool\n  init(name: String, done: Bool = false) {\n    self.name = name; self.done = done\n  }\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · SwiftData",
+     "link": "https://developer.apple.com/documentation/swiftdata",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · ModelContext",
+     "link": "https://developer.apple.com/documentation/swiftdata/modelcontext",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.4-2": {
+   "title": "Searching and predicates",
+   "recap": {
+    "p": "A predicate is a yes/no test for each item. #Predicate { !$0.done } keeps the jobs that are not done. Pass it to @Query: @Query(filter: #Predicate { !$0.done }, sort: \\Job.name) var open: [Job]. sort: takes a key path (like \\Job.name) or a sort descriptor to say the order, ascending or descending.",
+    "ex": "Open jobs first."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Query",
+     "link": "https://developer.apple.com/documentation/swiftdata/query",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Filtering and sorting persistent data",
+     "link": "https://developer.apple.com/documentation/swiftdata/filtering-and-sorting-persistent-data",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.4-3": {
+   "title": "Calling an API with async/await",
+   "recap": {
+    "p": "A function marked async can wait without freezing the screen. You call it with await, which means \"pause here until it finishes, but let the app keep running\". A type that conforms to Codable converts to and from JSON automatically, if its property names match the keys. JSONDecoder().decode turns JSON bytes into your struct.",
+    "ex": "func fetchJobs() async throws -> [Job] {\n  let url = URL(string: \"https://example.com/jobs\")!\n  let (data, _) = try await URLSession.shared.data(from: url)\n  return try JSONDecoder().decode([Job].self, from: data)\n}"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · URLSession",
+     "link": "https://developer.apple.com/documentation/foundation/urlsession",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Concurrency",
+     "link": "https://developer.apple.com/documentation/swift/concurrency",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.4-4": {
+   "title": "Secrets and privacy on a phone",
+   "recap": {
+    "p": "Anything inside the app file can be pulled out by a determined person. An API key hard-coded in the app is public. The safer pattern: the app talks to your own server, and the server holds the key and calls the AI service. The app only holds a short-lived login. For small secrets the app must keep (like a login token), use the Keychain, Apple's secure store, not UserDefaults or a plain file.",
+    "ex": "Route a call safely."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Keychain services",
+     "link": "https://developer.apple.com/documentation/security/keychain-services",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Security",
+     "link": "https://developer.apple.com/documentation/security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.5-1": {
+   "title": "Inheritance, polymorphism and object-oriented design",
+   "recap": {
+    "p": "Inheritance lets one class build on another. The new class is a subclass. The one it builds on is the superclass. The subclass gets the superclass's properties and methods and can add its own. Only classes can inherit in Swift. Structs and enums cannot. Polymorphism means \"many shapes\". You can keep a mixed list of reports typed as Report, call title() on each, and every object answers with its own version. The keyword override marks a method that replaces the superclass's version. Swift makes you write it so you never replace something by accident.",
+    "ex": "class Report { func title() -> String { \"Report\" } }\nclass AuditReport: Report { override func title() -> String { \"Audit\" } }"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Choosing Between Structures and Classes",
+     "link": "https://developer.apple.com/documentation/swift/choosing-between-structures-and-classes",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Error",
+     "link": "https://developer.apple.com/documentation/swift/error",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.5-2": {
+   "title": "Files, saving data and the pasteboard",
+   "recap": {
+    "p": "iPhone apps live in a sandbox, a private folder area only that app can read. Your app writes files into its own Documents folder. FileManager is the Foundation tool for finding folders and reading, writing and deleting files. A type marked Codable can be turned into JSON text and back. Use JSONEncoder to save and JSONDecoder to load. For records you search and sort, use SwiftData (lesson 4-1). For one small export or a settings file, a JSON file is simpler.",
+    "ex": "let docs = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · FileManager",
+     "link": "https://developer.apple.com/documentation/foundation/filemanager",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · URLSession",
+     "link": "https://developer.apple.com/documentation/foundation/urlsession",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.5-3": {
+   "title": "Page control, progress indicators and custom controls",
+   "recap": {
+    "p": "TabView with the page style shows swipe-able pages with dots. The dots are the page control. ProgressView() draws a spinning activity indicator. Give it a value and it draws a bar. Show it while a network call is running, then hide it.",
+    "ex": "TabView { Text(\"One\"); Text(\"Two\") }\n  .tabViewStyle(.page)"
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · TabView",
+     "link": "https://developer.apple.com/documentation/swiftui/tabview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · ProgressView",
+     "link": "https://developer.apple.com/documentation/swiftui/progressview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.6-1": {
+   "title": "Capstone 1: plan the iPhone app",
+   "recap": {
+    "p": "Write: who uses it, one main task, the 3 screens it needs, the data it stores, and what you will not build in version 1. Keep it to a page. The \"not now\" list is as useful as the \"yes\" list. Draw three boxes on paper: a list, a detail and an add-form. Draw arrows for how a person moves between them.",
+    "ex": "Plan three screens."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · SwiftUI",
+     "link": "https://developer.apple.com/documentation/swiftui",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · NavigationStack",
+     "link": "https://developer.apple.com/documentation/swiftui/navigationstack",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.6-2": {
+   "title": "Capstone 2: build the core screens",
+   "recap": {
+    "p": "1) The model (@Model class). 2) The list screen reading with @Query. 3) The add-form in a sheet that inserts a record. 4) The detail screen. Run it after each step. Do not add features until the main task works end to end. Stacks and padding for layout, @State and bindings for the form, NavigationStack for moving around, MVVM where logic grows, SwiftData for saving.",
+    "ex": "Thin slice first."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · SwiftUI",
+     "link": "https://developer.apple.com/documentation/swiftui",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Apple Developer Documentation",
+     "type": "reading",
+     "mins": 8,
+     "title": "Apple · Query",
+     "link": "https://developer.apple.com/documentation/swiftdata/query",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "ios.6-3": {
+   "title": "Capstone 3: test on a device and write the README",
+   "recap": {
+    "p": "Run on a real iPhone if you can (connect it to the Mac) and tap every path. Try a long name, an empty form, airplane mode and a large text size. Write down what breaks and fix it. A README says: what it is in one sentence, how to run it in 3 steps, what it stores and where, what it does not do yet, and one screenshot.",
+    "ex": "Ship check."
+   },
+   "options": [
+    {
+     "src": "Apple / Swift.org",
+     "type": "reading",
+     "mins": 10,
+     "title": "Apple · Xcode",
+     "link": "https://developer.apple.com/documentation/xcode",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
   }
  }
 }
