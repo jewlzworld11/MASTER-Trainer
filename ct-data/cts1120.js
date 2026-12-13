@@ -1,6 +1,6 @@
 /* CTS 1120 · Cybersecurity Fundamentals · Summer 2028 (optional extra). Units follow MDC's official course outline. */
 window.CT = {
-  id: 'cts1120', name: 'Cybersecurity Fundamentals', code: 'CTS 1120', term: 'Summer 2028', color: '#2FE6C8', bg: 'fde',
+  id: 'cts1120', name: 'Cybersecurity Fundamentals', code: 'CTS 1120', term: 'Summer 2028', color: '#2FE6C8', bg: 'cts1120',
   title: ['Cyber', 'Shield'],
   lede: 'An optional Summer 2028 extra with <b>high FDE value</b>: every client asks whether their data is safe. You\'ll cover threats, secure design, access control, risk and cryptography, plus the new risks of <b>LLM apps</b>. It lines up with CompTIA Security+.',
   why: [
