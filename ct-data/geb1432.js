@@ -5612,8 +5612,8 @@ window.CT = {
        "id": "ysPbXH0LpIE",
        "start": 223,
        "end": 1335,
-       "t": "Prompting 101",
-       "by": "Code w/ Claude"
+       "t": "Prompting 101 (Code w/ Claude)",
+       "by": "Anthropic"
       }
      },
      "refresh": "biz.6-1"

@@ -3446,8 +3446,8 @@ window.CT = {
        "id": "-QJ-xMd9XsY",
        "start": 1133,
        "end": 1835,
-       "t": "Discipline & Punish by Michel Foucault",
-       "by": "Bernard E. Harcourt Lecture"
+       "t": "Discipline & Punish by Michel Foucault (Bernard E. Harcourt lecture)",
+       "by": "Columbia Center for Contemporary Critical Thought"
       }
      },
      "refresh": "eth.4-5"
