@@ -10,7 +10,7 @@
   if (window.__mtVoice) return; window.__mtVoice = true;
   /* Some viewers (the Claude phone app, some in-app browsers) have no speech engine at all. The buttons still show, and say so when tapped,
      instead of the read-aloud silently disappearing. */
-  var HAS_SYNTH = ('speechSynthesis' in window) && typeof SpeechSynthesisUtterance !== 'undefined';
+  var HAS_SYNTH = !!window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined';
   var synth = HAS_SYNTH ? window.speechSynthesis : { getVoices: function () { return []; }, cancel: function () {}, speak: function () {}, pause: function () {}, resume: function () {} };
   if (!HAS_SYNTH) window.SpeechSynthesisUtterance = function (t) { this.text = t; };
 
@@ -153,7 +153,7 @@
      Anywhere else (the phone app copy, Safari, the Claude mobile app) it falls back to the device voices. */
   var CT = null, ctOff = false, ctNote = '';
   var CT_VOICES = [['buttery', 'Buttery (default)'], ['airy', 'Airy'], ['glassy', 'Glassy'], ['rounded', 'Rounded']];
-  function useClaude() { return !!CT && !ctOff && (!S.voice || S.voice.indexOf('claude:') === 0); }
+  function useClaude() { return !!CT && !ctOff && (!HAS_SYNTH || !S.voice || S.voice.indexOf('claude:') === 0); }
   function ctVoice() { var v = (S.voice || '').split(':')[1]; return CT_VOICES.some(function (x) { return x[0] === v; }) ? v : 'buttery'; }
   if (window.claude && typeof window.claude.use === 'function') {
     Promise.resolve(window.claude.use('tts')).then(function (t) {
@@ -259,6 +259,7 @@
     CT.speak(lines, { voice: ctVoice(), rate: S.rate, language: 'en' }).catch(ctError);
   }
   function toDevice(why) {
+    if (!HAS_SYNTH) { note(why + ' There is no other voice in this viewer.'); finish(true); return; }
     // keep going from the same spot with the device voice
     var rest = state.chunks.slice(state.i).map(function (c) { return c.t; }).join(PM);
     state.engine = 'device'; state.chunks = chunk(rest); state.i = 0; state.token++;
@@ -269,7 +270,7 @@
     var c = e && e.code;
     if (!state.on || state.engine !== 'claude') return;
     if (c === 'stopped') return;                     // handled by onState
-    if (c === 'not_granted') { ctOff = true; finish(); return; }  // the viewer turned it off: respect that, don't switch voices on our own
+    if (c === 'not_granted') { ctOff = true; note('The Claude voice is turned off for this page in the viewer.'); finish(true); return; }
     if (c === 'no_gesture') { note('Tap the speaker again to start.'); finish(true); return; }
     if (c === 'busy') { note('Finish dictating first, then tap again.'); finish(true); return; }
     if (c === 'rate_limited') { toDevice('Claude voice needs a short break, so this one uses your device voice.'); return; }
@@ -278,11 +279,11 @@
   function onCtState(e) {
     if (state.engine !== 'claude' || !state.on) return;
     if (e.state === 'paused') { state.paused = true; paintPause(); return; }
-    if (e.state === 'speaking' || e.state === 'starting') { state.paused = false; paintPause(); return; }
+    if (e.state === 'speaking' || e.state === 'starting') { state.paused = false; state.heard = true; note(''); paintPause(); return; }
     if (e.state !== 'idle') return;
     var r = e.reason;
     if (r === 'replaced' || r === 'stopped') return;
-    if (r === 'not_granted') { ctOff = true; finish(); return; }
+    if (r === 'not_granted') { ctOff = true; note('The Claude voice is turned off for this page in the viewer.'); finish(true); return; }
     if (r === 'unavailable' || r === 'upstream_error') { if (r === 'unavailable') ctOff = true; toDevice('Claude voice dropped out, so the rest uses your device voice.'); return; }
     if (r === 'rate_limited') { toDevice('Claude voice needs a short break, so the rest uses your device voice.'); return; }
     finish();
@@ -299,7 +300,7 @@
     var claude = useClaude();
     if (!claude && !HAS_SYNTH) {
       bar.hidden = false; bar.classList.add('paused'); whatEl.textContent = title || 'Read aloud'; engEl.textContent = 'Read-aloud not available here';
-      note('This viewer has no speech engine. Open the trainer in Chrome or Safari to hear it.'); return;
+      note(CT === null && window.claude ? 'The Claude voice is not ready yet. Wait a few seconds and tap again. If it never starts, this viewer is not offering it: open the trainer in Chrome or Safari.' : 'This viewer has no speech engine. Open the trainer in Chrome or Safari to hear it.'); return;
     }
     var parts = claude ? claudeLines(said) : chunk(said);
     if (!parts.length) return;
@@ -313,7 +314,7 @@
     whatEl.textContent = title || 'Selected text';
     note(''); paintEngine();
     bar.hidden = false; bar.classList.remove('paused'); paintPause();
-    if (claude) ctSpeakFrom(0);                      // straight from the tap, as the Claude voice requires
+    if (claude) { ctSpeakFrom(0); var tk = state.token; clearTimeout(window.__mtvDog); window.__mtvDog = setTimeout(function () { if (state.on && state.token === tk && state.engine === 'claude' && !state.heard) note('No sound yet. The Claude voice may be blocked or slow. Tap the speaker again, or check the phone volume.'); }, 6000); }  // straight from the tap, as the Claude voice requires
     else { synth.cancel(); setTimeout(speakChunk, 400); }  /* a short breath before the first word */
   }
   function stop(quiet) {

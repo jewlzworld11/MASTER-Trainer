@@ -78,7 +78,7 @@ textarea{width:100%;min-height:90px;background:#151009;color:#f6eedf;border:1px 
     row($('#dev'), ls === 'works' ? 'ok' : 'bad', 'Saved progress (storage)', ls);
     (function () { var eng = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined', n = 0; try { n = eng ? speechSynthesis.getVoices().length : 0; } catch (e) {}
       var cl = !!(window.claude && typeof window.claude.use === 'function');
-      row($('#dev'), eng ? 'ok' : (cl ? 'ok' : 'bad'), 'Read-aloud speech engine', eng ? 'yes, ' + n + ' voices' : 'none in this viewer'); row($('#dev'), cl ? 'ok' : 'ok', 'Claude voice', cl ? 'available' : 'not offered here (device voice is used)'); })();
+      row($('#dev'), eng ? 'ok' : (cl ? 'ok' : 'bad'), 'Read-aloud speech engine', eng ? 'yes, ' + n + ' voices' : 'none in this viewer'); var r = row($('#dev'), 'ok', 'Claude voice', 'checking…'); if (!cl) { r.children[2].textContent = 'not offered here'; } else { Promise.race([window.claude.use('tts'), new Promise(function (ok) { setTimeout(function () { ok('slow'); }, 8000); })]).then(function (t) { r.children[2].textContent = t === 'slow' ? 'no answer yet (wait and run again)' : t ? 'ready' : 'not granted for this page'; r.children[0].className = 'dot ' + (t && t !== 'slow' ? 'ok' : 'bad'); }).catch(function () { r.children[2].textContent = 'error'; }); } })();
     return fetch('build.json?hc=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
       info = j; $('#stamp').textContent = 'Build ' + j.build + ' · ' + j.date + ' · ' + j.trainers + ' trainers · ' + j.lessons + ' lessons · ' + j.videos + ' videos';
       /* counts: re-read every ct-data file and compare with the build record */
