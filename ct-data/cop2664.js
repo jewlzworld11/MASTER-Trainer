@@ -93,10 +93,10 @@ window.CT = {
   }
  ],
  "mission": {
-  "title": "An iPhone app for a client tool (Twin Capture Kit or Pulse)",
+  "title": "Twin Capture Kit for iPhone",
   "why": "Turn this class into a portfolio piece: a small SwiftUI app with a list, an add form and a detail screen, saved on the device, with a README a client can follow.",
   "steps": [
-   "Pick the app: Twin Capture Kit or Pulse. The project files say Twin Capture Kit is your AI-twin capture app (clients, consent, photo, voice and video checks, client packs). Pulse: check with Jewlz, nothing is written about it yet.",
+   "The app is Twin Capture Kit: your app for capturing a client's photos and voice recordings, with signed consent, to make AI twins. Version 1 is the small core: a list of clients, an add form, and a detail screen with a consent status. Pulse (credit-dispute and consumer credit law info app) is a second idea only, not part of this capstone.",
    "Write the one-page plan (lesson 6-1): who uses it, the one main task, 3 screens, the data, and what you will not build yet.",
    "Build the list, add form and detail screens with SwiftData (lesson 6-2) on the MacBook.",
    "Run it on the Simulator and, if you can, a real iPhone. Fix what breaks (lesson 6-3).",
@@ -3849,7 +3849,7 @@ window.CT = {
   },
   {
    "id": "cap",
-   "title": "Capstone: an iPhone app for a client tool",
+   "title": "Capstone: Twin Capture Kit for iPhone",
    "lanes": [
     "L",
     "S"
@@ -3859,7 +3859,7 @@ window.CT = {
     {
      "h": "What this unit covers",
      "p": [
-      "Your FDE build: plan, build and test a small SwiftUI app with a list, an add form and a detail screen, saved on the device, with a README. The project files say Twin Capture Kit is your AI-twin capture app. Pulse is not described yet. Everything else about the app is for you to decide."
+      "Your FDE build: plan, build and test a small SwiftUI app with a list, an add form and a detail screen, saved on the device, with a README. The app is Twin Capture Kit: capture client photos and voice recordings, with signed consent, to make AI twins. Pulse (credit-dispute and consumer credit law info) is a second idea only. Everything else about the app is for you to decide."
      ]
     }
    ],
