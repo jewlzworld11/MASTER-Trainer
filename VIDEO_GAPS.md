@@ -1,0 +1,136 @@
+# VIDEO_GAPS
+
+Generated 2026-12-13 for the nightly build to keep working through.
+
+## Video search: none found yet (100)
+- CAI 2300C 1-1 What NLP is, and where it's used
+- CAI 2300C 1-2 Cleaning and tokenizing text
+- CAI 2300C 1-3 Bag-of-words
+- CAI 2300C 1-4 TF-IDF weighting and vectors
+- CAI 2300C 1-5 The NLTK workflow
+- CAI 2300C 2-1 Distance measures
+- CAI 2300C 2-2 Cosine similarity
+- CAI 2300C 2-3 NLP datasets and sources
+- CAI 2300C 2-4 The NLP data pipeline
+- CAI 2300C 3-1 Text classifiers
+- CAI 2300C 3-2 Sentiment analysis
+- CAI 2300C 3-3 n-gram language models
+- CAI 2300C 3-4 Named entity recognition
+- CAI 2300C 3-5 Language detection, transliteration, translation
+- CAI 2300C 4-1 Neural nets recap
+- CAI 2300C 4-5 The vanishing gradient problem
+- CAI 2300C 4-6 A character-level model from scratch
+- CAI 2300C 5-5 BERT and encoders
+- CAI 2300C 5-6 GPT and decoders
+- CAI 2300C 5-7 Pretrained models compared
+- CAI 2300C 6-1 Zero-shot, one-shot and few-shot prompting
+- CAI 2300C 6-2 Embeddings and semantic search
+- CAI 2300C 6-3 RAG: chunking, retrieval, BM25 vs vectors
+- CAI 2300C 6-4 Fine-tuning ideas and LoRA
+- CAI 2300C 6-5 Evaluating LLM output
+- CAI 2300C 7-1 Chatbot types and a cosine-similarity chatbot
+- CAI 2300C 7-2 Deploying a chatbot
+- CAI 2300C 7-3 Ethics: bias, privacy and hallucination
+- CAI 2300C 8-1 Plan the client-document search assistant
+- CAI 2300C 8-2 Build retrieval and answers with citations
+- CAI 2300C 8-3 Evaluate it with a test set and write the report
+- CAI 2840C 1-2 Images as numbers: pixels and channels
+- CAI 2840C 1-3 Math you need: vectors, matrices and the convolution idea
+- CAI 2840C 1-4 A short history and social impact
+- CAI 2840C 2-1 Steps of a computer vision project
+- CAI 2840C 2-2 Collecting and labeling data, with ethics
+- CAI 2840C 2-3 Preprocessing and augmentation
+- CAI 2840C 2-4 Imbalanced data
+- CAI 2840C 2-5 Segmentation: image versus color
+- CAI 2840C 3-1 From pixels to features
+- CAI 2840C 3-3 Activation functions
+- CAI 2840C 3-5 Hyperparameters and training
+- CAI 2840C 3-6 Famous architectures (overview)
+- CAI 2840C 3-7 Reading a confusion matrix
+- CAI 2840C 4-1 What transfer learning is
+- CAI 2840C 4-2 Fine-tuning a pretrained model
+- CAI 2840C 4-3 Small-data tricks
+- CAI 2840C 5-1 OpenCV-style library tour
+- CAI 2840C 5-2 Deep learning libraries
+- CAI 2840C 5-3 Vendor vision APIs and Claude's image input
+- CAI 2840C 6-2 Diffusion models: a first look (Bachelor's+)
+- CAI 2840C 6-3 Edge AI and IoT deployment
+- CAI 2840C 7-2 Where CV is going, and its limits
+- CAI 2840C 8-1 Capstone 1: plan the image tagger
+- CAI 2840C 8-2 Capstone 2: build and train on a small set
+- CAI 2840C 8-3 Capstone 3: evaluate, deploy, document
+- STA 2023 1-1 Terms: population, sample, variable
+- STA 2023 1-2 Types of data and good sampling
+- STA 2023 1-3 Tables and graphs
+- STA 2023 1-4 Spotting misleading charts
+- STA 2023 2-4 The empirical rule and Chebyshev
+- STA 2023 3-1 The counting principle
+- STA 2023 3-3 Sample spaces and events
+- STA 2023 3-4 Compound probability
+- STA 2023 4-1 Discrete distributions
+- STA 2023 5-3 Confidence interval for a proportion
+- STA 2023 5-4 Confidence interval for a difference of means
+- STA 2023 6-2 Type I and Type II errors
+- STA 2023 6-4 Tests of means
+- STA 2023 6-5 Tests of proportions and A/B tests
+- STA 2023 8-1 Plan: how many cases before a pass rate means something
+- STA 2023 8-2 Upgrade M2 with confidence intervals
+- CTS 1800 1-1 How the web works: browser, server, URL
+- CTS 1800 1-2 History and who builds the web
+- CTS 1800 1-3 Design basics: audience, usability, accessibility
+- CTS 1800 1-4 Ethics, law and security basics
+- CTS 1800 2-4 Files, folders and paths
+- CTS 1800 3-1 Selectors and rules
+- CTS 1800 3-2 Inline, embedded and external CSS
+- CTS 1800 3-5 Responsive design for phones
+- CTS 1800 3-6 Templates and reuse
+- CTS 1800 4-1 Variables and functions
+- CTS 1800 4-2 The DOM
+- CTS 1800 4-3 Events and dynamic elements
+- CTS 1800 4-5 Calling an API with fetch
+- CTS 1800 5-1 Uploading, secure transfer and hosting
+- CTS 1800 5-2 Testing and broken-link checks
+- CTS 1800 5-3 Analytics and statistics
+- CTS 1800 9-1 Your setup: editor, live preview and DevTools
+- CTS 1800 9-2 Git and GitHub for a site
+- CTS 1800 9-3 Type, color and a little motion
+- CTS 1800 9-5 Speed and Lighthouse
+- CTS 1800 9-6 Saving small data in the browser
+- CTS 1800 6-1 Managing client expectations
+- CTS 1800 6-2 Licensing, IP and accessibility law basics
+- CTS 1800 7-1 React: components, props and state
+- CTS 1800 7-2 Talking to a server
+- CTS 1800 7-3 Next.js overview
+- CTS 1800 8-1 Plan the rebuild of one client site
+- CTS 1800 8-2 Build and deploy it in Next.js
+
+## Video found, no verified start time yet (27)
+Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
+- CAI 2300C 4-2 Word embeddings (Word Embedding and Word2Vec, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 4-3 RNNs and sequence models (Recurrent Neural Networks (RNNs), Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 4-4 LSTMs (Long Short-Term Memory (LSTM), Clearly Explained, StatQuest with Josh Starmer)
+- CAI 2300C 5-1 Attention in plain words (Attention for Neural Networks, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 5-2 Self-attention step by step (Attention for Neural Networks, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 5-3 The transformer block (Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2840C 1-1 What computer vision is and where it is used (Computer Vision: Crash Course Computer Science #35, CrashCourse)
+- CAI 2840C 3-2 Convolution and pooling (What are Convolutional Neural Networks (CNNs)?, IBM Technology)
+- CAI 2840C 3-4 Building a CNN (Neural Networks Part 8: Image Classification with Convolutional Neural Networks, StatQuest with Josh Starmer)
+- CAI 2840C 6-1 GANs: two networks that compete (What are GANs (Generative Adversarial Networks)?, IBM Technology)
+- CAI 2840C 7-1 Face recognition, bias and surveillance (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
+- STA 2023 2-1 Center: mean, median, mode (Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics, CrashCourse)
+- STA 2023 2-2 Spread: range, variance, standard deviation (Calculating the Mean, Variance and Standard Deviation, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 2-3 z-scores and position (Z-Scores and Percentiles: Crash Course Statistics, CrashCourse)
+- STA 2023 3-2 Permutations and combinations (Permutations and Combinations Tutorial, The Organic Chemistry Tutor)
+- STA 2023 3-5 Conditional probability and Bayes-style thinking (Conditional Probability, Khan Academy Labs)
+- STA 2023 4-2 The binomial distribution (The Binomial Distribution and Test, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 4-3 The normal distribution (The Normal Distribution, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 4-4 The central limit theorem and the normal approximation (The Central Limit Theorem, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 5-1 The confidence interval idea (Confidence Intervals, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 5-2 Confidence interval for a mean (z and t) (How To Find The Z Score, Confidence Interval, and Margin of Error, The Organic Chemistry Tutor)
+- STA 2023 6-1 The logic of a hypothesis test (Hypothesis Testing and The Null Hypothesis, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 6-3 p-values: read them correctly (p-values: What they are and how to interpret them, StatQuest with Josh Starmer)
+- STA 2023 7-1 Scatter plots and correlation (Pearson's Correlation, Clearly Explained, StatQuest with Josh Starmer)
+- STA 2023 7-2 Linear regression: a first look (Linear Regression, Clearly Explained, StatQuest with Josh Starmer)
+- CTS 1800 3-3 The box model (HTML & CSS for Absolute Beginners: The box model, Kevin Powell)
+- CTS 1800 3-4 Layout with flexbox and grid (Learn flexbox the easy way, Kevin Powell)
+

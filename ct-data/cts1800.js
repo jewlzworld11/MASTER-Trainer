@@ -1040,7 +1040,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 55,
+       "end": 1742,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_1",
      "cards": [
@@ -1174,7 +1181,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 1742,
+       "end": 3595,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_2",
      "cards": [
@@ -1309,7 +1323,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_hyperlinks",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 3595,
+       "end": 5438,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_3",
      "cards": [
@@ -1577,7 +1598,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 8693,
+       "end": 9642,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_5",
      "cards": [
@@ -2131,7 +2159,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "D_akuQHIPtg",
+       "t": "HTML & CSS for Absolute Beginners: The box model",
+       "by": "Kevin Powell"
+      }
      },
      "refresh": "cts1800.3_3",
      "cards": [
@@ -2268,7 +2301,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "u044iM9xsWU",
+       "t": "Learn flexbox the easy way",
+       "by": "Kevin Powell"
+      }
      },
      "refresh": "cts1800.3_4",
      "cards": [
@@ -3171,7 +3209,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 9642,
+       "end": 12316,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.4_4",
      "cards": [],
@@ -4483,7 +4528,21 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-4.jpg",
-     "imgAlt": "An old library card catalog drawer open with labeled cards, a brass reading lamp above"
+     "imgAlt": "An old library card catalog drawer open with labeled cards, a brass reading lamp above",
+     "best": {
+      "t": "Learn HTML – Full Tutorial for Beginners",
+      "u": "https://www.youtube.com/watch?v=kUMe1FH4CHE&t=7258s",
+      "by": "freeCodeCamp.org",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 7258,
+       "end": 8693,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
+     }
     },
     {
      "id": "9-5",

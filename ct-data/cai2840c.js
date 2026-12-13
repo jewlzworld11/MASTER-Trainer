@@ -284,10 +284,9 @@ window.CT = {
       "s": "Official video, opens at 53:01. Linked and credited, never copied.",
       "mins": 10,
       "yt": {
-       "id": "J1QD9hLDEDY",
-       "t": "Lecture 5: Computer vision",
-       "by": "Harvard CS50 AI",
-       "start": 3181
+       "id": "-4E2-0sxVUM",
+       "t": "Computer Vision: Crash Course Computer Science #35",
+       "by": "CrashCourse"
       }
      },
      "refresh": "cai2840c.1_1",
@@ -2024,7 +2023,12 @@ window.CT = {
       "u": "https://cs231n.github.io/convolutional-networks/",
       "by": "Stanford CS231n",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "QzY57FaENXg",
+       "t": "What are Convolutional Neural Networks (CNNs)?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai2840c.3_2",
      "img": "media/lesson-cai2840c-3-2.jpg",
@@ -2300,7 +2304,12 @@ window.CT = {
       "u": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
       "by": "PyTorch",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "HGwBXDKFk9I",
+       "t": "Neural Networks Part 8: Image Classification with Convolutional Neural Networks",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai2840c.3_4",
      "img": "media/lesson-cai2840c-3-4.jpg",
@@ -4025,7 +4034,12 @@ window.CT = {
       "u": "https://docs.pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html",
       "by": "PyTorch",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "TpMIssRdhco",
+       "t": "What are GANs (Generative Adversarial Networks)?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai2840c.6_1",
      "img": "media/lesson-cai2840c-6-1.jpg",
@@ -4547,7 +4561,12 @@ window.CT = {
       "by": "MIT Media Lab",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai2840c.7_1",
      "img": "media/lesson-cai2840c-7-1.jpg",

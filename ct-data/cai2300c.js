@@ -2911,7 +2911,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "viZrOnJclY0",
+       "t": "Word Embedding and Word2Vec, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-4-2.jpg",
      "imgAlt": "Illustration for: Word embeddings",
@@ -3060,7 +3065,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "AsNTP8Kwu80",
+       "t": "Recurrent Neural Networks (RNNs), Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-4-3.jpg",
      "imgAlt": "Illustration for: RNNs and sequence models",
@@ -3205,7 +3215,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "YCzL96nL7j0",
+       "t": "Long Short-Term Memory (LSTM), Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-4-4.jpg",
      "imgAlt": "Illustration for: LSTMs",
@@ -3747,7 +3762,12 @@ window.CT = {
       "u": "https://jalammar.github.io/illustrated-transformer/",
       "by": "Jay Alammar",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PSs6nxngL6k",
+       "t": "Attention for Neural Networks, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-1.jpg",
      "imgAlt": "Illustration for: Attention in plain words",
@@ -3901,7 +3921,12 @@ window.CT = {
       "u": "https://jalammar.github.io/illustrated-transformer/",
       "by": "Jay Alammar",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PSs6nxngL6k",
+       "t": "Attention for Neural Networks, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-2.jpg",
      "imgAlt": "Illustration for: Self-attention step by step",
@@ -4054,7 +4079,12 @@ window.CT = {
       "u": "https://huggingface.co/learn/llm-course/chapter1/4",
       "by": "Hugging Face",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "zxQyTK8quyY",
+       "t": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-3.jpg",
      "imgAlt": "Illustration for: The transformer block",
@@ -4203,7 +4233,14 @@ window.CT = {
       "u": "https://karpathy.ai/zero-to-hero.html",
       "by": "Andrej Karpathy",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "zduSFxRajkE",
+       "start": 1430,
+       "end": 3456,
+       "t": "Let's build the GPT Tokenizer",
+       "by": "Andrej Karpathy"
+      }
      },
      "img": "media/lesson-cai2300c-5-4.jpg",
      "imgAlt": "Illustration for: Tokenizers and BPE",
