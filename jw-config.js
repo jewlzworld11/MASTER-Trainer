@@ -151,12 +151,15 @@ window.JW_CONFIG = {
     { id: 'cai2100c', name: "Machine Learning Foundations", code: 'CAI 2100C', semester: 'su27', color: '#FF4FB0', status: 'active', engine: 'ct',
       trainer: 'cai2100c.html',
       units: [
-        { id: "tools", name: "Unit 1 \u00b7 Python Data Tools" },
-        { id: "paradigms", name: "Unit 2 \u00b7 Learning Paradigms" },
-        { id: "prep", name: "Unit 3 \u00b7 Data Prep & Exploration" },
-        { id: "models", name: "Unit 4 \u00b7 Classification Models" },
-        { id: "eval", name: "Unit 5 \u00b7 Evaluation & Deployment" },
-        { id: "design", name: "Unit 6 \u00b7 Design Thinking & Ethics" }
+        { id: "tools", name: "Unit 1 \u00b7 Python data toolkit" },
+        { id: "big", name: "Unit 2 \u00b7 ML big picture" },
+        { id: "regress", name: "Unit 3 \u00b7 Regression" },
+        { id: "classify", name: "Unit 4 \u00b7 Classification" },
+        { id: "right", name: "Unit 5 \u00b7 Doing it right" },
+        { id: "beyond", name: "Unit 6 \u00b7 Beyond supervised" },
+        { id: "people", name: "Unit 7 \u00b7 Ethics and people" },
+        { id: "deploy", name: "Unit 8 \u00b7 Deploy and Bachelor's+" },
+        { id: "cap", name: "Unit 9 \u00b7 Capstone: lead-scoring model" }
       ] },
     { id: 'mac1105', name: "College Algebra", code: 'MAC 1105', semester: 'su27', color: '#FF9E45', status: 'active', engine: 'ct',
       trainer: 'mac1105.html',
