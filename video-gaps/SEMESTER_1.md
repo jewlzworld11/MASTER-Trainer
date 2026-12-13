@@ -48,7 +48,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 
-## Video found, no verified start time yet (81)
+## Video found, no verified start time yet (77)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - COP 1047C 7-4 Calling an AI model and checking its answers (Evaluate prompts in the Anthropic Console, Anthropic)
 - Placement test prep 1-1 Fractions, decimals and negatives (Negative Numbers, The Organic Chemistry Tutor)
@@ -106,7 +106,6 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - PHI 2680 4-1 Han: when everything is smooth, what do you lose? (Byung-Chul Han, The Burnout Society (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-2 Beauvoir: keep your goals yours (Beauvoir: ambiguity and existential ethics (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-3 Gramsci: "AI is inevitable" and who benefits (Episode #131 ... Gramsci - Cultural Hegemony, Philosophize This!)
-- PHI 2680 4-5 Foucault: power, surveillance and "who is to blame?" (Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt), Columbia Center for Contemporary Critical Thought)
 - PHI 2680 4-6 Lanier and Weyl: "AI" as ideology and data dignity (Data Dignity and the Inversion of AI - Jaron Lanier, CITRIS and the Banatao Institute (UC Berkeley))
 - PHI 2680 5-1 Bias and discrimination: the Colosseum and the Octagon (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
 - PHI 2680 5-2 Privacy and autonomy: what you collect and what you steer (Security vs. Privacy, IBM Technology)
@@ -122,10 +121,7 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - GEB 1432 3-3 Responsible use: deepfakes, IP, hidden costs and governments (Unmask The DeepFake: Defending Against Generative AI Attacks, IBM Technology)
 - GEB 1432 3-4 NIST AI Risk Management Framework: Govern, Map, Measure, Manage (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
 - GEB 1432 4-2 AI in HR: advantages, risks and what governments do (Algorithmic Bias in AI: What It Is and How to Fix It, IBM Technology)
-- GEB 1432 4-4 Marketing: big data, the 4Ps and personalization (Leveraging AI for Marketing, HBS Online on YouTube)
-- GEB 1432 4-5 Digital channels, social intelligence and marketing risks (Sunil Gupta on Marketing in the Age of AI, HBS Online on YouTube)
 - GEB 1432 5-3 Corporate finance and AI (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
-- GEB 1432 6-1 Prompts that work: Role, Context, Constraints, Format (Prompting 101 | Code w/ Claude, Anthropic on YouTube)
 - GEB 1432 6-3 Predictive vs generative AI, hallucinations and tokens (Predictive vs Generative AI: How They Work and When to Use Each, IBM Technology)
 - GEB 1432 6-4 Westerman's Law and the Zero Value Axiom (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
 - GEB 1432 7-1 Three-tier design: LLM, rules and a human (Building more effective AI agents, Anthropic on YouTube)

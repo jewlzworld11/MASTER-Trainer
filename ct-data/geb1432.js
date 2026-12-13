@@ -3859,8 +3859,10 @@ window.CT = {
       "s": "A Harvard Business School Online session on using AI in marketing. About 48 minutes. Watch the first part for the big picture.",
       "yt": {
        "id": "YQvBScJGoEI",
+       "start": 93,
+       "end": 1470,
        "t": "Leveraging AI for Marketing",
-       "by": "HBS Online on YouTube"
+       "by": "HBS Online"
       }
      },
      "refresh": "biz.4-4"
@@ -4139,8 +4141,10 @@ window.CT = {
       "s": "An HBS Online conversation on how AI changes marketing work. The whole session is relevant. Watch for the part on customers and trust.",
       "yt": {
        "id": "mxRlMcC6WsQ",
+       "start": 515,
+       "end": 1049,
        "t": "Sunil Gupta on Marketing in the Age of AI",
-       "by": "HBS Online on YouTube"
+       "by": "HBS Online"
       }
      },
      "refresh": "biz.4-5"
@@ -5606,8 +5610,10 @@ window.CT = {
       "s": "Anthropic's own walkthrough of how to build a strong prompt. The talk is about prompts for real tasks, a good match for RCCF. Whole video, no chapter list.",
       "yt": {
        "id": "ysPbXH0LpIE",
-       "t": "Prompting 101 | Code w/ Claude",
-       "by": "Anthropic on YouTube"
+       "start": 223,
+       "end": 1335,
+       "t": "Prompting 101",
+       "by": "Code w/ Claude"
       }
      },
      "refresh": "biz.6-1"

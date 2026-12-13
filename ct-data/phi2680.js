@@ -3444,9 +3444,10 @@ window.CT = {
       "s": "A professor leads a close reading of the book that introduced the panopticon.",
       "yt": {
        "id": "-QJ-xMd9XsY",
-       "t": "Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt)",
-       "by": "Columbia Center for Contemporary Critical Thought",
-       "start": 0
+       "start": 1133,
+       "end": 1835,
+       "t": "Discipline & Punish by Michel Foucault",
+       "by": "Bernard E. Harcourt Lecture"
       }
      },
      "refresh": "eth.4-5"
