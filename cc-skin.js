@@ -36,6 +36,8 @@ function ccBg(id) { var C = window.CT; return C && C.id === id && C.bg ? C.bg : 
     if (D.id) {
       var bg = ccBg(D.id), R = document.documentElement.style;
       R.setProperty('--cc-bgimg', 'url("media/study-' + bg + '.jpg")');
+      /* if the scene picture is missing, don't leave the big empty gap meant for it (see .cc-nobg in study-skin.css) */
+      (function () { var t = new Image(); t.onerror = function () { document.documentElement.classList.add('cc-nobg'); }; t.src = 'media/study-' + bg + '.jpg'; })();
       /* where each scene's subject sits across the picture, and how wide it is (study-skin.css centres it on the screen) */
       var FOCUS = { ethics: [.737, .45], python: [.73, .45], math: [.745, .45], fde: [.755, .5], business: [.725, .45], english: [.70, .52] }[bg];
       if (FOCUS) { R.setProperty('--cc-focus', FOCUS[0]); R.setProperty('--cc-span', FOCUS[1]); }

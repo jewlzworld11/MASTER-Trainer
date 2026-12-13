@@ -255,3 +255,8 @@ html.cc:not(#_z) .cc-bottom.cc-docked > .cc-home { flex: 0 0 auto; }
 .cc-crest b { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #F6E7C1; }
 .cc-crest small { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #C9A04E; }
 .cc-orb.cc-holo > .cc-crest { position: absolute; inset: 0; z-index: 0; border-radius: 50%; min-height: 0; }
+
+/* scene picture missing (not uploaded yet): no empty gap above the course card, and a crest stands in for the scene */
+html.cc.cc-nobg .mtp { margin-top: 18px !important; }
+.cc-orb.cc-holo > .cc-crest b, .cc-orb.cc-holo > .cc-crest small { display: none; }
+.cc-orb.cc-holo > .cc-crest svg { width: 64%; height: 64%; opacity: .55; }
