@@ -359,7 +359,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "fLvJ8VdHLA0",
+       "t": "What is NLP (Natural Language Processing)?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-1-1.jpg",
      "imgAlt": "Illustration for: What NLP is, and where it's used",
@@ -2070,7 +2075,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "5HQCNAsSO-s",
+       "t": "What is Sentiment Analysis?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-3-2.jpg",
      "imgAlt": "Illustration for: Sentiment analysis",
@@ -2911,7 +2921,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "wgfSDrqYMJ4",
+       "t": "What are Word Embeddings?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-4-2.jpg",
      "imgAlt": "Illustration for: Word embeddings",
@@ -3060,7 +3075,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "AsNTP8Kwu80",
+       "t": "Recurrent Neural Networks (RNNs), Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-4-3.jpg",
      "imgAlt": "Illustration for: RNNs and sequence models",
@@ -3205,7 +3225,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "YCzL96nL7j0",
+       "t": "Long Short-Term Memory (LSTM), Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-4-4.jpg",
      "imgAlt": "Illustration for: LSTMs",
@@ -3747,7 +3772,12 @@ window.CT = {
       "u": "https://jalammar.github.io/illustrated-transformer/",
       "by": "Jay Alammar",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PSs6nxngL6k",
+       "t": "Attention for Neural Networks, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-1.jpg",
      "imgAlt": "Illustration for: Attention in plain words",
@@ -3901,7 +3931,12 @@ window.CT = {
       "u": "https://jalammar.github.io/illustrated-transformer/",
       "by": "Jay Alammar",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PSs6nxngL6k",
+       "t": "Attention for Neural Networks, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-2.jpg",
      "imgAlt": "Illustration for: Self-attention step by step",
@@ -4054,7 +4089,12 @@ window.CT = {
       "u": "https://huggingface.co/learn/llm-course/chapter1/4",
       "by": "Hugging Face",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "zxQyTK8quyY",
+       "t": "Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-3.jpg",
      "imgAlt": "Illustration for: The transformer block",
@@ -4203,7 +4243,14 @@ window.CT = {
       "u": "https://karpathy.ai/zero-to-hero.html",
       "by": "Andrej Karpathy",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "zduSFxRajkE",
+       "start": 1430,
+       "end": 3456,
+       "t": "Let's build the GPT Tokenizer",
+       "by": "Andrej Karpathy"
+      }
      },
      "img": "media/lesson-cai2300c-5-4.jpg",
      "imgAlt": "Illustration for: Tokenizers and BPE",
@@ -4496,7 +4543,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "ZXiruGOCn9s",
+       "t": "What are Transformers (Machine Learning Model)?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-5-6.jpg",
      "imgAlt": "Illustration for: GPT and decoders",
@@ -4641,7 +4693,12 @@ window.CT = {
       "u": "https://huggingface.co/learn/llm-course/chapter1/6",
       "by": "Hugging Face",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "SZorAJ4I-sA",
+       "t": "Transformers, explained: Understand the model behind GPT, BERT, and T5",
+       "by": "Google Cloud Tech"
+      }
      },
      "img": "media/lesson-cai2300c-5-7.jpg",
      "imgAlt": "Illustration for: Pretrained models compared",
@@ -5200,7 +5257,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "T-D1OfcDW1M",
+       "t": "What is Retrieval-Augmented Generation (RAG)?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-6-3.jpg",
      "imgAlt": "Illustration for: RAG: chunking, retrieval, BM25 vs vectors",
@@ -5345,7 +5407,12 @@ window.CT = {
       "u": "https://cme295.stanford.edu/syllabus/",
       "by": "Stanford University",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "00Q0G84kq3M",
+       "t": "RAG vs. Fine Tuning",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-6-4.jpg",
      "imgAlt": "Illustration for: Fine-tuning ideas and LoRA",
