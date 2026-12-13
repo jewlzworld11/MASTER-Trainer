@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,1258 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2820c.1_1": {
+   "title": "Forming a team and roles",
+   "recap": {
+    "p": "Pick roles by the work, not by who is loudest. Common roles: a lead who keeps the plan, a client contact who is the only voice to the client, a data person, a builder, an evaluator who tries to break the system, and a writer for the report. On a small team one person holds two roles, and that is fine if it is written down. A one-page team charter lists each person's role, what they own, how decisions get made, and what happens when someone misses a deadline. Agreeing on this in week one is cheaper than arguing about it in week ten.",
+    "ex": "A team of 3 must deliver a chatbot, a dashboard and a report. Assign roles. Three people, five jobs, each job has an owner and a backup, and the evaluator is not the builder."
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Postmortem culture: learning from failure",
+     "link": "https://sre.google/sre-book/postmortem-culture/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDC competencies sheet for CAI 2820C",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2820C%20Artificial%20Intelligence%20Applications%20Solutions.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.1_2": {
+   "title": "Communication and tracking progress",
+   "recap": {
+    "p": "Decide where each kind of message goes: quick questions in a chat, decisions in a short written note, files in one shared folder, tasks on a board. The rule that helps most is that a decision is not made until it is written down where everyone can find it. The class asks you to track how well the team works. Simple measures: tasks planned vs finished each week, how long tasks wait for review, and a short end-of-week check-in ('what blocked you?'). Review the numbers weekly and change one thing at a time.",
+    "ex": "Last week the team planned 8 tasks and finished 5. What do you track and do? Finish rate is 62.5%. Find the blocker, change one process, measure again."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 15,
+     "title": "Lists and tables",
+     "link": "https://developers.google.com/tech-writing/one/lists-and-tables",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.1_3": {
+   "title": "Purpose, scope and deliverables",
+   "recap": {
+    "p": "Purpose is why the project exists, in one sentence. Scope is what is in and, just as important, what is out. A deliverable is a thing you hand over: working system, report, handoff doc, presentation. Listing what you will not do prevents most arguments later. Keep it short and get the client to agree to it in writing.",
+    "ex": "Client wants an assistant for HR questions. Draft purpose, scope, out of scope. Purpose, in-scope and out-of-scope lines the client can sign."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDC competencies sheet for CAI 2820C",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2820C%20Artificial%20Intelligence%20Applications%20Solutions.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.1_4": {
+   "title": "Milestones and acceptance criteria",
+   "recap": {
+    "p": "A milestone is a dated checkpoint with something concrete to show: data ready, first working version, eval finished, handoff. Space them so each one can fail early instead of at the end. An acceptance criterion is a pass/fail test the client agrees to. It names a measure and a number: 'answers 85 of 100 test questions correctly' or 'responds in under 5 seconds for 95% of requests'. Avoid words like fast, accurate or user-friendly unless they are turned into numbers.",
+    "ex": "Turn 'the classifier should be accurate' into an acceptance criterion. At least 85% of 200 unseen, staff-labeled tickets labeled correctly."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 15,
+     "title": "Lists and tables",
+     "link": "https://developers.google.com/tech-writing/one/lists-and-tables",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.1_5": {
+   "title": "Security practices for a project",
+   "recap": {
+    "p": "API keys, passwords and tokens never go in code, chat, screenshots or git. Keep them in environment variables or a secrets manager, and add the file that holds them to .gitignore. If a key leaks, rotate it (make a new one and disable the old one) right away. Collect only the data the project needs. Give each person and each tool only the access they need (least privilege). Check what a third-party tool does with the text you send it before sending client data.",
+    "ex": "A teammate committed a file with an API key. What do you do? Rotate the key, move secrets out of code, ignore the secrets file."
+   },
+   "options": [
+    {
+     "src": "NIST Computer Security Resource Center",
+     "type": "reading",
+     "mins": 5,
+     "title": "Glossary: least privilege",
+     "link": "https://csrc.nist.gov/glossary/term/least_privilege",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.2_1": {
+   "title": "Client discovery interview",
+   "recap": {
+    "p": "Start with how things work today: who does the task, how long it takes, where mistakes happen, what it costs when it goes wrong. Ask for a real recent example. People describe problems better through stories than through requirements. 'Walk me through the last time this happened.' 'What do you do now?' 'How would you know it worked?' 'What would make this a bad idea?' Then repeat back what you heard and ask what you missed.",
+    "ex": "Client: 'Our staff waste time on email.' Write three follow-up questions. Three open questions about real work and success."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.2_2": {
+   "title": "Problem statement and success metric",
+   "recap": {
+    "p": "A usable problem statement names who has the problem, what goes wrong, how much it costs, and the result you will aim for. Keep it to two sentences. A success metric is the one number that tells you if the work helped. Choose it from the client's side (time saved, errors avoided), then pick a model measure that supports it (accuracy on a test set). Watch for a mismatch: a model can score high and still not save the client any time.",
+    "ex": "Write a problem statement for the clinic reminders case. Front-desk staff face about 12 missed appointments a week; aim: under 6."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.2_3": {
+   "title": "Human-centered and design thinking",
+   "recap": {
+    "p": "Human-centered design means designing around real people's needs, limits and settings. Meet the actual users, watch them work, and test early versions with them. Include people the system affects but who are not the buyer. Empathize (learn about users), define (state the problem), ideate (list many options), prototype (make a cheap version), test (try it with users and learn). The steps loop: tests often send you back to the definition.",
+    "ex": "Put these in order: test, empathize, prototype, define, ideate. Empathize, define, ideate, prototype, test (and loop)."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 15,
+     "title": "Mental models",
+     "link": "https://pair.withgoogle.com/chapter/mental-models/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.2_4": {
+   "title": "ROI and when not to build",
+   "recap": {
+    "p": "ROI compares benefit to cost. A simple version: yearly benefit minus yearly cost, divided by the cost. Include every cost: build time, running costs (model calls, hosting), maintenance and the time to check the output. Skip a custom AI build when a spreadsheet or rule fixes it, when the data does not exist, when errors would be costly and cannot be checked, or when the volume is too small. Saying no early is honest and builds trust.",
+    "ex": "Benefit $9,000 a year, cost $6,000 a year. Find ROI. ROI is 50%."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.3_1": {
+   "title": "Data acquisition",
+   "recap": {
+    "p": "Client files and databases, exports from tools they already use, public datasets, and data you create by labeling. For each source ask: who owns it, are we allowed to use it, how fresh is it, and does it hold personal information. Open the data and look: how many rows, which columns, how many blanks, any obvious duplicates. Write a short data note that records the source, date received, size and known problems. Keep the raw copy untouched and work on a copy.",
+    "ex": "A client sends a spreadsheet of 5,000 support tickets. What do you do first? Permission confirmed, raw copy saved, quick profile written."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: data characteristics",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.3_2": {
+   "title": "Exploration and visualization",
+   "recap": {
+    "p": "Exploratory data analysis means summarizing and plotting the data to learn its shape: counts, averages, spread, outliers, missing values, and how groups compare. Do this before any modeling. Over time: a line. Compare groups: bars. Two numbers related: a scatter plot. How values are spread: a histogram. Label axes, start bars at zero, and avoid decoration. A plain chart that answers one question beats a busy one.",
+    "ex": "You want to see whether ticket length is related to resolution time. Which chart? A scatter plot."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Working with missing data: dropping",
+     "link": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "section": "dropping-missing-data",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.3_3": {
+   "title": "Model choice: classical, deep, LLM",
+   "recap": {
+    "p": "Classical machine learning (like logistic regression or decision trees) works well on tables and small data, is cheap and easy to explain. Deep learning uses large neural networks and shines on images, audio and big text sets. LLMs are pretrained language models you prompt, and can do many text tasks with no training data, but cost per call and can be inconsistent. Ask: how much labeled data do you have, how much does an error cost, how fast must it be, how much can each answer cost, and must you explain the answer? Start with the simplest option that could work and use the eval to prove it, not to assume it.",
+    "ex": "No labeled data, 500 tickets a month, 6 categories. Which to try first? Start with an LLM prompt."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.3_4": {
+   "title": "Prompting and structured output",
+   "recap": {
+    "p": "State the role and task, give the context, say what format you want, and add one or two examples. Put rules in plain sentences. Be specific about what to do when the answer is not in the context ('say you don't know'). Ask for a fixed format such as JSON with named fields. Then validate in code: parse it, check required fields and allowed values, and retry or flag if it fails. Never trust the output blindly.",
+    "ex": "Write the format instruction for a ticket classifier. A format with fields, allowed values and a fallback."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Structured data",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/structured-data",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Being clear and direct",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/being-clear-and-direct",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Providing examples",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.3_5": {
+   "title": "RAG and agents",
+   "recap": {
+    "p": "RAG (retrieval-augmented generation) first searches your documents for the pieces most relevant to the question, then puts them into the prompt so the model answers from them. Steps: split documents into chunks, turn chunks into searchable form (often embeddings), retrieve the best few for a question, and ask the model to answer only from those. An agent is a model that can decide to call tools (search, calculator, database, an API) in a loop until it finishes a task. Agents are more flexible and also harder to test: more steps, more places to go wrong, more cost. Use the simplest design that does the job, and give an agent only the tools it needs.",
+    "ex": "Users get wrong answers from a RAG bot. Where do you look first? Check retrieval and generation separately."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing retrieval augmented generation",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Workflows vs agents",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Agents and workflows",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/agents-and-workflows",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.3_6": {
+   "title": "Dashboards for clients",
+   "recap": {
+    "p": "A client dashboard has one purpose: let a busy person see if things are fine and what to do next. Put the most important number first, show change over time, and mark what is normal versus alarming. Keep labels in plain words. Volume handled, share answered correctly (from your eval or sampled review), how many were passed to a human, response time, and cost. Show trends rather than single numbers. Say how each number is calculated in a small note.",
+    "ex": "Pick four tiles for a support-bot dashboard. Four tiles: volume, correct share, handoffs, response time."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 10,
+     "title": "Illustrating",
+     "link": "https://developers.google.com/tech-writing/two/illustrations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.4_1": {
+   "title": "Why evals",
+   "recap": {
+    "p": "An eval is a fixed set of test cases plus a way to score the system's answers on them. Run it before and after each change and compare. Without it, changes are opinions. Make cases from real client questions, include the hard and rare ones, and decide in advance what counts as correct. Evals also protect you: a change that fixes one case may break five others, and only a full run shows it.",
+    "ex": "A prompt change fixed 3 cases but nobody ran the other 97. What is the risk? Run the full set and compare totals."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.4_2": {
+   "title": "Test sets and synthetic data",
+   "recap": {
+    "p": "Start with real examples. Cover the common cases, the hard cases, the edge cases (empty input, very long input, other languages) and cases that should be refused. Record the expected answer or the rule for judging it. Synthetic data is data you generate, often with a model, to add variety: rephrased questions, imagined scenarios, tricky inputs. It is useful for coverage but may look unlike real data, so check a sample by hand and keep real examples as the anchor. Keep a held-out set you never use for tuning, so the final score is honest.",
+    "ex": "You wrote 60 cases and tuned the prompt on all of them. Why is the score unreliable? Use a held-out set for the final score."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: dividing the original dataset",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, GitHub",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering companion repo (aie-book)",
+     "link": "https://github.com/chiphuyen/aie-book",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.4_3": {
+   "title": "Error analysis",
+   "recap": {
+    "p": "Pull out the cases the system got wrong and read them one at a time. Write a short note on what went wrong in each: wrong source retrieved, ignored an instruction, made up a fact, wrong format, unclear question. Group the notes into categories, count each category, and work on the biggest or most harmful first. Re-run the eval after each fix. Looking at real outputs by hand is the highest-value step in the whole process.",
+    "ex": "18 failures: 9 retrieval, 5 format, 4 other. What first and why? Fix retrieval first."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Human analysis of the system",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#human_analysis_of_the_system",
+     "section": "human_analysis_of_the_system",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, GitHub",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering companion repo (aie-book)",
+     "link": "https://github.com/chiphuyen/aie-book",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.4_4": {
+   "title": "LLM-as-judge and its biases",
+   "recap": {
+    "p": "In LLM-as-judge, a model is given the question, the answer and a clear rubric (what counts as correct), and returns a grade. It is good for qualities that are hard to check with code, like helpfulness or whether an answer matches a source. Judges can prefer longer answers, prefer the first option shown, prefer answers written in their own style, and be too kind. Reduce this: write a specific rubric, use simple pass/fail instead of 1 to 10 scores, swap answer order, and compare the judge to human grades on a sample. If they disagree often, fix the rubric before trusting the number.",
+    "ex": "Judge and human agree on 42 of 50 cases. What is the agreement? 84% agreement; study the 8 disagreements."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.4_5": {
+   "title": "Traces and observability",
+   "recap": {
+    "p": "A trace is the log of one request from start to finish: the user input, each step (retrieval, tool calls, prompts sent), each model reply, timing and cost. For an agent it shows the sequence of decisions. Observability means you can understand what happened from the records alone. Log with request ids, store traces for review, redact personal data, and sample some to read each week. Traces turn 'I think it broke' into 'step 3 retrieved the wrong file'.",
+    "ex": "A wrong answer was reported. What do you do with traces? Locate the trace, find the failing step, add a test case."
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 25,
+     "title": "Monitoring distributed systems",
+     "link": "https://sre.google/sre-book/monitoring-distributed-systems/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Monitoring",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#monitoring",
+     "section": "monitoring",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, GitHub",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering companion repo (aie-book)",
+     "link": "https://github.com/chiphuyen/aie-book",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.4_6": {
+   "title": "CI for evals",
+   "recap": {
+    "p": "CI (continuous integration) runs checks automatically whenever code changes. For AI, add your eval to it: a small fast set on every change and the larger set before a release. The check passes or fails against a threshold you set from the acceptance criteria. Keep prompts and settings in files under version control so a change is visible. Fix the model version and settings during a run for comparable scores, and note that model outputs vary, so use a margin: fail only if the score drops by more than the normal noise. Runs cost money, so keep the quick set small.",
+    "ex": "The quick eval scored 88 on main and 83 on a new branch. Threshold is 3 points. Pass? Fail: a 5-point drop exceeds the 3-point limit."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.4_7": {
+   "title": "Safety and adversarial tests (prompt injection)",
+   "recap": {
+    "p": "Prompt injection is when text the model reads (a user message, a web page, a document, an email) contains instructions that try to override the system's own. It is a top risk for any app that feeds outside text into a model, especially one with tools. Build an adversarial test set: attack texts that try to leak instructions, reveal data, or trigger actions. Run them with every eval. Defenses are layers: keep secrets out of prompts, give tools the least power, require human approval for risky actions, treat outside text as data, and check outputs. No single defense is complete.",
+    "ex": "A RAG bot can also send emails. Name two protections. Restrict the tool, add approval, and test with attacks."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 40,
+     "title": "NIST AI 600-1: Generative AI Profile",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.5_1": {
+   "title": "Deployment options",
+   "recap": {
+    "p": "A hosted API from a model provider is quickest to start and you pay per use. A cloud service you set up (a small web app on a hosting platform) gives you control over the app around the model. Self-hosting a model on your own machines gives the most control over data and the most work. A no-code tool is fastest for simple flows but limits what you can test and change. Ask: where may the client's data go, how many users, how often will it change, who maintains it after you leave, and what is the budget. Choose the simplest option that meets those answers, and write down why.",
+    "ex": "A clinic with private data and no developers needs a bot. What first? A managed service with a data agreement."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "PaaS vs IaaS vs SaaS: what's the difference?",
+     "link": "https://cloud.google.com/learn/paas-vs-iaas-vs-saas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2820c.5_2": {
+   "title": "Cost and latency",
+   "recap": {
+    "p": "Model providers usually charge by tokens, small pieces of text counted for the input and the output. Cost per request is roughly tokens in and out times the price. Long prompts, big retrieved context and long answers all raise cost. Multiply by daily volume for the real bill. Latency is the wait for an answer. It grows with output length, bigger models and extra steps (retrieval, tools). Ways to cut both: shorter prompts, a smaller model for easy tasks, limiting output length, caching repeated answers, and showing partial answers as they stream.",
+    "ex": "Each request costs $0.04 and there are 5,000 a day. Daily cost? $200 a day."
+   },
+   "options": [
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 20,
+     "title": "Service level objectives",
+     "link": "https://sre.google/sre-book/service-level-objectives/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.5_3": {
+   "title": "Guardrails, caching, monitoring",
+   "recap": {
+    "p": "Guardrails are checks around the model: filters on input and output, limits on topics, format checks, and rules for when to hand off to a person. They reduce harm, but they are not perfect, so test them like any other part. Caching stores answers to repeated requests to cut cost and delay (be careful with personal or changing information). Monitoring watches the live system: errors, latency, cost, handoff rate, and a sample of answers reviewed by a person. Set alerts for sudden changes.",
+    "ex": "Name one guardrail and one monitored number for a legal-adjacent bot. Decline and hand off; alert on handoff rate."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Embracing risk",
+     "link": "https://sre.google/sre-book/embracing-risk/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.5_4": {
+   "title": "User feedback loops",
+   "recap": {
+    "p": "Add a quick thumbs up or down and an optional comment next to each answer. Record the request id so you can find the trace. Also watch behavior: did the user rephrase, copy the answer, or ask for a human? Review feedback on a schedule, group the complaints like errors in error analysis, add real failures to the test set, fix, re-run the eval, and tell users what changed. Mind privacy: get consent and strip personal data.",
+    "ex": "30 thumbs-down arrived. What do you do? Group the failures, test them, fix them."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Data Collection + Evaluation",
+     "link": "https://pair.withgoogle.com/chapter/data-collection/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Postmortem culture: learning from failure",
+     "link": "https://sre.google/sre-book/postmortem-culture/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.6_1": {
+   "title": "AI risk management frameworks",
+   "recap": {
+    "p": "A risk management framework is a structured way to find, assess and reduce risks. The NIST AI Risk Management Framework is a free, voluntary framework from the US National Institute of Standards and Technology. Its core is organized into four functions: Govern, Map, Measure, Manage. Govern: set roles, policies and accountability. Map: describe the system, who it affects and what could go wrong. Measure: test and track those risks, which is where your evals live. Manage: decide what to do about each risk and monitor over time. Open the NIST page, read its heading first, then the overview, before you quote it.",
+    "ex": "Place 'we run adversarial tests' under a NIST function. Measure."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 20,
+     "title": "AI RMF Playbook",
+     "link": "https://airc.nist.gov/airmf-resources/playbook/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.6_2": {
+   "title": "Client data separation, consent, least privilege",
+   "recap": {
+    "p": "Use separate folders, projects, keys and databases for each client. Never reuse one client's data, prompts or examples for another. Name resources clearly so nothing is mixed by accident. Use data only for the purpose the client agreed to, and get written permission before using anyone's personal information. Give each teammate and each tool the minimum access needed, and remove access when work ends. Know what to do if something leaks: tell the client quickly and fix the cause.",
+    "ex": "A teammate wants to reuse client A's sample prompts in a client B demo. What do you say? Do not reuse; make fake examples."
+   },
+   "options": [
+    {
+     "src": "NIST Computer Security Resource Center",
+     "type": "reading",
+     "mins": 5,
+     "title": "Glossary: least privilege",
+     "link": "https://csrc.nist.gov/glossary/term/least_privilege",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 10,
+     "title": "NIST Privacy Framework",
+     "link": "https://www.nist.gov/privacy-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.6_3": {
+   "title": "Pitfalls and societal limits",
+   "recap": {
+    "p": "Bias: results are worse for some groups, often because data reflected unequal history. Hallucination: models can produce confident wrong statements. Over-trust: people accept answers without checking. Drift: the world changes and the system gets stale. Privacy: data can be exposed or misused. Slice your eval results by group and look for gaps. Show uncertainty and sources. Keep a human in the loop for high-stakes decisions. Say plainly what the system cannot do, and plan reviews over time. Be honest in the report about limits.",
+    "ex": "Overall accuracy is 92%, but it is 80% for a smaller user group. What do you do? Report the gap, investigate, fix, and re-test by group."
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 30,
+     "title": "NIST SP 1270: Towards a Standard for Identifying and Managing Bias in AI",
+     "link": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Act: risk-based approach and timeline",
+     "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.7_1": {
+   "title": "The formal report",
+   "recap": {
+    "p": "Summary (half a page, the answer first), problem and goals, method (data, model, design choices), results (eval numbers with plain explanation), risks and limits, recommendations and next steps, appendix (details, test set description). Put the most important result first. Short sentences, defined terms, one idea per paragraph. Use charts for results and say what each shows. Report failures honestly, with what you learned. Cite your sources. Have someone outside the team read it and tell you where they got lost.",
+    "ex": "Write the first sentence of a summary for a support bot that passed 91 of 100 tests. We built a support bot that answered 91 of 100 held-out test questions correctly; we recommend a staff-reviewed pilot."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 20,
+     "title": "Organizing large docs",
+     "link": "https://developers.google.com/tech-writing/two/large-docs",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.7_2": {
+   "title": "The handoff doc",
+   "recap": {
+    "p": "What the system does in one paragraph. Where it runs and how to reach it. How to start, stop and update it. Where the keys and settings live (not the secrets themselves). How to run the eval and what the passing numbers are. Known problems and limits. Who to call, and what to check first when something breaks. Assume the reader is smart but new. Use steps, copyable commands, and a short troubleshooting list. Test the doc by asking someone else to follow it without help.",
+    "ex": "List four headings for a handoff doc. Overview, run and update, tests, troubleshooting and limits."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 15,
+     "title": "Active voice",
+     "link": "https://developers.google.com/tech-writing/one/active-voice",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.7_3": {
+   "title": "Presenting to a non-technical audience",
+   "recap": {
+    "p": "Open with the problem in the client's words. Show the solution working, ideally live or with a short recording. Give one or two numbers that matter and what they mean. Say plainly what it cannot do. End with the next step and the ask. One idea per slide, few words, big visuals. Use stories and examples instead of jargon, and define any term you must use. Practice with a timer and prepare for the questions: cost, safety, what if it's wrong. Have a backup if the demo fails. Presenting to the college community may need client permission, so check it first.",
+    "ex": "You have 10 minutes. Order these: demo, problem, next steps, results. Problem, demo, results, next steps."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 10,
+     "title": "Illustrating",
+     "link": "https://developers.google.com/tech-writing/two/illustrations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cai2820c.8_1": {
+   "title": "Capstone: scope the real client system",
+   "recap": {
+    "p": "Run a discovery interview. Write the problem statement and success metric. Write purpose, scope and the out-of-scope list. Set milestones and acceptance criteria. Get the client's written agreement before you build. Compare your scope to the MDC competencies: team roles, requirements with measurable criteria, the AI lifecycle, dashboards, and ethics and pitfalls. Make sure your project can show each one.",
+    "ex": "List the scoping documents you must have before building. Notes, statement and metric, scope, acceptance criteria, signed agreement."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDC competencies sheet for CAI 2820C",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2820C%20Artificial%20Intelligence%20Applications%20Solutions.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.8_2": {
+   "title": "Capstone: build",
+   "recap": {
+    "p": "Get the thinnest end-to-end version working first: data in, model call, output out. Then improve one piece at a time. Keep the code, prompts and settings in version control, and write each decision down. Meet on a fixed rhythm and update the board. The class wants every phase documented: problem, data, exploration, model, evaluation, deployment. Keep short notes as you go instead of writing everything at the end. Build the dashboard and eval early so you can see progress.",
+    "ex": "Name the first thin slice for a document Q&A bot. Three documents in, one answer out."
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2820c.8_3": {
+   "title": "Capstone: eval report",
+   "recap": {
+    "p": "The test set: how it was built, its size and the held-out part. The scoring method, and any LLM judge with its agreement against humans. Results against each acceptance criterion. Error analysis with the main failure groups and fixes. Safety tests, including injection. Results by group if relevant. Cost and latency numbers. State what passed, what failed and what you could not test. Show the before and after of each fix. Give recommendations and monitoring plans. Keep raw results in an appendix so others can check.",
+    "ex": "Criterion: 85% correct. You scored 82%. How do you report it? Report the miss with failure groups and a plan."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen, O'Reilly",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "AI Engineering (Chip Huyen), O'Reilly (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2820c.8_4": {
+   "title": "Capstone: handoff and presentation",
+   "recap": {
+    "p": "Deliver the system, the eval, the dashboard, the report and the handoff doc. Walk the client's staff through running the eval and fixing a known failure. Rotate any shared keys and remove your access if agreed. Record what was handed over and when. Use the structure from lesson 7-3: problem, demo, results, limits, next steps. Rehearse with a timer. Prepare for the questions on cost, safety and errors. Have a backup recording. Reflect afterward: write what the team would do differently.",
+    "ex": "List what the client receives at handoff. System, eval, dashboard, report, handoff doc, walkthrough."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google SRE Book",
+     "type": "reading",
+     "mins": 15,
+     "title": "Postmortem culture: learning from failure",
+     "link": "https://sre.google/sre-book/postmortem-culture/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
     }
    ]
   }
