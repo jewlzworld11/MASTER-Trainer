@@ -1650,9 +1650,9 @@ window.CT = {
       "tag": "Free video",
       "s": "Ways to order your points so the argument builds.",
       "yt": {
-       "id": "zkOgLWT3zbA",
-       "t": "Organizing Your Argument",
-       "by": "York University Writing Centre on YouTube"
+       "id": "aZUrlFY84Kw",
+       "t": "Outlines",
+       "by": "UNC Writing Center"
       }
      },
      "refresh": "en.patterns",
@@ -2473,7 +2473,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/summary-using-it-wisely/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to summarize without copying or adding opinion."
+      "s": "How to summarize without copying or adding opinion.",
+      "yt": {
+       "id": "e5fLxoUiv6w",
+       "t": "Writing with Sources: Quoting, Paraphrasing and Summarizing",
+       "by": "University Writing Center"
+      }
      },
      "refresh": "en.summary",
      "img": "media/lesson-english-3-3.jpg",
@@ -3977,7 +3982,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/active-voice",
       "by": "Google",
       "tag": "Free course",
-      "s": "Active versus passive, how to spot passive verbs, and when to prefer active."
+      "s": "Active versus passive, how to spot passive verbs, and when to prefer active.",
+      "yt": {
+       "id": "GEP-8lFTKKg",
+       "t": "Grammar: Active and Passive Voice",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-2",
      "img": "media/lesson-english-5-2.jpg",
@@ -4131,7 +4141,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/short-sentences",
       "by": "Google",
       "tag": "Free course",
-      "s": "One idea per sentence, turning long sentences into lists, and cutting extra words."
+      "s": "One idea per sentence, turning long sentences into lists, and cutting extra words.",
+      "yt": {
+       "id": "3Sl6_0eTw9Q",
+       "t": "Sentence Clarity",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-3",
      "img": "media/lesson-english-5-3.jpg",

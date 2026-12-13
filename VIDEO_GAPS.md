@@ -2,17 +2,14 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (61)
+## Video search: none found yet (51)
 - COP 1047C 8-1 Capstone part 1: design the Gradebook
 - Placement test prep 7-2 Functions and function notation
 - Placement test prep 7-3 Exponential growth and logarithms
 - Placement test prep 8-1 Mock test and score plan
 - ENC 1101 1-3 Audience Switch
 - ENC 1101 2-5 Your essay method: questions, your own words, assemble
-- ENC 1101 3-3 Summary Sprint
 - ENC 1101 5-1 Words: define terms, stay consistent, tame acronyms
-- ENC 1101 5-2 Active voice
-- ENC 1101 5-3 Clear, short sentences
 - ENC 1101 5-4 Lists and tables
 - ENC 1101 5-5 Paragraphs that work
 - ENC 1101 6-1 Documents: scope, audience, key points first
@@ -29,35 +26,28 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHI 2680 1-3 Using AI better: your thinking first, then the tool
 - PHI 2680 2-4 Egoism and Ayn Rand: is self-interest enough?
 - PHI 2680 3-1 Rights: negative, positive and claim rights
-- PHI 2680 3-3 Hobbes: the social contract and the sovereign
 - PHI 2680 3-6 Care ethics: relationships, dependence and who gets looked after
 - PHI 2680 4-3 Gramsci: "AI is inevitable" and who benefits
 - PHI 2680 4-4 Latour: trace the network, not just the person
 - PHI 2680 4-6 Lanier and Weyl: "AI" as ideology and data dignity
 - PHI 2680 4-7 Ortega y Gasset: you are you and your circumstances
-- PHI 2680 5-1 Bias and discrimination: the Colosseum and the Octagon
-- PHI 2680 5-2 Privacy and autonomy: what you collect and what you steer
 - PHI 2680 5-3 Transparency and explainability: can you say why?
 - PHI 2680 5-5 The singularity and transhumanism: hype, risk and judgment
 - PHI 2680 5-6 A guilty mind: intent, companies and AI
 - PHI 2680 6-2 Rights-based versus risk-based: two ways to judge an AI system
 - PHI 2680 6-3 Chatbot risks: the NIST Generative AI Profile
-- PHI 2680 7-1 Face and voice consent
 - PHI 2680 7-2 Client data: handling, least privilege and separation
 - PHI 2680 7-3 Honest delivery: limits, disclosure and when to say no
 - PHI 2680 8-1 Capstone, part 1: plan the Responsible-AI checklist
 - PHI 2680 8-2 Capstone, part 2: test it on a case and hand it over
 - GEB 1432 1-1 Industry 4.0 and the enhanced workforce
-- GEB 1432 2-3 Decisions: big data, the 4 Vs and the balanced approach
 - GEB 1432 3-1 Business ethics and the triple bottom line
-- GEB 1432 3-3 Responsible use: deepfakes, IP, hidden costs and governments
 - GEB 1432 4-1 HR: the six functions and where AI helps
 - GEB 1432 4-3 Hiring from the other side: ATS and your resume
 - GEB 1432 5-1 Operations: manufacturing, supply chain and quality
 - GEB 1432 5-2 AI in operations: advantages, risks and governments
 - GEB 1432 5-4 The financial industry: sectors, AI uses and regulators
 - GEB 1432 6-2 Review, Verify, Refine, Repeat: the three-part write-up
-- GEB 1432 7-2 RAG: answering from your own documents
 - GEB 1432 7-3 Cost of Being Wrong and who signs off
 - GEB 1432 8-1 The client discovery template: problem, data, metric, ROI
 - GEB 1432 8-2 Case file: David Banegas art gallery
@@ -65,7 +55,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 
-## Video found, no verified start time yet (64)
+## Video found, no verified start time yet (74)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - COP 1047C 7-4 Calling an AI model and checking its answers (Evaluate prompts in the Anthropic Console, Anthropic)
 - Placement test prep 1-1 Fractions, decimals and negatives (Negative Numbers, The Organic Chemistry Tutor)
@@ -99,28 +89,37 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - ENC 1101 2-1 Pick and Plan (Drafting a Research Question, York University Writing Centre on YouTube)
 - ENC 1101 2-2 Claim, Evidence, So What (How to Write a STRONG Thesis Statement, Scribbr)
 - ENC 1101 2-3 Open, Close, Connect (Writing Essay Introductions, Writing Center video)
-- ENC 1101 2-4 Shapes of an Essay (Organizing Your Argument, York University Writing Centre on YouTube)
+- ENC 1101 2-4 Shapes of an Essay (Outlines, UNC Writing Center)
 - ENC 1101 3-1 Source Detective (How to Use the CRAAP Test, Hodges University Library)
 - ENC 1101 3-2 Notes and Quote Sandwich (Making a Quotation Sandwich, Bethel University Writing Center)
+- ENC 1101 3-3 Summary Sprint (Writing with Sources: Quoting, Paraphrasing and Summarizing, University Writing Center)
 - ENC 1101 3-4 MLA + Annotated Bib (MLA Works Cited: References and Formatting, Scribbr)
 - ENC 1101 4-1 Sentence Surgery (How to Avoid Run-on Sentences, The Writing Center)
 - ENC 1101 4-2 Sentence Surgery 2 (Parallel Structure, Writing Beginner)
 - ENC 1101 4-3 Punctuation and Word Choice (How to use a semicolon - Emma Bryce, TED-Ed)
 - ENC 1101 4-4 Revise, Edit, Peer-Review (Revising, Editing & Proofreading, Writing Center)
+- ENC 1101 5-2 Active voice (Grammar: Active and Passive Voice, Purdue OWL)
+- ENC 1101 5-3 Clear, short sentences (Sentence Clarity, Purdue OWL)
 - ENC 1101 6-6 Writing with AI, honestly (Academic Integrity 3: AI and Academic Integrity, Yale Poorvu Center)
 - PHI 2680 1-1 Argument or assertion? Valid or sound? (Critical Thinking: Fundamentals, Validity, Wireless Philosophy)
 - PHI 2680 2-3 Aristotle: virtue, habit and the sweet spot (PHILOSOPHY - The Good Life: Aristotle, Wireless Philosophy)
+- PHI 2680 3-3 Hobbes: the social contract and the sovereign (Contractarianism: Crash Course Philosophy #37, CrashCourse)
 - PHI 2680 3-4 Accountability and responsibility: who owns the harm? (PHILOSOPHY - Ethics: The Problem of Moral Luck, Wireless Philosophy)
 - PHI 2680 4-1 Han: when everything is smooth, what do you lose? (Byung-Chul Han, The Burnout Society (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-2 Beauvoir: keep your goals yours (Beauvoir: ambiguity and existential ethics (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-5 Foucault: power, surveillance and "who is to blame?" (Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt), Columbia Center for Contemporary Critical Thought)
+- PHI 2680 5-1 Bias and discrimination: the Colosseum and the Octagon (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
+- PHI 2680 5-2 Privacy and autonomy: what you collect and what you steer (Security vs. Privacy, IBM Technology)
 - PHI 2680 5-4 Moral status: can an AI matter morally? (PHILOSOPHY - Ethics: Moral Status, Wireless Philosophy)
 - PHI 2680 6-1 NIST AI Risk Management Framework: Govern, Map, Measure, Manage (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
+- PHI 2680 7-1 Face and voice consent (Unmask The DeepFake: Defending Against Generative AI Attacks, IBM Technology)
 - GEB 1432 1-2 What AI is: stages and branches (Understanding AI, ML, and generative AI, Google Cloud)
 - GEB 1432 1-4 Agentic AI and why businesses use AI (Generative vs Agentic AI: Shaping the Future of AI, IBM Technology)
 - GEB 1432 2-1 Managers and the four functions (POLC) (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
 - GEB 1432 2-2 Strategy: Porter and the AI-ready culture (The Five Competitive Forces That Shape Strategy, Harvard Business Review on YouTube)
+- GEB 1432 2-3 Decisions: big data, the 4 Vs and the balanced approach (Big Data Explained, IBM Technology)
 - GEB 1432 3-2 Bias: how AI picks it up and how to prevent it (Unraveling AI Bias: Principles & Practices, IBM Technology)
+- GEB 1432 3-3 Responsible use: deepfakes, IP, hidden costs and governments (Unmask The DeepFake: Defending Against Generative AI Attacks, IBM Technology)
 - GEB 1432 3-4 NIST AI Risk Management Framework: Govern, Map, Measure, Manage (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
 - GEB 1432 4-2 AI in HR: advantages, risks and what governments do (Algorithmic Bias in AI: What It Is and How to Fix It, IBM Technology)
 - GEB 1432 4-4 Marketing: big data, the 4Ps and personalization (Leveraging AI for Marketing, HBS Online on YouTube)
@@ -130,5 +129,6 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - GEB 1432 6-3 Predictive vs generative AI, hallucinations and tokens (Predictive vs Generative AI: How They Work and When to Use Each, IBM Technology)
 - GEB 1432 6-4 Westerman's Law and the Zero Value Axiom (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
 - GEB 1432 7-1 Three-tier design: LLM, rules and a human (Building more effective AI agents, Anthropic on YouTube)
+- GEB 1432 7-2 RAG: answering from your own documents (What is Retrieval-Augmented Generation (RAG)?, IBM Technology)
 - GEB 1432 7-5 Small t change and Kotter's 8 steps (Kotter's 8 Steps for Leading Change, Kotter on YouTube)
 

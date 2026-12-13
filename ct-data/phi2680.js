@@ -2070,7 +2070,12 @@ window.CT = {
       "u": "https://philosophybites.com/podcast/quentin-skinner-on-hobbes-on-the-state/",
       "by": "Philosophy Bites",
       "tag": "Free",
-      "s": "A leading historian on how Hobbes saw the state."
+      "s": "A leading historian on how Hobbes saw the state.",
+      "yt": {
+       "id": "2Co6pNvd9mc",
+       "t": "Contractarianism: Crash Course Philosophy #37",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "eth.3-3"
     },
@@ -4022,7 +4027,12 @@ window.CT = {
       "u": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
       "by": "NIST",
       "tag": "Free",
-      "s": "Names three kinds of bias: systemic, statistical and human. Long; start with the summary."
+      "s": "Names three kinds of bias: systemic, statistical and human. Long; start with the summary.",
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "eth.5-1"
     },
@@ -4169,7 +4179,12 @@ window.CT = {
       "u": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
       "by": "U.S. Federal Trade Commission",
       "tag": "Free",
-      "s": "Five plain principles: take stock, scale down, lock it, pitch it, plan ahead."
+      "s": "Five plain principles: take stock, scale down, lock it, pitch it, plan ahead.",
+      "yt": {
+       "id": "x3rg8bttldg",
+       "t": "Security vs. Privacy",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.5-2"
     },
@@ -5634,7 +5649,12 @@ window.CT = {
       "u": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0540/Sections/0540.08.html",
       "by": "Florida Legislature",
       "tag": "Free",
-      "s": "Short statute. Needs express consent for commercial use of a likeness. Not legal advice."
+      "s": "Short statute. Needs express consent for commercial use of a likeness. Not legal advice.",
+      "yt": {
+       "id": "cVvJgdm19Ak",
+       "t": "Unmask The DeepFake: Defending Against Generative AI Attacks",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.7-1"
     },

@@ -1869,7 +1869,12 @@ window.CT = {
       "u": "https://pair.withgoogle.com/chapter/user-needs/",
       "by": "Google PAIR",
       "tag": "Free",
-      "s": "Google's People + AI guidebook on deciding what AI should do and what people should keep. Read the part about automation versus augmentation."
+      "s": "Google's People + AI guidebook on deciding what AI should do and what people should keep. Read the part about automation versus augmentation.",
+      "yt": {
+       "id": "HRfR4dJoKDc",
+       "t": "Big Data Explained",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.2-3"
     }
@@ -2679,7 +2684,12 @@ window.CT = {
       "u": "https://hai.stanford.edu/ai-index",
       "by": "Stanford Institute for Human-Centered AI",
       "tag": "Free",
-      "s": "The Stanford AI Index tracks yearly data on AI incidents, regulation and energy use. Use its Responsible AI section as your updated source."
+      "s": "The Stanford AI Index tracks yearly data on AI incidents, regulation and energy use. Use its Responsible AI section as your updated source.",
+      "yt": {
+       "id": "cVvJgdm19Ak",
+       "t": "Unmask The DeepFake: Defending Against Generative AI Attacks",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.3-3"
     },
@@ -6588,7 +6598,12 @@ window.CT = {
       "u": "https://www.anthropic.com/research/building-effective-agents",
       "by": "Anthropic (Erik Schluntz and Barry Zhang)",
       "tag": "Free",
-      "s": "Anthropic's post describes the \"augmented LLM\": a model with retrieval, tools and memory. Read that section for how retrieval fits in. (Not a RAG tutorial; I did not verify one.)"
+      "s": "Anthropic's post describes the \"augmented LLM\": a model with retrieval, tools and memory. Read that section for how retrieval fits in. (Not a RAG tutorial; I did not verify one.)",
+      "yt": {
+       "id": "T-D1OfcDW1M",
+       "t": "What is Retrieval-Augmented Generation (RAG)?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.7-2"
     },
