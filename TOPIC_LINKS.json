@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,1168 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2300c.1_1": {
+   "title": "What NLP is, and where it's used",
+   "recap": {
+    "p": "Classification puts a text in a bucket (spam or not spam, which department). Sentiment analysis is a kind of classification that scores how positive or negative the text is. Named entity recognition pulls out names, places, dates and amounts. Search and retrieval finds the right document for a question. Translation and summarization turn text into other text. Question answering and chat produce replies. Computers do math on numbers, not words. Almost every NLP system follows the same path: text, then cleaning, then numbers, then a model, then an output. Later lessons fill in each step. Today's goal is just to name the task correctly.",
+    "ex": "A client says: 'Tell me which customer emails are angry so we can answer those first.' Name the NLP task. Task: sentiment analysis (a type of classification). Measure it by checking its labels against emails a person has already labeled."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 1: Introduction (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_2": {
+   "title": "Cleaning and tokenizing text",
+   "recap": {
+    "p": "Common cleaning steps: make everything lowercase, remove extra spaces, and decide what to do with punctuation, numbers, emoji and web addresses. There is no single right answer. Removing punctuation helps a topic classifier but can hurt a sentiment tool, because '!!!' carries feeling. Tokenizing means splitting text into tokens. The simplest way in Python is text.split(), which cuts on spaces. It leaves punctuation stuck to words ('food!' stays one token), so real projects use a tokenizer from a library or a regular expression.",
+    "ex": "Turn 'Great Food, Great Vibe!' into clean lowercase tokens. Four tokens: great, food, great, vibe."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 2: Words and Tokens (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/2.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_3": {
+   "title": "Bag-of-words",
+   "recap": {
+    "p": "First build the vocabulary: the list of every different word across all your documents. Then each document becomes a vector (a list of numbers) with one slot per vocabulary word. Each slot holds how many times that word appears. Order is gone, so 'dog bites man' and 'man bites dog' look identical. Meaning that depends on order, like 'not good', is easy to miss. But for sorting by topic, BOW is fast, easy to explain, and a strong baseline you should try first.",
+    "ex": "Build BOW vectors for two documents: A = 'great food great vibe', B = 'slow food'. A = [2,1,1,0], B = [0,1,0,1]."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 6: Learning to Classify Text",
+     "link": "https://www.nltk.org/book/ch06.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.1_4": {
+   "title": "TF-IDF weighting and vectors",
+   "recap": {
+    "p": "TF (term frequency): how often the word appears in this document. A simple version is count divided by document length. High score: the word shows up a lot here and is unusual elsewhere, so it describes this document. Low score: common everywhere. Libraries use slightly different formulas (extra smoothing), so exact numbers differ between tools, but the idea is the same.",
+    "ex": "There are 100 support documents. 'refund' appears in 10 of them. In one document of 60 words, 'refund' appears 3 times. Find its TF-IDF (use log10). TF-IDF = 0.05."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_5": {
+   "title": "The NLTK workflow",
+   "recap": {
+    "p": "Install the library once (pip install nltk). Then in Python: import what you need, download any data packages it asks for (tokenizer models, word lists), then call the function. NLTK keeps its data separate from the code, so the first run often says a resource is missing. The error message tells you the exact download line to run. Tokenizers, stop word lists, stemmers and lemmatizers, part-of-speech taggers, example text collections called corpora, and tools to build simple classifiers. Later lessons use these one by one.",
+    "ex": "Tokenize \"Don't panic.\" with NLTK and say why the result isn't a plain split. NLTK handled punctuation and the contraction. split() would give [\"Don't\", 'panic.']."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_1": {
+   "title": "Distance measures",
+   "recap": {
+    "p": "Manhattan distance adds up the absolute differences in each slot, like walking along city blocks. Euclidean distance is the straight-line distance: square each difference, add them, take the square root. Distance is affected by document length. If you paste the same email twice, every count doubles, and the distance to the original gets big even though the content is identical. The next lesson shows a measure that fixes this.",
+    "ex": "Find the Manhattan and Euclidean distance between a = (2,1,0) and b = (0,1,2). Manhattan = 4, Euclidean = about 2.83."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_2": {
+   "title": "Cosine similarity",
+   "recap": {
+    "p": "cosine similarity = (a · b) / (|a| × |b|). The dot product a · b multiplies matching slots and adds them. The length |a| is the square root of the sum of squared slots. For word counts (which are never negative), the result runs from 0 (nothing in common) to 1 (same direction). Doubling every count doesn't change it, which fixes the length problem from the last lesson.",
+    "ex": "Compare a = (1,2) and b = (2,4). Cosine similarity = 1. Same direction, different length."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lesson page",
+     "title": "Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_3": {
+   "title": "NLP datasets and sources",
+   "recap": {
+    "p": "Labeled data has the answer attached (each review marked positive or negative). Unlabeled data is raw text. A corpus is a body of text; plural corpora. Labeled data is slower and costlier to create, so you often hand-label a small set and use it to test. Teaching collections that ship with NLTK, good for learning.",
+    "ex": "A client gives you 1,000 labeled reviews. Split them 80% train, 10% validation, 10% test. 800 / 100 / 100."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 2: Accessing Text Corpora and Lexical Resources",
+     "link": "https://www.nltk.org/book/ch02.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_4": {
+   "title": "The NLP data pipeline",
+   "recap": {
+    "p": "Collect text and labels. Leakage is when information from the test set sneaks into training, making your score look better than reality. A classic cause: building the vocabulary or IDF values from all the data before splitting. Always split first, then fit on the training set only.",
+    "ex": "Design the pipeline for routing support tickets to 'billing' or 'shipping'. One saved pipeline: clean, tokenize, vectorize, classify."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_1": {
+   "title": "Text classifiers",
+   "recap": {
+    "p": "Naive Bayes uses word counts and probability: for each class it asks how likely these words are, then picks the likeliest class. It's fast and works with little data. Logistic regression learns a weight for each feature (word) and combines them into a probability. Both are strong baselines on BOW or TF-IDF features. Accuracy alone can mislead: if 95% of emails are not spam, a model that says 'not spam' every time is 95% accurate and useless. Use precision (of the ones the model flagged, how many were truly positive) and recall (of all the true positives, how many it found). F1 is a single score that combines both.",
+    "ex": "100 emails, 20 are truly spam. The model flags 25, of which 15 are truly spam. Find precision and recall. Precision 0.60, recall 0.75."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 4: Logistic Regression and Text Classification (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_2": {
+   "title": "Sentiment analysis",
+   "recap": {
+    "p": "A lexicon is a word list where each word has a score: good +1, great +2, bad −1, awful −2. Add up the scores in the text. It needs no training data and is easy to explain, but it misses context. Negation: 'not good' contains 'good'.",
+    "ex": "Lexicon: good = +1, bad = −1, awful = −2. Score 'good food but awful service and bad parking'. Score −2: negative."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 4: Logistic Regression and Text Classification (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 6: Naive Bayes",
+     "link": "https://cs50.harvard.edu/ai/notes/6/#naive-bayes",
+     "section": "naive-bayes",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_3": {
+   "title": "n-gram language models",
+   "recap": {
+    "p": "A bigram is a pair of neighboring words. A bigram model says: the probability of a word depends only on the one word before it. P(next | previous) = count(previous next) / count(previous). A trigram uses two previous words, and so on (n-gram). Easy to build and explain. But long contexts need huge tables, and any word pair never seen in training gets probability 0 unless you add smoothing. Neural models later solve both problems.",
+    "ex": "From 'i like tea i like coffee i like tea', find P(tea | like). P(tea | like) = 2/3, about 0.67."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 3: N-gram Language Models (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_4": {
+   "title": "Named entity recognition",
+   "recap": {
+    "p": "Common types: PER (person), ORG (organization), LOC (location), DATE, MONEY. The exact set depends on the tool and the client. To mark where an entity starts and continues, each token gets a tag: B- (begins), I- (inside), O (outside any entity).",
+    "ex": "Tag 'Ana works at Zeta Labs in Tampa'. Ana/B-PER works/O at/O Zeta/B-ORG Labs/I-ORG in/O Tampa/B-LOC"
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 7: Extracting Information from Text",
+     "link": "https://www.nltk.org/book/ch07.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_5": {
+   "title": "Language detection, transliteration, translation",
+   "recap": {
+    "p": "Which language is this? A simple method: look at character n-grams (short letter sequences). Each language has its own common sequences ('th' and 'ing' in English, 'ção' in Portuguese). Short texts are hard: 'No' is both English and Spanish. Writing the sounds of one script in another script, without changing the language or meaning. Example: 'Привет' → 'Privet'. Useful for names and search.",
+    "ex": "Which job is each? (a) 'Hola' → 'Hello'. (b) 'Привет' → 'Privet'. (c) Decide a message is Portuguese. (a) translation, (b) transliteration, (c) detection."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 13: Machine Translation (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_1": {
+   "title": "Neural nets recap",
+   "recap": {
+    "p": "A neuron multiplies each input by a weight, adds them up with a bias, then applies an activation function. ReLU is the simplest: negative becomes 0, positive stays. Layers of neurons feed each other. A loss number measures how wrong the output is. Gradient descent nudges every weight a little in the direction that lowers the loss, over many examples. Backpropagation is the method that works out those nudges efficiently.",
+    "ex": "Compute one neuron: x = (1, 2), w = (0.5, -1), b = 0.5, ReLU activation. Output 0."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 6: Neural Networks (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/6.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_2": {
+   "title": "Word embeddings",
+   "recap": {
+    "p": "Words that appear in similar company mean similar things ('You shall know a word by the company it keeps' is the famous slogan). A model reads lots of text and adjusts each word's vector so words in similar contexts end up near each other. Classic embeddings (word2vec, GloVe) give each word one vector, so 'bank' has the same vector in every sentence. Transformers produce contextual embeddings: the vector for 'bank' changes with the sentence around it. You'll see this in Unit 5.",
+    "ex": "With the toy vectors above, which word is closer to 'cat' by cosine similarity: dog or car? dog."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_3": {
+   "title": "RNNs and sequence models",
+   "recap": {
+    "p": "At each step the RNN combines the new token with the previous hidden state to make a new hidden state. The same weights are used every step. Next-word prediction, tagging each token (like NER), classifying a sentence from its final hidden state. It reads left to right, so it has to be run in order: slow to train compared with transformers, which read all tokens at once.",
+    "ex": "Toy RNN: h(t) = 0.5 × h(t−1) + x(t), h(0) = 0. Inputs 1, 2, 3. h = 1, 2.5, 4.25."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 14: RNNs and LSTMs (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_4": {
+   "title": "LSTMs",
+   "recap": {
+    "p": "Forget gate: how much of the old notebook to keep (0 = erase, 1 = keep). New cell state = forget × old cell + input × new candidate. Because the old cell can pass through mostly unchanged when the forget gate is near 1, information survives many steps.",
+    "ex": "f = 0.5, old cell = 8, input gate = 1, candidate = 2. Find the new cell state. New cell state = 6."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 14: RNNs and LSTMs (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_5": {
+   "title": "The vanishing gradient problem",
+   "recap": {
+    "p": "A gradient tells a weight how to change. Going back 10 steps with a factor of 0.5 each time gives 0.5 multiplied by itself 10 times, about 0.001. Early words barely affect learning. The opposite, factors above 1, makes the signal blow up: exploding gradients. LSTM gates give the signal a path that doesn't shrink.",
+    "ex": "A gradient passes backward through 3 steps, shrinking by 0.1 each step. How big is it at the start? 0.001: almost nothing reaches the early steps."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), makemore Part 3: Activations & Gradients, BatchNorm",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.4_6": {
+   "title": "A character-level model from scratch",
+   "recap": {
+    "p": "Take a list of names. Mark the start and end with a dot '.'. Walking along '.emma.' gives pairs: .e, em, mm, ma, a. . Count every pair across all names into a table: rows = current character, columns = next character. Divide each row by its total so it sums to 1. P(next = 'm' | current = 'e') = count(em) / count of e-followed-by-anything. To sample, start at '.', pick the next character with those probabilities, repeat until you pick '.' again. The output looks name-like but isn't a real name.",
+    "ex": "From ['emma','eva'] find P(m | e) and P(v | e). P(m|e) = 0.5, P(v|e) = 0.5."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), makemore: the spelled-out intro to language modeling",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.5_1": {
+   "title": "Attention in plain words",
+   "recap": {
+    "p": "Attention gives each word a weight (how much to look at it, all weights add up to 1) and then mixes the words' information using those weights. Big weight, big influence. An RNN passes information along a chain, so far-away words get weakened. Attention connects any word to any other directly in one step, and all words can be processed at the same time on modern hardware.",
+    "ex": "Attention weights over three words are (0.5, 0.3, 0.2) and their values are (10, 20, 30). What does the output become? Output = 17."
+   },
+   "options": [
+    {
+     "src": "Jay Alammar",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Illustrated Transformer (Jay Alammar)",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6: Attention and transformers",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=2918s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 2918
+     },
+     "timestamp": "48:38",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_2": {
+   "title": "Self-attention step by step",
+   "recap": {
+    "p": "Turn each word's vector into a query, key and value using three learned weight matrices. Softmax raises e to each score and divides by the total, so bigger scores get bigger shares and everything sums to 1. Two equal scores give 0.5 and 0.5.",
+    "ex": "A word's query is (1,0). Two keys: k1 = (1,0), k2 = (0,1). Key size is 2. Find the attention weights. Weights (0.67, 0.33): the word looks mostly at word 1."
+   },
+   "options": [
+    {
+     "src": "Jay Alammar",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Illustrated Transformer (Jay Alammar)",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_3": {
+   "title": "The transformer block",
+   "recap": {
+    "p": "Self-attention: tokens look at each other. Attention alone doesn't know word order, so models add positional information to each token's vector. Without it, 'dog bites man' and 'man bites dog' would look the same.",
+    "ex": "A sentence has 10 tokens and the model width is 512. What shape goes in and out of one block? 10 × 512 in, 10 × 512 out."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: How do Transformers work?",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 27,
+     "title": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "yt": {
+      "id": "wjZofJX0v4M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_4": {
+   "title": "Tokenizers and BPE",
+   "recap": {
+    "p": "Start with single characters. Count every adjacent pair. Merge the most frequent pair into one new token. Repeat until the list reaches a chosen size. Common words become one token; rare words split into pieces. Costs and context limits are counted in tokens, not words.",
+    "ex": "Start from the characters in 'ababab'. Do one BPE merge and count the tokens. 3 tokens."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), Let's build the GPT Tokenizer",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_5": {
+   "title": "BERT and encoders",
+   "recap": {
+    "p": "BERT is trained by hiding some of the words with a [MASK] token and asking it to guess them. To guess well it must use context from both sides. A special start token [CLS] gets a vector that summarizes the sentence; a classifier on top reads it. For per-token tasks (like NER) you read each token's vector. You start from a model pretrained by someone else and fine-tune it on a small labeled dataset.",
+    "ex": "Pick the model type for 'tag each token as person, place or other'. An encoder (BERT-style) model."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 9: Masked Language Models (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/9.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_6": {
+   "title": "GPT and decoders",
+   "recap": {
+    "p": "Given the tokens so far, the model outputs a probability for every token in its list. Pick one, add it to the text, repeat. All of the model's writing is this loop. Temperature rescales those probabilities. Low temperature makes the likeliest token win almost every time (predictable, repetitive). High temperature spreads probability out (varied, riskier). Other settings like top-k or top-p limit which tokens may be picked.",
+    "ex": "In a decoder with a causal mask, how many tokens can token 3 look at? 3 tokens."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 7: Transformers and Pretraining (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": 60,
+     "title": "Intro to Large Language Models (1 hr talk)",
+     "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+     "yt": {
+      "id": "zjkBMFhNj_g",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_7": {
+   "title": "Pretrained models compared",
+   "recap": {
+    "p": "BERT: encoder, masked-word training. The reference point. Ask three questions: does the task label text (encoder), write text (decoder), or transform text into other text (encoder-decoder)? How fast and cheap must it be? How much labeled data do you have? Then test two or three candidates on the client's own examples.",
+    "ex": "A client needs to compress long support threads into three-sentence summaries. Which family fits? BART-style or a prompted decoder model; compare on real data."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: Transformer Architectures",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/6",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_1": {
+   "title": "Zero-shot, one-shot and few-shot prompting",
+   "recap": {
+    "p": "Zero-shot: describe the task only. One-shot: add one worked example. Few-shot: add several. Examples show the format and the boundary cases better than a description can. Put the instruction first and the output format clearly (for example, 'answer with one word').",
+    "ex": "Turn the ticket-sorting job into a few-shot prompt. A prompt with task line, examples, and the new ticket last."
+   },
+   "options": [
+    {
+     "src": "Stanford University",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford CS224N: NLP with Deep Learning (course schedule)",
+     "link": "https://web.stanford.edu/class/cs224n/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Providing examples",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_2": {
+   "title": "Embeddings and semantic search",
+   "recap": {
+    "p": "Embed every document once (and store the vectors). It finds synonyms and paraphrases. But it can miss exact items like product codes or names, which keyword methods catch, so many systems combine both (lesson 30). The quality depends on the embedding model, so test it on the client's own questions.",
+    "ex": "Rank three documents for query (1,0,1) using the toy cosines above. refund policy, then shipping, then hours."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 11: Information Retrieval and RAG (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_3": {
+   "title": "RAG: chunking, retrieval, BM25 vs vectors",
+   "recap": {
+    "p": "Chunk: split documents into passages (for example 300 to 500 words, sometimes with overlap). BM25 is a keyword-scoring method that rewards rare matching words (a relative of TF-IDF). It's great for exact terms. Vector search finds paraphrases. Combining both is common (hybrid search).",
+    "ex": "Count chunks for a 2,000-word document with chunk size 500 and no overlap. 4 chunks (no overlap), 5 chunks (overlap 100)."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing retrieval augmented generation",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Claude Academy: Building with the Claude API",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.6_4": {
+   "title": "Fine-tuning ideas and LoRA",
+   "recap": {
+    "p": "Full fine-tuning updates every weight, which needs lots of memory and storage per copy. LoRA (low-rank adaptation) freezes the original weights and trains two small matrices per layer whose product is added to the original. Far fewer numbers are trained. Format, tone and fixed style: try prompting and examples first.",
+    "ex": "How many numbers does LoRA train for a 1,000 × 1,000 matrix at rank 8? 16,000 numbers."
+   },
+   "options": [
+    {
+     "src": "Stanford University",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford CME295: Transformers & LLMs (syllabus)",
+     "link": "https://cme295.stanford.edu/syllabus/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.6_5": {
+   "title": "Evaluating LLM output",
+   "recap": {
+    "p": "Collect 20 to 50 real questions with known good answers, covering easy ones, hard ones, and ones the documents can't answer (the system should say 'I don't know'). Keep them fixed so you can compare versions. Exact checks: right label, right number, right source cited.",
+    "ex": "A system answers 17 of 20 test questions correctly. Another try: success chance 0.5 per attempt, 2 attempts. Compute both. 85% accuracy; pass@2 = 0.75."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.7_1": {
+   "title": "Chatbot types and a cosine-similarity chatbot",
+   "recap": {
+    "p": "Rule-based: if the message matches a pattern, give a fixed reply. Predictable, narrow. Store each FAQ question as a vector. When a message arrives, clean it, vectorize it the same way, compute cosine similarity against every FAQ question, and return the answer for the highest score. Add a threshold: if the best score is too low, say 'I'm not sure' and hand off to a person.",
+    "ex": "User asks 'what is your policy for refund'. After removing common words the message is 'policy refund'. Which FAQ wins? Answer with the 'refund policy' entry."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 11: Information Retrieval and RAG (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.7_2": {
+   "title": "Deploying a chatbot",
+   "recap": {
+    "p": "Wrap the logic in one function: message in, reply out. Do the math in tokens first, then multiply by the price on the provider's own pricing page the day you quote. Prices change, so never hard-code one in a plan.",
+    "ex": "Estimate monthly tokens: 500 chats a day, 600 tokens per chat, 30 days. 9,000,000 tokens per month before price."
+   },
+   "options": [
+    {
+     "src": "Gradio",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Gradio: Quickstart",
+     "link": "https://gradio.app/guides/quickstart",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making a request",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.7_3": {
+   "title": "Ethics: bias, privacy and hallucination",
+   "recap": {
+    "p": "If the training text treats groups differently, the model can too. Check results across groups on your test set, not only the overall score. Hugging Face's course page on bias and limitations shows examples with real models. Client data may contain names, health, money and other private details. Collect only what you need, remove or mask the rest, keep it out of logs and prompts you don't control, and follow the client's rules and the law that applies to them.",
+    "ex": "A bot tells a customer, 'Our refund window is 90 days.' The policy says 30. Name the problem and a fix. Hallucination; fix with retrieval, citation and a regression test."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: Bias and limitations",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/9",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.8_1": {
+   "title": "Plan the client-document search assistant",
+   "recap": {
+    "p": "Who asks and what they ask (write 10 real example questions). Estimate chunks: total words ÷ chunk size. 40 PDFs averaging 5,000 words is 200,000 words; at 500 words per chunk that's 400 chunks. Small enough to build fast and test by hand.",
+    "ex": "A client has 40 PDFs averaging 5,000 words. Chunk size 500, no overlap. How many chunks? About 400 chunks."
+   },
+   "options": [
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.8_2": {
+   "title": "Build retrieval and answers with citations",
+   "recap": {
+    "p": "Load text from the documents and keep each chunk's source name and page. Write the code in small steps and print what each step returns. Read the retrieved chunks before you read the answer: if the right chunk isn't retrieved, no prompt will fix it.",
+    "ex": "The model's answer says 'Prints ship in 5 days [2].' What do you check? Citations are claims you verify, not proof."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Claude Academy: Building with the Claude API",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.8_3": {
+   "title": "Evaluate it with a test set and write the report",
+   "recap": {
+    "p": "Retrieval hit rate: how often the right source was in the top 3. The goal and the 'done means' from lesson 36.",
+    "ex": "On 30 test questions, the right source was in the top 3 for 24. Find the retrieval hit rate. Retrieval hit rate 80%."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
     }
    ]
   }

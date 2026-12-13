@@ -182,13 +182,14 @@ window.JW_CONFIG = {
     { id: 'cai2300c', name: "Natural Language Processing", code: 'CAI 2300C', semester: 'fa27', color: '#B48CFF', status: 'active', engine: 'ct',
       trainer: 'cai2300c.html',
       units: [
-        { id: "found", name: "Unit 1 \u00b7 NLP Foundations" },
-        { id: "prep", name: "Unit 2 \u00b7 Text Preprocessing" },
-        { id: "vectors", name: "Unit 3 \u00b7 Word Vectors & Similarity" },
-        { id: "data", name: "Unit 4 \u00b7 NLP Data & Visualization" },
-        { id: "models", name: "Unit 5 \u00b7 NLP Models" },
-        { id: "llm", name: "Unit 6 \u00b7 Transformers, BERT & GPT" },
-        { id: "deploy", name: "Unit 7 \u00b7 Chatbots & Deployment" }
+        { id: "text", name: "Unit 1 \u00b7 Text basics" },
+        { id: "sim", name: "Unit 2 \u00b7 Similarity and data" },
+        { id: "classic", name: "Unit 3 \u00b7 Classic models" },
+        { id: "neural", name: "Unit 4 \u00b7 Neural language" },
+        { id: "xformer", name: "Unit 5 \u00b7 Transformers" },
+        { id: "llm", name: "Unit 6 \u00b7 Using LLMs" },
+        { id: "chat", name: "Unit 7 \u00b7 Chatbots and ethics" },
+        { id: "cap", name: "Unit 8 \u00b7 Capstone" }
       ] },
     { id: 'cai2840c', name: "Computer Vision", code: 'CAI 2840C', semester: 'fa27', color: '#2FE6C8', status: 'active', engine: 'ct',
       trainer: 'cai2840c.html',
