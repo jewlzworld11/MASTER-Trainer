@@ -1001,9 +1001,10 @@ window.CT = {
       "s": "Bentham in the first half, then Mill in the second half. Free to watch.",
       "yt": {
        "id": "0O2Rq4HJBxw",
-       "t": "Justice, Episode 2: Putting a Price Tag on Life",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 82,
+       "end": 2886,
+       "t": "Justice: What's The Right Thing To Do? Episode 02: Putting a Price Tag on Life",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.2-1"
@@ -1158,9 +1159,9 @@ window.CT = {
       "s": "Sandel introduces Kant and why he rejects utilitarianism.",
       "yt": {
        "id": "8rv-4aUbZxQ",
-       "t": "Justice, Episode 6: Mind Your Motive",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 544,
+       "t": "Justice: What's The Right Thing To Do? Episode 06: Mind Your Motive",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.2-2"
@@ -1913,9 +1914,10 @@ window.CT = {
       "s": "Sandel on Locke and the idea of owning what you mix your labor with.",
       "yt": {
        "id": "MGyygiXMzRk",
-       "t": "Justice, Episode 4: This Land Is My Land",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 151,
+       "end": 2044,
+       "t": "Justice: What's The Right Thing To Do? Episode 04: This Land Is My Land",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.3-2"
@@ -2370,9 +2372,10 @@ window.CT = {
       "s": "Sandel on Rawls and the veil of ignorance.",
       "yt": {
        "id": "VcL66zx_6No",
-       "t": "Justice, Episode 8: What's a Fair Start?",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 96,
+       "end": 1512,
+       "t": "Justice: What's The Right Thing To Do? Episode 08: What's a Fair Start?",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.3-5"

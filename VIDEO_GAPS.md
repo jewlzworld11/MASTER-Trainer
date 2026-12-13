@@ -65,7 +65,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 
-## Video found, no verified start time yet (70)
+## Video found, no verified start time yet (64)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - COP 1047C 7-4 Calling an AI model and checking its answers (Evaluate prompts in the Anthropic Console, Anthropic)
 - Placement test prep 1-1 Fractions, decimals and negatives (Negative Numbers, The Organic Chemistry Tutor)
@@ -109,19 +109,14 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - ENC 1101 4-4 Revise, Edit, Peer-Review (Revising, Editing & Proofreading, Writing Center)
 - ENC 1101 6-6 Writing with AI, honestly (Academic Integrity 3: AI and Academic Integrity, Yale Poorvu Center)
 - PHI 2680 1-1 Argument or assertion? Valid or sound? (Critical Thinking: Fundamentals, Validity, Wireless Philosophy)
-- PHI 2680 2-1 Utilitarianism: Bentham and Mill (Justice, Episode 2: Putting a Price Tag on Life, Harvard University (Michael Sandel))
-- PHI 2680 2-2 Kant: duty, universal rules and treating people as ends (Justice, Episode 6: Mind Your Motive, Harvard University (Michael Sandel))
 - PHI 2680 2-3 Aristotle: virtue, habit and the sweet spot (PHILOSOPHY - The Good Life: Aristotle, Wireless Philosophy)
-- PHI 2680 3-2 Locke: consent, property and who owns your data (Justice, Episode 4: This Land Is My Land, Harvard University (Michael Sandel))
 - PHI 2680 3-4 Accountability and responsibility: who owns the harm? (PHILOSOPHY - Ethics: The Problem of Moral Luck, Wireless Philosophy)
-- PHI 2680 3-5 Rawls: the veil of ignorance and fair AI (Justice, Episode 8: What's a Fair Start?, Harvard University (Michael Sandel))
 - PHI 2680 4-1 Han: when everything is smooth, what do you lose? (Byung-Chul Han, The Burnout Society (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-2 Beauvoir: keep your goals yours (Beauvoir: ambiguity and existential ethics (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-5 Foucault: power, surveillance and "who is to blame?" (Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt), Columbia Center for Contemporary Critical Thought)
 - PHI 2680 5-4 Moral status: can an AI matter morally? (PHILOSOPHY - Ethics: Moral Status, Wireless Philosophy)
 - PHI 2680 6-1 NIST AI Risk Management Framework: Govern, Map, Measure, Manage (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
 - GEB 1432 1-2 What AI is: stages and branches (Understanding AI, ML, and generative AI, Google Cloud)
-- GEB 1432 1-3 The 7 patterns of AI (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
 - GEB 1432 1-4 Agentic AI and why businesses use AI (Generative vs Agentic AI: Shaping the Future of AI, IBM Technology)
 - GEB 1432 2-1 Managers and the four functions (POLC) (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
 - GEB 1432 2-2 Strategy: Porter and the AI-ready culture (The Five Competitive Forces That Shape Strategy, Harvard Business Review on YouTube)
@@ -135,6 +130,5 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - GEB 1432 6-3 Predictive vs generative AI, hallucinations and tokens (Predictive vs Generative AI: How They Work and When to Use Each, IBM Technology)
 - GEB 1432 6-4 Westerman's Law and the Zero Value Axiom (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
 - GEB 1432 7-1 Three-tier design: LLM, rules and a human (Building more effective AI agents, Anthropic on YouTube)
-- GEB 1432 7-4 Unit economics: does the AI pay for itself? (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
 - GEB 1432 7-5 Small t change and Kotter's 8 steps (Kotter's 8 Steps for Leading Change, Kotter on YouTube)
 

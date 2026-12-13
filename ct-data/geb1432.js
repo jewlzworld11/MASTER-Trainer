@@ -822,6 +822,8 @@ window.CT = {
       "s": "Andrew Ng explains where AI creates value across industries. The whole talk is on the topic. Watch part of it, then come back.",
       "yt": {
        "id": "21EiKfQYZXc",
+       "start": 260,
+       "end": 1165,
        "t": "Andrew Ng: Artificial Intelligence is the New Electricity",
        "by": "Stanford Graduate School of Business"
       }
@@ -6881,6 +6883,8 @@ window.CT = {
       "s": "Andrew Ng's Stanford GSB talk on where AI creates business value. It is not a spreadsheet tutorial, so use the formula above for the math.",
       "yt": {
        "id": "21EiKfQYZXc",
+       "start": 1831,
+       "end": 2239,
        "t": "Andrew Ng: Artificial Intelligence is the New Electricity",
        "by": "Stanford Graduate School of Business"
       }
