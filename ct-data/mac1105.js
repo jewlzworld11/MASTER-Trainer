@@ -396,7 +396,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "_cHbhzQVd7Y",
+       "t": "How To Solve Absolute Value Equations, Basic Introduction",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Absolute value",
@@ -550,7 +555,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "3LN0IDooaIE",
+       "t": "Solving Absolute Value Equations and Inequalities",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Linear inequalities",
@@ -804,7 +814,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "vRJqPo_zcnQ",
+       "t": "Imaginary Numbers - Basic Introduction",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-2-1.jpg",
      "imgAlt": "Picture for this lesson: a curled brass spiral spring standing on end beside an antique mirror",
@@ -1339,7 +1354,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "KirGQOwjBVI",
+       "t": "Domain and Range of a Function From a Graph",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-3-2.jpg",
      "imgAlt": "Picture for this lesson: a wooden stage-light frame with a narrow brass window and a ray of lamp light through it",
@@ -1484,7 +1504,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/3-4-composition-of-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "ZFPkQkURSxk",
+       "t": "Composite Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-3-3.jpg",
      "imgAlt": "Picture for this lesson: two brass funnels connected end to end, a marble rolling through both",
@@ -1634,7 +1659,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/3-7-inverse-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "TN4ybFiuV3k",
+       "t": "Introduction to Inverse Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-3-4.jpg",
      "imgAlt": "Picture for this lesson: an antique key and its matching lock side by side on leather, brass chain between",
@@ -1775,7 +1805,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/3-5-transformation-of-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "H8OQtxSRe_k",
+       "t": "Graphing Quadratic Functions Using Transformations",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-3-5.jpg",
      "imgAlt": "Picture for this lesson: a brass sliding ruler mechanism on a walnut rail, a small arch-shaped template at three positions",
@@ -2331,7 +2366,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "6fU9ZgwbU74",
+       "t": "How To Determine The Discriminant of a Quadratic Equation",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-4-2.jpg",
      "imgAlt": "Picture for this lesson: a brass balance with one empty pan and one weighted pan, a plumb line hanging",
@@ -2621,7 +2661,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "d5YktqR-4FU",
+       "t": "Maximum and Minimum Value Word Problems - Quadratic Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-4-4.jpg",
      "imgAlt": "Picture for this lesson: a brass cannon-shaped desk toy launching a small ball in an arc, motion blur trail, no text",
@@ -2891,7 +2936,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "oKqtgz2eo-Y",
+       "t": "Solving Systems of Equations By Elimination & Substitution",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Systems of two equations",
@@ -3045,7 +3095,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/7-2-systems-of-linear-equations-three-variables",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "0JQeo0yC9OQ",
+       "t": "Solving Systems of Equations With 3 Variables",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-5-2.jpg",
      "imgAlt": "Picture for this lesson: three brass rods meeting at one point above a walnut board, thin chains attached",
@@ -3185,7 +3240,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/7-3-systems-of-nonlinear-equations-and-inequalities-two-variables",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "TqsRlc02rtc",
+       "t": "Graphing systems of inequalities",
+       "by": "Khan Academy"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Graphing inequalities and systems",
@@ -3595,7 +3655,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "Jtv9Lnf7Zw8",
+       "t": "Properties of Logarithms",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-6-2.jpg",
      "imgAlt": "Picture for this lesson: a brass slide rule resting on a leather book, tick marks unreadable",
@@ -3885,7 +3950,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/6-7-exponential-and-logarithmic-models",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "e5nwJKUc3bA",
+       "t": "Exponential Growth and Decay Word Problems & Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "MAC 1105 College Algebra",
@@ -4291,7 +4361,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/5-6-rational-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "kvhpu1TkSjI",
+       "t": "Horizontal Asymptotes and Slant Asymptotes of Rational Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-7-2.jpg",
      "imgAlt": "Picture for this lesson: a brass wire curve rising toward a thin brass rail it never touches",
@@ -4889,7 +4964,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/vectors",
       "by": "3Blue1Brown",
       "tag": "Free video",
-      "s": "Opened and checked: title \"Vectors\". Then try the lesson \"Dot products and duality\" on the same site (also checked)."
+      "s": "Opened and checked: title \"Vectors\". Then try the lesson \"Dot products and duality\" on the same site (also checked).",
+      "yt": {
+       "id": "fNk_zzaMoSs",
+       "t": "Vectors, chapter 1, Essence of linear algebra",
+       "by": "3Blue1Brown"
+      }
      },
      "img": "media/lesson-mac1105-9-1.jpg",
      "imgAlt": "Picture for this lesson: three brass arrows of different lengths resting on a leather mat, arranged in a fan",
