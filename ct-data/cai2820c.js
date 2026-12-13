@@ -2396,7 +2396,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "T-D1OfcDW1M",
+       "t": "What is Retrieval-Augmented Generation (RAG)?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-3-5.jpg",
      "imgAlt": "Photoreal wall of labeled document boxes with one pulled out and open on a dark walnut desk, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2786,7 +2791,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "KIGBsQqZcNA",
+       "t": "Evaluate prompts in the Anthropic Console",
+       "by": "Anthropic"
+      }
      },
      "img": "media/lesson-cai2820c-4-1.jpg",
      "imgAlt": "Photoreal row of numbered test tubes in a rack on a dark walnut bench, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4145,7 +4155,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "uhJJgc-0iTQ",
+       "t": "Building more effective AI agents",
+       "by": "Anthropic"
+      }
      },
      "img": "media/lesson-cai2820c-5-3.jpg",
      "imgAlt": "Photoreal brass railing along a narrow bridge over dark water, warm lamp light, no readable text. Wide 16:9, shallow depth of field",
@@ -4524,7 +4539,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "0oeD2Wf25wY",
+       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-6-1.jpg",
      "imgAlt": "Photoreal wall chart with four labeled panels in a grid under a brass lamp on dark walnut, no readable text. Wide 16:9, shallow depth of field",

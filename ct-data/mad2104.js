@@ -358,7 +358,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "q2eyZZK-OIk",
+       "t": "Intro to Logical Statements",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_1",
      "img": "media/lesson-mad2104-1-1.jpg",
@@ -2498,7 +2503,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "CpW0ZJ7i0oc",
+       "t": "1.2.1 Proof by Contradiction",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.3_3",
      "img": "media/lesson-mad2104-3-3.jpg",
@@ -2642,7 +2652,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "_NYsYuzMLs0",
+       "t": "Lecture 2: Contradiction and Induction",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.3_4",
      "img": "media/lesson-mad2104-3-4.jpg",
@@ -4393,7 +4408,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/vectors/",
       "by": "3Blue1Brown",
       "tag": "Free",
-      "s": "The matrix chapter page was not opened; this is the series start."
+      "s": "The matrix chapter page was not opened; this is the series start.",
+      "yt": {
+       "id": "fNk_zzaMoSs",
+       "t": "Vectors, Chapter 1, Essence of linear algebra",
+       "by": "3Blue1Brown"
+      }
      },
      "refresh": "mad2104.6_1",
      "img": "media/lesson-mad2104-6-1.jpg",
@@ -4680,7 +4700,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/vectors/",
       "by": "3Blue1Brown",
       "tag": "Free",
-      "s": "The matrix chapter page was not opened; this is the series start."
+      "s": "The matrix chapter page was not opened; this is the series start.",
+      "yt": {
+       "id": "XkY2DOUCWMU",
+       "t": "Matrix multiplication as composition",
+       "by": "Chapter 4, Essence of linear algebra"
+      }
      },
      "refresh": "mad2104.6_3",
      "img": "media/lesson-mad2104-6-3.jpg",
