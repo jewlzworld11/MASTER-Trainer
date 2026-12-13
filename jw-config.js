@@ -254,31 +254,38 @@ window.JW_CONFIG = {
     { id: 'mad2104', name: "Discrete Mathematics", code: 'MAD 2104', semester: 'sp28', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'mad2104.html',
       units: [
-        { id: "logic", name: "Unit 1 \u00b7 Logic & Boolean Algebra" },
-        { id: "sets", name: "Unit 2 \u00b7 Sets, Relations & Functions" },
-        { id: "count", name: "Unit 3 \u00b7 Combinatorics & Probability" },
-        { id: "number", name: "Unit 4 \u00b7 Number Theory" },
-        { id: "matrix", name: "Unit 5 \u00b7 Vectors & Matrices" },
-        { id: "graphs", name: "Unit 6 \u00b7 Graph Theory" }
+        { id: "logic", name: "Unit 1 \u00b7 Logic" },
+        { id: "sets", name: "Unit 2 \u00b7 Sets, functions and relations" },
+        { id: "proofs", name: "Unit 3 \u00b7 Proofs" },
+        { id: "counting", name: "Unit 4 \u00b7 Counting" },
+        { id: "numprob", name: "Unit 5 \u00b7 Number theory and probability" },
+        { id: "matrix", name: "Unit 6 \u00b7 Vectors & Matrices" },
+        { id: "graphs", name: "Unit 7 \u00b7 Graphs and state machines" },
+        { id: "capstone", name: "Unit 8 \u00b7 Capstone: agent workflow model" }
       ] },
     { id: 'phi2010', name: "Intro to Philosophy", code: 'PHI 2010', semester: 'sp28', color: '#B48CFF', status: 'active', engine: 'ct',
       trainer: 'phi2010.html',
       units: [
-        { id: "skills", name: "Unit 1 \u00b7 Doing Philosophy" },
-        { id: "logic", name: "Unit 2 \u00b7 Critical Thinking & Logic" },
-        { id: "ethics", name: "Unit 3 \u00b7 Ethics" },
-        { id: "know", name: "Unit 4 \u00b7 Epistemology" },
-        { id: "meta", name: "Unit 5 \u00b7 Metaphysics & Mind" }
+        { id: "tools", name: "Unit 1 \u00b7 Thinking tools" },
+        { id: "knowledge", name: "Unit 2 \u00b7 Knowledge" },
+        { id: "reality", name: "Unit 3 \u00b7 Reality and mind" },
+        { id: "ethics", name: "Unit 4 \u00b7 Ethics" },
+        { id: "society", name: "Unit 5 \u00b7 Society and beyond" },
+        { id: "writing", name: "Unit 6 \u00b7 Writing philosophy" },
+        { id: "fde", name: "Unit 7 \u00b7 Philosophy for the FDE" },
+        { id: "capstone", name: "Unit 8 \u00b7 Capstone (FDE)" }
       ] },
     { id: 'phy1020', name: "General Education Physics", code: 'PHY 1020', semester: 'sp28', color: '#FF9E45', status: 'active', engine: 'ct',
       trainer: 'phy1020.html',
       units: [
-        { id: "method", name: "Unit 1 \u00b7 Science, Units & Measurement" },
-        { id: "motion", name: "Unit 2 \u00b7 Motion & Newton's Laws" },
-        { id: "energy", name: "Unit 3 \u00b7 Energy, Momentum & Fluids" },
-        { id: "heat", name: "Unit 4 \u00b7 Heat & Thermodynamics" },
-        { id: "elec", name: "Unit 5 \u00b7 Electricity & Magnetism" },
-        { id: "light", name: "Unit 6 \u00b7 Light, Relativity & the Atom" }
+        { id: "method", name: "Unit 1 \u00b7 Doing science" },
+        { id: "motion", name: "Unit 2 \u00b7 Motion and forces" },
+        { id: "conserve", name: "Unit 3 \u00b7 Conservation laws" },
+        { id: "fluids", name: "Unit 4 \u00b7 Fluids and heat" },
+        { id: "em", name: "Unit 5 \u00b7 Electricity and magnetism" },
+        { id: "light", name: "Unit 6 \u00b7 Light" },
+        { id: "modern", name: "Unit 7 \u00b7 Modern physics" },
+        { id: "fde", name: "Unit 8 \u00b7 The physics behind devices" }
       ] }
   ],
 
