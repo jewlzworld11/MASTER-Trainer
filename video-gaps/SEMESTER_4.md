@@ -2,8 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (100)
-- CAI 2300C 1-1 What NLP is, and where it's used
+## Video search: none found yet (94)
 - CAI 2300C 1-2 Cleaning and tokenizing text
 - CAI 2300C 1-3 Bag-of-words
 - CAI 2300C 1-4 TF-IDF weighting and vectors
@@ -13,7 +12,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2300C 2-3 NLP datasets and sources
 - CAI 2300C 2-4 The NLP data pipeline
 - CAI 2300C 3-1 Text classifiers
-- CAI 2300C 3-2 Sentiment analysis
 - CAI 2300C 3-3 n-gram language models
 - CAI 2300C 3-4 Named entity recognition
 - CAI 2300C 3-5 Language detection, transliteration, translation
@@ -21,12 +19,8 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2300C 4-5 The vanishing gradient problem
 - CAI 2300C 4-6 A character-level model from scratch
 - CAI 2300C 5-5 BERT and encoders
-- CAI 2300C 5-6 GPT and decoders
-- CAI 2300C 5-7 Pretrained models compared
 - CAI 2300C 6-1 Zero-shot, one-shot and few-shot prompting
 - CAI 2300C 6-2 Embeddings and semantic search
-- CAI 2300C 6-3 RAG: chunking, retrieval, BM25 vs vectors
-- CAI 2300C 6-4 Fine-tuning ideas and LoRA
 - CAI 2300C 6-5 Evaluating LLM output
 - CAI 2300C 7-1 Chatbot types and a cosine-similarity chatbot
 - CAI 2300C 7-2 Deploying a chatbot
@@ -104,14 +98,20 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CTS 1800 8-1 Plan the rebuild of one client site
 - CTS 1800 8-2 Build and deploy it in Next.js
 
-## Video found, no verified start time yet (27)
+## Video found, no verified start time yet (33)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
-- CAI 2300C 4-2 Word embeddings (Word Embedding and Word2Vec, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 1-1 What NLP is, and where it's used (What is NLP (Natural Language Processing)?, IBM Technology)
+- CAI 2300C 3-2 Sentiment analysis (What is Sentiment Analysis?, IBM Technology)
+- CAI 2300C 4-2 Word embeddings (What are Word Embeddings?, IBM Technology)
 - CAI 2300C 4-3 RNNs and sequence models (Recurrent Neural Networks (RNNs), Clearly Explained!!!, StatQuest with Josh Starmer)
 - CAI 2300C 4-4 LSTMs (Long Short-Term Memory (LSTM), Clearly Explained, StatQuest with Josh Starmer)
 - CAI 2300C 5-1 Attention in plain words (Attention for Neural Networks, Clearly Explained!!!, StatQuest with Josh Starmer)
 - CAI 2300C 5-2 Self-attention step by step (Attention for Neural Networks, Clearly Explained!!!, StatQuest with Josh Starmer)
 - CAI 2300C 5-3 The transformer block (Transformer Neural Networks, ChatGPT's foundation, Clearly Explained!!!, StatQuest with Josh Starmer)
+- CAI 2300C 5-6 GPT and decoders (What are Transformers (Machine Learning Model)?, IBM Technology)
+- CAI 2300C 5-7 Pretrained models compared (Transformers, explained: Understand the model behind GPT, BERT, and T5, Google Cloud Tech)
+- CAI 2300C 6-3 RAG: chunking, retrieval, BM25 vs vectors (What is Retrieval-Augmented Generation (RAG)?, IBM Technology)
+- CAI 2300C 6-4 Fine-tuning ideas and LoRA (RAG vs. Fine Tuning, IBM Technology)
 - CAI 2840C 1-1 What computer vision is and where it is used (Computer Vision: Crash Course Computer Science #35, CrashCourse)
 - CAI 2840C 3-2 Convolution and pooling (What are Convolutional Neural Networks (CNNs)?, IBM Technology)
 - CAI 2840C 3-4 Building a CNN (Neural Networks Part 8: Image Classification with Convolutional Neural Networks, StatQuest with Josh Starmer)
