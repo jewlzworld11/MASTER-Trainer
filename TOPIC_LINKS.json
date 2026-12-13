@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,645 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cgs1060c.1_1": {
+   "title": "Devices, hardware and software",
+   "recap": {
+    "p": "The CPU (processor) does the calculating. RAM (memory) holds what is open right now and is wiped when power goes off. Storage (SSD or hard drive) keeps files for the long term. System software runs the machine (the operating system). Application software does a job for you (a browser, a spreadsheet). Firmware is small software built into a device.",
+    "ex": "A laptop with 4 GB of RAM freezes when you open 30 browser tabs. Which part is the likely limit? Answer: RAM."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.1_2": {
+   "title": "Files, folders and storage",
+   "recap": {
+    "p": "A file is one saved item. A folder groups files. Folders can hold folders, which makes a tree. The path is the address, like Documents/Clients/report.xlsx. Local storage is inside your device. External storage is a drive or USB stick you plug in. Cloud storage is someone else's computers reached over the internet. Units: a byte is one character, a kilobyte (KB), megabyte (MB), gigabyte (GB), terabyte (TB) step up by roughly a thousand each time.",
+    "ex": "Your report is at Documents/Clients/Acme/q2.csv. Name the folder that sits directly above q2.csv. Answer: Acme."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.1_3": {
+   "title": "Operating systems",
+   "recap": {
+    "p": "It starts the computer, shares the CPU and RAM among programs, manages files, talks to devices through drivers (small programs for each device), and shows the screen you use (the interface). Windows and macOS are desktop systems. Linux is open source (its code is free to read) and runs most servers. Android and iOS run phones.",
+    "ex": "A printer will not work after an update. What small program connects the OS to the printer? Answer: the driver."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.1_4": {
+   "title": "Networks and the internet",
+   "recap": {
+    "p": "A network is devices connected so they can share data. A LAN is a local network (one home or office). A WAN is a wide one. The internet is a huge set of networks joined together. A router sends data between networks. A modem connects you to your internet provider (ISP). Wi-Fi is wireless; Ethernet uses a cable. Every device gets an IP address, a number that works like a mailing address.",
+    "ex": "You type a website name and nothing loads, but a site's IP address works. Which service is failing? Answer: DNS."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.2_1": {
+   "title": "URLs, browsers and searching well",
+   "recap": {
+    "p": "A URL is a web address, like https://www.mdc.edu/page. https is the protocol (the s means traffic is encrypted). www.mdc.edu is the domain. /page is the path to one page. Endings like .edu, .gov, .com hint at the owner type. A browser is the program that opens websites. Know tabs, bookmarks, history, cookies (small files sites store about you), private mode and clearing data.",
+    "ex": "In https://docs.example.com/guide/setup, name the domain. Answer: docs.example.com."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.2_2": {
+   "title": "Cloud models in plain words",
+   "recap": {
+    "p": "Cloud computing means renting computing power, storage or software over the internet instead of owning the machines. Traits: pay for what you use, grow or shrink quickly, reach it from anywhere. IaaS rents you the raw machines. PaaS gives you a ready platform to run your own code. SaaS is finished software you just use, like web email. The further toward SaaS, the less you manage.",
+    "ex": "A company uses web email run entirely by the provider. IaaS, PaaS or SaaS? Answer: SaaS."
+   },
+   "options": [
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 10,
+     "title": "What is cloud computing?",
+     "link": "https://cloud.google.com/learn/what-is-cloud-computing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Google Cloud",
+     "type": "reading",
+     "mins": 8,
+     "title": "PaaS vs IaaS vs SaaS: what's the difference?",
+     "link": "https://cloud.google.com/learn/paas-vs-iaas-vs-saas",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    }
+   ]
+  },
+  "cgs1060c.2_3": {
+   "title": "E-commerce models",
+   "recap": {
+    "p": "B2C is business to consumer, like a store selling to shoppers. B2B is business to business, like a supplier selling to a store. C2C is consumer to consumer, like a marketplace for used items. Remember B business, C consumer. Product pages, a shopping cart, checkout with a payment processor (the company that moves the money), shipping and returns. Customers need to trust the site: look for https, clear policies and contact info.",
+    "ex": "A wholesaler sells boxes of coffee to cafés. Which model? Answer: B2B."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.3_1": {
+   "title": "Phone productivity and privacy setup",
+   "recap": {
+    "p": "Use a calendar, notes, reminders, voice assistant and cloud sync so your data follows you between devices. Voice assistants listen for a wake word; know how to review and delete what they saved. Permissions control what each app can reach: location, camera, microphone, contacts. Give the minimum. Turn off location for apps that do not need it, and review the list every few months. Use a screen lock and enable find-my-device.",
+    "ex": "A flashlight app asks for contacts and location. What should you do? Answer: deny or uninstall."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.3_2": {
+   "title": "Email, calendar, tasks and etiquette",
+   "recap": {
+    "p": "To is who must act. Cc is who should know. Bcc hides recipients from each other. Write a specific subject line, lead with the point, and keep it short. Reply-all only when everyone needs it. Greet, state the ask, give a date, say thanks. Proofread. Never write in anger. Assume anything you send can be forwarded. Attach only what is needed and check the file before sending.",
+    "ex": "You email the whole team to say \"thanks\" with reply-all. What is the better move? Answer: reply to the sender only."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.3_3": {
+   "title": "Social media: etiquette, privacy, networking",
+   "recap": {
+    "p": "Be respectful, accurate and brief. Do not post when angry. Assume anything posted can be screenshotted and stay forever. Do not share other people's private information or photos without permission. Review who can see each post, who can tag you and what location sharing is on. Use strong, different passwords and two-step sign-in. Share less than you think you need to.",
+    "ex": "Before posting a photo of your team, what should you check? Answer: consent and what is visible."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.4_1": {
+   "title": "Confidentiality, integrity, availability",
+   "recap": {
+    "p": "Only the right people can see the data. Tools: passwords, encryption (scrambling data so only a key holder can read it), access limits. The data is correct and has not been changed by mistake or by an attacker. Tools: backups, checks that detect changes, limited edit rights.",
+    "ex": "A power cut keeps staff from opening the customer database for two hours. Which part of the triad failed? Answer: availability."
+   },
+   "options": [
+    {
+     "src": "US Federal Trade Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "Data Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false,
+     "lectureStart": false
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "MDC Computer Competency Test overview",
+     "link": "https://mdc.edu/testing/tests/cct",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cgs1060c.4_2": {
+   "title": "Threats: malware, hacking, DDoS, phishing",
+   "recap": {
+    "p": "Malware is harmful software. A virus attaches to files. Ransomware locks your files and demands payment. Spyware watches you. Most spread by attachments, fake downloads or unpatched software. Hacking is breaking into a system. A DDoS attack floods a service with traffic until real users cannot get in (an availability attack). Social engineering tricks people instead of machines.",
+    "ex": "An email from \"your bank\" says your account closes in 1 hour unless you click a link. Name the attack. Answer: phishing."
+   },
+   "options": [
+    {
+     "src": "U.S. Federal Trade Commission",
+     "type": "reading",
+     "mins": 25,
+     "title": "Protecting Personal Information: A Guide for Business",
+     "link": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.4_3": {
+   "title": "Protecting yourself and client data",
+   "recap": {
+    "p": "Use long, unique passwords, ideally from a password manager that stores them for you. Turn on multi-factor authentication (MFA), which asks for a second proof like a code. Never reuse a password. Keep software updated, use antivirus where appropriate, a firewall (a filter for network traffic), a screen lock, encryption on laptops, and only trusted Wi-Fi. A VPN encrypts traffic on public networks.",
+    "ex": "You must send a client file with names and emails. What do you do first? Answer: check the channel and minimize the data."
+   },
+   "options": [
+    {
+     "src": "U.S. Federal Trade Commission",
+     "type": "reading",
+     "mins": 25,
+     "title": "Protecting Personal Information: A Guide for Business",
+     "link": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.5_1": {
+   "title": "What a database is",
+   "recap": {
+    "p": "A database stores organized data. A table is like one sheet. A row (record) is one item, like one customer. A column (field) is one detail, like email. A primary key is a unique ID for each row. A relational database links tables by IDs, so an order row holds a customer ID instead of repeating the customer's details.",
+    "ex": "In a customers table, what is one customer's whole entry called? Answer: a row (record)."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 SQL",
+     "type": "reading",
+     "mins": 6,
+     "title": "Notes: What is a database?",
+     "link": "https://cs50.harvard.edu/sql/notes/0/#what-is-a-database",
+     "section": "what-is-a-database",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.5_2": {
+   "title": "Big data and decisions",
+   "recap": {
+    "p": "Big data means data so large, fast or varied that ordinary tools struggle. People describe it by volume (how much), velocity (how fast it arrives) and variety (many types). Collect, clean, analyze, then decide. Analytics finds patterns. A chart or summary makes the pattern readable. Clean data matters: bad data gives confident wrong answers.",
+    "ex": "Ice cream sales and sunburns both rise in summer. Does ice cream cause sunburn? Answer: no, correlation is not cause."
+   },
+   "options": [
+    {
+     "src": "Microsoft Learn",
+     "type": "reading",
+     "mins": 40,
+     "title": "The analytics process that turns data into insights",
+     "link": "https://learn.microsoft.com/en-us/training/modules/explore-concepts-of-data-analytics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.5_3": {
+   "title": "Algorithms and the software process",
+   "recap": {
+    "p": "Good algorithms are clear, finite and ordered. You can write one as plain steps or a flowchart (boxes and arrows). Pseudocode is steps written in plain words close to code. A programming language turns your steps into instructions a computer can run. Python is readable and popular for data and AI. Each language has rules of grammar called syntax.",
+    "ex": "Write the steps to make tea as an algorithm. Which comes first: pour water or boil water? Answer: boil water first."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 3,
+     "title": "Notes: Pseudocode",
+     "link": "https://cs50.harvard.edu/python/notes/0/#pseudocode",
+     "section": "pseudocode",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cgs1060c.5_4": {
+   "title": "A first coding activity",
+   "recap": {
+    "p": "A variable is a named box for a value: total = 0. A loop repeats steps. An if makes a choice. A function is a named set of steps you can reuse. sales = [120, 80, 95] then total = 0, for s in sales: then total = total + s, then print(total). The program adds each sale in turn and prints 295.",
+    "ex": "What does this print? total = 0, then for n in [2, 4, 6]: total = total + n, then print(total). Answer: 12."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50P",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes: Variables",
+     "link": "https://cs50.harvard.edu/python/notes/0/#variables",
+     "section": "variables",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Python docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "Docs: if statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#if-statements",
+     "section": "if-statements",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cgs1060c.6_1": {
+   "title": "Word processing and citations",
+   "recap": {
+    "p": "Use styles (Heading 1, Normal) instead of making text bigger by hand, so the whole document changes at once and a table of contents builds itself. Use consistent fonts, spacing and margins. A template is a ready-made layout to start from. Learn tracked changes and comments for review, headers and footers, page numbers, tables and images with alt text (a text description for screen readers).",
+    "ex": "You must change every heading color in a 40-page report. What feature makes this one change? Answer: edit the heading style."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.6_2": {
+   "title": "Spreadsheet formulas",
+   "recap": {
+    "p": "A cell is one box, named by column and row, like B2. A formula starts with = and calculates, like =B2+B3. A function is a built-in formula, like =SUM(B2:B10). A range like B2:B10 is a block of cells. SUM, AVERAGE, MIN, MAX, COUNT and IF, which chooses: =IF(B2>100,\"High\",\"Low\").",
+    "ex": "Cells B2 to B6 hold 10, 20, 30, 40, 50. What does =AVERAGE(B2:B6) give? Answer: 30."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.6_3": {
+   "title": "Spreadsheet charts and tables",
+   "recap": {
+    "p": "Column or bar compares categories. Line shows change over time. Pie shows parts of a whole, only for a few slices. Scatter shows two numbers against each other. Add a clear title, label axes with units, keep colors few, and remove clutter. Start a bar chart axis at zero so heights are honest.",
+    "ex": "You want to show monthly sales over twelve months. Which chart? Answer: a line chart."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.6_4": {
+   "title": "Presentations",
+   "recap": {
+    "p": "Know your audience, your one main point and the action you want. Outline before opening slides. Aim for one idea per slide. Large, readable text, high contrast, few words, one picture or chart per slide, consistent layout. Do not read slides aloud word for word.",
+    "ex": "A slide has 120 words in tiny type. What is the fix? Answer: cut it to one idea."
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Official CGS 1060C competency list (starts partway in)",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.7_1": {
+   "title": "AI uses, risks and benefits",
+   "recap": {
+    "p": "Artificial intelligence (AI) is software that does tasks that normally need human thinking. Today's chat tools draft, summarize, translate, sort and write code. They are fast at first drafts and pattern-heavy work. AI can be wrong while sounding sure. It can reflect bias in its training data, leak private data you paste in, and make people over-trust it. Someone responsible must check the output.",
+    "ex": "A chat tool gives you a statistic with no source. What do you do before using it? Answer: verify it from a trusted source first."
+   },
+   "options": [
+    {
+     "src": "European Commission",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI Act: risk-based approach and timeline",
+     "link": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.7_2": {
+   "title": "Privacy, IP, plagiarism, accessibility and legal sharing",
+   "recap": {
+    "p": "Collect only what you need and protect it. Present accurate information and correct mistakes you find. Intellectual property (IP) is the legal right to what someone created. Copyright protects creative work. Plagiarism is presenting someone else's work as yours; cite your sources. Check your class and workplace rules on AI help and disclose it.",
+    "ex": "You find a great photo online. What must you check before using it in a client brochure? Answer: the license."
+   },
+   "options": [
+    {
+     "src": "Federal Trade Commission",
+     "type": "reading",
+     "mins": 10,
+     "title": "Privacy and Security (business guidance)",
+     "link": "https://www.ftc.gov/business-guidance/privacy-security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.8_1": {
+   "title": "The command line and shell basics",
+   "recap": {
+    "p": "The command line is a text window where you type commands. A terminal is the window; the shell is the program inside it. The shell has a current directory, the folder you are in. pwd shows where you are. ls lists files. cd folder moves into a folder; cd .. goes up. mkdir name makes a folder. cat file shows a file. Pressing Tab completes names; the up arrow brings back earlier commands.",
+    "ex": "You are in /home/sam. You type mkdir reports then cd reports then pwd. What does pwd show? Answer: /home/sam/reports."
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Navigating in the shell",
+     "link": "https://missing.csail.mit.edu/2026/course-shell/#navigating-in-the-shell",
+     "section": "navigating-in-the-shell",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cgs1060c.8_2": {
+   "title": "Git workflow and versioning",
+   "recap": {
+    "p": "Git records snapshots of your project called commits. Each has a message saying what changed. You can look back, compare, or return to an earlier snapshot. A repository (repo) is the project with its history. git status shows what changed. git add file picks changes for the next snapshot. git commit -m \"message\" saves it. git log shows history.",
+    "ex": "You edited two files but want only one in the next snapshot. Which command picks it? Answer: git add."
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Basics",
+     "link": "https://missing.csail.mit.edu/2026/version-control/#basics",
+     "section": "basics",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 5,
+     "title": "Pro Git: Committing changes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository#_committing_changes",
+     "section": "_committing_changes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "cgs1060c.8_3": {
+   "title": "Packaging and shipping code; code quality",
+   "recap": {
+    "p": "A dependency is code your project uses that someone else wrote. Write down the list and the versions you use so another machine can install the same set. A virtual environment keeps one project's dependencies separate from another's. Put a clear README in the repo: what it does, how to install, how to run. Tag a release so you can say \"this version\" to a client.",
+    "ex": "A teammate says it works on my machine but not yours. What is the most likely missing piece? Answer: the dependency list and versions."
+   },
+   "options": [
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 10,
+     "title": "Lecture page: Shipping code",
+     "link": "https://missing.csail.mit.edu/2026/shipping-code/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 10,
+     "title": "Lecture page: Code quality",
+     "link": "https://missing.csail.mit.edu/2026/code-quality/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cgs1060c.8_4": {
+   "title": "How a program becomes a running process",
+   "recap": {
+    "p": "A program on disk is just stored instructions. When you run it, the OS loads it into RAM and starts a process, a running copy with its own memory. The CPU executes its instructions, many small steps per second. Variables live in memory at addresses. The OS keeps each process's memory separate. If a program asks for more than is available it can slow down or be stopped. Data structures like lists and dictionaries organize memory for fast use.",
+    "ex": "You open the same app twice. How many processes run? Answer: two processes."
+   },
+   "options": [
+    {
+     "src": "Harvard CS50x",
+     "type": "reading",
+     "mins": null,
+     "title": "CS50x course page (starts partway in)",
+     "link": "https://cs50.harvard.edu/x/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cgs1060c.9_1": {
+   "title": "Capstone: dev setup on the MacBook",
+   "recap": {
+    "p": "End state: a MacBook with Homebrew (a package manager for Mac), Git, Python and an editor, a GitHub login, and a project template repo you can copy for every new project. 1) Open a terminal. 2) Install Homebrew from its official page brew.sh; copy the exact install line from there on the day, do not trust a copy from anywhere else. 3) Use brew to install Git and Python. 4) Set your Git name and email. 5) Make a template repo: README, a .gitignore, a folder for code, a folder for tests. 6) Make a first commit and push it. 7) Clone the template to a new folder and make a change on a branch.",
+    "ex": "Make the first commit of a new template. Result: the template is on GitHub with one commit."
+   },
+   "options": [
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 5,
+     "title": "Pro Git: Committing changes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository#_committing_changes",
+     "section": "_committing_changes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Pro Git",
+     "type": "reading",
+     "mins": 3,
+     "title": "Pro Git: Pushing to your remotes",
+     "link": "https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes#_pushing_remotes",
+     "section": "_pushing_remotes",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Missing Semester",
+     "type": "reading",
+     "mins": 5,
+     "title": "Lecture page: Navigating in the shell",
+     "link": "https://missing.csail.mit.edu/2026/course-shell/#navigating-in-the-shell",
+     "section": "navigating-in-the-shell",
+     "verified": "2026-12-12",
+     "timestamp": null
     }
    ]
   }

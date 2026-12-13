@@ -171,12 +171,15 @@ window.JW_CONFIG = {
     { id: 'cgs1060c', name: "Intro to Computer Technology", code: 'CGS 1060C', semester: 'su27', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'cgs1060c.html',
       units: [
-        { id: "hw", name: "Unit 1 \u00b7 Hardware, Software & the Web" },
-        { id: "cloudmobile", name: "Unit 2 \u00b7 Cloud, Mobile & Networks" },
-        { id: "security", name: "Unit 3 \u00b7 Cybersecurity & Ethics" },
-        { id: "data", name: "Unit 4 \u00b7 Data, Databases & AI" },
-        { id: "code", name: "Unit 5 \u00b7 Programming Concepts" },
-        { id: "office", name: "Unit 6 \u00b7 Office, Email & Social Media" }
+        { id: "hw", name: "Unit 1 \u00b7 How computers work" },
+        { id: "web", name: "Unit 2 \u00b7 Web and cloud" },
+        { id: "mobile", name: "Unit 3 \u00b7 Mobile and communication" },
+        { id: "security", name: "Unit 4 \u00b7 Security" },
+        { id: "data", name: "Unit 5 \u00b7 Data and programming" },
+        { id: "office", name: "Unit 6 \u00b7 Office skills" },
+        { id: "ai", name: "Unit 7 \u00b7 AI and ethics" },
+        { id: "dev", name: "Unit 8 \u00b7 Bachelor's+: developer tools" },
+        { id: "cap", name: "Unit 9 \u00b7 Capstone: FDE dev setup" }
       ] },
     /* Fall 2027 */
     { id: 'cai2300c', name: "Natural Language Processing", code: 'CAI 2300C', semester: 'fa27', color: '#B48CFF', status: 'active', engine: 'ct',
