@@ -91,7 +91,7 @@ function ccBg(id) { var C = window.CT; return C && C.id === id && C.bg ? C.bg : 
     var orb = document.createElement('div');
     orb.className = 'cc-orb'; orb.setAttribute('aria-hidden', 'true');
     orb.innerHTML = '<span class="r"></span><span class="r r2"></span><span class="r3"></span><span class="r4"></span><b>' + esc(D.short || '') + '<small>' + (num ? 'MODULE ' + String(num).padStart(2, '0') : 'CORE') + '</small></b>';
-    if (D.id) { orb.classList.add('cc-holo'); orb.insertAdjacentHTML('afterbegin', '<img src="media/holo-' + esc(D.id) + '.webp" alt="">'); }
+    if (D.id) { orb.classList.add('cc-holo'); orb.insertAdjacentHTML('afterbegin', '<img src="' + esc((window.CT && window.CT.holo) || 'media/holo-' + D.id + '.webp') + '" alt="">'); }
     hero.appendChild(orb);
   }
 
