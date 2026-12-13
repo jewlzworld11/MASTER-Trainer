@@ -333,7 +333,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/xcode",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "EN7-6Oj7cL0",
+       "t": "WWDC24: Xcode essentials",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-1-1.jpg",
      "imgAlt": "Photoreal brass tools and a blueprint beside an open laptop-shaped leather folder",
@@ -876,7 +881,12 @@ window.CT = {
       "u": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/protocols/",
       "by": "Swift.org",
       "tag": "Free",
-      "s": "Official Swift book chapter. Read the section that matches this lesson."
+      "s": "Official Swift book chapter. Read the section that matches this lesson.",
+      "yt": {
+       "id": "AvRirfTKR9g",
+       "t": "WWDC22: Embrace Swift generics",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-1-5.jpg",
      "imgAlt": "A drawer of brass-labelled index cards, all cut to one standard shape",
@@ -1011,7 +1021,12 @@ window.CT = {
       "u": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/closures/",
       "by": "Swift.org",
       "tag": "Free",
-      "s": "Official Swift book chapter. Read the section that matches this lesson."
+      "s": "Official Swift book chapter. Read the section that matches this lesson.",
+      "yt": {
+       "id": "ND44vQ5iJyc",
+       "t": "Swift Closures Explained",
+       "by": "Sean Allen"
+      }
      },
      "img": "media/lesson-ios-1-6.jpg",
      "imgAlt": "A brass safety net stretched under a miniature tightrope between two bookends",
@@ -1294,7 +1309,14 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/view-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "HyQgpxX__-A",
+       "start": 94,
+       "end": 786,
+       "t": "WWDC24: SwiftUI essentials",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-1.jpg",
      "imgAlt": "A brass-framed blank card on an easel with a pencil and ruler beside it",
@@ -1427,7 +1449,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/layout-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "d3JQBEw8jhM",
+       "t": "A guide to layout in SwiftUI - Meet with Apple",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-2.jpg",
      "imgAlt": "Three stacked brass trays, each holding a different small object, on a leather desk",
@@ -1562,7 +1589,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/state",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "Qxv4Tf4-AdU",
+       "t": "Flow data through SwiftUI - Meet with Apple",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-3.jpg",
      "imgAlt": "A brass dial gauge and a hand turning a small knob on a leather panel",
@@ -1696,7 +1728,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/navigationstack",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "Kd02qR_LyA0",
+       "t": "WWDC22: Explore navigation design for iOS",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-4.jpg",
      "imgAlt": "A stack of ledger books, one open, with a brass bookmark ribbon",
@@ -2225,7 +2262,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/model-data",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "W6FF70H_GwI",
+       "t": "WWDC23: Discover Observation in SwiftUI",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-3-2.jpg",
      "imgAlt": "A brass pipe system feeding one central tank with several branches on a leather-topped table",
@@ -2491,7 +2533,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/animation",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "koVinhvGLQo",
+       "t": "SwiftUI in motion - Meet with Apple",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-3-4.jpg",
      "imgAlt": "A brass clock mechanism with gears mid-turn behind a glass face",
@@ -2623,7 +2670,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "-4FD6zhHKKM",
+       "t": "Prepare your app for Accessibility Nutrition Labels",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-3-5.jpg",
      "imgAlt": "A brass magnifier over large large blank brass plates and a small raised-dot plate",
@@ -2887,7 +2939,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftdata",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "Y7FLskzCTGE",
+       "t": "WWDC23: Meet SwiftData",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-4-1.jpg",
      "imgAlt": "A brass-bound archive cabinet with drawers partly open on a dim library floor",
@@ -3153,7 +3210,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/foundation/urlsession",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "r_clm92NI1s",
+       "t": "WWDC21: Meet async/await in Swift",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-4-3.jpg",
      "imgAlt": "A brass telegraph key with a coiled wire running off the edge of the desk",
@@ -4162,7 +4224,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "XapwQYZwmic",
+       "t": "Code-along: Start building with Swift and SwiftUI",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-6-2.jpg",
      "imgAlt": "A half-built brass model of a house on a drafting table with tools laid out",
@@ -4294,7 +4361,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/xcode",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "WFnkNcvLnCI",
+       "t": "WWDC24: Meet Swift Testing",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-6-3.jpg",
      "imgAlt": "A leather folder with a brass clasp and a sealed envelope on a walnut desk",
