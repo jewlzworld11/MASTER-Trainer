@@ -436,3 +436,4 @@ html.cc:not(#_z) .crumbs button, html.cc:not(#_z) .crumbs li:last-child button {
 
 /* tap targets: every button in a lesson is at least 44px tall (scan found 37px Back / Stuck buttons) */
 #panel .btn, #panel .lesson-nav .btn, #panel .stuck, #panel .stuck-back { min-height: 44px; }
+#panel .xlinks a, #panel .meta a { display: inline-flex; align-items: center; min-height: 44px; }
