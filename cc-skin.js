@@ -104,6 +104,48 @@ function ccBg(id) { var C = window.CT; return C && C.id === id && C.bg ? C.bg : 
     '<div class="cc-sb cc-sm"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><span><small>Module</small><b id="cc-mod">' + esc(D.short || '') + '</b></span></div>';
   document.body.appendChild(bot);
 
+  /* ---------- phone bar: Menu, Study and Parts sit together, centred as one group ---------- */
+  var dockQ = matchMedia('(max-width: 680px), (hover: none) and (pointer: coarse)');
+  function dock() {
+    var on = dockQ.matches, home = bot.querySelector('.cc-home');
+    bot.classList.toggle('cc-docked', on);
+    ['.mt-fab', '.mb-fab'].forEach(function (sel) {
+      var f = document.querySelector(sel); if (!f) return;
+      if (on && f.parentNode !== bot) { if (sel === '.mt-fab') bot.insertBefore(f, home); else bot.appendChild(f); }
+      else if (!on && f.parentNode === bot) document.body.appendChild(f);
+    });
+  }
+  dock();
+  if (dockQ.addEventListener) dockQ.addEventListener('change', dock); else dockQ.addListener(dock);
+  try { new MutationObserver(function () { if (dockQ.matches && (document.querySelector('body > .mt-fab, body > .mb-fab'))) dock(); }).observe(document.body, { childList: true }); } catch (e) {}
+  addEventListener('load', dock); setTimeout(dock, 800); setTimeout(dock, 2500);
+
+  /* ---------- pictures that fail to load: a leather-and-gold crest, never a broken icon ---------- */
+  (function () {
+    var NAME = D.title || document.title || 'Jewlz World';
+    var SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 L20 6 V12.5 C20 17 16.5 20.5 12 21.8 C7.5 20.5 4 17 4 12.5 V6 Z"/><path d="M12 7 L15 12 L12 17 L9 12 Z"/></svg>';
+    function crest(img) {
+      if (img.dataset.ccFixed) return; img.dataset.ccFixed = '1';
+      var fig = img.closest('figure.lvisual');
+      if (fig) { fig.hidden = true; return; }            /* lesson photos not made yet: simply absent */
+      if (img.closest('.cc-top, .cc-bottom')) { img.style.visibility = 'hidden'; return; }
+      var box = document.createElement('div'); box.className = 'cc-crest'; box.setAttribute('role', 'img');
+      var label = img.getAttribute('alt') && img.getAttribute('alt').length < 60 ? img.getAttribute('alt') : NAME;
+      box.setAttribute('aria-label', NAME);
+      box.innerHTML = SVG + '<b>' + esc(D.short || NAME) + '</b><small>' + esc(D.short ? NAME : 'Jewlz World') + '</small>';
+      var r = img.getBoundingClientRect(), mir = img.classList.contains('mir') || img.id === 'wide';
+      if (img.parentNode.classList && img.parentNode.classList.contains('cc-holo')) { img.replaceWith(box); return; }
+      if (mir) { img.style.visibility = 'hidden'; return; }
+      if (r.width > 40) { box.style.width = r.width + 'px'; box.style.height = Math.max(r.height, 120) + 'px'; }
+      img.replaceWith(box);
+    }
+    function check(img) { if (img.complete && img.naturalWidth === 0 && (img.currentSrc || img.src)) crest(img); }
+    addEventListener('error', function (e) { var t = e.target; if (t && t.tagName === 'IMG') crest(t); }, true);
+    function sweep() { Array.prototype.forEach.call(document.images, check); }
+    addEventListener('load', sweep); setTimeout(sweep, 1500); setTimeout(sweep, 5000);
+    try { new MutationObserver(function (ms) { ms.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, function (n) { if (n.tagName === 'IMG') n.addEventListener('error', function () { crest(n); }, { once: true }); }); }); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+  })();
+
   /* ---------- live bits ---------- */
   function tick() {
     var d = new Date();

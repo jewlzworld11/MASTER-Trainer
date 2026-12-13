@@ -236,3 +236,22 @@ html.cc:not(#_z) .mb-board { background: radial-gradient(70% 50% at 50% 0%, rgba
     opacity: 1; transform: none; pointer-events: auto; }
   html.cc:not(#_z) .mb-fab { right: 16px; bottom: calc(9px + env(safe-area-inset-bottom, 0px)); z-index: 43; height: 38px; padding: 0 15px; }
 }
+
+/* ---------- 12/13/2026 phone fixes ----------
+   1. The Menu / Study / Parts buttons sit together in the bar, centred as one group (cc-skin.js moves them in on phones).
+   2. Enough room under the lesson that the bar never covers text. */
+html.cc { scroll-padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)); }
+html.cc body { padding-bottom: calc(110px + env(safe-area-inset-bottom, 0px)) !important; }
+html.cc:not(#_z) .cc-bottom.cc-docked { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: nowrap; grid-template-columns: none; }
+html.cc:not(#_z) .cc-bottom.cc-docked > .cc-sb { display: none; }
+html.cc:not(#_z) .cc-bottom.cc-docked > .mt-fab, html.cc:not(#_z) .cc-bottom.cc-docked > .mb-fab { position: static !important; left: auto; right: auto; bottom: auto; margin: 0; flex: 0 0 auto; opacity: 1; transform: none; pointer-events: auto; }
+html.cc:not(#_z) .cc-bottom.cc-docked > .cc-home { flex: 0 0 auto; }
+@media (max-width: 380px) { html.cc:not(#_z) .cc-bottom.cc-docked { gap: 6px; } html.cc:not(#_z) .cc-bottom.cc-docked > .mt-fab { padding: 0 9px; } }
+
+/* picture that failed to load: a leather-and-gold crest with the class name, never a broken icon (see cc-skin.js) */
+.cc-crest { box-sizing: border-box; display: grid; place-items: center; align-content: center; gap: 6px; text-align: center; width: 100%; height: 100%; min-height: 120px; padding: 14px; border-radius: inherit; border: 2px solid #C9A04E; outline: 1px solid rgba(240,199,94,.35); outline-offset: -8px;
+  background: radial-gradient(80% 70% at 50% 30%, #4a2f1c, #2a1a0f 70%), #2a1a0f; color: #F0D48A; font-family: Cinzel, var(--l-serif, Georgia, serif); }
+.cc-crest svg { width: 44px; height: 44px; color: #F0C75E; }
+.cc-crest b { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #F6E7C1; }
+.cc-crest small { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: #C9A04E; }
+.cc-orb.cc-holo > .cc-crest { position: absolute; inset: 0; z-index: 0; border-radius: 50%; min-height: 0; }
