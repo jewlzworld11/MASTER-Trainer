@@ -2,9 +2,8 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (253)
+## Video search: none found yet (239)
 - Placement test prep 8-1 Mock test and score plan
-- CAI 1001C 1-6 Digital literacy: judging sources and AI output
 - CAI 1001C 2-1 Where data comes from
 - CAI 1001C 2-2 Getting data: datasets, APIs, licenses and consent
 - CAI 1001C 2-3 Cleaning and transforming data
@@ -107,13 +106,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CGS 1540C 6-5 Databases in the cloud, and who works with them
 - CGS 1540C 7-2 Capstone part 2: load, query and expose it to Claude through MCP
 - COP 1047C 8-1 Capstone part 1: design the Gradebook
-- COP 2664 1-2 Variables, types and optionals
 - COP 2664 1-3 Control flow and functions
-- COP 2664 1-4 Structs, classes and enums
-- COP 2664 2-5 Sheets, alerts and pickers
-- COP 2664 3-1 Model-view separation (MVVM)
-- COP 2664 3-3 App lifecycle
-- COP 2664 4-2 Searching and predicates
 - COP 2664 4-4 Secrets and privacy on a phone
 - COP 2664 5-1 Inheritance, polymorphism and object-oriented design
 - COP 2664 5-2 Files, saving data and the pasteboard
@@ -217,8 +210,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHI 2680 3-6 Care ethics: relationships, dependence and who gets looked after
 - PHI 2680 4-4 Latour: trace the network, not just the person
 - PHI 2680 4-7 Ortega y Gasset: you are you and your circumstances
-- PHI 2680 5-3 Transparency and explainability: can you say why?
-- PHI 2680 5-5 The singularity and transhumanism: hype, risk and judgment
 - PHI 2680 5-6 A guilty mind: intent, companies and AI
 - PHI 2680 6-2 Rights-based versus risk-based: two ways to judge an AI system
 - PHI 2680 6-3 Chatbot risks: the NIST Generative AI Profile
@@ -226,12 +217,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHI 2680 7-3 Honest delivery: limits, disclosure and when to say no
 - PHI 2680 8-1 Capstone, part 1: plan the Responsible-AI checklist
 - PHI 2680 8-2 Capstone, part 2: test it on a case and hand it over
-- PHY 1020 1-1 The scientific method
-- PHY 1020 1-2 Scientific notation
-- PHY 1020 1-3 Units and conversions
 - PHY 1020 2-1 Position, speed and velocity
-- PHY 1020 2-2 Acceleration
-- PHY 1020 2-4 Mass vs weight
 - PHY 1020 3-3 Angular momentum
 - PHY 1020 5-3 AC versus DC
 - PHY 1020 7-2 Atomic, nuclear and particle physics

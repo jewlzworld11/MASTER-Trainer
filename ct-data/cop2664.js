@@ -475,7 +475,12 @@ window.CT = {
       "u": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/",
       "by": "Swift.org",
       "tag": "Free",
-      "s": "Official Swift book chapter. Read the section that matches this lesson."
+      "s": "Official Swift book chapter. Read the section that matches this lesson.",
+      "yt": {
+       "id": "NbthZRnz1C4",
+       "t": "Introduction to Swift: Variables and constants",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-1-2.jpg",
      "imgAlt": "A brass-hinged wooden box, lid half open, with an empty velvet lining inside",
@@ -747,7 +752,12 @@ window.CT = {
       "u": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/classesandstructures/",
       "by": "Swift.org",
       "tag": "Free",
-      "s": "Official Swift book chapter. Read the section that matches this lesson."
+      "s": "Official Swift book chapter. Read the section that matches this lesson.",
+      "yt": {
+       "id": "bwqbf-1_7gE",
+       "t": "How to create and use enums",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-1-4.jpg",
      "imgAlt": "Two identical brass keys on a leather board, one hanging separately from the other",
@@ -1865,7 +1875,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/picker",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "QKUBGEMcbAY",
+       "t": "Using alert and sheet with optionals",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-2-5.jpg",
      "imgAlt": "A brass bell on a leather desk next to a small hinged wooden panel",
@@ -2129,7 +2144,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/managing-model-data-in-your-app",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "7S6iEmHICkQ",
+       "t": "Introducing MVVM into your SwiftUI project",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-3-1.jpg",
      "imgAlt": "A drafting table split into two clear halves, one with a floor plan and one with tools",
@@ -2400,7 +2420,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/app",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "sZSlTDlo0Ag",
+       "t": "Understanding the basic structure of a SwiftUI app",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-3-3.jpg",
      "imgAlt": "A brass pocket watch lying open on a ledger, hands showing mid-hour",
@@ -3077,7 +3102,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftdata/query",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "bV5KnqMHXe0",
+       "t": "Filtering @Query using #Predicate",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-4-2.jpg",
      "imgAlt": "A brass sieve over a wooden tray catching only larger coins on a leather table",
