@@ -332,7 +332,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/xcode",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "EN7-6Oj7cL0",
+       "t": "WWDC24: Xcode essentials",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-1-1.jpg",
      "imgAlt": "Photoreal brass tools and a blueprint beside an open laptop-shaped leather folder",
@@ -1293,7 +1298,14 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/view-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "HyQgpxX__-A",
+       "start": 94,
+       "end": 786,
+       "t": "WWDC24: SwiftUI essentials",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-1.jpg",
      "imgAlt": "A brass-framed blank card on an easel with a pencil and ruler beside it",
@@ -1426,7 +1438,14 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/layout-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "HyQgpxX__-A",
+       "start": 94,
+       "end": 786,
+       "t": "WWDC24: SwiftUI essentials",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-2-2.jpg",
      "imgAlt": "Three stacked brass trays, each holding a different small object, on a leather desk",
@@ -2490,7 +2509,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/animation",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "koVinhvGLQo",
+       "t": "SwiftUI in motion - Meet with Apple",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-3-4.jpg",
      "imgAlt": "A brass clock mechanism with gears mid-turn behind a glass face",
@@ -2622,7 +2646,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/accessibility-fundamentals",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "-4FD6zhHKKM",
+       "t": "Prepare your app for Accessibility Nutrition Labels",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-3-5.jpg",
      "imgAlt": "A brass magnifier over large large blank brass plates and a small raised-dot plate",
@@ -2886,7 +2915,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftdata",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "Y7FLskzCTGE",
+       "t": "WWDC23: Meet SwiftData",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-4-1.jpg",
      "imgAlt": "A brass-bound archive cabinet with drawers partly open on a dim library floor",
@@ -4161,7 +4195,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official Apple documentation page. Skim the overview, then the examples."
+      "s": "Official Apple documentation page. Skim the overview, then the examples.",
+      "yt": {
+       "id": "XapwQYZwmic",
+       "t": "Code-along: Start building with Swift and SwiftUI",
+       "by": "Apple Developer"
+      }
      },
      "img": "media/lesson-ios-6-2.jpg",
      "imgAlt": "A half-built brass model of a house on a drafting table with tools laid out",
