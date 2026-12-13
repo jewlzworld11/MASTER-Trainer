@@ -214,11 +214,15 @@ window.JW_CONFIG = {
     { id: 'cts1800', name: "Web Page Development", code: 'CTS 1800', semester: 'fa27', color: '#FF4FB0', status: 'active', engine: 'ct',
       trainer: 'cts1800.html',
       units: [
-        { id: "web", name: "Unit 1 \u00b7 How the Web Works" },
-        { id: "html", name: "Unit 2 \u00b7 HTML Structure" },
-        { id: "css", name: "Unit 3 \u00b7 CSS & Responsive Design" },
-        { id: "js", name: "Unit 4 \u00b7 JavaScript Basics" },
-        { id: "ship", name: "Unit 5 \u00b7 Publish & Maintain a Site" }
+        { id: "web", name: "Unit 1 \u00b7 Web basics" },
+        { id: "html", name: "Unit 2 \u00b7 HTML" },
+        { id: "css", name: "Unit 3 \u00b7 CSS" },
+        { id: "js", name: "Unit 4 \u00b7 JavaScript" },
+        { id: "run", name: "Unit 5 \u00b7 Running a site" },
+        { id: "craft", name: "Unit 6 \u00b7 Craft and tooling" },
+        { id: "pro", name: "Unit 7 \u00b7 Professional" },
+        { id: "plus", name: "Unit 8 \u00b7 Bachelor's+: React, servers and Next.js" },
+        { id: "cap", name: "Unit 9 \u00b7 Capstone: rebuild one client site in Next.js" }
       ] },
     /* Spring 2028 */
     { id: 'cai2820c', name: "AI Application Solutions", code: 'CAI 2820C', semester: 'sp28', color: '#FFD25A', status: 'active', engine: 'ct',

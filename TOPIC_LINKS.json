@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,797 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cts1800.1_1": {
+   "title": "How the web works: browser, server, URL",
+   "recap": {
+    "p": "You type a URL (the full address of a page, like https://example.com/menu.html). https is the protocol (the rules for the conversation; the s means encrypted).",
+    "ex": "Name the three parts of https://shop.test/cart.html. Protocol https, domain shop.test, path /cart.html."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Browsing the web",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Browsing_the_web",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.1_2": {
+   "title": "History and who builds the web",
+   "recap": {
+    "p": "The web started as linked text documents shared between researchers. HTML (the language that structures a page) came first. Front-end developers build what the browser shows. Back-end developers build the server side. Designers plan how it looks and feels. An FDE often does a bit of all three for one client.",
+    "ex": "Which job would change the button color on a page? Front-end developer, with CSS."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Web standards",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.1_3": {
+   "title": "Design basics: audience, usability, accessibility",
+   "recap": {
+    "p": "Audience means who will use the site. Goal means what they need to do. Write both before you design. Accessibility means people with disabilities can use the site: screen readers, keyboard-only use, enough color contrast, text alternatives for images.",
+    "ex": "A page has a gray button with light gray text. What is the usability problem? Low color contrast. Use dark text on the light button."
+   },
+   "options": [
+    {
+     "src": "W3C Web Accessibility Initiative",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "W3C WAI · Introduction to Web Accessibility",
+     "link": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "W3C Web Accessibility Initiative",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "W3C · WCAG 2 overview",
+     "link": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.1_4": {
+   "title": "Ethics, law and security basics",
+   "recap": {
+    "p": "Be honest with clients about what you can deliver. Do not copy others' work. Do not collect data you do not need. HTTPS encrypts the connection. Use it everywhere.",
+    "ex": "A teammate hard-codes an API key in a script tag. What is wrong? The key is public. Move it to the server."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Web security",
+     "link": "https://developer.mozilla.org/en-US/docs/Web/Security",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.2_1": {
+   "title": "Page structure",
+   "recap": {
+    "p": "HTML uses tags (words in angle brackets) to label content. Most tags come in pairs: an opening tag and a closing tag with a slash. Use , ,  and  instead of generic boxes. They tell browsers and screen readers what each area is.",
+    "ex": "Where does the page title shown in the browser tab go? Cafe Luna"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Structuring documents",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.2_2": {
+   "title": "Text, lists and images",
+   "recap": {
+    "p": " to  are headings. Use one h1 per page, then h2 and h3 in order.  is a paragraph.  is a bulleted list,  a numbered one,  one item.",
+    "ex": "Mark up a two-item menu list. SoupSalad"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · HTML images",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.2_3": {
+   "title": "Links and navigation",
+   "recap": {
+    "p": "Menu makes a link. href is where it goes. Link text should make sense alone. Write \"See the menu,\" not \"click here.\"",
+    "ex": "Link the words Contact us to contact.html. Contact us"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Creating links",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_hyperlinks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.2_4": {
+   "title": "Files, folders and paths",
+   "recap": {
+    "p": "Keep one folder per site. Inside, use simple names: index.html, css/, images/. A path says where a file is. images/cake.jpg means: from this page's folder, go into images, find cake.jpg.",
+    "ex": "A page in /blog/post.html needs /images/logo.png. Write a relative path. ../images/logo.png"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Dealing with files",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.2_5": {
+   "title": "Tables, and why layout is not their job",
+   "recap": {
+    "p": "A table shows rows and columns of data, like a price list or schedule. Old sites cut pages into table cells to position things. That breaks on phones and confuses screen readers.",
+    "ex": "Which tag is a header cell? th"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · HTML table element",
+     "link": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.3_1": {
+   "title": "Selectors and rules",
+   "recap": {
+    "p": "A CSS rule has a selector (what to style) and declarations (how). h1 { color: green; }. A tag selector styles every tag of that kind: p. A class selector styles anything with that class: .note. An id selector styles one item: #logo.",
+    "ex": "Make every paragraph gray. p { color: gray; }"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Basic CSS selectors",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.3_2": {
+   "title": "Inline, embedded and external CSS",
+   "recap": {
+    "p": "Inline: a style attribute on one tag. Embedded: a style element in the head. External: a separate .css file linked with . Use external. One file styles the whole site and browsers cache it.",
+    "ex": "Link the stylesheet css/site.css. "
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · What is CSS?",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/What_is_CSS",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.3_3": {
+   "title": "The box model",
+   "recap": {
+    "p": "Every element is a box: content in the middle, then padding (space inside), border, and margin (space outside). Add box-sizing: border-box; so width includes padding and border. It prevents surprise overflows.",
+    "ex": "Give a button breathing room inside. .btn { padding: 12px 20px; }"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · The box model",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.3_4": {
+   "title": "Layout with flexbox and grid",
+   "recap": {
+    "p": "Flexbox lines items up in one direction. Put display: flex; on the parent and the children sit in a row. gap sets space between them. justify-content and align-items position them. Grid arranges items in rows and columns at once. display: grid; grid-template-columns: repeat(3, 1fr); makes three equal columns.",
+    "ex": "Put three cards in a row with a gap. .cards { display: flex; gap: 16px; }"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · CSS layout",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.3_5": {
+   "title": "Responsive design for phones",
+   "recap": {
+    "p": "Responsive means one page adapts to any screen size. Start with the phone layout, then add changes for wider screens. A media query applies rules only at some widths: @media (min-width: 700px) { ... }.",
+    "ex": "Make cards sit in a row only on wide screens. @media (min-width: 700px) { .cards { display: flex; } }"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · CSS layout",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cts1800.3_6": {
+   "title": "Templates and reuse",
+   "recap": {
+    "p": "A template is a shared layout reused across pages: same header, nav and footer, different main content. Plain HTML has no built-in include, so tools handle it. In this course's later React and Next.js lessons, a layout component is your template.",
+    "ex": "List what changes per page and what stays the same. Template: header, nav, footer. Slot: main content."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.4_1": {
+   "title": "Variables and functions",
+   "recap": {
+    "p": "A variable stores a value. let count = 0; can change later. const name = \"Luna\"; cannot be reassigned. A function is a named block you can run again. function greet(name) { return \"Hi \" + name; }.",
+    "ex": "Write a function that doubles a number. function double(n) { return n * 2; }"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Variables",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.4_2": {
+   "title": "The DOM",
+   "recap": {
+    "p": "The DOM (Document Object Model) is the browser's live tree of your HTML. Each tag is an object JavaScript can read and change. document.querySelector(\".note\") finds the first element with class note.",
+    "ex": "Change the text of the element with id status to Saved. document.querySelector('#status').textContent = 'Saved';"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · DOM scripting introduction",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.4_3": {
+   "title": "Events and dynamic elements",
+   "recap": {
+    "p": "An event is something that happens: a click, a key press, a form submit. Older course material may say rollovers and behaviors. Today you do those with CSS (:hover) and event listeners. Sound and video use the audio and video tags with controls.",
+    "ex": "Hide a banner when its close button is clicked. btn.addEventListener('click', () => banner.classList.add('hidden'));"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Introduction to events",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.4_4": {
+   "title": "Forms and validation",
+   "recap": {
+    "p": " wraps fields.  names a field, and  collects it. HTML helps: required, type=\"email\", minlength. JavaScript can add friendlier messages.",
+    "ex": "Make an email field that must be filled in. "
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Web forms",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.4_5": {
+   "title": "Calling an API with fetch",
+   "recap": {
+    "p": "fetch sends an HTTP request from JavaScript and returns a result later. It is asynchronous, meaning the page keeps working while it waits. Check res.ok before using data. Show a message on failure.",
+    "ex": "Fetch /api/menu and show the first item's name. const res = await fetch('/api/menu'); const data = await res.json(); el.textContent = data[0].name;"
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Making network requests",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.5_1": {
+   "title": "Uploading, secure transfer and hosting",
+   "recap": {
+    "p": "Hosting is renting a server that serves your files to the world. A domain is the name pointing to it. Many hosts deploy straight from a Git repository: push your code, the host builds and publishes it.",
+    "ex": "Why use SFTP instead of FTP? Use SFTP so the transfer is encrypted."
+   },
+   "options": [
+    {
+     "src": "Next.js",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Next.js docs · Deploying",
+     "link": "https://nextjs.org/docs/app/getting-started/deploying",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cts1800.5_2": {
+   "title": "Testing and broken-link checks",
+   "recap": {
+    "p": "Open every page on at least two browsers and a real phone. Browser DevTools (press F12) show errors in the console and failed network requests in red.",
+    "ex": "A page shows a broken image. Where do you look first? Open DevTools, find the red 404, fix the path."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.5_3": {
+   "title": "Analytics and statistics",
+   "recap": {
+    "p": "Analytics counts visits, where visitors come from, which pages they read and where they leave. Tell visitors what you track and follow privacy rules. Prefer tools that collect little.",
+    "ex": "What number tells you if the contact form works? Form submissions divided by visits."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_1": {
+   "title": "Your setup: editor, live preview and DevTools",
+   "recap": {
+    "p": "Edit a file in the editor, save, refresh the browser, look. Many editors have a live preview (a page that reloads by itself when you save), which makes the loop seconds long. Elements shows the page as the browser understands it, plus the CSS rules on each element. You can edit them live to test an idea. Nothing is saved to your files.",
+    "ex": "A heading is blue but your CSS says it should be green. Find out why. A more specific rule elsewhere sets blue. Fix that rule in your file, save, refresh."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_2": {
+   "title": "Git and GitHub for a site",
+   "recap": {
+    "p": "A repository (repo) is a project folder that Git tracks. git status shows what changed. git add . chooses the changes. git commit -m \"Fix mobile menu\" saves the snapshot. git push sends your commits to GitHub.",
+    "ex": "You fixed a typo in about.html. Save it with Git and send it to GitHub. The fix is in the history and online, and you can undo it later if needed."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_3": {
+   "title": "Type, color and a little motion",
+   "recap": {
+    "p": "font-family picks the typeface. Always add a fallback list that ends with a generic family: font-family: Georgia, serif;. Pick one main color, one accent and neutrals. Text must have enough contrast (the difference in brightness between text and background). Many people cannot read pale gray on white.",
+    "ex": "Make a button color change gently on hover. Hovering fades the color in over 0.2 seconds."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_4": {
+   "title": "Media, semantic HTML and search basics",
+   "recap": {
+    "p": "Use header, nav, main, article, section and footer instead of a div for everything. Use one h1 per page and keep headings in order. SEO (search engine optimization) means making a page easy to find honestly. Give every page a unique title and a meta name=\"description\" that says in a sentence what is there. Use real text for headings (not text baked into an image) and write clear link text, not \"click here\".",
+    "ex": "Replace a page made of div boxes with meaningful structure. The page looks the same and is easier for people, assistive tools and search to understand."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_5": {
+   "title": "Speed and Lighthouse",
+   "recap": {
+    "p": "Big images are the usual cause. A phone photo can be many megabytes. Resize to the size it is shown, use a modern format such as WebP, and add loading=\"lazy\" to images below the fold so they load only when scrolled near. Run it on a phone profile. A score is a guide, not a goal. Read the list of opportunities and fix the biggest first.",
+    "ex": "A home page scores low and the report blames a 4 MB hero photo. The page loads faster and you have before and after numbers for the client."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.9_6": {
+   "title": "Saving small data in the browser",
+   "recap": {
+    "p": "localStorage.setItem(\"theme\", \"dark\") saves a value under a name. Anyone can read and change localStorage from DevTools, and scripts on the page can read it. Never store passwords, tokens or private data there. It is for harmless preferences like theme or last tab.",
+    "ex": "Remember the visitor theme choice. The theme stays after a reload on that browser."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.6_1": {
+   "title": "Managing client expectations",
+   "recap": {
+    "p": "Write down what is included: pages, features, rounds of changes, deadline. This is the scope. Share short updates on a regular schedule. Show work in progress on a real link, not screenshots only.",
+    "ex": "A client asks for a new page after approval. Respond. That page is outside the agreed scope. I can add it for a quote."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.6_2": {
+   "title": "Licensing, IP and accessibility law basics",
+   "recap": {
+    "p": "IP (intellectual property) means creations like photos, text, code and fonts that belong to someone. Use only what you made, bought or have a license for. Many places expect sites to be usable by people with disabilities. The W3C's WCAG guidelines are the usual yardstick.",
+    "ex": "A client sends a photo with no license. What do you do? Ask for the license or use a photo with a clear license."
+   },
+   "options": [
+    {
+     "src": "W3C Web Accessibility Initiative",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "W3C WAI · WCAG 2 overview",
+     "link": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "W3C Web Accessibility Initiative",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "W3C · Introduction to web accessibility",
+     "link": "https://www.w3.org/WAI/fundamentals/accessibility-intro/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.7_1": {
+   "title": "React: components, props and state",
+   "recap": {
+    "p": "A component is a function that returns a piece of the page. function Card({ title }) { return {title}; }. State is memory a component keeps between draws, like whether a menu is open. const [open, setOpen] = useState(false);.",
+    "ex": "Make a Card component that shows a price prop. function Card({ price }) { return {price}; }"
+   },
+   "options": [
+    {
+     "src": "React",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "React · Your first component",
+     "link": "https://react.dev/learn/your-first-component",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.7_2": {
+   "title": "Talking to a server",
+   "recap": {
+    "p": "The page sends a request (GET to read, POST to send). The server answers with data, usually JSON (text shaped like objects). Load data once with a side effect, show a loading state, handle errors, then draw. The Full Stack Open course covers this in its Part 2 and Part 3.",
+    "ex": "Name the HTTP method for sending a booking. POST"
+   },
+   "options": [
+    {
+     "src": "Full Stack Open (University of Helsinki)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Full Stack Open · Getting data from server",
+     "link": "https://fullstackopen.com/en/part2/getting_data_from_server",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.7_3": {
+   "title": "Next.js overview",
+   "recap": {
+    "p": "Next.js is a framework (a set of ready-made conventions on top of React). Files in the app folder become pages. A layout file is your template. Push to Git and a host such as Vercel builds and serves the site. Read the official getting-started pages first, and check that your version matches the docs.",
+    "ex": "Which file acts as your shared header and footer? layout"
+   },
+   "options": [
+    {
+     "src": "Next.js",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Next.js docs · Layouts and pages",
+     "link": "https://nextjs.org/docs/app/getting-started/layouts-and-pages",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "cts1800.8_1": {
+   "title": "Plan the rebuild of one client site",
+   "recap": {
+    "p": "List every page, image and form. Note broken links, missing alt text, mobile problems and slow images. One page: goals, sitemap, components you will build (header, card, form), what you will not do, and a test list.",
+    "ex": "List three audit findings for an old table-layout site. Table layout, missing alt text, broken links."
+   },
+   "options": [
+    {
+     "src": "MDN Web Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Learn web development (course hub)",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the course hub"
+    }
+   ]
+  },
+  "cts1800.8_2": {
+   "title": "Build and deploy it in Next.js",
+   "recap": {
+    "p": "Start with the layout and header. Add one page at a time. Make each reusable piece a component. Deploy from Git. Run the launch checklist from lesson 5-2. Check accessibility basics. Send the client a short handoff note.",
+    "ex": "Order these: deploy, plan, build, test. Plan, build, test, deploy."
+   },
+   "options": [
+    {
+     "src": "Next.js",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Next.js docs · Deploying",
+     "link": "https://nextjs.org/docs/app/getting-started/deploying",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
     }
    ]
   }
