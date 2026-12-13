@@ -17,17 +17,17 @@ Each trainer has two hero pictures on its page: a **study scene** (`media/study-
 | 2 | Databases | study-cgs1540c | holo-cgs1540c | done, custom |
 | 2 | Cloud Essentials | study-cts1145 | holo-cts1145 | done, custom |
 | 2 | Government | study-pos2041 | holo-pos2041 | done, custom |
-| 2 | **iPhone Apps** | **missing: shares the FDE Lab brain scene** | **holo-ios is byte-identical to holo-locked (a padlock)** | **GAP, prompts below** |
+| 2 | iPhone Apps | study-ios (new) | holo-ios-hero (new; old holo-ios was a copy of the padlock) | done in this PR |
 | 3 | ML Foundations, College Algebra, Intro Computer Tech | own | own | done, custom |
 | 4 | NLP, Computer Vision, Statistics, Web Dev | own | own | done, custom |
 | 5 | Capstone, Discrete Math, Philosophy, Physics | own | own | done, custom |
 | Lab | FDE Lab | study-fde | holo-fde | done |
-| Later (Summer 2028) | Cybersecurity (CTS 1120) | shares study-fde | holo-cts1120 | optional gap |
-| Later (Summer 2028) | Public Speaking (SPC 2608) | shares study-english | holo-spc2608 | optional gap |
+| Later (Summer 2028) | Cybersecurity (CTS 1120) | study-cts1120 (new) | holo-cts1120 | done in this PR |
+| Later (Summer 2028) | Public Speaking (SPC 2608) | study-spc2608 (new) | holo-spc2608 | done in this PR |
 
-No other duplicates or shared pictures among the 21 trainers. Until the iPhone Apps files exist, its page shows the gold crest with the trainer name (no broken icon).
+No other duplicates or shared pictures among the 21 trainers. All four gap pictures were generated 2026-12-13 (4 credits, 1 more for background removal) from the prompts below. If any trainer picture is ever missing, the page shows the gold crest with the trainer name instead of a broken icon (cc-skin.js).
 
-## Prompts (gaps only)
+## Prompts used for the gap pictures
 
 Shared style, same as the existing scenes: photoreal study desk, night library, leather and gold, warm brass lamp from the right, moonlit window far back, dark polished wood desk with reflections, 35mm f/2.8, no text, no people, no logos, no watermark.
 
