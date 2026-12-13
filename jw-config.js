@@ -244,11 +244,14 @@ window.JW_CONFIG = {
     { id: 'phi2010', name: "Intro to Philosophy", code: 'PHI 2010', semester: 'sp28', color: '#B48CFF', status: 'active', engine: 'ct',
       trainer: 'phi2010.html',
       units: [
-        { id: "skills", name: "Unit 1 \u00b7 Doing Philosophy" },
-        { id: "logic", name: "Unit 2 \u00b7 Critical Thinking & Logic" },
-        { id: "ethics", name: "Unit 3 \u00b7 Ethics" },
-        { id: "know", name: "Unit 4 \u00b7 Epistemology" },
-        { id: "meta", name: "Unit 5 \u00b7 Metaphysics & Mind" }
+        { id: "tools", name: "Unit 1 \u00b7 Thinking tools" },
+        { id: "knowledge", name: "Unit 2 \u00b7 Knowledge" },
+        { id: "reality", name: "Unit 3 \u00b7 Reality and mind" },
+        { id: "ethics", name: "Unit 4 \u00b7 Ethics" },
+        { id: "society", name: "Unit 5 \u00b7 Society and beyond" },
+        { id: "writing", name: "Unit 6 \u00b7 Writing philosophy" },
+        { id: "fde", name: "Unit 7 \u00b7 Philosophy for the FDE" },
+        { id: "capstone", name: "Unit 8 \u00b7 Capstone (FDE)" }
       ] },
     { id: 'phy1020', name: "General Education Physics", code: 'PHY 1020', semester: 'sp28', color: '#FF9E45', status: 'active', engine: 'ct',
       trainer: 'phy1020.html',

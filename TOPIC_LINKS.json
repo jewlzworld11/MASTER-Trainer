@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,724 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "phi2010.1_1": {
+   "title": "What philosophy is and does",
+   "recap": {
+    "p": "Philosophy is careful thinking about questions that facts alone cannot settle, such as what counts as knowledge, what is right, and what a mind is. Logic: what makes reasoning good. Epistemology: what knowledge is and how we get it. Metaphysics: what exists and what it is like. Ethics: how we should act. Political philosophy: what a fair society looks like. Aesthetics: what beauty and art are.",
+    "ex": "A manager says, \"Our chatbot is intelligent.\" A fuzzy claim becomes a checkable one once you define the key word."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Socrates",
+     "link": "https://plato.stanford.edu/entries/socrates/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Critical Thinking",
+     "link": "https://plato.stanford.edu/entries/critical-thinking/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.1_2": {
+   "title": "Arguments: premises and conclusions",
+   "recap": {
+    "p": "In logic, an argument is a set of statements where some, the premises, are offered as reasons to accept another, the conclusion. Look for the claim being defended. That is the conclusion. Then ask what is given as support. Those are the premises.",
+    "ex": "\"The model scored 98% on the demo, so it will work in your warehouse.\" The argument hangs on a premise nobody said out loud."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Argument and Argumentation",
+     "link": "https://plato.stanford.edu/entries/argument/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Wireless Philosophy",
+     "type": "video",
+     "mins": 7,
+     "title": "Critical Thinking: Fundamentals, Validity",
+     "link": "https://www.youtube.com/watch?v=kdJ6aGToDlo",
+     "yt": {
+      "id": "kdJ6aGToDlo",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    },
+    {
+     "src": "Wireless Philosophy",
+     "type": "video",
+     "mins": 5,
+     "title": "Critical Thinking: Fundamentals, Soundness",
+     "link": "https://www.youtube.com/watch?v=3P0fUHUaZcs",
+     "yt": {
+      "id": "3P0fUHUaZcs",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    }
+   ]
+  },
+  "phi2010.1_3": {
+   "title": "Deductive vs inductive reasoning",
+   "recap": {
+    "p": "A deductive argument tries to make the conclusion certain if the premises are true. If it succeeds, it is valid: the conclusion cannot be false while the premises are true. An inductive argument tries to make the conclusion probable, not certain. It goes from observed cases to a wider claim.",
+    "ex": "Test results: 50 of 50 earlier deployments went fine. Claim: the next one will go fine. Induction gives degrees of support, so ask how similar the new case is to the old ones."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Inductive Logic",
+     "link": "https://plato.stanford.edu/entries/logic-inductive/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.1_4": {
+   "title": "Common fallacies and how to spot them",
+   "recap": {
+    "p": "A fallacy is a pattern of bad reasoning that often looks convincing. The conclusion may even be true, but the argument does not show it. Ad hominem: attacking the person instead of the argument. Straw man: twisting someone's view into a weaker one and attacking that. Appeal to popularity: it is true or good because many believe it or do it. False dilemma: pretending there are only two options. Slippery slope: claiming one step will inevitably lead to a disaster with no support. Hasty generalization: concluding from too few cases.",
+    "ex": "\"Three users complained, so the whole product is broken.\" Naming the gap and asking for the missing evidence works better than labeling the person."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Fallacies",
+     "link": "https://plato.stanford.edu/entries/fallacies/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.1_5": {
+   "title": "Socratic questioning",
+   "recap": {
+    "p": "Socratic questioning is a way of finding out what someone means and why they believe it, by asking short, open questions instead of making statements. Clarify: \"What do you mean by that?\" Probe reasons: \"Why do you think so?\" Probe assumptions: \"What are we taking for granted?\" Test evidence: \"How would we know?\" Try other views: \"Who would disagree, and why?\" Follow consequences: \"If that is true, what follows?\"",
+    "ex": "A client says, \"Our team wastes too much time on email.\" A vague complaint became a measurable question you can actually work on."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.1_6": {
+   "title": "Thought experiments",
+   "recap": {
+    "p": "A thought experiment is an imagined situation, built on purpose, to test an idea. You cannot run it in a lab, so you reason through it. 1. State the setup in a few sentences. 2. Ask what you would say, and why. 3. Change one detail and see if your answer changes. 4. Write down the principle your answers share, or the point where they clash.",
+    "ex": "Trolley case: a runaway trolley will hit five people unless you divert it to a side track with one person. Changing one detail showed that your answers rest on more than counting lives."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.1_7": {
+   "title": "Steelmanning the other side",
+   "recap": {
+    "p": "A strawman is a weak or twisted version of a view that is easy to knock down. A steelman is the strongest, fairest version of a view, the one its best supporter would accept. 1. Restate the view in your own words until the other side says \"yes, exactly\". 2. List the best reasons for it. 3. Say what it gets right. 4. Only then give your objection.",
+    "ex": "A client opposes using AI to screen resumes. You think it could help. Your reply now answers their real concern, not a weak version of it."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Critical Thinking",
+     "link": "https://plato.stanford.edu/entries/critical-thinking/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.1_8": {
+   "title": "Weighing evidence",
+   "recap": {
+    "p": "Evidence is something that makes a claim more or less likely to be true. A story, a measurement, an expert statement and a controlled test are all evidence, but they are not equally strong. Source: who says so, and what do they gain? Method: how was it measured? Sample: how many, and are they like my case? Comparison: compared with what? Missing: what would I expect to see if it were false, and is it absent?",
+    "ex": "A vendor says, \"Our tool saves 10 hours a week\", and shows two customer quotes. You moved from \"sounds good\" to a specific test you can run."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 20,
+     "title": "Critical Thinking",
+     "link": "https://plato.stanford.edu/entries/critical-thinking/",
+     "section": null,
+     "timestamp": null,
+     "partway": true,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.2_1": {
+   "title": "What is knowledge?",
+   "recap": {
+    "p": "A traditional view says you know something when three things hold: it is true, you believe it, and your belief is justified (you have good reasons). This is often called justified true belief. Imagine you check a stopped clock that happens to show the right time. You believe the time, it is true, and you have a reason. Yet it feels like luck, not knowledge.",
+    "ex": "The model predicts churn correctly because of a data glitch. True plus a poor connection to the fact is not knowledge."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: The Analysis of Knowledge",
+     "link": "https://plato.stanford.edu/entries/knowledge-analysis/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.2_2": {
+   "title": "Rationalism vs empiricism",
+   "recap": {
+    "p": "Rationalists, such as Descartes and Leibniz, hold that reason alone can give us important knowledge. Mathematics is their model: you do not need to measure triangles to know their angles add to 180 degrees on a flat surface. Empiricists, such as Locke and Hume, hold that knowledge comes mainly from experience through the senses. Science is their model: you test claims by observation.",
+    "ex": "Should we trust a model because the math is elegant, or because it tested well? Use reasoning to design the test and experience to check the reasoning."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Rationalism vs. Empiricism",
+     "link": "https://plato.stanford.edu/entries/rationalism-empiricism/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.2_3": {
+   "title": "Skepticism, and how to trust AI output",
+   "recap": {
+    "p": "Skepticism questions whether we can know certain things. Global skepticism says we know almost nothing, as in Descartes's thought experiment of an evil demon who deceives every sense. Local skepticism doubts a particular area, such as predictions about the future. Most people reject global skepticism for daily life, but a healthy local skepticism is a skill. You ask what makes a source reliable, whether it has been checked, and what would show it wrong.",
+    "ex": "A model cites a 2021 study that supports its claim. Verification turns a confident sentence into a checked fact."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Skepticism",
+     "link": "https://plato.stanford.edu/entries/skepticism/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.2_4": {
+   "title": "Science and how we know things",
+   "recap": {
+    "p": "Science asks a question, forms a hypothesis (a testable guess), runs a test, and checks the result against what the hypothesis predicted. Other people can repeat it. A claim is falsifiable if some possible result would show it is wrong. \"This prompt scores above 80% on these 50 cases\" is falsifiable. \"This prompt is just better\" is not, because nothing could count against it.",
+    "ex": "Claim: \"Our new prompt reduces wrong answers.\" A vague hope became a claim that a result could prove wrong."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.2_5": {
+   "title": "Trust, testimony and misinformation",
+   "recap": {
+    "p": "Testimony means knowledge that comes from what others tell us. Almost all of what we know depends on it, so trusting some sources is not lazy, it is necessary. Does the source have expertise on this topic? Do they have a track record? Can the claim be checked elsewhere? Do they have a reason to mislead? Do other independent sources agree?",
+    "ex": "A chatbot tells you a regulation requires 30 days of data retention, and you are about to put it in a client memo. The memo cites a checked source, not a confident sentence."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.3_1": {
+   "title": "Metaphysics: what exists?",
+   "recap": {
+    "p": "Metaphysics studies the basic nature of reality: what kinds of things exist, what makes something the same thing over time, and how causes work. Do abstract things exist? Numbers and rules do not sit in space. Some philosophers say they exist, others say they are useful ideas. What is identity? If you replace every part of a ship, is it the same ship? What is a cause? Does a cause make an effect happen, or do we only see one thing following another?",
+    "ex": "A shop customer buys on a phone, a laptop, and in person with one card. Deciding what counts as one thing is the first step of a good data model."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Metaphysics",
+     "link": "https://plato.stanford.edu/entries/metaphysics/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.3_2": {
+   "title": "Mind and body",
+   "recap": {
+    "p": "How does conscious experience relate to the physical brain? The pain you feel is not a thing you can see in a brain scan, but brain activity seems linked to it. Dualism: mind and body are different kinds of things. Descartes defended a version. Physicalism (or materialism): everything, including mind, is physical. One form, the identity theory, says mental states are brain states. Functionalism: a mind is defined by what it does, not what it is made of.",
+    "ex": "A chatbot says, \"I understand how you feel.\" Match your claims to what is established, and mark the rest as open."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Dualism",
+     "link": "https://plato.stanford.edu/entries/dualism/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.3_3": {
+   "title": "Free will and determinism",
+   "recap": {
+    "p": "Determinism is the thesis that every event, including human choices, is fixed by earlier events and the laws of nature. Hard determinism: determinism is true, so free will is an illusion. Libertarianism (in this debate, not the political one): we have free will, so determinism must be false. Compatibilism: free will and determinism can both be true, because being free means acting on your own reasons and desires without being forced from outside.",
+    "ex": "A model says Marcus has an 80% chance of missing a payment. Predicting behavior is not the same as removing responsibility, and it should not be used as a punishment."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Free Will",
+     "link": "https://plato.stanford.edu/entries/freewill/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.3_4": {
+   "title": "Consciousness and thinking machines",
+   "recap": {
+    "p": "Consciousness is the fact that there is something it is like to be you: you feel pain, see red, taste coffee. The puzzle of why physical brain activity comes with experience is sometimes called the \"hard problem\". Alan Turing proposed a practical test in 1950: if a machine can hold a conversation so well that a judge cannot tell it from a person, we should call it intelligent. The test looks only at behavior.",
+    "ex": "A client says, \"The assistant is so natural, it must understand us.\" You gave the client a claim you can defend and an honest note on what is unknown."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.3_5": {
+   "title": "Personal identity",
+   "recap": {
+    "p": "Personal identity asks what makes you the same person over time, even though your body, memories and beliefs change. Body view: you are the same person as long as you are the same living body. Memory view: you are the same person if your memories and experiences link up over time, an idea linked to John Locke. Continuity view: what matters is a chain of overlapping psychological links, not one perfect memory.",
+    "ex": "A model is retrained and keeps its name. A client asks if the old safety test still counts. A question about identity turned into a clear versioning rule."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.4_1": {
+   "title": "Utilitarianism",
+   "recap": {
+    "p": "Utilitarianism says the right action is the one that produces the best overall outcome, usually the most well-being for the most people. It is a kind of consequentialism: only results matter. Jeremy Bentham measured well-being as pleasure minus pain. John Stuart Mill argued that some pleasures are higher in quality, such as learning and friendship, not only in amount.",
+    "ex": "Triage tool: faster care for 1,000 patients, rare serious errors for 5. Counting consequences is useful, and it should push you to reduce the worst harms, not hide them in an average."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: The History of Utilitarianism",
+     "link": "https://plato.stanford.edu/entries/utilitarianism-history/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Roger Crisp on Utilitarianism",
+     "link": "https://philosophybites.com/podcast/roger-crisp-on-utilitarianism/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.4_2": {
+   "title": "Kantian duty",
+   "recap": {
+    "p": "Deontology says some actions are right or wrong by their nature or by duty, whatever the results. Kant is its best-known figure. Kant offers a test for duties. One form: act only on a rule you could want everyone to follow. If the rule would defeat itself when everyone follows it, it is not allowed. Lying to get your way fails: if everyone lied, nobody would believe anyone.",
+    "ex": "A store bot says \"only 2 left\" when stock is high. The practice fails Kant's test, so a deontologist would reject it however much it earns."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Kant's Moral Philosophy",
+     "link": "https://plato.stanford.edu/entries/kant-moral/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Harvard University (Michael Sandel)",
+     "type": "video",
+     "mins": 55,
+     "title": "Justice, Episode 6: Mind Your Motive",
+     "link": "https://www.youtube.com/watch?v=8rv-4aUbZxQ",
+     "yt": {
+      "id": "8rv-4aUbZxQ",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": true
+    }
+   ]
+  },
+  "phi2010.4_3": {
+   "title": "Virtue ethics and hedonism",
+   "recap": {
+    "p": "Virtue ethics, going back to Aristotle, asks what a good person is like and how to become one. It focuses on virtues, stable habits of character such as honesty, courage, fairness and practical wisdom. Hedonism says the good is pleasure and the absence of pain. Some versions say a person's own pleasure is what counts for them. Others, like utilitarianism, add up everyone's. Critics ask whether a life of pure pleasure, such as being plugged into a pleasure machine, would really be the best life.",
+    "ex": "A teammate pressures you to hide a test failure to hit a deadline. Different frameworks sometimes agree, and then your case is stronger."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Virtue Ethics",
+     "link": "https://plato.stanford.edu/entries/ethics-virtue/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Terence Irwin on Aristotle's Ethics",
+     "link": "https://philosophybites.com/podcast/terence-irwin-on-aristotles-ethics/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.4_4": {
+   "title": "Weighing frameworks on a dilemma",
+   "recap": {
+    "p": "1. Facts: what is happening, who is affected. 2. Frameworks: look at it through utilitarian, Kantian and virtue lenses. 3. Compare: where do they agree and where do they clash? 4. Decide and explain: give your answer with reasons and what you would still want to know. Utilitarian lens: harm to many qualified applicants and to the company's talent pool outweighs time saved. Kantian lens: treating candidates by a pattern tied to sex fails to respect them as persons. Virtue lens: fairness and honesty would stop a person of good character from knowingly using it.",
+    "ex": "The resume screener ranks women lower. Agreement across frameworks makes a recommendation robust."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Moral Theory",
+     "link": "https://plato.stanford.edu/entries/moral-theory/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.5_1": {
+   "title": "Justice and political philosophy",
+   "recap": {
+    "p": "Justice is about what people are owed and how benefits and burdens should be shared. Political philosophy asks what makes power and rules legitimate. Utilitarian view: maximize total well-being. Libertarian view (political sense): protect individual rights and free exchange, with limited state. Egalitarian view: reduce unfair inequality. John Rawls proposed imagining you choose society's rules behind a veil of ignorance, not knowing your own place in it. He argued that people there would protect the worst off.",
+    "ex": "The repair tool: rank by complaints, or by need? The point is to see the choice, defend it, and let others challenge it."
+   },
+   "options": [
+    {
+     "src": "HarvardX (edX)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "HarvardX: Justice (edX)",
+     "link": "https://www.edx.org/learn/justice/harvard-university-justice",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Jonathan Wolff on John Rawls' A Theory of Justice",
+     "link": "https://philosophybites.com/podcast/jonathan-wolff-on-john-rawls-a-theory-of-justice/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.5_2": {
+   "title": "Aesthetics: what makes art and beauty?",
+   "recap": {
+    "p": "Aesthetics asks what beauty is, what art is, and how we judge them. Is beauty in the object or in the viewer? Can there be good and bad taste? Art as representation: it imitates or depicts the world. Art as expression: it conveys the maker's feelings. Art as form: what matters is how the work is built, such as balance and pattern. Each fits some cases and struggles with others.",
+    "ex": "Is an AI-made image art? A definition is a choice; state it before you argue about cases."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: The Definition of Art",
+     "link": "https://plato.stanford.edu/entries/art-definition/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.5_3": {
+   "title": "Philosophy of religion (a neutral survey)",
+   "recap": {
+    "p": "Philosophy of religion examines religious claims using reason: what arguments exist for and against them, what religious language means, and how faith relates to evidence. It does not decide what any person should believe. Arguments about whether a god exists, such as the cosmological argument (the universe needs a first cause) and the design argument (order suggests a designer), and objections to them. The problem of evil: if a perfectly good, all-powerful god exists, why is there suffering? How faith and reason relate, and whether religious experience counts as evidence.",
+    "ex": "A user asks the bot, \"Does God exist?\" A fair summary respects users without pushing a view."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: The Problem of Evil",
+     "link": "https://plato.stanford.edu/entries/evil/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.6_1": {
+   "title": "Writing a philosophy paper: claim, objection, reply",
+   "recap": {
+    "p": "A philosophy paper argues for one claim, called the thesis. It does not report everything you know. Your first paragraph should state the thesis and say how you will support it. After your reasons, present the strongest objection: the best reason someone could give against your thesis. Then give your reply: why the objection does not defeat you, or how you adjust your claim. This shows you understand the issue and builds trust.",
+    "ex": "Thesis: \"A hospital should keep a human reviewer on its AI triage tool.\" The objection and reply are what make the paper convincing instead of one-sided."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
+    }
+   ]
+  },
+  "phi2010.7_1": {
+   "title": "AI, moral status and accountability",
+   "recap": {
+    "p": "A being has moral status if its interests matter morally for their own sake. Most people grant it to humans and many animals, often because they can suffer. Whether any AI has it depends on whether it can have experiences. That is unsettled, so state it as an open question. Moral responsibility means being fairly open to praise or blame for an act. Typical conditions are control over the action and knowing what you are doing. Current AI systems do not meet these conditions in the way people do, so responsibility lands on the people and organizations who design, deploy and oversee them.",
+    "ex": "The delivery robot injures a pedestrian. Name accountable people before launch, not after an accident."
+   },
+   "options": [
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford Encyclopedia of Philosophy: Ethics of Artificial Intelligence and Robotics",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "Philosophy Bites",
+     "type": "podcast",
+     "mins": 15,
+     "title": "Peter Railton on AI and Ethics",
+     "link": "https://philosophybites.com/podcast/peter-railton-on-ai-and-ethics/",
+     "section": null,
+     "timestamp": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "phi2010.7_2": {
+   "title": "Feed the client ethics checklist",
+   "recap": {
+    "p": "1. What is the claim? State what the system will do in plain words. List premises and hidden assumptions. Is it deductive, inductive, or a guess? (Unit 1.) Write the answers on one page. If you cannot answer a question, that is your first finding. Share the page with the client and keep it with the project.",
+    "ex": "Client wants an AI tool that sorts support tickets. A one-page record makes risks visible to everyone."
+   },
+   "options": [
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NIST AI Risk Management Framework",
+     "link": "https://www.nist.gov/itl/ai-risk-management-framework",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phi2010.8_1": {
+   "title": "Capstone: the argument audit and client ethics checklist",
+   "recap": {
+    "p": "A one-page claim check for a real AI claim: a vendor sentence or a news headline. It has the claim in standard form, its type, a validity and strength check, any fallacies, an honest rewrite, and the three-question ethics checklist. 1. Pick a real claim and save the link and date. 2. Write premises and the conclusion, including hidden premises. 3. Label deductive or inductive; judge validity, soundness or strength. 4. Name any fallacies and what evidence is missing. 5. Rewrite it as a claim the evidence supports. 6. Fill in the three checklist questions. 7. Add one steelman: the strongest case for the vendor's claim, and your reply.",
+    "ex": "Claim: \"Our AI cuts support costs by 40%.\" The rewrite turns a promise into a test."
+   },
+   "options": [
+    {
+     "src": "OpenStax Introduction to Philosophy (free book)",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Introduction to Philosophy (free book, chapter 1)",
+     "link": "https://openstax.org/books/introduction-philosophy/pages/1-introduction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "No exact page was checked for this lesson, so this opens the book. Pick the chapter that matches the topic."
     }
    ]
   }
