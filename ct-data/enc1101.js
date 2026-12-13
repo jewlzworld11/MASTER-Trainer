@@ -405,7 +405,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/aristotle-rhetoric/#ThreMeanPers",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "The standard scholarly page on ethos, pathos and logos. Read section 5."
+      "s": "The standard scholarly page on ethos, pathos and logos. Read section 5.",
+      "yt": {
+       "id": "3klMM9BkW5o",
+       "t": "How to use rhetoric to get what you want - Camille Langston",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "en.rhetoric",
      "img": "media/lesson-english-1-1.jpg",
@@ -594,9 +599,9 @@ window.CT = {
       "tag": "Free video",
       "s": "Separating what a text says from what it does: the core of careful reading.",
       "yt": {
-       "id": "v0x9AcrsyOk",
-       "t": "Description Versus Analysis",
-       "by": "York University Writing Centre on YouTube"
+       "id": "J2KHX1Pm5co",
+       "t": "What is Close Reading?",
+       "by": "Oregon State Guide to English Literary Terms"
       }
      },
      "refresh": "en.reading",
@@ -768,7 +773,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/audience",
       "by": "Google",
       "tag": "Free course",
-      "s": "Write for the reader you actually have: who they are, what they know, and what they need to do."
+      "s": "Write for the reader you actually have: who they are, what they know, and what they need to do.",
+      "yt": {
+       "id": "qWMj1iGsqbY",
+       "t": "How to Incorporate Audience Into Your Writing",
+       "by": "Purdue OWL"
+      }
      },
      "refresh": "en.audience",
      "img": "media/lesson-english-1-3.jpg",
@@ -1267,9 +1277,9 @@ window.CT = {
       "tag": "Free video",
       "s": "A short walk through writing and testing a thesis.",
       "yt": {
-       "id": "XPXlBka3OrA",
-       "t": "Writing a Thesis Statement",
-       "by": "York University Writing Centre on YouTube"
+       "id": "DFp1uGTXo4Q",
+       "t": "How to Write a STRONG Thesis Statement",
+       "by": "Scribbr"
       }
      },
      "refresh": "en.thesis",
@@ -1455,7 +1465,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/introductions/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to open a paper and place the thesis."
+      "s": "How to open a paper and place the thesis.",
+      "yt": {
+       "id": "9kPzVRmvJOY",
+       "t": "Writing Essay Introductions",
+       "by": "Writing Center video"
+      }
      },
      "refresh": "en.frame",
      "img": "media/lesson-english-2-3.jpg",
@@ -1640,9 +1655,9 @@ window.CT = {
       "tag": "Free video",
       "s": "Ways to order your points so the argument builds.",
       "yt": {
-       "id": "zkOgLWT3zbA",
-       "t": "Organizing Your Argument",
-       "by": "York University Writing Centre on YouTube"
+       "id": "aZUrlFY84Kw",
+       "t": "Outlines",
+       "by": "UNC Writing Center"
       }
      },
      "refresh": "en.patterns",
@@ -2097,7 +2112,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/evaluating-print-sources/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Questions that tell a trustworthy source from a weak one."
+      "s": "Questions that tell a trustworthy source from a weak one.",
+      "yt": {
+       "id": "tVqnamWs91I",
+       "t": "How to Use the CRAAP Test",
+       "by": "Hodges University Library"
+      }
      },
      "refresh": "en.sources",
      "img": "media/lesson-english-3-1.jpg",
@@ -2285,7 +2305,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/quotations/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "When to quote, how to fit a quote into your sentence, and how to explain it."
+      "s": "When to quote, how to fit a quote into your sentence, and how to explain it.",
+      "yt": {
+       "id": "zl75r4MJtic",
+       "t": "Making a Quotation Sandwich",
+       "by": "Bethel University Writing Center"
+      }
      },
      "refresh": "en.notes",
      "img": "media/lesson-english-3-2.jpg",
@@ -2453,7 +2478,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/summary-using-it-wisely/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to summarize without copying or adding opinion."
+      "s": "How to summarize without copying or adding opinion.",
+      "yt": {
+       "id": "e5fLxoUiv6w",
+       "t": "Writing with Sources: Quoting, Paraphrasing and Summarizing",
+       "by": "University Writing Center"
+      }
      },
      "refresh": "en.summary",
      "img": "media/lesson-english-3-3.jpg",
@@ -2634,7 +2664,12 @@ window.CT = {
       "u": "https://style.mla.org/works-cited/works-cited-a-quick-guide/",
       "by": "MLA Style Center",
       "tag": "Official guide",
-      "s": "The Modern Language Association's own quick guide to building a Works Cited entry."
+      "s": "The Modern Language Association's own quick guide to building a Works Cited entry.",
+      "yt": {
+       "id": "sgzscjjMHKM",
+       "t": "MLA Works Cited: References and Formatting",
+       "by": "Scribbr"
+      }
      },
      "refresh": "en.mla",
      "img": "media/lesson-english-3-4.jpg",
@@ -2927,7 +2962,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/fragments-and-run-ons/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to spot and fix both errors."
+      "s": "How to spot and fix both errors.",
+      "yt": {
+       "id": "W1xHYkDIWBA",
+       "t": "How to Avoid Run-on Sentences",
+       "by": "The Writing Center"
+      }
      },
      "refresh": "en.fragments",
      "img": "media/lesson-english-4-1.jpg",
@@ -3114,7 +3154,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/parallelism/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Why parallel structure reads better and how to build it."
+      "s": "Why parallel structure reads better and how to build it.",
+      "yt": {
+       "id": "oSPVUEx25kw",
+       "t": "Parallel Structure",
+       "by": "Writing Beginner"
+      }
      },
      "refresh": "en.modifiers",
      "img": "media/lesson-english-4-2.jpg",
@@ -3305,7 +3350,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/semi-colons-colons-and-dashes/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "What each mark does and when to use it."
+      "s": "What each mark does and when to use it.",
+      "yt": {
+       "id": "th-zyfvwDdI",
+       "t": "How to use a semicolon - Emma Bryce",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "en.punct",
      "img": "media/lesson-english-4-3.jpg",
@@ -3495,7 +3545,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/revising-drafts/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "A step-by-step revision method for drafts."
+      "s": "A step-by-step revision method for drafts.",
+      "yt": {
+       "id": "H-ghth3nZzM",
+       "t": "Revising, Editing & Proofreading",
+       "by": "Writing Center"
+      }
      },
      "refresh": "en.revise",
      "img": "media/lesson-english-4-4.jpg",
@@ -3932,7 +3987,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/active-voice",
       "by": "Google",
       "tag": "Free course",
-      "s": "Active versus passive, how to spot passive verbs, and when to prefer active."
+      "s": "Active versus passive, how to spot passive verbs, and when to prefer active.",
+      "yt": {
+       "id": "GEP-8lFTKKg",
+       "t": "Grammar: Active and Passive Voice",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-2",
      "img": "media/lesson-english-5-2.jpg",
@@ -4086,7 +4146,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/short-sentences",
       "by": "Google",
       "tag": "Free course",
-      "s": "One idea per sentence, turning long sentences into lists, and cutting extra words."
+      "s": "One idea per sentence, turning long sentences into lists, and cutting extra words.",
+      "yt": {
+       "id": "3Sl6_0eTw9Q",
+       "t": "Sentence Clarity",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-3",
      "img": "media/lesson-english-5-3.jpg",
@@ -4392,7 +4457,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/paragraphs",
       "by": "Google",
       "tag": "Free course",
-      "s": "Write a strong opening sentence, keep one topic, size the paragraph, and answer what, why and how."
+      "s": "Write a strong opening sentence, keep one topic, size the paragraph, and answer what, why and how.",
+      "yt": {
+       "id": "iUX8Vu5nOeI",
+       "t": "Organization at the Paragraph Level",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-5",
      "img": "media/lesson-english-5-5.jpg",
@@ -4664,7 +4734,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/documents",
       "by": "Google",
       "tag": "Free course",
-      "s": "State scope and audience, summarize key points at the start, and write for what the reader needs to do."
+      "s": "State scope and audience, summarize key points at the start, and write for what the reader needs to do.",
+      "yt": {
+       "id": "MmblkD_PaYU",
+       "t": "Purdue OWL: Memo Writing Part 1",
+       "by": "Purdue OWL"
+      }
      },
      "id": "6-1",
      "img": "media/lesson-english-6-1.jpg",
@@ -4976,7 +5051,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/effective-e-mail-communication/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Subject lines, tone and structure for professional email."
+      "s": "Subject lines, tone and structure for professional email.",
+      "yt": {
+       "id": "ehIHi8ja3g8",
+       "t": "Purdue OWL: Memo Writing Part 3",
+       "by": "Purdue OWL"
+      }
      },
      "id": "6-3",
      "img": "media/lesson-english-6-3.jpg",
@@ -5444,7 +5524,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/two/llms",
       "by": "Google",
       "tag": "Free course",
-      "s": "Using an LLM as a first-draft helper, reviser, formatter and summarizer, with your own checking."
+      "s": "Using an LLM as a first-draft helper, reviser, formatter and summarizer, with your own checking.",
+      "yt": {
+       "id": "KuCumMLk0lk",
+       "t": "Academic Integrity 3: AI and Academic Integrity",
+       "by": "Yale Poorvu Center"
+      }
      },
      "id": "6-6",
      "img": "media/lesson-english-6-6.jpg",
@@ -5720,7 +5805,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/two/editing",
       "by": "Google",
       "tag": "Free course",
-      "s": "Adopt a style guide, think like the reader, read aloud, step away, change context and find a peer editor."
+      "s": "Adopt a style guide, think like the reader, read aloud, step away, change context and find a peer editor.",
+      "yt": {
+       "id": "OtUyJjJ_Hik",
+       "t": "Purdue OWL Vidcast: Cutting While Revising",
+       "by": "Purdue OWL"
+      }
      },
      "id": "7-1",
      "img": "media/lesson-english-7-1.jpg",

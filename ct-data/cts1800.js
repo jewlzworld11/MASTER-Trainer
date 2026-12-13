@@ -1040,7 +1040,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 55,
+       "end": 1742,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_1",
      "cards": [
@@ -1174,7 +1181,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 1742,
+       "end": 3595,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_2",
      "cards": [
@@ -1309,7 +1323,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_hyperlinks",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 3595,
+       "end": 5438,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_3",
      "cards": [
@@ -1577,7 +1598,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 8693,
+       "end": 9642,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.2_5",
      "cards": [
@@ -1849,7 +1877,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Basic_selectors",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "c0kfcP_nD9E",
+       "t": "CSS Specificity explained",
+       "by": "Kevin Powell"
+      }
      },
      "refresh": "cts1800.3_1",
      "cards": [
@@ -2131,7 +2164,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "D_akuQHIPtg",
+       "t": "HTML & CSS for Absolute Beginners: The box model",
+       "by": "Kevin Powell"
+      }
      },
      "refresh": "cts1800.3_3",
      "cards": [
@@ -2268,7 +2306,12 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "u044iM9xsWU",
+       "t": "Learn flexbox the easy way",
+       "by": "Kevin Powell"
+      }
      },
      "refresh": "cts1800.3_4",
      "cards": [
@@ -2778,7 +2821,13 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Variables",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PkZNo7MFNFg",
+       "start": 356,
+       "t": "Learn JavaScript - Full Course for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.4_1",
      "cards": [
@@ -3171,7 +3220,14 @@ window.CT = {
       "u": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms",
       "by": "MDN Web Docs",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 9642,
+       "end": 12316,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.4_4",
      "cards": [],
@@ -4211,7 +4267,19 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-2.jpg",
-     "imgAlt": "A leather-bound ledger with ribbon bookmarks marking several pages, and a brass key on a chain"
+     "imgAlt": "A leather-bound ledger with ribbon bookmarks marking several pages, and a brass key on a chain",
+     "best": {
+      "t": "Git & GitHub Crash Course for Beginners [2026]",
+      "u": "https://www.youtube.com/watch?v=mAFoROnOfHs",
+      "by": "freeCodeCamp.org",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "mAFoROnOfHs",
+       "t": "Git & GitHub Crash Course for Beginners [2026]",
+       "by": "freeCodeCamp.org"
+      }
+     }
     },
     {
      "id": "9-3",
@@ -4483,7 +4551,21 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-4.jpg",
-     "imgAlt": "An old library card catalog drawer open with labeled cards, a brass reading lamp above"
+     "imgAlt": "An old library card catalog drawer open with labeled cards, a brass reading lamp above",
+     "best": {
+      "t": "Learn HTML – Full Tutorial for Beginners",
+      "u": "https://www.youtube.com/watch?v=kUMe1FH4CHE&t=7258s",
+      "by": "freeCodeCamp.org",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "kUMe1FH4CHE",
+       "start": 7258,
+       "end": 8693,
+       "t": "Learn HTML – Full Tutorial for Beginners",
+       "by": "freeCodeCamp.org"
+      }
+     }
     },
     {
      "id": "9-5",
@@ -4621,7 +4703,19 @@ window.CT = {
       ]
      ],
      "img": "media/lesson-cts1800-9-5.jpg",
-     "imgAlt": "A brass stopwatch on a walnut desk beside two small wooden crates, one large and one small"
+     "imgAlt": "A brass stopwatch on a walnut desk beside two small wooden crates, one large and one small",
+     "best": {
+      "t": "Use Lighthouse and Chrome UX Report to optimize web performance",
+      "u": "https://www.youtube.com/watch?v=UvK9zAsSM8Q",
+      "by": "Chrome for Developers",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "UvK9zAsSM8Q",
+       "t": "Use Lighthouse and Chrome UX Report to optimize web performance",
+       "by": "Chrome for Developers"
+      }
+     }
     },
     {
      "id": "9-6",
@@ -5568,7 +5662,12 @@ window.CT = {
       "u": "https://nextjs.org/docs/app/getting-started/layouts-and-pages",
       "by": "Next.js",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "1WmNXEVia8I",
+       "t": "Next.js for Beginners - Full Course",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "cts1800.7_3",
      "cards": [

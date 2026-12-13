@@ -358,7 +358,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "q2eyZZK-OIk",
+       "t": "Intro to Logical Statements",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_1",
      "img": "media/lesson-mad2104-1-1.jpg",
@@ -638,7 +643,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "GJpezCUMOxA",
+       "t": "Universal and Existential Quantifiers",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_3",
      "img": "media/lesson-mad2104-1-3.jpg",
@@ -782,7 +792,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "NTSZMdGlo4g",
+       "t": "Logical Arguments - Modus Ponens & Modus Tollens",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_4",
      "img": "media/lesson-mad2104-1-4.jpg",
@@ -1369,7 +1384,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "xKNX8BUWR0g",
+       "t": "Surjective (onto) and injective (one-to-one) functions",
+       "by": "Khan Academy"
+      }
      },
      "refresh": "mad2104.2_2",
      "img": "media/lesson-mad2104-2-2.jpg",
@@ -1791,7 +1811,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture15-2024apr09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "q0xN_N7l_Kw",
+       "t": "Reflexive, Symmetric, and Transitive Relations",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.2_5",
      "img": "media/lesson-mad2104-2-5.jpg",
@@ -2498,7 +2523,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "CpW0ZJ7i0oc",
+       "t": "1.2.1 Proof by Contradiction",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.3_3",
      "img": "media/lesson-mad2104-3-3.jpg",
@@ -2642,7 +2672,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "GdM_iA1Zek4",
+       "t": "Intro to Mathematical Induction",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.3_4",
      "img": "media/lesson-mad2104-3-4.jpg",
@@ -3624,7 +3659,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "4Dz4vNUxnZM",
+       "t": "3.5.1 The Pigeonhole Principle: Video",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.4_5",
      "img": "media/lesson-mad2104-4-5.jpg",
@@ -3866,7 +3906,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture08-2024mar05_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "jCUOhbk1O_o",
+       "t": "Quotient-Remainder Theorem and Modular Arithmetic",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.5_1",
      "img": "media/lesson-mad2104-5-1.jpg",
@@ -4393,7 +4438,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/vectors/",
       "by": "3Blue1Brown",
       "tag": "Free",
-      "s": "The matrix chapter page was not opened; this is the series start."
+      "s": "The matrix chapter page was not opened; this is the series start.",
+      "yt": {
+       "id": "fNk_zzaMoSs",
+       "t": "Vectors, Chapter 1, Essence of linear algebra",
+       "by": "3Blue1Brown"
+      }
      },
      "refresh": "mad2104.6_1",
      "img": "media/lesson-mad2104-6-1.jpg",
@@ -4680,7 +4730,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/vectors/",
       "by": "3Blue1Brown",
       "tag": "Free",
-      "s": "The matrix chapter page was not opened; this is the series start."
+      "s": "The matrix chapter page was not opened; this is the series start.",
+      "yt": {
+       "id": "XkY2DOUCWMU",
+       "t": "Matrix multiplication as composition (Essence of linear algebra, chapter 4)",
+       "by": "3Blue1Brown"
+      }
      },
      "refresh": "mad2104.6_3",
      "img": "media/lesson-mad2104-6-3.jpg",

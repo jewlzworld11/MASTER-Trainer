@@ -220,7 +220,8 @@
   }
   sheet.innerHTML = '<div class="mt-menu"><a href="index.html" style="--mt-c:#FF4FB0"><span class="mt-i">' + icon('home', 20) + '</span><span>Home<small>Back to the Master Trainer home</small></span></a>' +
     '<div class="mt-h">End goal</div>' + item(GOAL, GOAL.code) +
-    '<div class="mt-h">Classes that train you for it</div>' + CLASSES.map(function (c) { return item(c, c.code); }).join('') + '</div>';
+    '<div class="mt-h">Classes that train you for it</div>' + CLASSES.map(function (c) { return item(c, c.code); }).join('') +
+    '<div class="mt-h">Tools</div><a href="health.html" style="--mt-c:#3ddc84"><span class="mt-i">' + icon('grid', 20) + '</span><span>Health check<small>Checks every trainer and picture on this phone. Progress backup is here too.</small></span></a></div>';
   document.body.appendChild(fab);
   document.body.appendChild(sheet);
   function closeSheet() { sheet.classList.remove('mt-open'); }

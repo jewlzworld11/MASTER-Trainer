@@ -1,0 +1,7 @@
+/* Tap feedback (Jewlz, 2026-12-13): only the thing you tap gets a subtle gold glow. No full-page flash, no text selection, no focus rectangle after a tap. */
+html, body, * { -webkit-tap-highlight-color: transparent !important; }
+a, button, [role="button"], [data-lesson], [data-id], [data-unit-home], [data-act], [data-crumb], .hs, .lv, .ls, .res a, .rf-opt, .vcard, .btn, .card, .unit, .note, .tag, summary, label { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+a:focus:not(:focus-visible), button:focus:not(:focus-visible), [tabindex]:focus:not(:focus-visible), .hs:focus, svg *:focus { outline: none !important; }
+svg .hs, svg path, svg rect, svg polygon, svg g { outline: none !important; -webkit-tap-highlight-color: transparent !important; }
+/* subtle gold glow while a finger is down on a card or button (not on the book hotspots, which light their own picture) */
+.lv:active, .ls:active, .res a:active, .rf-opt:active, .vcard:active, .btn:active, .upnext:active, .card:active, .unit:active, .note:active { box-shadow: 0 0 0 1px rgba(240,199,94,.75), 0 0 14px rgba(240,199,94,.45) !important; transition: box-shadow .08s ease; }

@@ -285,8 +285,9 @@
   function crumbs() {
     var b = $('#crumbs'); if (!b) return; var tr = trail();
     b.innerHTML = '<ol>' + tr.map(function (c, i) {
-      return '<li><button type="button" data-crumb="' + esc(c.k || c.h) + '"' + (c.full ? ' title="' + esc(c.full) + '"' : '') + (i === tr.length - 1 ? ' aria-current="location"' : '') + '>' + esc(c.t) + '</button></li>';
+      return '<li><button type="button" data-crumb="' + esc(c.k || c.h) + '"' + (c.full ? ' title="' + esc(c.full) + '"' : '') + (i === tr.length - 1 ? ' aria-current="location"' : '') + '><span class="ct">' + esc(c.t) + '</span></button></li>';
     }).join('') + '</ol>';
+    var ol = b.firstChild; if (ol) { ol.scrollLeft = ol.scrollWidth; requestAnimationFrame(function () { ol.scrollLeft = ol.scrollWidth; }); }
   }
   function goMap() { var h = $('#cmap'); if (h) { scrollToEl(h); flash(h); } }
   function unitLabel(u) { return 'Unit ' + (D.units.indexOf(u) + 1); }
@@ -310,6 +311,7 @@
     if (!noScroll) scrollPanel();
     setHash('#l-' + lid);
   }
+
   function rerender() { paintBar(); levels(); panel(); boxes(); weak(); radar(); exams(); }
 
   function panel() {
@@ -383,7 +385,7 @@
   var YT_OK = /^[A-Za-z0-9_-]{11}$/;
   /* Phones (and the Claude Android app's web view) refuse YouTube embeds ("Webpage not available"), so there the video is a tap card that opens YouTube at the exact second. Computers keep the player, loaded only after a tap. */
   var PHONE = (function () { try { return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (matchMedia('(hover: none) and (pointer: coarse)').matches); } catch (e) { return false; } })();
-  var HOSTS = { 'cloud.google.com': 'Google Cloud', 'aws.amazon.com': 'AWS', 'docs.aws.amazon.com': 'AWS docs', 'learn.microsoft.com': 'Microsoft Learn', 'web.stanford.edu': 'Stanford', 'github.com': 'GitHub', 'docs.python.org': 'Python docs', 'developer.mozilla.org': 'MDN', 'en.wikipedia.org': 'Wikipedia', 'www.khanacademy.org': 'Khan Academy', 'khanacademy.org': 'Khan Academy', 'cs50.harvard.edu': 'CS50', 'developer.apple.com': 'Apple', 'www.nist.gov': 'NIST', 'platform.claude.com': 'Claude docs', 'anthropic.com': 'Anthropic' };
+  var HOSTS = { 'cloud.google.com': 'Google Cloud', 'aws.amazon.com': 'AWS', 'docs.aws.amazon.com': 'AWS docs', 'learn.microsoft.com': 'Microsoft Learn', 'web.stanford.edu': 'Stanford', 'github.com': 'GitHub', 'docs.python.org': 'Python docs', 'developer.mozilla.org': 'MDN', 'en.wikipedia.org': 'Wikipedia', 'www.khanacademy.org': 'Khan Academy', 'khanacademy.org': 'Khan Academy', 'cs50.harvard.edu': 'CS50', 'developer.apple.com': 'Apple', 'www.nist.gov': 'NIST', 'platform.claude.com': 'Claude docs', 'anthropic.com': 'Anthropic', 'modernrobotics.northwestern.edu': 'Northwestern Robotics' };
   function goLabel(u, yt, type) {
     if (yt && YT_OK.test(yt.id || '')) return yt.start > 0 ? 'Watch at ' + clock(yt.start) : 'Watch on YouTube';
     u = String(u || '');
@@ -392,7 +394,8 @@
     if (type === 'practice') return 'Start practice';
     if (type === 'podcast') return 'Listen';
     var h = ''; try { h = new URL(u, location.href).hostname; } catch (e) {}
-    var nice = HOSTS[h] || HOSTS[h.replace(/^www\./, '')] || h.replace(/^(www|docs|en)\./, '').replace(/\.(com|org|edu|net|io|dev|gov)$/, '');
+    var nice = HOSTS[h] || HOSTS[h.replace(/^www\./, '')] || h.replace(/^(www|docs|en)\./, '').replace(/\.(com|org|edu|net|io|dev|gov|ac\.uk|co\.uk)$/, '');
+    if (nice.length > 22 && nice.indexOf('.') > 0) nice = nice.split('.').pop();
     return nice ? 'Read on ' + nice.charAt(0).toUpperCase() + nice.slice(1) : 'Open link';
   }
   function videoHtml(best) {

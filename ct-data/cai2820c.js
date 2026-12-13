@@ -1453,7 +1453,12 @@ window.CT = {
       "by": "Google People + AI Guidebook",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "_WI3B54m6SU",
+       "t": "The Explainer: What Is Design Thinking?",
+       "by": "Harvard Business Review"
+      }
      },
      "img": "media/lesson-cai2820c-2-3.jpg",
      "imgAlt": "Photoreal desk with paper wireframe sketches and sticky notes laid out in a row, dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2396,7 +2401,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "T-D1OfcDW1M",
+       "t": "What is Retrieval-Augmented Generation (RAG)?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-3-5.jpg",
      "imgAlt": "Photoreal wall of labeled document boxes with one pulled out and open on a dark walnut desk, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2786,7 +2796,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "KIGBsQqZcNA",
+       "t": "Evaluate prompts in the Anthropic Console",
+       "by": "Anthropic"
+      }
      },
      "img": "media/lesson-cai2820c-4-1.jpg",
      "imgAlt": "Photoreal row of numbered test tubes in a rack on a dark walnut bench, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3203,7 +3218,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "trfUBIDeI1Y",
+       "t": "LLM as a Judge: Scaling AI Evaluation Strategies",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-4.jpg",
      "imgAlt": "Photoreal small wooden gavel next to a printed checklist on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3341,7 +3361,12 @@ window.CT = {
       "by": "Google SRE Book",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 25
+      "mins": 25,
+      "yt": {
+       "id": "UjQBgwTcvng",
+       "t": "Rogue AI Agents: How AI Observability Builds Autonomy",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-5.jpg",
      "imgAlt": "Photoreal long strip of paper tape unrolled across a dark walnut desk with small marks, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3617,7 +3642,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Official page for this topic (book or repo, starts partway in).",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "jrHRe9lSqqA",
+       "t": "What Is a Prompt Injection Attack?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-7.jpg",
      "imgAlt": "Photoreal brass lock with a crowbar leaning against a dark walnut door frame, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4006,7 +4036,12 @@ window.CT = {
       "by": "Google SRE Book",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "u57EnkQaUTY",
+       "t": "What is Prompt Caching? Optimize LLM Latency with Caching",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-5-2.jpg",
      "imgAlt": "Photoreal brass stopwatch next to a stack of coins on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4145,7 +4180,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "4QXtObc61Lw",
+       "t": "Security & AI Governance: Reducing Risks in AI Systems",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-5-3.jpg",
      "imgAlt": "Photoreal brass railing along a narrow bridge over dark water, warm lamp light, no readable text. Wide 16:9, shallow depth of field",
@@ -4524,7 +4564,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "yh-3WU1FKrk",
+       "t": "What is Responsible AI? A Guide to AI Governance",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-6-1.jpg",
      "imgAlt": "Photoreal wall chart with four labeled panels in a grid under a brass lamp on dark walnut, no readable text. Wide 16:9, shallow depth of field",

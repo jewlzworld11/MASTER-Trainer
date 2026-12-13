@@ -1065,7 +1065,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "kn83BA7cRNM",
+       "t": "Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "sta2023.2_1",
      "img": "media/lesson-sta2023-2-1.jpg",
@@ -1218,7 +1223,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "SzZ6GpcfoQY",
+       "t": "Calculating the Mean, Variance and Standard Deviation, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.2_2",
      "img": "media/lesson-sta2023-2-2.jpg",
@@ -1354,7 +1364,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "uAxyI_XfqXk",
+       "t": "Z-Scores and Percentiles: Crash Course Statistics",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "sta2023.2_3",
      "img": "media/lesson-sta2023-2-3.jpg",
@@ -1910,7 +1925,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "XJnIdRXUi7A",
+       "t": "Permutations and Combinations Tutorial",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "sta2023.3_2",
      "img": "media/lesson-sta2023-3-2.jpg",
@@ -2355,7 +2375,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "KqCKZwh5WY8",
+       "t": "Conditional Probability",
+       "by": "Khan Academy Labs"
+      }
      },
      "refresh": "sta2023.3_5",
      "img": "media/lesson-sta2023-3-5.jpg",
@@ -2748,7 +2773,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "J8jNoF-K8E8",
+       "t": "The Binomial Distribution and Test, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.4_2",
      "img": "media/lesson-sta2023-4-2.jpg",
@@ -2889,7 +2919,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "rzFX5NWojp0",
+       "t": "The Normal Distribution, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.4_3",
      "img": "media/lesson-sta2023-4-3.jpg",
@@ -3030,7 +3065,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "YAlJCEDH2uY",
+       "t": "The Central Limit Theorem, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.4_4",
      "img": "media/lesson-sta2023-4-4.jpg",
@@ -3275,7 +3315,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "TqOeMYtOc1w",
+       "t": "Confidence Intervals, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.5_1",
      "img": "media/lesson-sta2023-5-1.jpg",
@@ -3418,7 +3463,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "DT-fPG0Hff8",
+       "t": "How To Find The Z Score, Confidence Interval, and Margin of Error",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "sta2023.5_2",
      "img": "media/lesson-sta2023-5-2.jpg",
@@ -3971,7 +4021,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "0oc49DyA3hU",
+       "t": "Hypothesis Testing and The Null Hypothesis, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.6_1",
      "img": "media/lesson-sta2023-6-1.jpg",
@@ -4262,7 +4317,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "vemZtEM63GY",
+       "t": "p-values: What they are and how to interpret them",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.6_3",
      "img": "media/lesson-sta2023-6-3.jpg",
@@ -4756,7 +4816,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "xZ_z8KWkhXE",
+       "t": "Pearson's Correlation, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.7_1",
      "img": "media/lesson-sta2023-7-1.jpg",
@@ -4908,7 +4973,12 @@ window.CT = {
       "u": "https://www.openintro.org/book/os/",
       "by": "OpenIntro Statistics",
       "tag": "Free",
-      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9)."
+      "s": "Official book page. Open the chapter named in the title from the free PDF (the page lists chapters 1 to 9).",
+      "yt": {
+       "id": "7ArmBVF2dCs",
+       "t": "Linear Regression, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "sta2023.7_2",
      "img": "media/lesson-sta2023-7-2.jpg",

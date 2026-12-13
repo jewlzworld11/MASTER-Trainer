@@ -556,7 +556,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/argument/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "NKEhdsnKKHs",
+       "t": "How to Argue - Philosophical Reasoning: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-1-2.jpg",
      "imgAlt": "A ledger page with two columns of short brass-pinned notes feeding into one larger note",
@@ -715,7 +720,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/logic-inductive/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "-wrCpLJ1XAw",
+       "t": "How to Argue - Induction & Abduction: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-1-3.jpg",
      "imgAlt": "A set of identical brass weights on a balance with one slightly different weight set apart",
@@ -1765,7 +1775,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/knowledge-analysis/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "kXhJ3hHK9hQ",
+       "t": "The Meaning of Knowledge: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-2-1.jpg",
      "imgAlt": "A stopped brass pocket watch lying on an open leather notebook",
@@ -1919,7 +1934,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/rationalism-empiricism/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "5C-s4JrymKM",
+       "t": "Locke, Berkeley, & Empiricism: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-2-2.jpg",
      "imgAlt": "A brass sextant and a drafting compass lying across a worn leather notebook",
@@ -2078,7 +2098,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/skepticism/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "MLKrmw906TM",
+       "t": "Cartesian Skepticism - Neo, Meet Rene: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-2-3.jpg",
      "imgAlt": "A magnifying glass resting over one line of an open leather ledger",
@@ -2812,7 +2837,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/dualism/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "3SJROTXnmus",
+       "t": "Where Does Your Mind Reside?: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-3-2.jpg",
      "imgAlt": "An old anatomical brass model of a head beside a closed wooden music box",
@@ -2964,7 +2994,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/freewill/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "vCGtkDzELAI",
+       "t": "Determinism vs Free Will: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-3-3.jpg",
      "imgAlt": "A brass clockwork mechanism with one gear lifted slightly out of place",
@@ -3272,7 +3307,19 @@ window.CT = {
      ],
      "refresh": "phi2010.3_5",
      "img": "media/lesson-phi2010-3-5.jpg",
-     "imgAlt": "Two portrait frames on a leather desk, one with a child photo-sized empty frame and one with an adult one, a brass pocket watch between them"
+     "imgAlt": "Two portrait frames on a leather desk, one with a child photo-sized empty frame and one with an adult one, a brass pocket watch between them",
+     "best": {
+      "t": "Personal Identity: Crash Course Philosophy #19",
+      "u": "https://www.youtube.com/watch?v=trqDnLNRuSc",
+      "by": "CrashCourse",
+      "tag": "Free",
+      "s": "",
+      "yt": {
+       "id": "trqDnLNRuSc",
+       "t": "Personal Identity: Crash Course Philosophy #19",
+       "by": "CrashCourse"
+      }
+     }
     }
    ]
   },
@@ -3546,7 +3593,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/utilitarianism-history/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "-a739VjqdSI",
+       "t": "Utilitarianism: Crash Course Philosophy #36",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-4-1.jpg",
      "imgAlt": "A brass balance scale with two unequal piles of small wooden blocks",
@@ -3698,7 +3750,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/kant-moral/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "8bIys6JoEDw",
+       "t": "Kant & Categorical Imperatives: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-4-2.jpg",
      "imgAlt": "A brass key beside a matching lock plate on dark wood, nothing else",
@@ -3850,7 +3907,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/ethics-virtue/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "PrvtOWEXDIQ",
+       "t": "Aristotle & Virtue Theory: Crash Course Philosophy",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-4-3.jpg",
      "imgAlt": "An open leather notebook with a hand-drawn line between two ink marks and a brass pen",
@@ -4264,7 +4326,12 @@ window.CT = {
       "u": "https://www.edx.org/learn/justice/harvard-university-justice",
       "by": "HarvardX (edX)",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "H0CTHVCkm90",
+       "t": "What Is Justice?: Crash Course Philosophy #40",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-5-1.jpg",
      "imgAlt": "A brass scale with a cloth draped over its central pillar, two small wooden figures on either side",
@@ -4422,7 +4489,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/art-definition/",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "gDL4Zf2yEa4",
+       "t": "Aesthetics: Crash Course Philosophy #31",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-phi2010-5-2.jpg",
      "imgAlt": "A drafting table with a blank canvas on an easel and several brass-handled brushes",

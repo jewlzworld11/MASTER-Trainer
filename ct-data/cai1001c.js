@@ -536,7 +536,12 @@ window.CT = {
       "by": "Elements of AI (Univ. of Helsinki)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "UFJQV5Jb0pY",
+       "t": "The History of AI Explained: Crash Course Futures",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai1001c.history"
     },
@@ -974,7 +979,12 @@ window.CT = {
       "by": "Google Rules of Machine Learning",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "f-Ly6qMETDY",
+       "t": "Machine learning on Google Cloud",
+       "by": "Google Cloud Tech"
+      }
      },
      "refresh": "cai1001c.cycle"
     },
@@ -1125,7 +1135,12 @@ window.CT = {
       "by": "Elements of AI (Univ. of Helsinki)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "Gv9_4yMHFhI",
+       "t": "A Gentle Introduction to Machine Learning",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai1001c.paradigms"
     },
@@ -2805,7 +2820,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "Kdsp6soqA7o",
+       "t": "Machine Learning Fundamentals: The Confusion Matrix",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai1001c.judging"
     },
@@ -3331,7 +3351,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "sDv4f4s2SB8",
+       "t": "Gradient Descent, Step-by-Step",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai1001c.gradient"
     },
@@ -5627,7 +5652,12 @@ window.CT = {
       "by": "Northwestern Modern Robotics",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 60
+      "mins": 60,
+      "yt": {
+       "id": "_U21fT8VLp0",
+       "t": "Robotics: Crash Course AI #11",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai1001c.robotics"
     },
@@ -6300,7 +6330,12 @@ window.CT = {
       "by": "SAE International",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "PRg5RNU_JLk",
+       "t": "How do self-driving cars \"see\"? - Sajan Saini",
+       "by": "TED-Ed"
+      }
      }
     }
    ]
@@ -6561,7 +6596,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "aGwYtUzMQUk",
+       "t": "What is AI Ethics?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai1001c.privacy"
     },
@@ -8057,7 +8097,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "OfUn6HjwXhI",
+       "t": "Behind the prompt: Prompting tips for Claude.ai",
+       "by": "Anthropic"
+      }
      },
      "refresh": "cai1001c.prompting"
     },
@@ -8642,7 +8687,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "r0Dciuq0knU",
+       "t": "Top 3 RAG Retrieval Strategies: Sparse, Dense, & Hybrid",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai1001c.rag"
     },
@@ -8805,7 +8855,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "CQywdSdi5iA",
+       "t": "The Model Context Protocol (MCP)",
+       "by": "Anthropic"
+      }
      },
      "refresh": "cai1001c.mcp"
     },
@@ -8948,7 +9003,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "uhJJgc-0iTQ",
+       "t": "Building more effective AI agents",
+       "by": "Anthropic"
+      }
      },
      "refresh": "cai1001c.agents"
     }
@@ -9156,7 +9216,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "LP5OCa20Zpg",
+       "t": "Tips for building AI agents",
+       "by": "Anthropic"
+      }
      },
      "refresh": "cai1001c.m3plan"
     },

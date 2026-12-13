@@ -705,7 +705,14 @@ window.CT = {
       "u": "https://csrc.nist.gov/pubs/sp/800/145/final",
       "by": "NIST",
       "tag": "Official",
-      "s": "The four deployment models are defined in the document."
+      "s": "The four deployment models are defined in the document.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 530,
+       "end": 2663,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 1 Cloud Concepts (24%)",
@@ -1318,7 +1325,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/wellarchitected/latest/framework/cost-optimization.html#expenditure-and-usage-awareness",
       "by": "AWS",
       "tag": "Official",
-      "s": "How a provider tells you to track and judge what you spend."
+      "s": "How a provider tells you to track and judge what you spend.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 41662,
+       "end": 42476,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 4 Billing, Pricing and Support (12%)",
@@ -1798,7 +1812,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/prescriptive-guidance/latest/large-migration-guide/migration-strategies.html#rehost",
       "by": "AWS",
       "tag": "Official",
-      "s": "AWS's own definitions of the seven strategies. Opens at Rehost; scroll up or down for the others."
+      "s": "AWS's own definitions of the seven strategies. Opens at Rehost; scroll up or down for the others.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 41662,
+       "end": 42476,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 1 Cloud Concepts (24%) and the migration questions in Domain 3",
@@ -1955,7 +1976,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html#backup-and-restore",
       "by": "AWS",
       "tag": "Official",
-      "s": "The four patterns in AWS's own words. Opens at Backup and restore; the other three follow."
+      "s": "The four patterns in AWS's own words. Opens at Backup and restore; the other three follow.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 7930,
+       "end": 9332,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -2686,7 +2714,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Official first page for AWS's virtual servers. The Refresh panel also has storage and the chaptered video."
+      "s": "Official first page for AWS's virtual servers. The Refresh panel also has storage and the chaptered video.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 15629,
+       "end": 24619,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -3137,7 +3172,14 @@ window.CT = {
       "u": "https://aws.amazon.com/premiumsupport/plans/",
       "by": "AWS",
       "tag": "Official",
-      "s": "The current plan comparison. Open it rather than trusting a summary."
+      "s": "The current plan comparison. Open it rather than trusting a summary.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 42476,
+       "end": 45785,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 4 Billing, Pricing and Support (12%)",
@@ -3452,7 +3494,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/bedrock/latest/userguide/what-is-bedrock.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "An official example of a managed model service. Compare it with Microsoft's and Google's equivalents in the Refresh panel."
+      "s": "An official example of a managed model service. Compare it with Microsoft's and Google's equivalents in the Refresh panel.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 37870,
+       "end": 40360,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -3886,7 +3935,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege",
       "by": "AWS",
       "tag": "Official",
-      "s": "Opens at the least privilege item. Read the first few items after this lesson."
+      "s": "Opens at the least privilege item. Read the first few items after this lesson.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 28860,
+       "end": 31562,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 2 Security and Compliance (30%)",
@@ -4189,7 +4245,14 @@ window.CT = {
       "u": "https://www.ftc.gov/business-guidance/privacy-security/data-security",
       "by": "US Federal Trade Commission",
       "tag": "Official",
-      "s": "Plain-language guidance for businesses that hold customer data."
+      "s": "Plain-language guidance for businesses that hold customer data.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 45785,
+       "end": 48687,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 2 Security and Compliance (30%)",
@@ -4772,7 +4835,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Official intro to virtual networks on AWS."
+      "s": "Official intro to virtual networks on AWS.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 23311,
+       "end": 24619,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -5099,7 +5169,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Official overview of groups, minimum and maximum sizes, and scaling."
+      "s": "Official overview of groups, minimum and maximum sizes, and scaling.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 7930,
+       "end": 9332,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -5430,7 +5507,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Official overview of metrics, logs and alarms on AWS."
+      "s": "Official overview of metrics, logs and alarms on AWS.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 37037,
+       "end": 37870,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 3 Cloud Technology and Services (34%)",
@@ -6429,7 +6513,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Use its pillars as a review checklist for your plan."
+      "s": "Use its pillars as a review checklist for your plan.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 40360,
+       "end": 41662,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "FDE capstone · planning",
@@ -6728,7 +6819,14 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "The official domains and weights. Check it for updates before booking."
+      "s": "The official domains and weights. Check it for updates before booking.",
+      "yt": {
+       "id": "7HKot-brXFE",
+       "start": 48687,
+       "end": 49587,
+       "t": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02)",
+       "by": "freeCodeCamp.org"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · all domains",

@@ -1,0 +1,96 @@
+# VIDEO_GAPS
+
+Generated 2026-12-13 for the nightly build to keep working through.
+
+## Video search: none found yet (37)
+- CAI 2100C 1-4 Describing data: percentiles, boxplots, histograms
+- CAI 2100C 2-1 Problem statement and scope
+- CAI 2100C 2-3 The ML workflow
+- CAI 2100C 2-4 Systems maps and human-centered design
+- CAI 2100C 3-4 Multiple features
+- CAI 2100C 3-5 Scaling and feature choices
+- CAI 2100C 5-5 Evaluating output and writing an eval for ML
+- CAI 2100C 7-2 Emotional intelligence in AI work
+- CAI 2100C 7-3 Pitfalls and societal impact
+- CAI 2100C 8-1 Deploying a model: save, load, serve
+- CAI 2100C 9-1 Capstone part 1: plan the lead-scoring model
+- CAI 2100C 9-2 Capstone part 2: build, evaluate and write the client report
+- MAC 1105 1-1 Placement refresher: what you already own
+- MAC 1105 2-2 Operating on complex numbers
+- MAC 1105 3-1 What a function is, and f(x) notation
+- MAC 1105 3-6 Symmetry and piecewise functions
+- MAC 1105 4-1 Solving quadratics: factor, complete the square, formula
+- MAC 1105 4-3 Graphing quadratics and key features
+- MAC 1105 6-1 Exponential functions and graphs
+- MAC 1105 6-3 Solving exponential and logarithmic equations
+- MAC 1105 7-1 Polynomial graphs and zeros
+- MAC 1105 7-3 Polynomial and rational inequalities
+- MAC 1105 8-1 Distance, midpoint and circle equations
+- MAC 1105 9-2 Functions as models: slope and gradient descent
+- MAC 1105 10-1 Capstone: your Math-for-ML cheat sheet and checker
+- CGS 1060C 1-1 Devices, hardware and software
+- CGS 1060C 2-3 E-commerce models
+- CGS 1060C 3-1 Phone productivity and privacy setup
+- CGS 1060C 3-3 Social media: etiquette, privacy, networking
+- CGS 1060C 4-3 Protecting yourself and client data
+- CGS 1060C 5-3 Algorithms and the software process
+- CGS 1060C 5-4 A first coding activity
+- CGS 1060C 6-1 Word processing and citations
+- CGS 1060C 7-1 AI uses, risks and benefits
+- CGS 1060C 7-2 Privacy, IP, plagiarism, accessibility and legal sharing
+- CGS 1060C 8-4 How a program becomes a running process
+- CGS 1060C 9-1 Capstone: dev setup on the MacBook
+
+## Video found, no verified start time yet (50)
+Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
+- CAI 2100C 1-1 NumPy arrays vs lists (Python NumPy Tutorial for Beginners, freeCodeCamp.org)
+- CAI 2100C 1-2 pandas: from CSV to data frame (Python Pandas Tutorial (Part 1): Getting Started with Data Analysis, Corey Schafer)
+- CAI 2100C 1-3 Cleaning: missing data, errors and outliers (Python Pandas Tutorial (Part 9): Cleaning Data, Corey Schafer)
+- CAI 2100C 1-5 matplotlib charts that tell the truth (Matplotlib Tutorial (Part 1): Creating and Customizing Our First Plots, Corey Schafer)
+- CAI 2100C 2-2 Supervised, unsupervised and reinforcement learning (A Gentle Introduction to Machine Learning, StatQuest with Josh Starmer)
+- CAI 2100C 3-1 Linear regression (The Main Ideas of Fitting a Line to Data, StatQuest with Josh Starmer)
+- CAI 2100C 3-3 Gradient descent (Gradient Descent, Step-by-Step, StatQuest with Josh Starmer)
+- CAI 2100C 4-1 Logistic regression (StatQuest: Logistic Regression, StatQuest)
+- CAI 2100C 4-3 k-nearest neighbors (k-NN) (StatQuest: K-nearest neighbors, StatQuest)
+- CAI 2100C 4-4 Decision trees and ensembles (Decision and Classification Trees, Clearly Explained, StatQuest)
+- CAI 2100C 4-5 SVMs and quadratic classifiers (overview) (Support Vector Machines Part 1: Main Ideas, StatQuest)
+- CAI 2100C 4-6 Neural networks from the ground up (But what is a neural network? (Ch. 1), 3Blue1Brown)
+- CAI 2100C 5-1 Train, validation and test splits (Machine Learning Fundamentals: Cross Validation, StatQuest with Josh Starmer)
+- CAI 2100C 5-2 Overfitting and underfitting (Machine Learning Fundamentals: Bias and Variance, StatQuest with Josh Starmer)
+- CAI 2100C 5-3 Bias vs variance (Machine Learning Fundamentals: Bias and Variance, StatQuest)
+- CAI 2100C 5-4 Error analysis and skewed data: precision and recall (Machine Learning Fundamentals: The Confusion Matrix, StatQuest with Josh Starmer)
+- CAI 2100C 6-1 Clustering and anomaly detection (StatQuest: K-means clustering, StatQuest with Josh Starmer)
+- CAI 2100C 6-2 Recommenders (What is an AI Recommendation Engine?, IBM Technology)
+- CAI 2100C 7-1 Bias in data and models (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
+- CAI 2100C 8-2 PCA and dimensionality (Bachelor's+) (StatQuest: Principal Component Analysis (PCA), Step-by-Step, StatQuest with Josh Starmer)
+- CAI 2100C 8-3 Backpropagation (Bachelor's+, optional) (Gradient descent, how neural networks learn (Ch. 2), 3Blue1Brown)
+- MAC 1105 1-2 Absolute value equations (How To Solve Absolute Value Equations, Basic Introduction, The Organic Chemistry Tutor)
+- MAC 1105 1-3 Absolute value inequalities (Solving Absolute Value Equations and Inequalities, The Organic Chemistry Tutor)
+- MAC 1105 2-1 Square roots of negatives, i and its powers (Imaginary Numbers - Basic Introduction, The Organic Chemistry Tutor)
+- MAC 1105 3-2 Vertical line test, domain and range (Domain and Range of a Function From a Graph, The Organic Chemistry Tutor)
+- MAC 1105 3-3 Combining and composing functions (Composite Functions, The Organic Chemistry Tutor)
+- MAC 1105 3-4 Inverse functions (Introduction to Inverse Functions, The Organic Chemistry Tutor)
+- MAC 1105 3-5 Graph transformations (Graphing Quadratic Functions Using Transformations, The Organic Chemistry Tutor)
+- MAC 1105 4-2 The discriminant (How To Determine The Discriminant of a Quadratic Equation, The Organic Chemistry Tutor)
+- MAC 1105 4-4 Maximums, minimums and word problems (Maximum and Minimum Value Word Problems - Quadratic Functions, The Organic Chemistry Tutor)
+- MAC 1105 5-1 Systems of two equations (Solving Systems of Equations By Elimination & Substitution, The Organic Chemistry Tutor)
+- MAC 1105 5-2 Systems of three equations (Solving Systems of Equations With 3 Variables, The Organic Chemistry Tutor)
+- MAC 1105 5-3 Systems of inequalities (Graphing systems of inequalities, Khan Academy)
+- MAC 1105 6-2 Logarithms and their properties (Properties of Logarithms, The Organic Chemistry Tutor)
+- MAC 1105 6-4 Growth and decay models (Exponential Growth and Decay Word Problems & Functions, The Organic Chemistry Tutor)
+- MAC 1105 7-2 Rational functions: domain and asymptotes (Horizontal Asymptotes and Slant Asymptotes of Rational Functions, The Organic Chemistry Tutor)
+- MAC 1105 9-1 Vectors, dot products and matrices: a first look (Vectors, chapter 1, Essence of linear algebra, 3Blue1Brown)
+- CGS 1060C 1-2 Files, folders and storage (Files & File Systems: Crash Course Computer Science #20, CrashCourse)
+- CGS 1060C 1-3 Operating systems (Operating Systems: Crash Course Computer Science #18, CrashCourse)
+- CGS 1060C 1-4 Networks and the internet (The Internet: Crash Course Computer Science #29, CrashCourse)
+- CGS 1060C 2-1 URLs, browsers and searching well (The World Wide Web: Crash Course Computer Science #30, CrashCourse)
+- CGS 1060C 2-2 Cloud models in plain words (What is Google Cloud?, Google Cloud Tech)
+- CGS 1060C 3-2 Email, calendar, tasks and etiquette (8 Email Etiquette Tips - How to Write Better Emails, Harvard Business Review)
+- CGS 1060C 4-1 Confidentiality, integrity, availability (Cybersecurity: Crash Course Computer Science #31, CrashCourse)
+- CGS 1060C 4-2 Threats: malware, hacking, DDoS, phishing (Hackers & Cyber Attacks: Crash Course Computer Science #32, CrashCourse)
+- CGS 1060C 5-1 What a database is (What is a Relational Database?, IBM Technology)
+- CGS 1060C 5-2 Big data and decisions (Big Data Explained, IBM Technology)
+- CGS 1060C 6-2 Spreadsheet formulas (Excel Formulas and Functions - Tutorial for Beginners, Kevin Stratvert)
+- CGS 1060C 6-3 Spreadsheet charts and tables (Excel Charts and Graphs Tutorial, Kevin Stratvert)
+- CGS 1060C 6-4 Presentations (PowerPoint Tips & Tricks, Kevin Stratvert)
+

@@ -1,0 +1,130 @@
+# VIDEO_GAPS
+
+Generated 2026-12-13 for the nightly build to keep working through.
+
+## Video search: none found yet (76)
+- CAI 2820C 1-1 Forming a team and roles
+- CAI 2820C 1-2 Communication and tracking progress
+- CAI 2820C 1-3 Purpose, scope and deliverables
+- CAI 2820C 1-4 Milestones and acceptance criteria
+- CAI 2820C 1-5 Security practices for a project
+- CAI 2820C 2-1 Client discovery interview
+- CAI 2820C 2-2 Problem statement and success metric
+- CAI 2820C 2-4 ROI and when not to build
+- CAI 2820C 3-1 Data acquisition
+- CAI 2820C 3-2 Exploration and visualization
+- CAI 2820C 3-3 Model choice: classical, deep, LLM
+- CAI 2820C 3-4 Prompting and structured output
+- CAI 2820C 3-6 Dashboards for clients
+- CAI 2820C 4-2 Test sets and synthetic data
+- CAI 2820C 4-3 Error analysis
+- CAI 2820C 4-6 CI for evals
+- CAI 2820C 5-1 Deployment options
+- CAI 2820C 5-4 User feedback loops
+- CAI 2820C 6-2 Client data separation, consent, least privilege
+- CAI 2820C 6-3 Pitfalls and societal limits
+- CAI 2820C 7-1 The formal report
+- CAI 2820C 7-2 The handoff doc
+- CAI 2820C 7-3 Presenting to a non-technical audience
+- CAI 2820C 8-1 Capstone: scope the real client system
+- CAI 2820C 8-2 Capstone: build
+- CAI 2820C 8-3 Capstone: eval report
+- CAI 2820C 8-4 Capstone: handoff and presentation
+- MAD 2104 1-2 Logical equivalences and De Morgan
+- MAD 2104 1-5 Boolean algebra and circuits
+- MAD 2104 2-1 Sets and set operations
+- MAD 2104 2-3 Sequences and summation
+- MAD 2104 2-4 Big-O: how fast things grow
+- MAD 2104 2-6 Relations as matrices and digraphs
+- MAD 2104 3-1 What a proof is
+- MAD 2104 3-2 Direct and indirect proofs
+- MAD 2104 3-5 Recursive definitions and recurrences
+- MAD 2104 4-1 Basic counting rules
+- MAD 2104 4-2 Permutations and combinations
+- MAD 2104 4-3 Binomial coefficients and Pascal's triangle
+- MAD 2104 4-4 Inclusion-exclusion
+- MAD 2104 5-2 The idea behind cryptography
+- MAD 2104 5-3 Discrete probability
+- MAD 2104 6-2 Matrices and basic arithmetic
+- MAD 2104 6-4 Matrices in AI and in graphs
+- MAD 2104 7-1 Graph basics and representations
+- MAD 2104 7-2 Graph isomorphism
+- MAD 2104 7-3 Trees
+- MAD 2104 7-4 State machines and invariants
+- MAD 2104 8-1 Capstone part 1: model the workflow
+- MAD 2104 8-2 Capstone part 2: check and test it
+- PHI 2010 1-1 What philosophy is and does
+- PHI 2010 1-4 Common fallacies and how to spot them
+- PHI 2010 1-5 Socratic questioning
+- PHI 2010 1-6 Thought experiments
+- PHI 2010 1-7 Steelmanning the other side
+- PHI 2010 1-8 Weighing evidence
+- PHI 2010 2-4 Science and how we know things
+- PHI 2010 2-5 Trust, testimony and misinformation
+- PHI 2010 3-1 Metaphysics: what exists?
+- PHI 2010 3-4 Consciousness and thinking machines
+- PHI 2010 4-4 Weighing frameworks on a dilemma
+- PHI 2010 5-3 Philosophy of religion (a neutral survey)
+- PHI 2010 6-1 Writing a philosophy paper: claim, objection, reply
+- PHI 2010 7-1 AI, moral status and accountability
+- PHI 2010 7-2 Feed the client ethics checklist
+- PHI 2010 8-1 Capstone: the argument audit and client ethics checklist
+- PHY 1020 1-1 The scientific method
+- PHY 1020 1-2 Scientific notation
+- PHY 1020 1-3 Units and conversions
+- PHY 1020 2-1 Position, speed and velocity
+- PHY 1020 2-2 Acceleration
+- PHY 1020 2-4 Mass vs weight
+- PHY 1020 3-3 Angular momentum
+- PHY 1020 5-3 AC versus DC
+- PHY 1020 7-2 Atomic, nuclear and particle physics
+- PHY 1020 8-1 Physics behind devices and sensors
+
+## Video found, no verified start time yet (45)
+Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
+- CAI 2820C 2-3 Human-centered and design thinking (The Explainer: What Is Design Thinking?, Harvard Business Review)
+- CAI 2820C 3-5 RAG and agents (What is Retrieval-Augmented Generation (RAG)?, IBM Technology)
+- CAI 2820C 4-1 Why evals (Evaluate prompts in the Anthropic Console, Anthropic)
+- CAI 2820C 4-4 LLM-as-judge and its biases (LLM as a Judge: Scaling AI Evaluation Strategies, IBM Technology)
+- CAI 2820C 4-5 Traces and observability (Rogue AI Agents: How AI Observability Builds Autonomy, IBM Technology)
+- CAI 2820C 4-7 Safety and adversarial tests (prompt injection) (What Is a Prompt Injection Attack?, IBM Technology)
+- CAI 2820C 5-2 Cost and latency (What is Prompt Caching? Optimize LLM Latency with Caching, IBM Technology)
+- CAI 2820C 5-3 Guardrails, caching, monitoring (Security & AI Governance: Reducing Risks in AI Systems, IBM Technology)
+- CAI 2820C 6-1 AI risk management frameworks (What is Responsible AI? A Guide to AI Governance, IBM Technology)
+- MAD 2104 1-1 Propositions and truth tables (Intro to Logical Statements, Dr. Trefor Bazett)
+- MAD 2104 1-3 Predicates and quantifiers (Universal and Existential Quantifiers, Dr. Trefor Bazett)
+- MAD 2104 1-4 Rules of inference (Logical Arguments - Modus Ponens & Modus Tollens, Dr. Trefor Bazett)
+- MAD 2104 2-2 Functions: one-to-one, onto, bijection (Surjective (onto) and injective (one-to-one) functions, Khan Academy)
+- MAD 2104 2-5 Binary relations and their properties (Reflexive, Symmetric, and Transitive Relations, Dr. Trefor Bazett)
+- MAD 2104 3-3 Proof by contradiction (1.2.1 Proof by Contradiction, MIT OpenCourseWare)
+- MAD 2104 3-4 Mathematical induction (Intro to Mathematical Induction, Dr. Trefor Bazett)
+- MAD 2104 4-5 The pigeonhole principle (3.5.1 The Pigeonhole Principle: Video, MIT OpenCourseWare)
+- MAD 2104 5-1 Divisibility and modular arithmetic (Quotient-Remainder Theorem and Modular Arithmetic, Dr. Trefor Bazett)
+- MAD 2104 6-1 Vectors and the dot product (Vectors, Chapter 1, Essence of linear algebra, 3Blue1Brown)
+- MAD 2104 6-3 Matrix multiplication (Matrix multiplication as composition (Essence of linear algebra, chapter 4), 3Blue1Brown)
+- PHI 2010 1-2 Arguments: premises and conclusions (How to Argue - Philosophical Reasoning: Crash Course Philosophy, CrashCourse)
+- PHI 2010 1-3 Deductive vs inductive reasoning (How to Argue - Induction & Abduction: Crash Course Philosophy, CrashCourse)
+- PHI 2010 2-1 What is knowledge? (The Meaning of Knowledge: Crash Course Philosophy, CrashCourse)
+- PHI 2010 2-2 Rationalism vs empiricism (Locke, Berkeley, & Empiricism: Crash Course Philosophy, CrashCourse)
+- PHI 2010 2-3 Skepticism, and how to trust AI output (Cartesian Skepticism - Neo, Meet Rene: Crash Course Philosophy, CrashCourse)
+- PHI 2010 3-2 Mind and body (Where Does Your Mind Reside?: Crash Course Philosophy, CrashCourse)
+- PHI 2010 3-3 Free will and determinism (Determinism vs Free Will: Crash Course Philosophy, CrashCourse)
+- PHI 2010 3-5 Personal identity (Personal Identity: Crash Course Philosophy #19, CrashCourse)
+- PHI 2010 4-1 Utilitarianism (Utilitarianism: Crash Course Philosophy #36, CrashCourse)
+- PHI 2010 4-2 Kantian duty (Kant & Categorical Imperatives: Crash Course Philosophy, CrashCourse)
+- PHI 2010 4-3 Virtue ethics and hedonism (Aristotle & Virtue Theory: Crash Course Philosophy, CrashCourse)
+- PHI 2010 5-1 Justice and political philosophy (What Is Justice?: Crash Course Philosophy #40, CrashCourse)
+- PHI 2010 5-2 Aesthetics: what makes art and beauty? (Aesthetics: Crash Course Philosophy #31, CrashCourse)
+- PHY 1020 2-3 Force and Newton's laws (Newton's Laws: Crash Course Physics #5, CrashCourse)
+- PHY 1020 3-1 Energy (Work, Energy, and Power: Crash Course Physics #9, CrashCourse)
+- PHY 1020 3-2 Linear momentum (Collisions: Crash Course Physics #10, CrashCourse)
+- PHY 1020 4-1 Density, pressure, Pascal and Archimedes (Fluids at Rest: Crash Course Physics #14, CrashCourse)
+- PHY 1020 4-2 Bernoulli's principle (Fluids in Motion: Crash Course Physics #15, CrashCourse)
+- PHY 1020 4-3 Thermodynamics and heat transfer (The Physics of Heat: Crash Course Physics #22, CrashCourse)
+- PHY 1020 5-1 Charge, field and potential (Electric Fields: Crash Course Physics #26, CrashCourse)
+- PHY 1020 5-2 Current, Ohm's law and circuits (Circuit Analysis: Crash Course Physics #30, CrashCourse)
+- PHY 1020 5-4 Magnetism and induction (Magnetism: Crash Course Physics #32, CrashCourse)
+- PHY 1020 6-1 Reflection and refraction (Geometric Optics: Crash Course Physics #38, CrashCourse)
+- PHY 1020 6-2 Interference, diffraction and instruments (Light Is Waves: Crash Course Physics #39, CrashCourse)
+- PHY 1020 7-1 Relativity (Special Relativity: Crash Course Physics #42, CrashCourse)
+

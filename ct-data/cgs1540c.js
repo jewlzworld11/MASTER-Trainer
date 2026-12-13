@@ -676,7 +676,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "E9AgJnsEvG4",
+       "t": "Relational vs. Non-Relational Databases",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cgs1540c-1-3.jpg",
      "imgAlt": "Four different brass containers on a shelf: a filing drawer, a stack of index cards, a coat-check ticket rack and a ball of linked string",
@@ -5774,7 +5779,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "PQFWQmL3fLY",
+       "t": "Data Lake vs. Data Warehouse vs. Data Lakehouse",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1540c.olap"
     },
@@ -6074,7 +6084,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "KIv2Na2-u24",
+       "t": "ETL vs ELT: Powering Data Pipelines for AI & Analytics",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1540c.etl"
     },
@@ -6234,7 +6249,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "gl1r1XV0SLw",
+       "t": "What is a Vector Database? Powering Semantic Search",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1540c.nosql"
     },

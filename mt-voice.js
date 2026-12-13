@@ -87,10 +87,10 @@
 
   /* ---------- styles ---------- */
   var css = '' +
-    '.mtv-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-left:10px;vertical-align:middle;flex:none;' +
+    '.mtv-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;margin-left:6px;vertical-align:middle;flex:none;' +
       'border-radius:50%;border:1.5px solid var(--cc-main,#FF4FB0);color:var(--cc-main,#FF4FB0);background:rgba(11,8,34,.55);cursor:pointer;box-shadow:0 0 10px color-mix(in srgb,var(--cc-main,#FF4FB0) 30%,transparent);' +
       'font-size:0;line-height:0;letter-spacing:0;text-transform:none;transition:background .15s,color .15s,box-shadow .15s}' +
-    '.mtv-btn svg{width:16px;height:16px}' +
+    '.mtv-btn svg{width:18px;height:18px}' +
     '.mtv-btn:hover,.mtv-btn:focus-visible{background:color-mix(in srgb,var(--cc-main,#FF4FB0) 22%,rgba(11,8,34,.6))}' +
     '.mtv-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}' +
     '.mtv-btn[aria-pressed="true"]{background:var(--cc-main,#FF4FB0);color:#0B0822;box-shadow:0 0 16px var(--cc-main,#FF4FB0)}' +

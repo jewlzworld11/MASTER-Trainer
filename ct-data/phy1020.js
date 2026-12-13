@@ -1100,7 +1100,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "kKKM8Y-u7ds",
+       "t": "Newton's Laws: Crash Course Physics #5",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.2_3",
      "img": "media/lesson-phy1020-2-3.jpg",
@@ -1534,7 +1539,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "w4QFJb9a8vo",
+       "t": "Work, Energy, and Power: Crash Course Physics #9",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.3_1",
      "img": "media/lesson-phy1020-3-1.jpg",
@@ -1682,7 +1692,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "Y-QOfc2XqOk",
+       "t": "Collisions: Crash Course Physics #10",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.3_2",
      "img": "media/lesson-phy1020-3-2.jpg",
@@ -2105,7 +2120,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "b5SqYuWT4-4",
+       "t": "Fluids at Rest: Crash Course Physics #14",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.4_1",
      "img": "media/lesson-phy1020-4-1.jpg",
@@ -2248,7 +2268,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "fJefjG3xhW0",
+       "t": "Fluids in Motion: Crash Course Physics #15",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.4_2",
      "img": "media/lesson-phy1020-4-2.jpg",
@@ -2407,7 +2432,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "tuSC0ObB-qY",
+       "t": "The Physics of Heat: Crash Course Physics #22",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.4_3",
      "img": "media/lesson-phy1020-4-3.jpg",
@@ -2671,7 +2701,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/18-3-electric-field",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "mdulzEfQXDE",
+       "t": "Electric Fields: Crash Course Physics #26",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.5_1",
      "img": "media/lesson-phy1020-5-1.jpg",
@@ -2827,7 +2862,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/19-1-ohms-law",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "-w-VTw0tQlE",
+       "t": "Circuit Analysis: Crash Course Physics #30",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.5_2",
      "img": "media/lesson-phy1020-5-2.jpg",
@@ -3126,7 +3166,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/20-3-electromagnetic-induction",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "s94suB5uLWw",
+       "t": "Magnetism: Crash Course Physics #32",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.5_4",
      "img": "media/lesson-phy1020-5-4.jpg",
@@ -3417,7 +3462,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/16-2-refraction",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "Oh4m8Ees-3Q",
+       "t": "Geometric Optics: Crash Course Physics #38",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.6_1",
      "img": "media/lesson-phy1020-6-1.jpg",
@@ -3570,7 +3620,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/17-1-understanding-diffraction-and-interference",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "IRBfpBPELmE",
+       "t": "Light Is Waves: Crash Course Physics #39",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.6_2",
      "img": "media/lesson-phy1020-6-2.jpg",
@@ -3808,7 +3863,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "AInCqm5nCzw",
+       "t": "Special Relativity: Crash Course Physics #42",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.7_1",
      "img": "media/lesson-phy1020-7-1.jpg",
