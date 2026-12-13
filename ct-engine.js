@@ -381,14 +381,32 @@
   function secRaw(n, id, title, body, cls) { return '<section class="lp chunk' + (cls ? ' ' + cls : '') + '" id="lp-' + id + '"><h3><span class="pn">' + n + '</span>' + esc(title) + '</h3>' + body + '</section>'; }
   /* official course video (YouTube id from the course's own page): plays in place when online, link only when offline */
   var YT_OK = /^[A-Za-z0-9_-]{11}$/;
+  /* Phones (and the Claude Android app's web view) refuse YouTube embeds ("Webpage not available"), so there the video is a tap card that opens YouTube at the exact second. Computers keep the player, loaded only after a tap. */
+  var PHONE = (function () { try { return /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) || (matchMedia('(hover: none) and (pointer: coarse)').matches); } catch (e) { return false; } })();
+  var HOSTS = { 'cloud.google.com': 'Google Cloud', 'aws.amazon.com': 'AWS', 'docs.aws.amazon.com': 'AWS docs', 'learn.microsoft.com': 'Microsoft Learn', 'web.stanford.edu': 'Stanford', 'github.com': 'GitHub', 'docs.python.org': 'Python docs', 'developer.mozilla.org': 'MDN', 'en.wikipedia.org': 'Wikipedia', 'www.khanacademy.org': 'Khan Academy', 'khanacademy.org': 'Khan Academy', 'cs50.harvard.edu': 'CS50', 'developer.apple.com': 'Apple', 'www.nist.gov': 'NIST', 'platform.claude.com': 'Claude docs', 'anthropic.com': 'Anthropic' };
+  function goLabel(u, yt, type) {
+    if (yt && YT_OK.test(yt.id || '')) return yt.start > 0 ? 'Watch at ' + clock(yt.start) : 'Watch on YouTube';
+    u = String(u || '');
+    if (/youtu\.?be/i.test(u) || type === 'video') { var m = /[?&]t=(\d+)/.exec(u); return m && +m[1] > 0 ? 'Watch at ' + clock(+m[1]) : 'Watch on YouTube'; }
+    if (/\.pdf(?:$|[?#])/i.test(u)) return 'Open PDF';
+    if (type === 'practice') return 'Start practice';
+    if (type === 'podcast') return 'Listen';
+    var h = ''; try { h = new URL(u, location.href).hostname; } catch (e) {}
+    var nice = HOSTS[h] || HOSTS[h.replace(/^www\./, '')] || h.replace(/^(www|docs|en)\./, '').replace(/\.(com|org|edu|net|io|dev|gov)$/, '');
+    return nice ? 'Read on ' + nice.charAt(0).toUpperCase() + nice.slice(1) : 'Open link';
+  }
   function videoHtml(best) {
     var v = best && best.yt; if (!v || !YT_OK.test(v.id || '')) return '';
-    var off = navigator.onLine === false, watch = 'https://www.youtube.com/watch?v=' + v.id + (v.start ? '&t=' + v.start + 's' : '');
+    var off = navigator.onLine === false, watch = 'https://www.youtube.com/watch?v=' + v.id + (v.start ? '&t=' + v.start + 's' : ''), ttl = v.t || best.t, src = v.by || best.by || 'the course', part = v.start > 0 && v.end > v.start ? 'Watch ' + clock(v.start) + '–' + clock(v.end) + ' for this part.' : '';
+    var fall = '<div class="vid-row"><a class="btn ghost" href="' + esc(watch) + '" target="_blank" rel="noopener" data-mt-ext>Watch on YouTube</a><small>Official video from ' + esc(src) + (v.t ? ' · ' + esc(v.t) : '') + '. ' + esc(part) + ' Plays only with internet.</small></div>';
+    if (PHONE) {
+      return '<div class="vid vid-phone" data-vid-box="' + esc(v.id) + '"><a class="vcard" href="' + esc(watch) + '" target="_blank" rel="noopener" data-mt-ext><span class="vplay" aria-hidden="true">▶</span><span class="vtxt"><b>' + esc(ttl) + '</b><span>' + esc(src) + (v.start > 0 ? ' · starts at ' + clock(v.start) : '') + '</span>' + (part ? '<span>' + esc(part) + '</span>' : '') + '</span><span class="go">' + esc(goLabel('', v)) + '</span></a>' +
+        (off ? '<p class="vid-off">You are offline. The video needs internet, so use the card when you are back online.</p>' : '') + fall + '</div>';
+    }
     return '<div class="vid" data-vid-box="' + esc(v.id) + '"><div class="vid-stage">' +
       (off ? '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'
-        : '<button type="button" class="btn vid-play" data-vid="' + esc(v.id) + '" data-vt="' + esc(v.t || best.t) + '" data-vs="' + (+v.start || 0) + '">▶ Watch the lecture here</button>') +
-      '</div><div class="vid-row"><a class="btn ghost" href="' + esc(watch) + '" target="_blank" rel="noopener" data-mt-ext>Watch on YouTube</a>' +
-      '<small>Official video from ' + esc(v.by || best.by || 'the course') + (v.t ? ' · ' + esc(v.t) : '') + '. Plays only with internet.</small></div></div>';
+        : '<button type="button" class="btn vid-play" data-vid="' + esc(v.id) + '" data-vt="' + esc(ttl) + '" data-vs="' + (+v.start || 0) + '" data-ve="' + (+v.end || 0) + '">▶ Watch the lecture here</button>') +
+      '</div>' + fall + '</div>';
   }
   function para(a) { return (a || []).map(function (p) { return '<p>' + rich(p) + '</p>'; }).join(''); }
   function bullets(a, ordered) { var t = ordered ? 'ol' : 'ul'; return a && a.length ? '<' + t + '>' + a.map(function (x) { return '<li>' + rich(x) + '</li>'; }).join('') + '</' + t + '>' : ''; }
@@ -408,7 +426,7 @@
         '<h4 class="rf-h">Hear it from another teacher</h4>' + (off ? '<p class="note">You are offline. These links need internet. The recap above works without it.</p>' : '') +
         '<ul class="rf-list">' + t.options.map(function (o, i) {
           var time = o.mins ? 'about ' + o.mins + ' min' : (o.timeNote || ''), at = o.type === 'video' && o.yt ? (o.yt.start > 0 ? 'opens at ' + clock(o.yt.start) : 'whole video') : (o.partway ? 'topic starts partway in' : (o.section ? 'jumps to the section' : ''));
-          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at, o.note].filter(Boolean).join(' · ')) + '</span></a></li>';
+          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at, o.note].filter(Boolean).join(' · ')) + '</span><span class="go">' + esc(goLabel(o.link, o.type === 'video' ? o.yt : null, o.type)) + '</span></a></li>';
         }).join('') + '</ul>' +
         '<p class="note rf-mark" id="rf-mark">' + (S.rf[L0.id] ? 'Marked for review: a question from this lesson will come back in a later quiz.' : 'If you open one, this lesson is marked so a question from it comes back in a later quiz.') + '</p>' +
         '<div class="actions"><button type="button" class="btn" data-act="stuck-back">Back to my lesson</button></div>';
@@ -455,7 +473,7 @@
     if (L.lab) h += sec(4, 'lab', 'Hands-on lab', (lab.tool ? '<p class="meta">Tool · ' + (lab.u ? '<a href="' + esc(lab.u) + '" target="_blank" rel="noopener" data-mt-ext>' + esc(lab.tool) + '</a>' : esc(lab.tool)) + (lab.mins ? ' · about ' + esc(lab.mins) + ' min' : '') + '</p>' : '') +
       bullets(lab.steps, true) + (lab.check ? '<p class="result"><b>You got it right if:</b> ' + rich(lab.check) + '</p>' : '') +
       '<label class="labdone"><input type="checkbox" data-lab="' + esc(L0.id) + '"' + (S.lab[L0.id] ? ' checked' : '') + '> I did the lab</label>');
-    h += sec(5, 'best', L.turn ? 'Go deeper' : 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span></a></div>' + videoHtml(best) + '<p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
+    h += sec(5, 'best', L.turn ? 'Go deeper' : 'Best outside lesson', best.u ? '<div class="res"><a href="' + esc(best.u) + '" target="_blank" rel="noopener" data-mt-ext><em class="free">' + esc(best.tag || 'Free') + '</em><b>' + esc(best.t) + '</b><span>' + rich(best.s || '') + '</span><span class="credit">By ' + esc(best.by || '') + (best.date ? ' · ' + esc(best.date) : '') + (best.mins ? ' · ' + esc(best.mins) + ' min' : '') + '</span><span class="go">' + esc(goLabel(best.u, best.yt)) + '</span></a></div>' + videoHtml(best) + '<p class="note">Linked and credited, never copied. Watch or read it after this lesson, not instead of it.</p>' : '<p>Coming soon.</p>');
     h += sec(6, 'field', 'FDE in the field', '<div class="callout fde"><span class="ic" aria-hidden="true">◆</span><div><h4>' + esc(fld.client || 'Client scenario') + '</h4><p>' + rich(fld.ask || '') + '</p></div></div>' +
       (fld.you ? '<p><b>What you do:</b></p>' + bullets(fld.you, true) : '') + (fld.say ? '<p class="say"><b>What you say:</b> “' + rich(fld.say) + '”</p>' : ''));
     h += sec(7, 'explain', 'Explain it back', '<div class="tb"><label for="xbx">' + rich(L.explain || 'Explain this lesson in your own words, like you are teaching a client.') + '</label>' +
@@ -997,7 +1015,7 @@
     if (vp) {
       var vb = vp.closest('.vid-stage');
       if (navigator.onLine === false) { vb.innerHTML = '<p class="vid-off">You are offline. The video needs internet, so use the link below when you are back online.</p>'; return; }
-      var ifr = document.createElement('iframe'); ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vp.dataset.vid) + '?rel=0' + (+vp.dataset.vs ? '&start=' + (+vp.dataset.vs) : '');
+      var ifr = document.createElement('iframe'); ifr.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(vp.dataset.vid) + '?rel=0' + (+vp.dataset.vs ? '&start=' + (+vp.dataset.vs) : '') + (+vp.dataset.ve ? '&end=' + (+vp.dataset.ve) : '') + '&autoplay=1';
       ifr.title = vp.dataset.vt || 'Official course video'; ifr.setAttribute('allow', 'accelerometer; encrypted-media; picture-in-picture; fullscreen'); ifr.setAttribute('allowfullscreen', ''); ifr.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin'); ifr.loading = 'lazy';
       vb.innerHTML = ''; vb.appendChild(ifr); return;
     }
