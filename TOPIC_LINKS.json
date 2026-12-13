@@ -15342,6 +15342,1522 @@
     }
    ]
   },
+  "cai2100c.numpy": {
+   "title": "NumPy arrays vs lists",
+   "recap": {
+    "p": "A NumPy array holds numbers of one type, so math applies to every item at once. Shape tells you rows and columns, and counting starts at 0.",
+    "ex": "a = np.array([10, 20, 30]); a * 2   # [20 40 60]"
+   },
+   "options": [
+    {
+     "src": "NumPy docs",
+     "type": "reading",
+     "mins": 25,
+     "title": "NumPy: the absolute basics for beginners",
+     "link": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.pandas": {
+   "title": "pandas: from CSV to data frame",
+   "recap": {
+    "p": "pandas loads a table into a data frame with named columns. Load with read_csv, then look with head, info and describe before you change anything.",
+    "ex": "df = pd.read_csv('leads.csv'); df.head()"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "10 minutes to pandas",
+     "link": "https://pandas.pydata.org/docs/user_guide/10min.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "How do I read and write tabular data?",
+     "link": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.clean": {
+   "title": "Cleaning data",
+   "recap": {
+    "p": "Real data has blanks, impossible values and outliers. Look first, decide what each blank means, fix it in a way you can explain, and log every change. Fit any fill value on training data only.",
+    "ex": "df['pages'] = df['pages'].fillna(df['pages'].median())"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Working with missing data: dropping",
+     "link": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "section": "dropping-missing-data",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Imputation of missing values",
+     "link": "https://scikit-learn.org/stable/modules/impute.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Cleaning: handling missing values",
+     "link": "https://www.kaggle.com/code/alexisbcook/handling-missing-values",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.describe": {
+   "title": "Describing data",
+   "recap": {
+    "p": "The median is the middle value and the IQR is the spread of the middle half; both ignore outliers. A histogram shows the shape and a boxplot flags points far from the middle.",
+    "ex": "df['pages'].describe()"
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics (free book)",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenIntro Statistics: book page (chapters on summarizing data)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "10 minutes to pandas",
+     "link": "https://pandas.pydata.org/docs/user_guide/10min.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.plot": {
+   "title": "matplotlib charts that tell the truth",
+   "recap": {
+    "p": "A chart answers one question with labeled axes and an honest scale. Bar charts start at zero, and every axis says its unit.",
+    "ex": "plt.hist(df['pages']); plt.xlabel('Pages viewed'); plt.show()"
+   },
+   "options": [
+    {
+     "src": "Matplotlib docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Quick start: labelling plots",
+     "link": "https://matplotlib.org/stable/users/explain/quick_start.html#labelling-plots",
+     "section": "labelling-plots",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Visualization: hello seaborn",
+     "link": "https://www.kaggle.com/code/alexisbcook/hello-seaborn",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Chart visualization",
+     "link": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.problem": {
+   "title": "Problem statement and scope",
+   "recap": {
+    "p": "Write the problem in one line: the target to predict, the inputs, the decision it supports and how you will know it worked. If a simple rule already does the job, skip machine learning.",
+    "ex": "Target: bought (yes/no). Inputs: source, pages viewed. Decision: who gets a call first."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.paradigms": {
+   "title": "Supervised, unsupervised and reinforcement learning",
+   "recap": {
+    "p": "Supervised learning has labeled answers to learn from, unsupervised finds structure with no labels, and reinforcement learning learns from rewards by trial. Pick by asking what you have labels for.",
+    "ex": "Spam or not spam, with labeled emails -> supervised"
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The types of machine learning",
+     "link": "https://course.elementsofai.com/4/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.workflow": {
+   "title": "The ML workflow",
+   "recap": {
+    "p": "Frame it, collect and clean data, split, build a baseline, train, check on validation, test once, deploy, monitor. The baseline tells you whether the model earns its place.",
+    "ex": "baseline = df['bought'].mode()[0]"
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.sysmap": {
+   "title": "Systems maps and human-centered design",
+   "recap": {
+    "p": "A model sits inside a system: data in, a prediction, a person or rule that acts on it, and feedback. Map who is affected and who makes the final call.",
+    "ex": "Lead form -> model score -> rep decides -> outcome logged"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.linreg": {
+   "title": "Linear regression",
+   "recap": {
+    "p": "Linear regression predicts a number with a straight line, y = w*x + b. Training picks the w and b that fit the examples best.",
+    "ex": "LinearRegression().fit(X, y).predict([[5]])"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Regression",
+     "link": "https://course.elementsofai.com/4/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Linear models",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.cost": {
+   "title": "The cost function",
+   "recap": {
+    "p": "The cost function turns all your mistakes into one number. Mean squared error squares each miss and averages them, and training tries to make it small.",
+    "ex": "mse = ((y - y_hat) ** 2).mean()"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 4: Regression",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=2371s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 2371
+     },
+     "timestamp": "39:31",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.gradient": {
+   "title": "Gradient descent",
+   "recap": {
+    "p": "Gradient descent finds a low cost by stepping downhill: new w = w - alpha * slope. The learning rate alpha sets the step size; too big overshoots, too small crawls.",
+    "ex": "w = w - 0.1 * (2 * w)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression: gradient descent",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 24,
+     "title": "Gradient Descent, Step-by-Step",
+     "link": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+     "yt": {
+      "id": "sDv4f4s2SB8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2100c.multi": {
+   "title": "Multiple features",
+   "recap": {
+    "p": "With many features, the prediction is the dot product of the weights and the feature values, plus b. Same idea, more columns.",
+    "ex": "y_hat = np.dot(w, x) + b"
+   },
+   "options": [
+    {
+     "src": "NumPy docs",
+     "type": "reading",
+     "mins": 25,
+     "title": "NumPy: the absolute basics for beginners",
+     "link": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Linear models",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": null,
+     "title": "Vectors, Chapter 1 of Essence of linear algebra",
+     "link": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "yt": {
+      "id": "fNk_zzaMoSs",
+      "start": 0
+     },
+     "timeNote": "time varies",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2100c.scale": {
+   "title": "Scaling and feature choices",
+   "recap": {
+    "p": "Features on different ranges slow learning and distort distance-based models. Min-max scaling squeezes values into 0 to 1; fit the scaler on training data only.",
+    "ex": "x_scaled = (x - x_min) / (x_max - x_min)"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Preprocessing data (scaling)",
+     "link": "https://scikit-learn.org/stable/modules/preprocessing.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.logreg": {
+   "title": "Logistic regression",
+   "recap": {
+    "p": "Logistic regression predicts a probability from 0 to 1 by passing a linear score through the sigmoid. A threshold you choose turns it into a yes or no.",
+    "ex": "LogisticRegression().fit(X_train, y_train).predict_proba(X_test)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.boundary": {
+   "title": "Decision boundaries",
+   "recap": {
+    "p": "A decision boundary is where the model switches from one class to the other. For a linear model it is a straight line, where w.x + b = 0.",
+    "ex": "w = [1, 1]; b = -10   # boundary: x1 + x2 = 10"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 20,
+     "title": "Lecture 4: Perceptron learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=750s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 750
+     },
+     "timestamp": "12:30",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classifier comparison example",
+     "link": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.knn": {
+   "title": "k-nearest neighbors",
+   "recap": {
+    "p": "k-NN labels a new point by a vote of its k closest training points. It has no training step, needs scaled features and gets slow on big data.",
+    "ex": "KNeighborsClassifier(n_neighbors=3).fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "StatQuest: K-nearest neighbors",
+     "link": "https://www.youtube.com/watch?v=HVXime0nQeI",
+     "yt": {
+      "id": "HVXime0nQeI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 4,
+     "title": "Lecture 4: Nearest-neighbor classification",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=491s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 491
+     },
+     "timestamp": "8:11",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Nearest neighbors classification",
+     "link": "https://scikit-learn.org/stable/modules/neighbors.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The nearest neighbor classifier",
+     "link": "https://course.elementsofai.com/4/2",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.trees": {
+   "title": "Decision trees and ensembles",
+   "recap": {
+    "p": "A decision tree asks a chain of yes/no questions, picking splits that make groups purer (lower Gini). One tree overfits; a forest averages many trees.",
+    "ex": "RandomForestClassifier(n_estimators=200).fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 18,
+     "title": "Decision and Classification Trees, Clearly Explained",
+     "link": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+     "yt": {
+      "id": "_L39rN6gz7Y",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Decision trees: classification",
+     "link": "https://scikit-learn.org/stable/modules/tree.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ensembles: random forests and boosting",
+     "link": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "How models work (decision trees)",
+     "link": "https://www.kaggle.com/code/dansbecker/how-models-work",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.svm": {
+   "title": "SVMs and quadratic classifiers",
+   "recap": {
+    "p": "An SVM draws the boundary with the widest margin; only the points on the margin, the support vectors, define it. A kernel lets the boundary bend.",
+    "ex": "SVC(kernel='rbf').fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 21,
+     "title": "Support Vector Machines Part 1: Main Ideas",
+     "link": "https://www.youtube.com/watch?v=efR1C6CvhmE",
+     "yt": {
+      "id": "efR1C6CvhmE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 4: Support vector machines",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=1999s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 1999
+     },
+     "timestamp": "33:19",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SVM classification",
+     "link": "https://scikit-learn.org/stable/modules/svm.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear and quadratic discriminant analysis",
+     "link": "https://scikit-learn.org/stable/modules/lda_qda.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.nn": {
+   "title": "Neural networks from the ground up",
+   "recap": {
+    "p": "A neural network stacks layers of weighted sums followed by an activation such as ReLU, which lets it bend its predictions into complex shapes. Each unit is a small logistic-regression-like step.",
+    "ex": "out = max(0, np.dot(w, x) + b)   # ReLU"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Neural network basics",
+     "link": "https://course.elementsofai.com/5/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural network models (supervised)",
+     "link": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.splits": {
+   "title": "Train, validation and test splits",
+   "recap": {
+    "p": "Train to fit, validate to choose, test once to report. If you peek at the test set while tuning, its score stops telling the truth.",
+    "ex": "train_test_split(X, y, test_size=0.2, random_state=42)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: dividing the original dataset",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "Machine Learning Fundamentals: Cross Validation",
+     "link": "https://www.youtube.com/watch?v=fSytzGwwBVw",
+     "yt": {
+      "id": "fSytzGwwBVw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "train_test_split",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cross-validation",
+     "link": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.overfit": {
+   "title": "Overfitting and underfitting",
+   "recap": {
+    "p": "Overfitting is strong on training data and weak on new data; underfitting is weak on both. Compare training and validation scores to tell which you have.",
+    "ex": "print(model.score(X_train, y_train), model.score(X_val, y_val))"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Validation curves and learning curves",
+     "link": "https://scikit-learn.org/stable/modules/learning_curve.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.biasvar": {
+   "title": "Bias vs variance",
+   "recap": {
+    "p": "High bias means the model is too simple (both errors high). High variance means it memorized (training error low, validation error high). Compare to a human or baseline to choose the fix.",
+    "ex": "gap = val_error - train_error"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.prf": {
+   "title": "Precision, recall and skewed data",
+   "recap": {
+    "p": "Precision is the share of flagged items that are right; recall is the share of real positives you caught. With rare positives accuracy hides failure, so report both.",
+    "ex": "precision = tp / (tp + fp); recall = tp / (tp + fn)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Classification metrics",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics",
+     "section": "classification-metrics",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.evalml": {
+   "title": "Writing an eval for ML",
+   "recap": {
+    "p": "An eval is a frozen set of labeled cases you rerun after every change and score with a pass rate. Write it before you change the model and keep it away from training.",
+    "ex": "pass_rate = passed / total"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": null,
+     "title": "Introduction to evals (course)",
+     "link": "https://academy.claude.com/courses/introduction-to-evals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.clustering": {
+   "title": "Clustering and anomaly detection",
+   "recap": {
+    "p": "Clustering groups unlabeled points; k-means moves each center to the mean of its group and repeats. Anomaly detection flags points far from the usual pattern.",
+    "ex": "KMeans(n_clusters=3).fit(X)"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Clustering",
+     "link": "https://scikit-learn.org/stable/modules/clustering.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Novelty and outlier detection",
+     "link": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.recsys": {
+   "title": "Recommenders",
+   "recap": {
+    "p": "A recommender scores how well an item fits a user, often with a dot product of two vectors. Collaborative filtering uses what similar users liked; content filtering uses item features.",
+    "ex": "score = np.dot(user_vec, item_vec)"
+   },
+   "options": [
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.rl": {
+   "title": "Reinforcement learning intro",
+   "recap": {
+    "p": "In reinforcement learning an agent acts, gets rewards and learns a policy that maximizes the return. A discount gamma below 1 values near rewards over far ones.",
+    "ex": "ret = r1 + gamma * r2 + gamma**2 * r3"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 22,
+     "title": "Lecture 4: Q-learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 4796
+     },
+     "timestamp": "1:19:56",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 4: Q-learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#q-learning",
+     "section": "q-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Deep RL Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "A Q-Learning example",
+     "link": "https://huggingface.co/learn/deep-rl-course/unit2/q-learning-example",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.bias": {
+   "title": "Bias in data and models",
+   "recap": {
+    "p": "Models copy the patterns in their data, including unfair ones. Compare error and approval rates across groups, and ask who is missing from the data.",
+    "ex": "df.groupby('source')['approved'].mean()"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: privacy and data protection",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#PriDatPro",
+     "section": "PriDatPro",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.eq": {
+   "title": "Emotional intelligence in AI work",
+   "recap": {
+    "p": "Emotional intelligence in AI work means noticing how a client feels about a result, acknowledging it, then explaining plainly. Trust comes from honest limits, not hype.",
+    "ex": "Acknowledge -> explain -> offer a next step"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.pitfalls": {
+   "title": "Pitfalls and societal impact",
+   "recap": {
+    "p": "Common failures: data leakage, a world that drifts, optimizing the wrong metric, and ignoring who is affected. Monitor after launch and keep a person in the loop.",
+    "ex": "Track weekly precision on new leads; alert when it drops"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Human analysis of the system",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#human_analysis_of_the_system",
+     "section": "human_analysis_of_the_system",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.deploy": {
+   "title": "Deploying a model",
+   "recap": {
+    "p": "Save the fitted model, load it in a small script and predict one new case. Only load model files you made yourself, and pin library versions.",
+    "ex": "joblib.dump(model, 'model.joblib'); joblib.load('model.joblib')"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model persistence (read the security warning)",
+     "link": "https://scikit-learn.org/stable/model_persistence.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.pca": {
+   "title": "PCA and dimensionality",
+   "recap": {
+    "p": "PCA rotates the data onto new axes ordered by how much they vary, so you can keep the first few and drop the rest. Check the explained variance ratio.",
+    "ex": "PCA(n_components=2).fit(X).explained_variance_ratio_"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Decomposing signals in components (PCA)",
+     "link": "https://scikit-learn.org/stable/modules/decomposition.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "title": "Essence of linear algebra (topic page)",
+     "link": "https://www.3blue1brown.com/topics/linear-algebra",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.backprop": {
+   "title": "Backpropagation",
+   "recap": {
+    "p": "Backpropagation uses the chain rule layer by layer to get the slope of the cost for every weight; gradient descent then updates them.",
+    "ex": "dJ/dx = dJ/du * du/dx"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": null,
+     "title": "Neural Networks: Zero to Hero (course page)",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.cap1": {
+   "title": "Capstone part 1: plan the model",
+   "recap": {
+    "p": "Plan before code: a one-page PLAN.md with target, inputs, decision, success measure, baseline, split and risks.",
+    "ex": "PLAN.md: target, inputs, decision, baseline, split, metric, risks"
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.cap2": {
+   "title": "Capstone part 2: build, evaluate, report",
+   "recap": {
+    "p": "Build in order: clean, split, baseline, two models, compare on validation, test once, write the eval file, save the model, write REPORT.md in plain words.",
+    "ex": "python leads.py && python eval.py"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "Metrics and scoring",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model persistence (read the security warning)",
+     "link": "https://scikit-learn.org/stable/model_persistence.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": null,
+     "title": "Introduction to evals (course)",
+     "link": "https://academy.claude.com/courses/introduction-to-evals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
   "mac1105.1_1": {
    "title": "Placement refresher: what you already own",
    "recap": {
