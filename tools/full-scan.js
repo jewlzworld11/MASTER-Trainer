@@ -51,7 +51,7 @@ function inPage(secs) {
         const ls = await p.evaluate(() => [...document.querySelectorAll('#panel [data-lesson]')].map(e => e.dataset.lesson));
         for (const l of ls) {
           await p.evaluate(l => CT_OPEN(l), l); await p.waitForTimeout(30); seen++;
-          const r = await p.evaluate(inPage, SECS); const meta = await p.evaluate(l => { const L = (CT.units.flatMap(u => u.lessons || [])).find(x => x.id === l); return { vid: !!(L && L.best && L.best.yt && L.best.yt.id), t: L ? L.t : '' }; }, l);
+          let r = await p.evaluate(inPage, SECS); if (r.img.length) { await p.waitForTimeout(250); r = await p.evaluate(inPage, SECS); } const meta = await p.evaluate(l => { const L = (CT.units.flatMap(u => u.lessons || [])).find(x => x.id === l); return { vid: !!(L && L.best && L.best.yt && L.best.yt.id), t: L ? L.t : '' }; }, l);
           if (tag === 'phone') { if (meta.vid) vids++; else if (gaps.indexOf(meta.t) < 0) add('gap-not-logged', l + ' ' + meta.t, tag); }
           ['over', 'img', 'nolabel', 'contrast', 'secs', 'links'].forEach(k => { if (r[k].length) add(k, l + ': ' + r[k].slice(0, 2).join(' | '), tag); });
           if (tag === 'phone' && r.small.length) { (row.kinds.small = row.kinds.small || []).push(l + ': ' + r.small.slice(0, 2).join(' | ')); }

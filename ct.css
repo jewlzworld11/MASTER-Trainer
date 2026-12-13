@@ -433,3 +433,6 @@ html.cc:not(#_z) .crumbs li:last-child button { color: #1B1008; background: line
 html.cc:not(#_z) .crumbs button, html.cc:not(#_z) .crumbs li:last-child button { max-width: none; overflow: visible; text-overflow: clip; }
 .crumbs button .ct { display: block; max-width: 44vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .crumbs li:last-child button .ct { max-width: 72vw; }
+
+/* tap targets: every button in a lesson is at least 44px tall (scan found 37px Back / Stuck buttons) */
+#panel .btn, #panel .lesson-nav .btn, #panel .stuck, #panel .stuck-back { min-height: 44px; }
