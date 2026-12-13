@@ -312,45 +312,6 @@
     setHash('#l-' + lid);
   }
 
-  /* ---------- swipe between lessons (phones) + arrow keys (computers) ----------
-     Swipe left = next lesson, swipe right = previous, crossing into the next/previous unit at the ends.
-     Ignored for vertical scrolls, anything inside a sideways-scrolling box (code, tables, crumbs), typing, video frames, multi-finger gestures and text selection. */
-  function lessonStep(dir) {
-    if (!curL || !LBYID[curL]) return false;
-    var seq = LESSONS.filter(ready), i = seq.findIndex(function (L) { return L.id === curL; }), T = seq[i + dir];
-    if (i < 0 || !T) return false;
-    openLesson(T.id); return true;
-  }
-  (function () {
-    var x0 = 0, y0 = 0, t0 = 0, sy0 = 0, ok = false;
-    function blocked(el) {
-      for (var n = el; n && n.nodeType === 1 && n !== document.body; n = n.parentElement) {
-        if (/^(INPUT|TEXTAREA|SELECT|IFRAME|VIDEO|AUDIO)$/.test(n.tagName) || n.isContentEditable) return true;
-        if (n.id === 'crumbs' || n.id === 'tutor') return true;
-        if (n.scrollWidth > n.clientWidth + 2) { var ox = getComputedStyle(n).overflowX; if (ox === 'auto' || ox === 'scroll') return true; }
-      }
-      return false;
-    }
-    function editing() { var a = document.activeElement; return !!a && (/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName) || a.isContentEditable); }
-    addEventListener('touchstart', function (e) {
-      ok = false; if (e.touches.length !== 1 || !curL || !$('#panel') || !$('#panel').contains(e.target) || blocked(e.target)) return;
-      var t = e.touches[0]; x0 = t.clientX; y0 = t.clientY; t0 = Date.now(); sy0 = scrollY; ok = true;
-    }, { passive: true });
-    addEventListener('touchmove', function (e) { if (ok && e.touches.length > 1) ok = false; }, { passive: true });
-    addEventListener('touchcancel', function () { ok = false; }, { passive: true });
-    addEventListener('touchend', function (e) {
-      if (!ok) return; ok = false;
-      var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
-      if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 2 || Date.now() - t0 > 900 || Math.abs(scrollY - sy0) > 12 || editing()) return;
-      var sel = getSelection && getSelection(); if (sel && String(sel).length) return;
-      lessonStep(dx < 0 ? 1 : -1);
-    }, { passive: true });
-    addEventListener('keydown', function (e) {
-      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || editing() || (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight')) return;
-      if (e.target && blocked(e.target)) return;
-      if (lessonStep(e.key === 'ArrowRight' ? 1 : -1)) e.preventDefault();
-    });
-  })();
   function rerender() { paintBar(); levels(); panel(); boxes(); weak(); radar(); exams(); }
 
   function panel() {

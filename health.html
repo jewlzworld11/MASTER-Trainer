@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Health check · Master Trainer</title>
+<link rel="stylesheet" href="tap.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0c0907;color:#f6eedf;font:16px/1.4 Georgia,serif;padding:14px 14px 80px;max-width:760px;margin-inline:auto}
+h1{font:700 22px/1.2 Georgia,serif;color:#f0c75e;letter-spacing:.06em;margin:6px 0 2px}
+h2{font:700 15px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#f0c75e;margin:22px 0 8px}
+small,.muted{color:#cbb99b;font:13px/1.4 system-ui,sans-serif}
+a.back{display:inline-flex;align-items:center;min-height:44px;color:#f0c75e;text-decoration:none;font:700 15px system-ui,sans-serif}
+.banner{border-radius:14px;padding:16px;margin:12px 0;font:800 22px/1.2 system-ui,sans-serif;text-align:center;border:2px solid #666;background:#222}
+.banner.ok{background:#0e3a1e;border-color:#3ddc84;color:#b8ffd0}.banner.bad{background:#4a0f12;border-color:#ff5a5f;color:#ffd0d2}.banner.run{background:#2a2410;border-color:#f0c75e;color:#ffe9a8}
+.card{border:1px solid rgba(240,199,94,.4);border-radius:12px;background:rgba(255,255,255,.04);padding:12px;margin:8px 0}
+.row{display:flex;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid rgba(255,255,255,.07);font:15px/1.3 system-ui,sans-serif}
+.row:last-child{border:0}.dot{flex:none;width:14px;height:14px;border-radius:50%;background:#777}.dot.ok{background:#3ddc84}.dot.bad{background:#ff5a5f}.dot.warn{background:#f0c75e}
+.row b{font-weight:700}.row span.r{margin-left:auto;color:#cbb99b;font-size:13px;text-align:right}
+button{all:unset;box-sizing:border-box;cursor:pointer;min-height:48px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(180deg,#F6DE9A,#D9B766 55%,#C39A45);color:#1B1008;font:800 14px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:4px 6px 4px 0}
+button.ghost{background:transparent;color:#f0c75e;border:1.5px solid rgba(240,199,94,.7)}
+textarea{width:100%;min-height:90px;background:#151009;color:#f6eedf;border:1px solid rgba(240,199,94,.5);border-radius:10px;padding:10px;font:13px ui-monospace,monospace}
+</style>
+</head>
+<body>
+<a class="back" href="index.html">‹ Back to Master Trainer</a>
+<h1>Health check</h1>
+<small id="stamp">Loading…</small>
+<div class="banner run" id="banner">Running…</div>
+<div><button id="rerun" type="button">Run again</button></div>
+<h2>Trainers</h2><div class="card" id="tr"></div>
+<h2>Counts</h2><div class="card" id="counts"></div>
+<h2>Files (images, videos, scripts)</h2><div class="card" id="files"></div>
+<h2>This phone</h2><div class="card" id="dev"></div>
+<h2>Progress backup</h2>
+<div class="card">
+  <p class="muted" style="margin:0 0 8px">Your progress lives in this app's storage on this phone. Export it before an update; import it back if a republish ever starts you from zero.</p>
+  <button id="exp" type="button">Copy progress</button><button id="dl" class="ghost" type="button">Download file</button>
+  <p class="muted" id="expmsg" style="margin:6px 0"></p>
+  <textarea id="imp" placeholder="Paste exported progress here, then tap Import" aria-label="Paste progress"></textarea>
+  <button id="impbtn" type="button">Import progress</button> <input type="file" id="impfile" accept="application/json,.json" style="display:none"><button id="impf" class="ghost" type="button">Import from file</button>
+  <p class="muted" id="impmsg" style="margin:6px 0"></p>
+</div>
+<script>
+(function () {
+  var $ = function (q) { return document.querySelector(q); };
+  var problems = 0, info = null;
+  function row(box, state, label, right) { var d = document.createElement('div'); d.className = 'row'; d.innerHTML = '<i class="dot ' + state + '"></i><b></b><span class="r"></span>'; d.children[1].textContent = label; d.children[2].textContent = right || ''; box.appendChild(d); if (state === 'bad') problems++; return d; }
+  function fetchOk(u) { return fetch(u + (u.indexOf('?') < 0 ? '?hc=' : '&hc=') + Date.now(), { cache: 'no-store', headers: /\.(mp4|mp3)$/.test(u) ? { Range: 'bytes=0-1' } : {} }).then(function (r) { return r.ok || r.status === 206 ? r.status : Promise.reject(r.status); }); }
+  function loadImg(u) { return new Promise(function (res, rej) { var i = new Image(); i.onload = function () { i.naturalWidth > 0 ? res() : rej('empty'); }; i.onerror = function () { rej('failed'); }; i.src = u + '?hc=' + Date.now(); }); }
+  function pool(items, n, fn) { var i = 0, out = []; return new Promise(function (done) { var live = 0; (function next() { while (live < n && i < items.length) { (function (it) { live++; Promise.resolve(fn(it)).then(function (r) { out.push(r); }).catch(function (e) { out.push(e); }).then(function () { live--; next(); }); })(items[i++]); } if (!live && i >= items.length) done(out); })(); }); }
+  function inspect(t) {
+    return new Promise(function (res) {
+      var f = document.createElement('iframe'); f.style.cssText = 'position:fixed;left:-9999px;top:0;width:412px;height:800px;border:0'; f.setAttribute('aria-hidden', 'true');
+      var to = setTimeout(function () { cleanup({ state: 'bad', msg: 'did not open in 12 s' }); }, 12000), fin = false;
+      function cleanup(r) { if (fin) return; fin = true; clearTimeout(to); try { f.remove(); } catch (e) {} res(r); }
+      f.onload = function () {
+        setTimeout(function () {
+          try {
+            var d = f.contentDocument, w = f.contentWindow;
+            if (!d || !w) return cleanup({ state: 'warn', msg: 'opened (cannot inspect)' });
+            var cards = d.querySelectorAll('#levels .lv[data-id]:not([data-id="mixed"]):not([data-id="final"])').length;
+            var ok = !!w.CT && cards === t.units;
+            cleanup(ok ? { state: 'ok', msg: cards + ' units' } : { state: 'bad', msg: !w.CT ? 'page opened but the lessons did not load' : cards + ' of ' + t.units + ' unit cards showed' });
+          } catch (e) { cleanup({ state: 'warn', msg: 'opened (cannot inspect)' }); }
+        }, 900);
+      };
+      f.onerror = function () { cleanup({ state: 'bad', msg: 'failed to load' }); };
+      f.src = t.page; document.body.appendChild(f);
+    });
+  }
+  function run() {
+    problems = 0; ['#tr', '#counts', '#files', '#dev'].forEach(function (s) { $(s).innerHTML = ''; });
+    var b = $('#banner'); b.className = 'banner run'; b.textContent = 'Running…';
+    $('#dev').innerHTML = ''; row($('#dev'), 'ok', 'Screen', innerWidth + ' x ' + innerHeight + ' @' + (devicePixelRatio || 1) + 'x'); row($('#dev'), 'ok', 'Browser', navigator.userAgent.slice(0, 90));
+    var ls = 'unavailable'; try { localStorage.setItem('mt.hc', '1'); localStorage.removeItem('mt.hc'); ls = 'works'; } catch (e) { ls = 'BLOCKED'; }
+    row($('#dev'), ls === 'works' ? 'ok' : 'bad', 'Saved progress (storage)', ls);
+    return fetch('build.json?hc=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+      info = j; $('#stamp').textContent = 'Build ' + j.build + ' · ' + j.date + ' · ' + j.trainers + ' trainers · ' + j.lessons + ' lessons · ' + j.videos + ' videos';
+      /* counts: re-read every ct-data file and compare with the build record */
+      return pool(j.list, 4, function (t) { return fetch(t.data + '?hc=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (txt) { var w = {}; try { (new Function('window', txt))(w); } catch (e) { return { t: t, err: 'data file will not parse' }; } var C = w.CT, L = ((C && C.units) || []).reduce(function (a, u) { return a.concat(u.lessons || []); }, []); return { t: t, lessons: L.length, videos: L.filter(function (x) { return x.best && x.best.yt && x.best.yt.id; }).length }; }).catch(function () { return { t: t, err: 'could not load ' + t.data }; }); }).then(function (rs) {
+        var tl = 0, tv = 0; rs.sort(function (a, b) { return a.t.name < b.t.name ? -1 : 1; });
+        rs.forEach(function (r) { if (r.err) { row($('#counts'), 'bad', r.t.name, r.err); return; } tl += r.lessons; tv += r.videos; var m = r.lessons === r.t.lessons && r.videos === r.t.videos; row($('#counts'), m ? 'ok' : 'bad', r.t.name, r.lessons + ' lessons · ' + r.videos + ' videos' + (m ? '' : ' (expected ' + r.t.lessons + ' / ' + r.t.videos + ')')); });
+        row($('#counts'), tl === j.lessons && tv === j.videos ? 'ok' : 'bad', 'TOTAL', tl + ' lessons · ' + tv + ' videos');
+      });
+    }).then(function () {
+      var media = info.files.filter(function (f) { return /\.(jpg|jpeg|png|webp|svg|mp4|mp3|js|css|html|json)$/.test(f); }); var bad = [], n = 0; $('#files').innerHTML = '';
+      return pool(media, 6, function (f) { var p = /\.(jpg|jpeg|png|webp)$/.test(f) ? loadImg(f) : fetchOk(f); return p.then(function () { n++; }).catch(function (e) { bad.push(f + ' (' + e + ')'); }); }).then(function () {
+        row($('#files'), bad.length ? 'bad' : 'ok', n + ' of ' + media.length + ' files load', bad.length ? bad.length + ' FAILED' : 'all good'); bad.slice(0, 60).forEach(function (f) { row($('#files'), 'bad', f); });
+      });
+    }).then(function () {
+      return info.list.reduce(function (p, t) { return p.then(function () { return inspect(t).then(function (r) { row($('#tr'), r.state, t.name, r.msg + ' · ' + t.lessons + ' lessons'); }); }); }, Promise.resolve());
+    }).then(function () {
+      b.className = 'banner ' + (problems ? 'bad' : 'ok'); b.textContent = problems ? problems + ' PROBLEM' + (problems > 1 ? 'S' : '') + ' FOUND: screenshot this' : 'ALL GREEN · Build ' + info.build;
+    }).catch(function (e) { b.className = 'banner bad'; b.textContent = 'Could not run: ' + e; });
+  }
+  /* progress backup */
+  function dump() { var o = {}; try { for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k !== 'mt.hc') o[k] = localStorage.getItem(k); } } catch (e) {} return JSON.stringify({ app: 'master-trainer', saved: new Date().toISOString(), data: o }); }
+  function load(txt) { var j; try { j = JSON.parse(txt); } catch (e) { return 'That is not valid progress text.'; } if (!j || j.app !== 'master-trainer' || !j.data) return 'That file is not a Master Trainer backup.'; var n = 0; Object.keys(j.data).forEach(function (k) { try { localStorage.setItem(k, j.data[k]); n++; } catch (e) {} }); return 'Imported ' + n + ' saved items. Open a trainer to see your progress.'; }
+  $('#exp').onclick = function () { var t = dump(); var done = function (m) { $('#expmsg').textContent = m; }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { done('Copied. Paste it into Notes or a message to yourself.'); }).catch(function () { $('#imp').value = t; $('#imp').select(); done('Copy blocked: the text is in the box below. Select all and copy it.'); }); else { $('#imp').value = t; $('#imp').select(); done('Text is in the box below. Select all and copy it.'); } };
+  $('#dl').onclick = function () { try { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([dump()], { type: 'application/json' })); a.download = 'master-trainer-progress-' + new Date().toISOString().slice(0, 10) + '.json'; document.body.appendChild(a); a.click(); a.remove(); $('#expmsg').textContent = 'Download started.'; } catch (e) { $('#expmsg').textContent = 'Download blocked here. Use Copy progress instead.'; } };
+  $('#impbtn').onclick = function () { $('#impmsg').textContent = load($('#imp').value.trim()); };
+  $('#impf').onclick = function () { $('#impfile').click(); };
+  $('#impfile').onchange = function () { var f = this.files[0]; if (!f) return; var r = new FileReader(); r.onload = function () { $('#impmsg').textContent = load(String(r.result)); }; r.readAsText(f); };
+  $('#rerun').onclick = run; run();
+})();
+</script>
+</body>
+</html>
