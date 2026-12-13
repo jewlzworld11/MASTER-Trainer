@@ -1,7 +1,7 @@
 {
  "version": 1,
  "note": "Shared refresher links for every trainer. Panel text is the trainer's own; links go to official sources only. A video option opens at the chapter the course itself lists in the video description. Check links weekly.",
- "lastVerified": "2026-12-12",
+ "lastVerified": "2026-12-13",
  "topics": {
   "py.vars": {
    "title": "Variables, input and print",
@@ -15339,6 +15339,1145 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-13"
+    }
+   ]
+  },
+  "mad2104.1_1": {
+   "title": "Propositions and truth tables",
+   "recap": {
+    "p": "A proposition is a sentence that is either true or false, never both. \"The invoice is paid\" is one. \"Pay the invoice\" is not, because it is an order. AND is true only when both parts are true. OR is true when at least one part is true. NOT flips true and false. If p then q (written p → q) is false in exactly one case: p is true and q is false.",
+    "ex": "Fill in p AND q for p = true, q = false. Answer: false."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.1_2": {
+   "title": "Logical equivalences and De Morgan",
+   "recap": {
+    "p": "Two statements are logically equivalent if they are true and false in exactly the same cases. You can swap one for the other without changing what a program does. NOT (p AND q) is the same as (NOT p) OR (NOT q). NOT (p OR q) is the same as (NOT p) AND (NOT q). Pushing a NOT inward flips AND to OR and OR to AND.",
+    "ex": "Rewrite NOT (a OR b) with De Morgan. Answer: (NOT a) AND (NOT b)."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.1_3": {
+   "title": "Predicates and quantifiers",
+   "recap": {
+    "p": "A predicate like P(x) = \"x has an email\" becomes true or false once you pick x. It is a proposition with a slot. ∀x P(x) says it holds for every x. ∃x P(x) says at least one x works. To disprove a \"for all\", find one counterexample. To prove a \"there exists\", show one example.",
+    "ex": "Negate: for all x, x is even. Answer: there exists an x that is not even (an odd x)."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.1_4": {
+   "title": "Rules of inference",
+   "recap": {
+    "p": "An argument is valid if the conclusion must be true whenever all the premises are true. Valid is about form, not about whether the premises are really true. Modus ponens: from p → q and p, conclude q. Modus tollens: from p → q and NOT q, conclude NOT p. Hypothetical syllogism: from p → q and q → r, conclude p → r.",
+    "ex": "Premises: if the test fails, we block the deploy. The deploy is not blocked. Conclusion? Answer: the test did not fail."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.1_5": {
+   "title": "Boolean algebra and circuits",
+   "recap": {
+    "p": "In Boolean algebra AND is multiplication, OR is a capped addition, and NOT flips 0 and 1. So (1 AND 0) = 0, and (1 OR 0) = 1. Identity: x AND 1 = x, x OR 0 = x. Domination: x AND 0 = 0, x OR 1 = 1. Absorption: x OR (x AND y) = x. Distribution: x AND (y OR z) = (x AND y) OR (x AND z).",
+    "ex": "Simplify x AND (x OR y). Answer: x."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (matching textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "mad2104.2_1": {
+   "title": "Sets and set operations",
+   "recap": {
+    "p": "A set is an unordered collection of distinct things. {1, 2, 3} and {3, 2, 1, 1} are the same set. Write |A| for the number of items, called the size or cardinality. A ∪ B (union) is everything in either. A ∩ B (intersection) is what is in both. A − B is what is in A but not B. The complement is everything outside A.",
+    "ex": "A = {1,2,3}, B = {3,4}. Find |A ∪ B|. Answer: 4."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Nearest lecture by title; the topic may start partway in."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.2_2": {
+   "title": "Functions: one-to-one, onto, bijection",
+   "recap": {
+    "p": "A function f: A → B gives every item of A exactly one partner in B. A is the domain, B the codomain. Two inputs may share an output; one input never has two. One-to-one (injective): different inputs always give different outputs. Onto (surjective): every item of B is hit by something. A bijection is both, so it pairs the sets perfectly and can be reversed.",
+    "ex": "Is f(x) = 2x one-to-one on the integers? Is it onto? Answer: one-to-one, not onto."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Nearest lecture by title; the topic may start partway in."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.2_3": {
+   "title": "Sequences and summation",
+   "recap": {
+    "p": "A sequence like a_n = 2n gives 2, 4, 6, 8... A summation Σ adds terms up. The notation Σ from i=1 to n of i means 1 + 2 + ... + n. The sum 1 + 2 + ... + n equals n(n+1)/2. The sum 1 + 2 + 4 + ... + 2^n equals 2^(n+1) − 1.",
+    "ex": "Find 1 + 2 + ... + 10. Answer: 55."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 5: Sums",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture05-2024feb22_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.2_4": {
+   "title": "Big-O: how fast things grow",
+   "recap": {
+    "p": "Big-O ignores small details and says how the work grows as the input size n grows. 5n + 20 is O(n). 3n² + 100n is O(n²). Only the fastest-growing part matters for large n. O(1) constant, O(log n), O(n), O(n log n), O(n²), O(2^n), O(n!). Doubling n doubles an O(n) job, quadruples an O(n²) job, and squares the work of O(2^n) jobs.",
+    "ex": "What is the Big-O of 4n² + 7n + 2? Answer: O(n²)."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 6: Asymptotics",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture06-2024feb27_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.2_5": {
+   "title": "Binary relations and their properties",
+   "recap": {
+    "p": "A relation R on a set is a set of ordered pairs (a, b). \"a ≤ b\" on numbers is a relation. So is \"a reports to b\". Reflexive: every a relates to itself. Symmetric: a R b implies b R a. Antisymmetric: a R b and b R a only when a = b. Transitive: a R b and b R c imply a R c.",
+    "ex": "Check whether = on integers is symmetric. Answer: yes, symmetric."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 15: Relations and Counting",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture15-2024apr09_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.2_6": {
+   "title": "Relations as matrices and digraphs",
+   "recap": {
+    "p": "For a relation on n items, build an n × n grid. Put 1 in row a, column b if a R b, else 0. Reflexive means the diagonal is all 1s. Symmetric means the grid mirrors across the diagonal. A digraph (directed graph) draws each item as a dot and each pair (a, b) as an arrow from a to b. Same relation, different picture.",
+    "ex": "Write the matrix row for item 1 if R = {(1,2),(1,3)} on {1,2,3}. Answer: 011."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 14: Digraphs and DAGs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture14-2024apr04_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.3_1": {
+   "title": "What a proof is",
+   "recap": {
+    "p": "A definition says what a word means. A theorem is a claim to be proven. An axiom is something accepted without proof. A proof is a chain of steps, each justified by a definition, an axiom or an earlier result. Checking 10 cases shows a claim holds for 10 cases. To prove \"for all\" you need an argument that covers every case. To disprove it, one counterexample is enough.",
+    "ex": "Disprove: \"every number below 10 is prime\". Answer: counterexample 4 (or 6, 8, 9)."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.3_2": {
+   "title": "Direct and indirect proofs",
+   "recap": {
+    "p": "Assume the starting condition, apply definitions step by step, and arrive at the claim. To show the sum of two even numbers is even: write them as 2a and 2b. Their sum is 2(a + b), which is even. To prove p → q, you can prove NOT q → NOT p instead. They are equivalent. This helps when the second direction is easier.",
+    "ex": "Prove: if n is odd, n² is odd. Answer: n² is odd."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 1: Predicates, Sets, and Proofs",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.3_3": {
+   "title": "Proof by contradiction",
+   "recap": {
+    "p": "To prove a claim, assume it is false, then reason until you reach something impossible, like 1 = 2 or a number that is both even and odd. The assumption must have been wrong, so the claim holds. Assume there are only finitely many primes p1, ..., pk. Build N = p1 × ... × pk + 1. N leaves remainder 1 when divided by any of them, so none divide it. So N has a prime factor not in the list, which contradicts the assumption.",
+    "ex": "Primes 2, 3, 5 are assumed to be all of them. Build N. Answer: N = 31, a prime not on the list."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 2: Contradiction and Induction",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.3_4": {
+   "title": "Mathematical induction",
+   "recap": {
+    "p": "Base case: show the claim for the first value, often n = 1. Inductive step: assume the claim for k (the inductive hypothesis), then show it for k + 1. The two together cover every n, like dominoes. Claim: 1 + 2 + ... + n = n(n+1)/2. Base: n = 1 gives 1 = 1. Step: assume it for k, then 1 + ... + k + (k+1) = k(k+1)/2 + (k+1) = (k+1)(k+2)/2, which is the formula for k + 1.",
+    "ex": "Use the formula to check n = 5 against the step: S(4) = 10, add 5. Answer: both give 15, the step matches."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 2: Contradiction and Induction",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture02-2024feb09_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.3_5": {
+   "title": "Recursive definitions and recurrences",
+   "recap": {
+    "p": "A recursive definition defines something using smaller copies of itself, plus a starting value. Factorial: 0! = 1 and n! = n × (n−1)!. Fibonacci: F(1) = F(2) = 1 and F(n) = F(n−1) + F(n−2). A recurrence says how much work a size-n job needs in terms of smaller jobs. Tower of Hanoi: T(1) = 1 and T(n) = 2T(n−1) + 1, giving 1, 3, 7, 15, 31, which is 2^n − 1.",
+    "ex": "Use T(n) = 2T(n−1) + 1 with T(1) = 1 to find T(4). Answer: 15."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 7: Recurrences",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture07-2024feb29_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.4_1": {
+   "title": "Basic counting rules",
+   "recap": {
+    "p": "If one choice has m options and a second has n options, together there are m × n ways. It works for any number of independent choices. If you pick from one group or another, and they do not overlap, add the counts. 3 email templates or 4 chat templates gives 7 choices.",
+    "ex": "A PIN has 3 digits, each 0 to 9. How many PINs? Answer: 1000."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 16: Counting Techniques",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture16-2024apr11_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.4_2": {
+   "title": "Permutations and combinations",
+   "recap": {
+    "p": "The number of ways to line up r items out of n is P(n, r) = n × (n−1) × ... × (n−r+1). P(5, 2) = 5 × 4 = 20. Lining up all n gives n!. C(n, r) = P(n, r) ÷ r!. C(5, 2) = 20 ÷ 2 = 10. Divide by r! because each group was counted in every order.",
+    "ex": "How many ways to choose 2 people from 5? Answer: 10."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 16: Counting Techniques",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture16-2024apr11_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.4_3": {
+   "title": "Binomial coefficients and Pascal's triangle",
+   "recap": {
+    "p": "C(n, k) counts the ways to pick k items from n. It is also called \"n choose k\" or a binomial coefficient. Each number is the sum of the two above it: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1. Row n holds C(n, 0), ..., C(n, n).",
+    "ex": "Expand (x + y)^2. Answer: x² + 2xy + y²."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 17: More Counting Techniques",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.4_4": {
+   "title": "Inclusion-exclusion",
+   "recap": {
+    "p": "|A ∪ B| = |A| + |B| − |A ∩ B|. Add both sizes, then remove the overlap that got counted twice. |A ∪ B ∪ C| = |A| + |B| + |C| − |A∩B| − |A∩C| − |B∩C| + |A∩B∩C|. Subtract the pairs, then add back the triple that got subtracted too far.",
+    "ex": "A = 12, B = 8, both = 5. How many are in A or B? Answer: 15."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 17: More Counting Techniques",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Nearest lecture by title; the topic may start partway in."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.4_5": {
+   "title": "The pigeonhole principle",
+   "recap": {
+    "p": "If you put more than n items into n boxes, at least one box holds two or more. 13 people and 12 months means two share a birth month. With N items and k boxes, some box holds at least ⌈N ÷ k⌉ items. 25 items in 8 boxes forces a box with at least 4.",
+    "ex": "How many socks must you pull from a drawer with 3 colors to guarantee a matching pair? Answer: 4."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 17: More Counting Techniques",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Nearest lecture by title; the topic may start partway in."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.5_1": {
+   "title": "Divisibility and modular arithmetic",
+   "recap": {
+    "p": "a divides b (written a | b) if b = a × k for some whole number k. 3 | 12 but 5 does not divide 12. The gcd is the biggest number dividing both inputs: gcd(12, 18) = 6. a mod n is the remainder after dividing a by n. 17 mod 5 = 2 because 17 = 3 × 5 + 2. Two numbers are congruent mod n (a ≡ b) if they have the same remainder.",
+    "ex": "What is 100 mod 7? Answer: 2."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 8: Divisibility",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture08-2024mar05_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.5_2": {
+   "title": "The idea behind cryptography",
+   "recap": {
+    "p": "Public-key cryptography relies on a math problem that is easy to do but hard to undo. Multiplying two big primes is easy; finding them from the product is very hard. Pick primes 3 and 5, so n = 15. The helper number is φ = (3−1)(5−1) = 8. Choose public e = 3 and private d = 3, because e × d = 9, and 9 mod 8 = 1. Encrypt: m^e mod n. Decrypt: c^d mod n.",
+    "ex": "Encrypt m = 2 with e = 3, n = 15. Answer: ciphertext 8."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 10: Cryptography",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture10-2024mar14_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.5_3": {
+   "title": "Discrete probability",
+   "recap": {
+    "p": "If all outcomes are equally likely, probability = favorable outcomes ÷ total outcomes. Rolling a 7 with two dice: 6 of 36 combos, so 1/6. If events do not affect each other, P(A and B) = P(A) × P(B). Two wrong answers of 10% each in a row: 0.1 × 0.1 = 0.01.",
+    "ex": "What is the probability of two heads in two flips? Answer: 1/4."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 18: Probability",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture18-2024apr23_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.6_1": {
+   "title": "Vectors and the dot product",
+   "recap": {
+    "p": "A vector is an ordered list of numbers, like (2, 3). The order matters: (2, 3) is not (3, 2). The count of numbers is its dimension. An AI embedding is a vector with hundreds of numbers. To add vectors, add matching positions: (1, 2) + (3, 4) = (4, 6). To scale a vector, multiply every position by one number: 3 · (1, 2) = (3, 6). You can only add vectors of the same dimension.",
+    "ex": "Find (2, 1, 3) · (1, 4, 0). Answer: 6, a single number, not a vector."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "3Blue1Brown · Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The matrix chapter page was not opened; this is the series start."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The MIT course has no matrix lecture; this is the course reading list for related graph and counting ideas."
+    }
+   ]
+  },
+  "mad2104.6_2": {
+   "title": "Matrices and basic arithmetic",
+   "recap": {
+    "p": "A matrix is a rectangular table of numbers. Its shape is rows × columns, so a table with 3 rows and 2 columns is 3 × 2. Row first, column second, always. Add two matrices of the same shape by adding matching cells. Scale a matrix by multiplying every cell by one number. Matrices of different shapes cannot be added.",
+    "ex": "A = [[1,2,3],[4,5,6]]. Find the shape of A and of its transpose. A is 2 × 3 and its transpose is 3 × 2: [[1,4],[2,5],[3,6]]."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "3Blue1Brown · Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The matrix chapter page was not opened; this is the series start."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The MIT course has no matrix lecture; this is the course reading list for related graph and counting ideas."
+    }
+   ]
+  },
+  "mad2104.6_3": {
+   "title": "Matrix multiplication",
+   "recap": {
+    "p": "Each cell of the answer is the dot product of one row of the first matrix with one column of the second. Row i with column j gives the cell in row i, column j. An (m × n) matrix times an (n × p) matrix gives an (m × p) matrix. The two inner numbers must match, and they disappear. A 2 × 3 times a 3 × 4 gives 2 × 4. A 2 × 3 times a 2 × 3 is not allowed.",
+    "ex": "Multiply [[1,2],[3,4]] by [[0,1],[1,0]]. Answer: [[2,1],[4,3]]. The columns swapped."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "3Blue1Brown · Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The matrix chapter page was not opened; this is the series start."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The MIT course has no matrix lecture; this is the course reading list for related graph and counting ideas."
+    }
+   ]
+  },
+  "mad2104.6_4": {
+   "title": "Matrices in AI and in graphs",
+   "recap": {
+    "p": "An adjacency matrix has one row and one column per state. A 1 in row i, column j means an arrow from i to j. A 0 means no arrow. Multiply the matrix by itself. In A·A, the cell (i, j) counts the walks of length 2 from i to j. A walk is a route that follows arrows and may revisit states. A·A·A counts length 3, and so on.",
+    "ex": "Arrows A→B, A→C, B→C. How many 2-step walks go from A to C? Answer: 1. The cell (A, C) of A·A is 1."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "3Blue1Brown · Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The matrix chapter page was not opened; this is the series start."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "The MIT course has no matrix lecture; this is the course reading list for related graph and counting ideas."
+    }
+   ]
+  },
+  "mad2104.7_1": {
+   "title": "Graph basics and representations",
+   "recap": {
+    "p": "A graph has vertices (dots) and edges (lines between two dots). The degree of a vertex is how many edges touch it. In a directed graph edges are arrows. Adding all degrees counts each edge twice, so the sum of degrees = 2 × the number of edges. A graph with 5 edges has degrees adding to 10.",
+    "ex": "A graph has 5 edges. What is the sum of all degrees? Answer: 10."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 11: Graphs and Coloring",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture11-2024mar19_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.7_2": {
+   "title": "Graph isomorphism",
+   "recap": {
+    "p": "Two graphs are isomorphic if you can rename the vertices of one to match the other, keeping every edge. The drawing may differ; the structure is the same. Isomorphic graphs must have the same number of vertices, the same number of edges and the same degree sequence. If any differs, they are not isomorphic.",
+    "ex": "Graph A has 4 vertices all of degree 2. Graph B has degrees 3, 1, 2, 2. Same? Answer: not isomorphic."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 11: Graphs and Coloring",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture11-2024mar19_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Nearest lecture by title; the topic may start partway in."
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.7_3": {
+   "title": "Trees",
+   "recap": {
+    "p": "A tree is a connected graph with no cycles. Between any two vertices there is exactly one path. A tree with n vertices has exactly n − 1 edges. Add one more edge and you create a cycle; remove one and it falls apart.",
+    "ex": "How many edges does a tree with 8 vertices have? Answer: 7."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 13: Connectivity and Trees",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture13-2024apr02_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.7_4": {
+   "title": "State machines and invariants",
+   "recap": {
+    "p": "A state machine has a set of states, a start state and transitions that move between states. It is a directed graph, with the current state as a dot that hops along arrows. An invariant is a fact that is true in the start state and stays true after every transition. If it holds at the start and each move preserves it, it is true forever. That is induction on steps.",
+    "ex": "A counter starts at 0 and adds 2 or 4 each step. Can it ever be 7? Answer: no, 7 is unreachable."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 4: State Machines",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture04-2024feb15_v4_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.8_1": {
+   "title": "Capstone part 1: model the workflow",
+   "recap": {
+    "p": "Choose one agent task with 5 to 8 steps. A support-ticket agent works well: received → classified → drafted → approved → sent, plus failure paths such as needs human and rejected. Each step is a state. Each allowed move is an arrow with a label saying when it fires. Write the label as a logic rule using AND, OR, NOT (unit 1).",
+    "ex": "A workflow has 6 states. How many cells does its transition matrix have? Answer: 36."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "video",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Lecture 4: State Machines",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture04-2024feb15_v4_mp4/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    },
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (free textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Free textbook by Lehman, Leighton and Meyer. Find the chapter for this lesson in the list."
+    }
+   ]
+  },
+  "mad2104.8_2": {
+   "title": "Capstone part 2: check and test it",
+   "recap": {
+    "p": "An invariant is something that must never break. Example: \"the agent never reaches sent unless it passed approved.\" Check that every arrow preserves each invariant, as in lesson 7-4. Search the graph for states that cannot reach an end, and for cycles that could run forever. Add a stop rule (a maximum number of retries).",
+    "ex": "A workflow has 3 independent yes/no decisions in a row. How many paths? Answer: 8."
+   },
+   "options": [
+    {
+     "src": "MIT OpenCourseWare 6.1200J",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MIT 6.1200J · Readings (matching textbook sections)",
+     "link": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
     }
    ]
   }

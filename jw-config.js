@@ -234,12 +234,14 @@ window.JW_CONFIG = {
     { id: 'mad2104', name: "Discrete Mathematics", code: 'MAD 2104', semester: 'sp28', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'mad2104.html',
       units: [
-        { id: "logic", name: "Unit 1 \u00b7 Logic & Boolean Algebra" },
-        { id: "sets", name: "Unit 2 \u00b7 Sets, Relations & Functions" },
-        { id: "count", name: "Unit 3 \u00b7 Combinatorics & Probability" },
-        { id: "number", name: "Unit 4 \u00b7 Number Theory" },
-        { id: "matrix", name: "Unit 5 \u00b7 Vectors & Matrices" },
-        { id: "graphs", name: "Unit 6 \u00b7 Graph Theory" }
+        { id: "logic", name: "Unit 1 \u00b7 Logic" },
+        { id: "sets", name: "Unit 2 \u00b7 Sets, functions and relations" },
+        { id: "proofs", name: "Unit 3 \u00b7 Proofs" },
+        { id: "counting", name: "Unit 4 \u00b7 Counting" },
+        { id: "numprob", name: "Unit 5 \u00b7 Number theory and probability" },
+        { id: "matrix", name: "Unit 6 \u00b7 Vectors & Matrices" },
+        { id: "graphs", name: "Unit 7 \u00b7 Graphs and state machines" },
+        { id: "capstone", name: "Unit 8 \u00b7 Capstone: agent workflow model" }
       ] },
     { id: 'phi2010', name: "Intro to Philosophy", code: 'PHI 2010', semester: 'sp28', color: '#B48CFF', status: 'active', engine: 'ct',
       trainer: 'phi2010.html',
