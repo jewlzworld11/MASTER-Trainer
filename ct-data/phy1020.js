@@ -822,7 +822,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "-Py2zI29THg",
+       "t": "Distance, Displacement, Average Speed, Average Velocity",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "phy1020.2_1",
      "img": "media/lesson-phy1020-2-1.jpg",
@@ -1869,7 +1874,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/6-3-rotational-motion",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Closest section in the free book (covers the topic, maybe partway)."
+      "s": "Closest section in the free book (covers the topic, maybe partway).",
+      "yt": {
+       "id": "WzjIMuf-yuo",
+       "t": "Angular Momentum - Basic Introduction, Torque, Inertia",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "phy1020.3_3",
      "img": "media/lesson-phy1020-3-3.jpg",
@@ -4040,7 +4050,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/22-2-nuclear-forces-and-radioactivity",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "lUhJL7o6_cA",
+       "t": "Nuclear Physics: Crash Course Physics",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "phy1020.7_2",
      "img": "media/lesson-phy1020-7-2.jpg",

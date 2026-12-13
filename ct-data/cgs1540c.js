@@ -5933,7 +5933,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "7rs0i-9nOjo",
+       "t": "What is Data Mining?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1540c.mining"
     },
@@ -6797,7 +6802,12 @@ window.CT = {
       "by": "Model Context Protocol",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "eur8dUO9mvE",
+       "t": "What is MCP? Integrate AI Agents with Databases and APIs",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cgs1540c-7-2.jpg",
      "imgAlt": "A fitted leather case holding a brass key and a sealed envelope, beside a workbench lamp",

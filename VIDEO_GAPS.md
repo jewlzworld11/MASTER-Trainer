@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (239)
+## Video search: none found yet (207)
 - Placement test prep 8-1 Mock test and score plan
 - CAI 1001C 2-1 Where data comes from
 - CAI 1001C 2-2 Getting data: datasets, APIs, licenses and consent
@@ -10,12 +10,9 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 1001C 2-4 Visualizing data
 - CAI 1001C 2-5 Splitting data into train and test
 - CAI 1001C 3-1 What a classifier does
-- CAI 1001C 3-3 Supervised learning: classification vs. regression
 - CAI 1001C 3-10 A neural network classifier in Python, then compare every model
-- CAI 1001C 4-2 Face recognition and its limits
 - CAI 1001C 4-6 Build a small chatbot in Python
 - CAI 1001C 6-2 Ethics at build, rollout and run
-- CAI 1001C 6-3 AI law: NIST AI RMF, the EU AI Act and US state laws
 - CAI 1001C 6-4 Enterprise readiness: scale, trade-offs and data pipelines
 - CAI 1001C 6-5 Scoping an AI project with a real client
 - CAI 1001C 6-6 Build, buy or rent: choosing the AI approach
@@ -30,11 +27,9 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2100C 2-1 Problem statement and scope
 - CAI 2100C 2-3 The ML workflow
 - CAI 2100C 2-4 Systems maps and human-centered design
-- CAI 2100C 3-4 Multiple features
 - CAI 2100C 3-5 Scaling and feature choices
 - CAI 2100C 5-5 Evaluating output and writing an eval for ML
 - CAI 2100C 7-2 Emotional intelligence in AI work
-- CAI 2100C 7-3 Pitfalls and societal impact
 - CAI 2100C 8-1 Deploying a model: save, load, serve
 - CAI 2100C 9-1 Capstone part 1: plan the lead-scoring model
 - CAI 2100C 9-2 Capstone part 2: build, evaluate and write the client report
@@ -44,7 +39,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2300C 2-1 Distance measures
 - CAI 2300C 2-3 NLP datasets and sources
 - CAI 2300C 2-4 The NLP data pipeline
-- CAI 2300C 3-1 Text classifiers
 - CAI 2300C 3-3 n-gram language models
 - CAI 2300C 3-4 Named entity recognition
 - CAI 2300C 3-5 Language detection, transliteration, translation
@@ -95,29 +89,21 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CGS 1060C 6-1 Word processing and citations
 - CGS 1060C 7-1 AI uses, risks and benefits
 - CGS 1060C 7-2 Privacy, IP, plagiarism, accessibility and legal sharing
-- CGS 1060C 8-4 How a program becomes a running process
 - CGS 1060C 9-1 Capstone: dev setup on the MacBook
 - CGS 1540C 1-4 Transactions in plain words
 - CGS 1540C 5-1 Storage, pages and the buffer pool
 - CGS 1540C 5-2 Hash tables and index structures
 - CGS 1540C 5-3 How joins and sorts really run
 - CGS 1540C 5-4 Logging, recovery and distributed databases
-- CGS 1540C 6-2 Data mining in one lesson
 - CGS 1540C 6-5 Databases in the cloud, and who works with them
-- CGS 1540C 7-2 Capstone part 2: load, query and expose it to Claude through MCP
 - COP 1047C 8-1 Capstone part 1: design the Gradebook
-- COP 2664 1-3 Control flow and functions
 - COP 2664 4-4 Secrets and privacy on a phone
-- COP 2664 5-1 Inheritance, polymorphism and object-oriented design
 - COP 2664 5-2 Files, saving data and the pasteboard
-- COP 2664 5-3 Page control, progress indicators and custom controls
 - COP 2664 6-1 Capstone 1: plan the iPhone app
 - CTS 1145 2-7 Vendor lock-in and exit plans
 - CTS 1145 2-8 Writing a one-page migration proposal
 - CTS 1145 3-1 Who the big vendors are
 - CTS 1145 3-4 Choosing a vendor
-- CTS 1145 3-6 SLAs: what an uptime promise really means
-- CTS 1145 4-3 Secrets and keys: never in code
 - CTS 1145 5-2 Power, cooling and the energy cost of AI
 - CTS 1145 6-1 Incident logging and documentation
 - CTS 1145 6-2 Licensing, IP and codes of conduct
@@ -141,7 +127,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - ENC 1101 2-5 Your essay method: questions, your own words, assemble
 - ENC 1101 5-1 Words: define terms, stay consistent, tame acronyms
 - ENC 1101 5-4 Lists and tables
-- ENC 1101 6-2 The one-page scope doc
 - ENC 1101 6-4 The handoff README
 - ENC 1101 6-5 The blameless postmortem
 - ENC 1101 7-2 Organizing large documents
@@ -150,7 +135,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - ENC 1101 8-2 Capstone part 2: write, edit and test it on a stranger
 - GEB 1432 1-1 Industry 4.0 and the enhanced workforce
 - GEB 1432 3-1 Business ethics and the triple bottom line
-- GEB 1432 4-1 HR: the six functions and where AI helps
 - GEB 1432 4-3 Hiring from the other side: ATS and your resume
 - GEB 1432 5-1 Operations: manufacturing, supply chain and quality
 - GEB 1432 5-2 AI in operations: advantages, risks and governments
@@ -163,17 +147,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 - MAC 1105 1-1 Placement refresher: what you already own
-- MAC 1105 2-2 Operating on complex numbers
 - MAC 1105 3-1 What a function is, and f(x) notation
-- MAC 1105 3-6 Symmetry and piecewise functions
-- MAC 1105 4-1 Solving quadratics: factor, complete the square, formula
-- MAC 1105 4-3 Graphing quadratics and key features
-- MAC 1105 6-1 Exponential functions and graphs
-- MAC 1105 6-3 Solving exponential and logarithmic equations
-- MAC 1105 7-1 Polynomial graphs and zeros
-- MAC 1105 7-3 Polynomial and rational inequalities
-- MAC 1105 8-1 Distance, midpoint and circle equations
-- MAC 1105 9-2 Functions as models: slope and gradient descent
 - MAC 1105 10-1 Capstone: your Math-for-ML cheat sheet and checker
 - MAD 2104 1-2 Logical equivalences and De Morgan
 - MAD 2104 2-3 Sequences and summation
@@ -184,7 +158,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - MAD 2104 5-2 The idea behind cryptography
 - MAD 2104 6-2 Matrices and basic arithmetic
 - MAD 2104 6-4 Matrices in AI and in graphs
-- MAD 2104 7-1 Graph basics and representations
 - MAD 2104 7-2 Graph isomorphism
 - MAD 2104 7-3 Trees
 - MAD 2104 7-4 State machines and invariants
@@ -217,18 +190,13 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHI 2680 7-3 Honest delivery: limits, disclosure and when to say no
 - PHI 2680 8-1 Capstone, part 1: plan the Responsible-AI checklist
 - PHI 2680 8-2 Capstone, part 2: test it on a case and hand it over
-- PHY 1020 2-1 Position, speed and velocity
-- PHY 1020 3-3 Angular momentum
 - PHY 1020 5-3 AC versus DC
-- PHY 1020 7-2 Atomic, nuclear and particle physics
 - PHY 1020 8-1 Physics behind devices and sensors
-- POS 2041 2-1 The Declaration of Independence
 - POS 2041 3-6 State and local government in Florida
 - POS 2041 8-5 Privacy and data rights
 - POS 2041 8-7 AI policy in the U.S.
 - POS 2041 9-1 The Florida Civic Literacy Exam: what it covers and how to pass
 - POS 2041 9-2 FCLE practice: founding documents
-- POS 2041 9-3 FCLE practice: landmark cases
 - POS 2041 9-4 FCLE practice: landmark laws, actions and a full review
 - POS 2041 10-1 FDE capstone: which U.S. rules touch client AI work
 - STA 2023 1-2 Types of data and good sampling

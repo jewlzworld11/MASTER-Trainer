@@ -1934,7 +1934,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "hHiPs_wICsE",
+       "t": "Text Classification: AI Techniques and Real-World Applications",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-3-1.jpg",
      "imgAlt": "Illustration for: Text classifiers",

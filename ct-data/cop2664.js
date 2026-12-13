@@ -616,7 +616,12 @@ window.CT = {
       "u": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/functions/",
       "by": "Swift.org",
       "tag": "Free",
-      "s": "Official Swift book chapter. Read the section that matches this lesson."
+      "s": "Official Swift book chapter. Read the section that matches this lesson.",
+      "yt": {
+       "id": "GbGhrnjZIP8",
+       "t": "Summary: Conditions and loops - Swift for Complete Beginners",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-1-3.jpg",
      "imgAlt": "A brass railway switch lever at a fork of two tracks in a dim study",
@@ -3629,7 +3634,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swift/choosing-between-structures-and-classes",
       "by": "Apple",
       "tag": "Free",
-      "s": "Apple's own advice on when a class (and inheritance) is the right tool."
+      "s": "Apple's own advice on when a class (and inheritance) is the right tool.",
+      "yt": {
+       "id": "575cMa-XTX8",
+       "t": "Introduction to Swift: Polymorphism and typecasting",
+       "by": "Paul Hudson"
+      }
      },
      "img": "media/lesson-ios-5-1.jpg",
      "imgAlt": "A brass family-tree frame on a leather desk with one trunk and three small branches",
@@ -3897,7 +3907,12 @@ window.CT = {
       "u": "https://developer.apple.com/documentation/swiftui/tabview",
       "by": "Apple",
       "tag": "Free",
-      "s": "Official reference, including the page style."
+      "s": "Official reference, including the page style.",
+      "yt": {
+       "id": "tnNFoZ7CkP8",
+       "t": "SwiftUI - TabView Tutorial",
+       "by": "Sean Allen"
+      }
      },
      "img": "media/lesson-ios-5-3.jpg",
      "imgAlt": "A row of brass dials, a small slider track and a leather page-turn card on a dark desk",
