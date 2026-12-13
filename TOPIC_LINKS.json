@@ -21776,6 +21776,472 @@
      "partway": false
     }
    ]
+  },
+  "phy1020.1_1": {
+   "title": "The scientific method",
+   "recap": {
+    "p": "Science runs in a loop: observe something, ask a question, make a hypothesis (a guess that can be tested), run an experiment, analyze the results, and share them. The loop then starts again with a better question. A hypothesis must be testable, which means some result could show it is false. \"The bot is nice\" cannot be tested. \"The bot cuts reply time by 20%\" can.",
+    "ex": "Find the percent drop when reply time goes from 40 s to 30 s. Answer: a 25% drop. The hypothesis (at least 20%) held in this test."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 1.2 The Scientific Methods",
+     "link": "https://openstax.org/books/physics/pages/1-2-the-scientific-methods",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.1_2": {
+   "title": "Scientific notation",
+   "recap": {
+    "p": "Write a number as a × 10^n, where a is at least 1 and less than 10, and n is a whole number. The power of 10 counts how many places the decimal point moved. Big numbers get a positive power. Small numbers (less than 1) get a negative power.",
+    "ex": "Write 45,000,000 in scientific notation. Answer: 4.5 × 10^7."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 1.3 The Language of Physics: Physical Quantities and Units",
+     "link": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.1_3": {
+   "title": "Units and conversions",
+   "recap": {
+    "p": "Physics uses the SI system (the metric system). The base units are the meter (length), kilogram (mass) and second (time). Other units are built from these. A newton, for example, is kg·m/s². Prefixes scale a unit by powers of 10: kilo (k) = 1,000, centi (c) = 1/100, milli (m) = 1/1,000, mega (M) = 1,000,000.",
+    "ex": "Convert 90 km/h to meters per second. Answer: 25 m/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 1.3 The Language of Physics: Physical Quantities and Units",
+     "link": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.2_1": {
+   "title": "Position, speed and velocity",
+   "recap": {
+    "p": "Speed is how much distance you cover per unit of time: speed = distance ÷ time. It has a size and no direction. Velocity is speed with a direction. Displacement is how far you ended up from where you started, in a straight line, with a direction. Velocity = displacement ÷ time.",
+    "ex": "A car travels 150 km in 2.5 hours. Find its average speed. Answer: 60 km/h."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 2.2 Speed and Velocity",
+     "link": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.2_2": {
+   "title": "Acceleration",
+   "recap": {
+    "p": "Acceleration is the change in velocity divided by the time it took: a = (v − v0) ÷ t. Its unit is m/s² (meters per second, every second). Speeding up in the direction you move is positive acceleration. Slowing down is acceleration in the opposite direction. Turning also counts, because velocity includes direction.",
+    "ex": "A van goes from 0 to 27 m/s in 9 s. Find its acceleration. Answer: 3 m/s²."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 3.1 Acceleration",
+     "link": "https://openstax.org/books/physics/pages/3-1-acceleration",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.2_3": {
+   "title": "Force and Newton's laws",
+   "recap": {
+    "p": "An object keeps doing what it is doing, at rest or moving in a straight line at a steady speed, unless a net force acts on it. Inertia is that resistance to a change in motion. More mass means more inertia. Net force = mass × acceleration. The unit of force is the newton (N), where 1 N = 1 kg·m/s². The same push gives a small mass a large acceleration and a big mass a small one.",
+    "ex": "How much net force accelerates a 1,200 kg van at 3 m/s²? Answer: 3,600 N."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 4.3 Newton's Second Law of Motion",
+     "link": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.2_4": {
+   "title": "Mass vs weight",
+   "recap": {
+    "p": "Mass is how much matter an object has. It is measured in kilograms and it is the same everywhere. Weight is the force of gravity on an object: W = m × g. It is measured in newtons. Near Earth, g is about 9.8 m/s². On the Moon, g is about 1.6 m/s².",
+    "ex": "Find the weight of a 60 kg robot on Earth. Answer: 588 N."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity",
+     "link": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Matched from the book table of contents; the section body was not opened, so it may cover the topic only partway."
+    }
+   ]
+  },
+  "phy1020.3_1": {
+   "title": "Energy",
+   "recap": {
+    "p": "Kinetic energy is energy of motion: KE = ½ × m × v². Gravitational potential energy is stored energy from height: PE = m × g × h. The unit of energy is the joule (J). In a closed system, the total energy stays the same. A ball falling turns PE into KE. Some always ends up as heat from friction or air drag, which is why no real machine is perfectly efficient.",
+    "ex": "A 0.5 kg ball is dropped from 20 m. How fast is it moving just before it lands? (Ignore air, g = 9.8.) Answer: about 19.8 m/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 9.2 Mechanical Energy and Conservation of Energy",
+     "link": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.3_2": {
+   "title": "Linear momentum",
+   "recap": {
+    "p": "Momentum is mass times velocity: p = m × v. It has a direction. The unit is kg·m/s. A heavy, fast object has a lot of it. When objects interact and no outside force acts, the total momentum before equals the total momentum after. This holds in every collision, even when energy turns into heat.",
+    "ex": "A 2 kg cart at 3 m/s hits a 1 kg cart at rest, and they stick together. Find their speed. Answer: 2 m/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 8.2 Conservation of Momentum",
+     "link": "https://openstax.org/books/physics/pages/8-2-conservation-of-momentum",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.3_3": {
+   "title": "Angular momentum",
+   "recap": {
+    "p": "Angular velocity (ω) is how fast something spins, in radians per second or revolutions per minute. Torque is a twisting force: it is what makes things start to spin. Angular momentum is L = I × ω, where I is the moment of inertia, a measure of how far the mass is spread from the axis of spin. Mass farther out gives a bigger I.",
+    "ex": "A skater spins at 3 rad/s with I = 4 kg·m². She pulls in her arms and I becomes 2 kg·m². Find the new spin rate. Answer: 6 rad/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 6.3 Rotational Motion",
+     "link": "https://openstax.org/books/physics/pages/6-3-rotational-motion",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Matched from the book table of contents; the section body was not opened, so it may cover the topic only partway."
+    }
+   ]
+  },
+  "phy1020.4_1": {
+   "title": "Density, pressure, Pascal and Archimedes",
+   "recap": {
+    "p": "Density is mass per volume: ρ = m ÷ V. Water is about 1 g/cm³ (1,000 kg/m³). Things less dense than water float in it. Pressure is force spread over area: P = F ÷ A. The unit is the pascal (Pa), one newton per square meter. The same force on a smaller area gives a bigger pressure, which is why knives cut.",
+    "ex": "A hydraulic lift has a small piston of 2 cm² and a large piston of 50 cm². You push the small one with 20 N. What force does the large one give? Answer: 500 N."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax College Physics 2e · 11.5 Pascal's Principle",
+     "link": "https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.4_2": {
+   "title": "Bernoulli's principle",
+   "recap": {
+    "p": "For a steady flow, the fluid that goes in must come out. In a pipe: area × speed stays the same, so A1 × v1 = A2 × v2. In a narrower pipe the fluid moves faster. Where a fluid moves faster, its pressure is lower. This is a statement of energy conservation for fluids. Fast air over a wing has lower pressure than slower air below it, which helps give lift.",
+    "ex": "Water flows at 2 m/s through a 10 cm² pipe that narrows to 5 cm². How fast does it flow in the narrow part? Answer: 4 m/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax College Physics 2e · 12.2 Bernoulli's Equation",
+     "link": "https://openstax.org/books/college-physics-2e/pages/12-2-bernoullis-equation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.4_3": {
+   "title": "Thermodynamics and heat transfer",
+   "recap": {
+    "p": "Temperature measures how hot something is (the average motion of its particles). Heat is energy that moves because of a temperature difference. Kelvin = Celsius + 273. Zeroth: things in thermal contact end up at the same temperature. First: energy is conserved, so heat added becomes internal energy or work. Second: heat flows on its own from hot to cold, and no engine is 100% efficient. Third: you cannot cool anything all the way to absolute zero.",
+    "ex": "How much heat warms 2 kg of water by 10°C? Use c = 4,200 J/(kg·°C). Answer: about 84,000 J."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 11.2 Heat, Specific Heat, and Heat Transfer",
+     "link": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.5_1": {
+   "title": "Charge, field and potential",
+   "recap": {
+    "p": "Matter has electric charge, positive or negative. Like charges repel and opposite charges attract. Charge is measured in coulombs (C) and is conserved: it is moved around, not made. The force between two small charges is F = k × q1 × q2 ÷ r², with k about 9 × 10^9 N·m²/C². Double the distance and the force drops to one quarter.",
+    "ex": "Two 1 µC charges (10^−6 C) sit 0.3 m apart. Find the force between them. Answer: 0.1 N, and it is repulsive because the charges are alike."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 18.3 Electric Field",
+     "link": "https://openstax.org/books/physics/pages/18-3-electric-field",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.5_2": {
+   "title": "Current, Ohm's law and circuits",
+   "recap": {
+    "p": "Current is the flow of charge: coulombs per second. One coulomb per second is one ampere (A). V = I × R. Voltage pushes, resistance (in ohms, Ω) resists, and current is what results. Double the resistance at the same voltage and you halve the current.",
+    "ex": "A 12 V supply is connected to a 4 Ω resistor. Find the current and the power. Answer: 3 A and 36 W."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 19.1 Ohm's Law",
+     "link": "https://openstax.org/books/physics/pages/19-1-ohms-law",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.5_3": {
+   "title": "AC versus DC",
+   "recap": {
+    "p": "Direct current (DC) flows one way at a steady voltage, like from a battery. Alternating current (AC) reverses direction many times a second. US wall power is 120 V AC at 60 Hz, meaning 60 full cycles each second. A transformer changes AC voltage using two coils. The voltage ratio equals the turns ratio: V2 ÷ V1 = N2 ÷ N1. It works only with changing current.",
+    "ex": "A transformer has 100 turns on the input coil and 10 on the output coil. The input is 120 V. Find the output. Answer: 12 V."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax College Physics 2e · 23.7 Transformers",
+     "link": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Matched from the book table of contents; the section body was not opened, so it may cover the topic only partway."
+    }
+   ]
+  },
+  "phy1020.5_4": {
+   "title": "Magnetism and induction",
+   "recap": {
+    "p": "Magnets have a north and a south pole. Opposite poles attract. A magnetic field surrounds a magnet, and moving charges (currents) create magnetic fields too. A current in a wire makes a field around it. A magnetic field pushes sideways on moving charges and on current-carrying wires. This sideways push is what turns an electric motor.",
+    "ex": "A coil of 50 turns sees its magnetic flux change by 0.02 Wb in 0.1 s. Find the induced voltage. Answer: 10 V."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 20.3 Electromagnetic Induction",
+     "link": "https://openstax.org/books/physics/pages/20-3-electromagnetic-induction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.6_1": {
+   "title": "Reflection and refraction",
+   "recap": {
+    "p": "Light is an electromagnetic wave. In empty space it moves at c, about 3.0 × 10^8 m/s. Wave speed = frequency × wavelength. Light bouncing off a surface follows one rule: the angle of reflection equals the angle of incidence, both measured from the normal (a line straight out of the surface).",
+    "ex": "How fast does light move in glass with n = 1.5? Answer: 2.0 × 10^8 m/s."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 16.2 Refraction",
+     "link": "https://openstax.org/books/physics/pages/16-2-refraction",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.6_2": {
+   "title": "Interference, diffraction and instruments",
+   "recap": {
+    "p": "Interference: when two waves meet, they add. Crest meets crest, you get a bigger wave (constructive). Crest meets trough, they cancel (destructive). Noise-cancelling headphones use the second idea. Diffraction is the spreading of waves around edges and through openings. Smaller openings spread more. It limits how much detail a lens can resolve.",
+    "ex": "Green light has a frequency of 6 × 10^14 Hz. Find its wavelength. Answer: 500 nm."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 17.1 Understanding Diffraction and Interference",
+     "link": "https://openstax.org/books/physics/pages/17-1-understanding-diffraction-and-interference",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.7_1": {
+   "title": "Relativity",
+   "recap": {
+    "p": "Two postulates: the laws of physics are the same for anyone moving at a steady velocity, and the speed of light in vacuum is the same for everyone. The strange results follow: a moving clock ticks slower (time dilation), and nothing with mass can reach the speed of light. Einstein's E = m × c² says mass is a form of energy. Because c² is huge (9 × 10^16 m²/s²), a tiny mass holds a huge amount of energy. This is the source of nuclear power.",
+    "ex": "Find the energy equivalent of 1 kg of mass. Answer: 9 × 10^16 J."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 10.2 Consequences of Special Relativity",
+     "link": "https://openstax.org/books/physics/pages/10-2-consequences-of-special-relativity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.7_2": {
+   "title": "Atomic, nuclear and particle physics",
+   "recap": {
+    "p": "An atom has a tiny dense nucleus of protons (positive) and neutrons (no charge), surrounded by electrons (negative) in energy levels. The number of protons sets the element. Isotopes have the same protons but different neutrons. Some nuclei are unstable and decay, giving off radiation. The half-life is the time for half of a sample to decay. After one half-life, half is left. After two, a quarter.",
+    "ex": "A 100 g sample has a half-life of 5 years. How much is left after 15 years? Answer: 12.5 g."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 22.2 Nuclear Forces and Radioactivity",
+     "link": "https://openstax.org/books/physics/pages/22-2-nuclear-forces-and-radioactivity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": false
+    }
+   ]
+  },
+  "phy1020.8_1": {
+   "title": "Physics behind devices and sensors",
+   "recap": {
+    "p": "By conservation of energy, nearly all electrical power a device draws ends up as heat. A 10 kW rack of servers is a 10 kW heater. Power is P = V × I. Energy is power × time, and billing uses kWh. Chips throttle or fail when they get too hot. Cooling moves heat away using the three transfer methods: conduction through heat sinks, convection with fans or liquid, and radiation. A good design keeps the temperature rise small.",
+    "ex": "A rack draws 5 kW for 10 hours. Electricity costs $0.10 per kWh. What is the cost? Answer: $5. (Cooling adds more on top.)"
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "OpenStax Physics · 19.4 Electric Power",
+     "link": "https://openstax.org/books/physics/pages/19-4-electric-power",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true,
+     "note": "Matched from the book table of contents; the section body was not opened, so it may cover the topic only partway."
+    }
+   ]
   }
  }
 }

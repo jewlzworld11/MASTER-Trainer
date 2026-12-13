@@ -271,12 +271,14 @@ window.JW_CONFIG = {
     { id: 'phy1020', name: "General Education Physics", code: 'PHY 1020', semester: 'sp28', color: '#FF9E45', status: 'active', engine: 'ct',
       trainer: 'phy1020.html',
       units: [
-        { id: "method", name: "Unit 1 \u00b7 Science, Units & Measurement" },
-        { id: "motion", name: "Unit 2 \u00b7 Motion & Newton's Laws" },
-        { id: "energy", name: "Unit 3 \u00b7 Energy, Momentum & Fluids" },
-        { id: "heat", name: "Unit 4 \u00b7 Heat & Thermodynamics" },
-        { id: "elec", name: "Unit 5 \u00b7 Electricity & Magnetism" },
-        { id: "light", name: "Unit 6 \u00b7 Light, Relativity & the Atom" }
+        { id: "method", name: "Unit 1 \u00b7 Doing science" },
+        { id: "motion", name: "Unit 2 \u00b7 Motion and forces" },
+        { id: "conserve", name: "Unit 3 \u00b7 Conservation laws" },
+        { id: "fluids", name: "Unit 4 \u00b7 Fluids and heat" },
+        { id: "em", name: "Unit 5 \u00b7 Electricity and magnetism" },
+        { id: "light", name: "Unit 6 \u00b7 Light" },
+        { id: "modern", name: "Unit 7 \u00b7 Modern physics" },
+        { id: "fde", name: "Unit 8 \u00b7 The physics behind devices" }
       ] }
   ],
 
