@@ -5692,7 +5692,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:functions",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Functions\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Functions\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "EmTvdKkAUtE",
+       "t": "Evaluating with function notation",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
@@ -5862,7 +5867,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:exponential-growth-decay",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Exponential growth & decay\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Exponential growth & decay\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "mQTWzLpCcW0",
+       "t": "Introduction to Logarithms",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",

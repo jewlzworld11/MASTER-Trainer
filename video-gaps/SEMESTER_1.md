@@ -2,10 +2,8 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (44)
+## Video search: none found yet (42)
 - COP 1047C 8-1 Capstone part 1: design the Gradebook
-- Placement test prep 7-2 Functions and function notation
-- Placement test prep 7-3 Exponential growth and logarithms
 - Placement test prep 8-1 Mock test and score plan
 - ENC 1101 2-5 Your essay method: questions, your own words, assemble
 - ENC 1101 5-1 Words: define terms, stay consistent, tame acronyms
@@ -48,7 +46,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 
-## Video found, no verified start time yet (77)
+## Video found, no verified start time yet (79)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - COP 1047C 7-4 Calling an AI model and checking its answers (Evaluate prompts in the Anthropic Console, Anthropic)
 - Placement test prep 1-1 Fractions, decimals and negatives (Negative Numbers, The Organic Chemistry Tutor)
@@ -76,6 +74,8 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - Placement test prep 6-2 Pythagorean theorem and distance (Pythagorean Theorem, The Organic Chemistry Tutor)
 - Placement test prep 6-3 Transformations (Examples recognizing transformations, Khan Academy)
 - Placement test prep 7-1 Factoring and quadratics (Factoring Trinomials The Easy Fast Way, The Organic Chemistry Tutor)
+- Placement test prep 7-2 Functions and function notation (Evaluating with function notation, Khan Academy)
+- Placement test prep 7-3 Exponential growth and logarithms (Introduction to Logarithms, Khan Academy)
 - Placement test prep 7-4 Vectors: the idea behind AI math (Vectors | Chapter 1, Essence of linear algebra, 3Blue1Brown on YouTube)
 - ENC 1101 1-1 Rhetoric 101 (How to use rhetoric to get what you want - Camille Langston, TED-Ed)
 - ENC 1101 1-2 Read Like an Investigator (What is Close Reading?, Oregon State Guide to English Literary Terms)
