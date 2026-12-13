@@ -3242,7 +3242,12 @@ window.CT = {
       "u": "https://pair.withgoogle.com/chapter/mental-models/",
       "by": "Google PAIR",
       "tag": "Free",
-      "s": "Google's guidebook chapter on how people form expectations of AI tools. Useful for rolling out an HR tool to staff."
+      "s": "Google's guidebook chapter on how people form expectations of AI tools. Useful for rolling out an HR tool to staff.",
+      "yt": {
+       "id": "-F2NZhT4Tuc",
+       "t": "AI Agents in HR: Boost Hiring, Engagement, and Performance",
+       "by": "IBM"
+      }
      },
      "refresh": "biz.4-1"
     },

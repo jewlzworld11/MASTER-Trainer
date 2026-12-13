@@ -3338,7 +3338,12 @@ window.CT = {
       "u": "https://aws.amazon.com/compute/sla/",
       "by": "AWS",
       "tag": "Official",
-      "s": "A real SLA. Read how the promise, the exclusions and the credit claim are written."
+      "s": "A real SLA. Read how the promise, the exclusions and the credit claim are written.",
+      "yt": {
+       "id": "3QIVbgnNrR0",
+       "t": "Purpose of Service Level Agreements",
+       "by": "John Savill's Technical Training"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 4 Billing, Pricing and Support (12%)",
@@ -4094,7 +4099,12 @@ window.CT = {
       "u": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html",
       "by": "AWS",
       "tag": "Official",
-      "s": "Official overview of storing and rotating secrets."
+      "s": "Official overview of storing and rotating secrets.",
+      "yt": {
+       "id": "BqekRTA6VCs",
+       "t": "Secrets Management: Secure Credentials and Avoid Data Breaches",
+       "by": "IBM Technology"
+      }
      },
      "exam": {
       "cert": "CLF-C02 · Domain 2 Security and Compliance (30%)",

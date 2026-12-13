@@ -2212,7 +2212,12 @@ window.CT = {
       "by": "NumPy docs",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 25
+      "mins": 25,
+      "yt": {
+       "id": "EkAQAi3a4js",
+       "t": "Multiple Regression, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-3-4.jpg",
      "imgAlt": "Brass instrument with several gauges",
@@ -5193,7 +5198,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "02nFRuEo0bc",
+       "t": "The Societal Impacts of AI",
+       "by": "Anthropic"
+      }
      },
      "img": "media/lesson-cai2100c-7-3.jpg",
      "imgAlt": "Brass weathervane at window",

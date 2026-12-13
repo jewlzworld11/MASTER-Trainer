@@ -4897,7 +4897,12 @@ window.CT = {
       "u": "https://cs50.harvard.edu/x/",
       "by": "Harvard CS50x",
       "tag": "Free",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "FZGugFqdr60",
+       "t": "The Central Processing Unit (CPU): Crash Course Computer Science",
+       "by": "CrashCourse"
+      }
      },
      "cards": [
       [

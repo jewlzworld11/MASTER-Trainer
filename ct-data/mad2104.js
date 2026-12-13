@@ -5180,7 +5180,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture11-2024mar19_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "DBRW8nwZV-g",
+       "t": "Graph Data Structure Intro",
+       "by": "freeCodeCamp.org"
+      }
      },
      "refresh": "mad2104.7_1",
      "img": "media/lesson-mad2104-7-1.jpg",

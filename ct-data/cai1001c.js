@@ -3080,7 +3080,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "W01tIRP_Rqs",
+       "t": "Supervised vs. Unsupervised Learning",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai1001c.regression"
     },
@@ -4769,7 +4774,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 60
+      "mins": 60,
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai1001c.faces"
     },
@@ -6916,7 +6926,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "0oeD2Wf25wY",
+       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "by": "IBM Technology"
+      }
      }
     },
     {

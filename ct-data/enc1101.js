@@ -4896,7 +4896,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/documents",
       "by": "Google",
       "tag": "Free course",
-      "s": "The scope and non-scope idea behind the one-page scope doc."
+      "s": "The scope and non-scope idea behind the one-page scope doc.",
+      "yt": {
+       "id": "4z2rBw6Gk04",
+       "t": "What to Include in a Project Scope Statement",
+       "by": "TeamGantt"
+      }
      },
      "id": "6-2",
      "img": "media/lesson-english-6-2.jpg",

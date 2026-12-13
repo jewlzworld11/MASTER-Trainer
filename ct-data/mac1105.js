@@ -968,7 +968,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "fPtyZKuDUV4",
+       "t": "Learn the basic operations of complex numbers",
+       "by": "Brian McLogan"
+      }
      },
      "img": "media/lesson-mac1105-2-2.jpg",
      "imgAlt": "Picture for this lesson: two interlocking brass gears with a leather strap, one gear a mirror image",
@@ -1958,7 +1963,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "Uzw9tsGq2Pw",
+       "t": "Graphing Piecewise Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-3-6.jpg",
      "imgAlt": "Picture for this lesson: a hinged wooden folding screen with two panels, one smooth and one angled",
@@ -2222,7 +2232,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "D6NYI41jnes",
+       "t": "Factoring vs Completing the Square vs Quadratic Formula",
+       "by": "Brian McLogan"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Factoring and quadratics",
@@ -2514,7 +2529,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "OHH7fX_M8Ns",
+       "t": "Graphing Quadratic Functions In Vertex Form",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-4-3.jpg",
      "imgAlt": "Picture for this lesson: an arched stone bridge model made of small wooden blocks on a desk",
@@ -3500,7 +3520,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/6-2-graphs-of-exponential-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "3G5WluJ7LFA",
+       "t": "Graphing Exponential Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Exponential growth and logarithms",
@@ -3805,7 +3830,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "oVUJMVR1JpA",
+       "t": "Solving Exponential Equations With Different Bases",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-6-3.jpg",
      "imgAlt": "Picture for this lesson: a brass hourglass beside a pocket watch, sand halfway through",
@@ -4216,7 +4246,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/5-3-graphs-of-polynomial-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "a5x4lwnvHM0",
+       "t": "How To Graph Polynomial Functions Using End Behavior, Multiplicity and Zeros",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-7-1.jpg",
      "imgAlt": "Picture for this lesson: a long flexible brass wire bent into a wavy curve over a walnut board",
@@ -4513,7 +4548,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "Fd5ys4PQ-aM",
+       "t": "Solving Polynomial Inequalities",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "img": "media/lesson-mac1105-7-3.jpg",
      "imgAlt": "Picture for this lesson: a leather ruler divided into three sections with brass tabs, one section tinted",
@@ -4762,7 +4802,12 @@ window.CT = {
       "u": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "YDvUy5VYm9E",
+       "t": "Distance Formula",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "bridge": {
       "t": "Placement trainer: Pythagorean theorem and distance",
@@ -5118,7 +5163,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/lessons/gradient-descent",
       "by": "3Blue1Brown",
       "tag": "Free video",
-      "s": "Opened and checked: title \"Gradient descent, how neural networks learn\"."
+      "s": "Opened and checked: title \"Gradient descent, how neural networks learn\".",
+      "yt": {
+       "id": "i62czvwDlsw",
+       "t": "Gradient Descent Explained",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-mac1105-9-2.jpg",
      "imgAlt": "Picture for this lesson: a small brass marble rolling down a smooth curved wooden valley toward its lowest point",

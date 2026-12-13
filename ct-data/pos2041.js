@@ -946,7 +946,12 @@ window.CT = {
       "by": "National Archives",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "rFY-0-o8K38",
+       "t": "The Declaration of Independence and the Birth of the United States",
+       "by": "PBS LearningMedia"
+      }
      },
      "refresh": "pos2041.declaration"
     },
@@ -7100,7 +7105,12 @@ window.CT = {
       "by": "Miami Dade College",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "mWYFwl93uCM",
+       "t": "Judicial Review: Crash Course Government and Politics",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "pos2041.fcle3"
     },
