@@ -5,136 +5,136 @@ Total missing lesson pictures: 670.
 
 ## cai1001c (50 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-cai1001c-1-1.jpg` — | 1-1 | AI, machine learning and deep learning in plain terms | Three nested brass picture frames on a dark walnut desk |
-- `media/lesson-cai1001c-1-2.jpg` — | 1-2 | A short history of AI | An old brass pocket watch and a worn timeline map on a leather desk |
-- `media/lesson-cai1001c-1-3.jpg` — | 1-3 | The AI project cycle | A brass compass and five labeled index cards in a circle on a walnut desk |
-- `media/lesson-cai1001c-1-4.jpg` — | 1-4 | Supervised, unsupervised and reinforcement learning | Three brass keys of different shapes on a leather desk mat |
-- `media/lesson-cai1001c-1-5.jpg` — | 1-5 | Digital literacy: judging sources and AI output | A brass magnifying glass over a printed page on a walnut desk |
-- `media/lesson-cai1001c-1-6.jpg` — | 1-6 | Digital literacy: judging sources and AI output | A brass magnifying glass over a printed page on a walnut desk |
-- `media/lesson-cai1001c-2-1.jpg` — | 2-1 | Where data comes from | Brass filing drawers and a loose stack of paper receipts on a dark desk |
-- `media/lesson-cai1001c-2-2.jpg` — | 2-2 | Cleaning and transforming data | A soft brass brush and a ledger with crossed-out lines on a walnut desk |
-- `media/lesson-cai1001c-2-3.jpg` — | 2-3 | Visualizing data | A hand-drawn bar chart on graph paper beside a brass ruler on a walnut desk |
-- `media/lesson-cai1001c-2-4.jpg` — | 2-4 | Splitting data into train and test | A stack of cards split into two piles with a brass divider on a walnut desk |
-- `media/lesson-cai1001c-2-5.jpg` — | 2-5 | Splitting data into train and test | A stack of cards split into two piles with a brass divider on a walnut desk |
-- `media/lesson-cai1001c-3-1.jpg` — | 3-1 | What a classifier does | Sorting trays with brass labels and small wooden tokens on a walnut desk |
-- `media/lesson-cai1001c-3-2.jpg` — | 3-2 | Linear classifiers | A brass straight ruler laid between two groups of coins on a walnut desk |
-- `media/lesson-cai1001c-3-3.jpg` — | 3-3 | k-nearest neighbor | Brass pins on a paper map with a ring around the nearest few pins |
-- `media/lesson-cai1001c-3-4.jpg` — | 3-4 | Decision trees | A small carved wooden tree with brass branches and tags on a walnut desk |
-- `media/lesson-cai1001c-3-5.jpg` — | 3-5 | Support vector machines and quadratic classifiers | A brass rail between two rows of dark wooden pegs, with a curved brass arc beside it |
-- `media/lesson-cai1001c-3-6.jpg` — | 3-6 | Neural networks, first look | Rows of small brass dials connected by thin copper wires on a dark walnut board |
-- `media/lesson-cai1001c-3-7.jpg` — | 3-7 | Decision trees | A small carved wooden tree with brass branches and tags on a walnut desk |
-- `media/lesson-cai1001c-3-8.jpg` — | 3-8 | Support vector machines and quadratic classifiers | A brass rail between two rows of dark wooden pegs, with a curved brass arc beside it |
-- `media/lesson-cai1001c-3-9.jpg` — | 3-9 | Neural networks, first look | Rows of small brass dials connected by thin copper wires on a dark walnut board |
-- `media/lesson-cai1001c-3-10.jpg` — | 3-10 | A neural network classifier in Python, then compare every model | Brass desk objects for a neural network classifier in python, then compare every model, dark walnut study desk |
-- `media/lesson-cai1001c-4-1.jpg` — | 4-1 | Computer vision basics: segmentation and detection | A brass loupe over a printed photograph with small paper frames drawn around objects |
-- `media/lesson-cai1001c-4-2.jpg` — | 4-2 | Face recognition and its limits | A brass-framed empty portrait mirror on a dark wall above a walnut desk |
-- `media/lesson-cai1001c-4-3.jpg` — | 4-3 | Natural language processing: sentiment, translation and speech | An open leather notebook of handwritten text next to a brass microphone on a walnut desk |
-- `media/lesson-cai1001c-4-4.jpg` — | 4-4 | Build a small chatbot in Python | Two brass speech tokens facing each other on a walnut desk beside an open notebook of code |
-- `media/lesson-cai1001c-4-5.jpg` — | 4-5 | Robotics: sensing, planning, reinforcement learning and self-driving | A small brass-jointed mechanical arm on a walnut desk next to a hand-drawn route map |
-- `media/lesson-cai1001c-4-6.jpg` — | 4-6 | Build a small chatbot in Python | Two brass speech tokens facing each other on a walnut desk beside an open notebook of code |
-- `media/lesson-cai1001c-5-1.jpg` — | 5-1 | Privacy, fairness and bias | A brass balance scale with uneven weights beside a locked leather folder |
-- `media/lesson-cai1001c-5-2.jpg` — | 5-2 | Ethics at build, rollout and run | Three brass keys on labeled tags: build, rollout, run, on a walnut desk |
-- `media/lesson-cai1001c-5-3.jpg` — | 5-3 | Enterprise readiness: scale, trade-offs and data pipelines | A brass pipe system with valves running between wooden crates on a dark workshop bench |
-- `media/lesson-cai1001c-5-4.jpg` — | 5-4 | Humans and robots working together | A brass robot arm and a person's hands passing a small box across a walnut workbench |
-- `media/lesson-cai1001c-5-5.jpg` — | 5-5 | Self-driving cars: levels of autonomy and the impact on society | A toy brass car on a small hand-drawn road map with a compass, dark walnut desk |
-- `media/lesson-cai1001c-6-1.jpg` — | 6-1 | Your first API request, key safety and multi-turn chat | A brass key beside a sealed envelope on a dark walnut desk |
-- `media/lesson-cai1001c-6-2.jpg` — | 6-2 | System prompts, temperature, streaming and structured output | A brass dial with a pointer between two marks next to a folded instruction card |
-- `media/lesson-cai1001c-6-3.jpg` — | 6-3 | Prompt engineering techniques | A brass fountain pen over a carefully structured handwritten page with tabbed sections |
-- `media/lesson-cai1001c-6-4.jpg` — | 6-4 | Prompt evals: datasets and grading | A brass scale next to a row of graded index cards on a walnut desk |
-- `media/lesson-cai1001c-6-5.jpg` — | 6-5 | Tool use: schemas and message blocks | A brass toolbox open on a walnut desk with labeled tool cards beside it |
-- `media/lesson-cai1001c-6-6.jpg` — | 6-6 | Multiple tools, parallel calls and strict schemas | Several brass tools laid out in a row on a walnut bench with matching labeled tags |
-- `media/lesson-cai1001c-6-7.jpg` — | 6-7 | RAG basics: chunking, embeddings and search | A brass-cornered library card catalog with a few cards pulled out on a walnut desk |
-- `media/lesson-cai1001c-7-1.jpg` — | 7-1 | Capstone M3, part 1: plan the tool-using agent | A blueprint sheet with brass drafting tools and a pencil on a dark walnut desk |
-- `media/lesson-cai1001c-7-2.jpg` — | 7-2 | Capstone M3, part 2: build and score it | A finished brass-and-wood mechanism with a scorecard beside it on a walnut desk |
-- `media/lesson-cai1001c-7-3.jpg` — | 7-3 | Prompt engineering techniques | A brass fountain pen over a carefully structured handwritten page with tabbed sections |
-- `media/lesson-cai1001c-7-4.jpg` — | 7-4 | Prompt evals: datasets and grading | A brass scale next to a row of graded index cards on a walnut desk |
-- `media/lesson-cai1001c-7-5.jpg` — | 7-5 | Tool use: schemas and message blocks | A brass toolbox open on a walnut desk with labeled tool cards beside it |
-- `media/lesson-cai1001c-7-6.jpg` — | 7-6 | Multiple tools, parallel calls and strict schemas | Several brass tools laid out in a row on a walnut bench with matching labeled tags |
-- `media/lesson-cai1001c-7-7.jpg` — | 7-7 | RAG basics: chunking, embeddings and search | A brass-cornered library card catalog with a few cards pulled out on a walnut desk |
-- `media/lesson-cai1001c-7-8.jpg` — | 7-8 | Model Context Protocol: servers, clients and the three primitives | A brass universal wall plug with several different adapters laid beside it |
-- `media/lesson-cai1001c-7-9.jpg` — | 7-9 | Agents versus workflows: chain, route and parallelize | A brass railway switch lever and three small tracks on a walnut table |
-- `media/lesson-cai1001c-8-1.jpg` — | 8-1 | Capstone M3, part 1: plan the tool-using agent | A blueprint sheet with brass drafting tools and a pencil on a dark walnut desk |
-- `media/lesson-cai1001c-8-2.jpg` — | 8-2 | Capstone M3, part 2: build and score it | A finished brass-and-wood mechanism with a scorecard beside it on a walnut desk |
+- `media/lesson-cai1001c-1-1.jpg` — 1-1 | AI, machine learning and deep learning in plain terms | Three nested brass picture frames on a dark walnut desk
+- `media/lesson-cai1001c-1-2.jpg` — 1-2 | A short history of AI | An old brass pocket watch and a worn timeline map on a leather desk
+- `media/lesson-cai1001c-1-3.jpg` — 1-3 | The AI project cycle | A brass compass and five labeled index cards in a circle on a walnut desk
+- `media/lesson-cai1001c-1-4.jpg` — 1-4 | Supervised, unsupervised and reinforcement learning | Three brass keys of different shapes on a leather desk mat
+- `media/lesson-cai1001c-1-5.jpg` — 1-5 | Digital literacy: judging sources and AI output | A brass magnifying glass over a printed page on a walnut desk
+- `media/lesson-cai1001c-1-6.jpg` — 1-6 | Digital literacy: judging sources and AI output | A brass magnifying glass over a printed page on a walnut desk
+- `media/lesson-cai1001c-2-1.jpg` — 2-1 | Where data comes from | Brass filing drawers and a loose stack of paper receipts on a dark desk
+- `media/lesson-cai1001c-2-2.jpg` — 2-2 | Cleaning and transforming data | A soft brass brush and a ledger with crossed-out lines on a walnut desk
+- `media/lesson-cai1001c-2-3.jpg` — 2-3 | Visualizing data | A hand-drawn bar chart on graph paper beside a brass ruler on a walnut desk
+- `media/lesson-cai1001c-2-4.jpg` — 2-4 | Splitting data into train and test | A stack of cards split into two piles with a brass divider on a walnut desk
+- `media/lesson-cai1001c-2-5.jpg` — 2-5 | Splitting data into train and test | A stack of cards split into two piles with a brass divider on a walnut desk
+- `media/lesson-cai1001c-3-1.jpg` — 3-1 | What a classifier does | Sorting trays with brass labels and small wooden tokens on a walnut desk
+- `media/lesson-cai1001c-3-2.jpg` — 3-2 | Linear classifiers | A brass straight ruler laid between two groups of coins on a walnut desk
+- `media/lesson-cai1001c-3-3.jpg` — 3-3 | k-nearest neighbor | Brass pins on a paper map with a ring around the nearest few pins
+- `media/lesson-cai1001c-3-4.jpg` — 3-4 | Decision trees | A small carved wooden tree with brass branches and tags on a walnut desk
+- `media/lesson-cai1001c-3-5.jpg` — 3-5 | Support vector machines and quadratic classifiers | A brass rail between two rows of dark wooden pegs, with a curved brass arc beside it
+- `media/lesson-cai1001c-3-6.jpg` — 3-6 | Neural networks, first look | Rows of small brass dials connected by thin copper wires on a dark walnut board
+- `media/lesson-cai1001c-3-7.jpg` — 3-7 | Decision trees | A small carved wooden tree with brass branches and tags on a walnut desk
+- `media/lesson-cai1001c-3-8.jpg` — 3-8 | Support vector machines and quadratic classifiers | A brass rail between two rows of dark wooden pegs, with a curved brass arc beside it
+- `media/lesson-cai1001c-3-9.jpg` — 3-9 | Neural networks, first look | Rows of small brass dials connected by thin copper wires on a dark walnut board
+- `media/lesson-cai1001c-3-10.jpg` — 3-10 | A neural network classifier in Python, then compare every model | Brass desk objects for a neural network classifier in python, then compare every model, dark walnut study desk
+- `media/lesson-cai1001c-4-1.jpg` — 4-1 | Computer vision basics: segmentation and detection | A brass loupe over a printed photograph with small paper frames drawn around objects
+- `media/lesson-cai1001c-4-2.jpg` — 4-2 | Face recognition and its limits | A brass-framed empty portrait mirror on a dark wall above a walnut desk
+- `media/lesson-cai1001c-4-3.jpg` — 4-3 | Natural language processing: sentiment, translation and speech | An open leather notebook of handwritten text next to a brass microphone on a walnut desk
+- `media/lesson-cai1001c-4-4.jpg` — 4-4 | Build a small chatbot in Python | Two brass speech tokens facing each other on a walnut desk beside an open notebook of code
+- `media/lesson-cai1001c-4-5.jpg` — 4-5 | Robotics: sensing, planning, reinforcement learning and self-driving | A small brass-jointed mechanical arm on a walnut desk next to a hand-drawn route map
+- `media/lesson-cai1001c-4-6.jpg` — 4-6 | Build a small chatbot in Python | Two brass speech tokens facing each other on a walnut desk beside an open notebook of code
+- `media/lesson-cai1001c-5-1.jpg` — 5-1 | Privacy, fairness and bias | A brass balance scale with uneven weights beside a locked leather folder
+- `media/lesson-cai1001c-5-2.jpg` — 5-2 | Ethics at build, rollout and run | Three brass keys on labeled tags: build, rollout, run, on a walnut desk
+- `media/lesson-cai1001c-5-3.jpg` — 5-3 | Enterprise readiness: scale, trade-offs and data pipelines | A brass pipe system with valves running between wooden crates on a dark workshop bench
+- `media/lesson-cai1001c-5-4.jpg` — 5-4 | Humans and robots working together | A brass robot arm and a person's hands passing a small box across a walnut workbench
+- `media/lesson-cai1001c-5-5.jpg` — 5-5 | Self-driving cars: levels of autonomy and the impact on society | A toy brass car on a small hand-drawn road map with a compass, dark walnut desk
+- `media/lesson-cai1001c-6-1.jpg` — 6-1 | Your first API request, key safety and multi-turn chat | A brass key beside a sealed envelope on a dark walnut desk
+- `media/lesson-cai1001c-6-2.jpg` — 6-2 | System prompts, temperature, streaming and structured output | A brass dial with a pointer between two marks next to a folded instruction card
+- `media/lesson-cai1001c-6-3.jpg` — 6-3 | Prompt engineering techniques | A brass fountain pen over a carefully structured handwritten page with tabbed sections
+- `media/lesson-cai1001c-6-4.jpg` — 6-4 | Prompt evals: datasets and grading | A brass scale next to a row of graded index cards on a walnut desk
+- `media/lesson-cai1001c-6-5.jpg` — 6-5 | Tool use: schemas and message blocks | A brass toolbox open on a walnut desk with labeled tool cards beside it
+- `media/lesson-cai1001c-6-6.jpg` — 6-6 | Multiple tools, parallel calls and strict schemas | Several brass tools laid out in a row on a walnut bench with matching labeled tags
+- `media/lesson-cai1001c-6-7.jpg` — 6-7 | RAG basics: chunking, embeddings and search | A brass-cornered library card catalog with a few cards pulled out on a walnut desk
+- `media/lesson-cai1001c-7-1.jpg` — 7-1 | Capstone M3, part 1: plan the tool-using agent | A blueprint sheet with brass drafting tools and a pencil on a dark walnut desk
+- `media/lesson-cai1001c-7-2.jpg` — 7-2 | Capstone M3, part 2: build and score it | A finished brass-and-wood mechanism with a scorecard beside it on a walnut desk
+- `media/lesson-cai1001c-7-3.jpg` — 7-3 | Prompt engineering techniques | A brass fountain pen over a carefully structured handwritten page with tabbed sections
+- `media/lesson-cai1001c-7-4.jpg` — 7-4 | Prompt evals: datasets and grading | A brass scale next to a row of graded index cards on a walnut desk
+- `media/lesson-cai1001c-7-5.jpg` — 7-5 | Tool use: schemas and message blocks | A brass toolbox open on a walnut desk with labeled tool cards beside it
+- `media/lesson-cai1001c-7-6.jpg` — 7-6 | Multiple tools, parallel calls and strict schemas | Several brass tools laid out in a row on a walnut bench with matching labeled tags
+- `media/lesson-cai1001c-7-7.jpg` — 7-7 | RAG basics: chunking, embeddings and search | A brass-cornered library card catalog with a few cards pulled out on a walnut desk
+- `media/lesson-cai1001c-7-8.jpg` — 7-8 | Model Context Protocol: servers, clients and the three primitives | A brass universal wall plug with several different adapters laid beside it
+- `media/lesson-cai1001c-7-9.jpg` — 7-9 | Agents versus workflows: chain, route and parallelize | A brass railway switch lever and three small tracks on a walnut table
+- `media/lesson-cai1001c-8-1.jpg` — 8-1 | Capstone M3, part 1: plan the tool-using agent | A blueprint sheet with brass drafting tools and a pencil on a dark walnut desk
+- `media/lesson-cai1001c-8-2.jpg` — 8-2 | Capstone M3, part 2: build and score it | A finished brass-and-wood mechanism with a scorecard beside it on a walnut desk
 
 ## cai2100c (36 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-cai2100c-1-1.jpg` — | 1-1 | NumPy arrays vs lists | Brass abacus beside a rolled blueprint and a single brass ruler on a dark walnut desk |
-- `media/lesson-cai2100c-1-2.jpg` — | 1-2 | pandas: from CSV to data frame | A leather card-catalog drawer pulled open with neatly aligned index cards under a brass lamp |
-- `media/lesson-cai2100c-1-3.jpg` — | 1-3 | Cleaning: missing data, errors and outliers | A brass sieve over a wooden tray catching a few dull stones among bright coins on a leather desk |
-- `media/lesson-cai2100c-1-4.jpg` — | 1-4 | Describing data: percentiles, boxplots, histograms | A brass pair of dividers measuring evenly spaced pencil marks along a ruled ledger page |
-- `media/lesson-cai2100c-1-5.jpg` — | 1-5 | matplotlib charts that tell the truth | A brass pantograph drawing a clean line on graph paper beside an inkwell on a dark walnut desk |
-- `media/lesson-cai2100c-2-1.jpg` — | 2-1 | Problem statement and scope | A leather notebook with a hand-drawn empty frame and a brass pencil on a walnut desk, a ruler laid across it |
-- `media/lesson-cai2100c-2-2.jpg` — | 2-2 | Supervised, unsupervised and reinforcement learning | A brass fork in a model railway track with three different small signal lamps on leather-topped desk |
-- `media/lesson-cai2100c-2-3.jpg` — | 2-3 | The ML workflow | A closed brass loop of a bicycle chain lying coiled on a walnut desk beside a small oil can |
-- `media/lesson-cai2100c-2-4.jpg` — | 2-4 | Systems maps and human-centered design | Pegboard with brass pins and taut leather cords joining several small wooden blocks on a walnut desk |
-- `media/lesson-cai2100c-3-1.jpg` — | 3-1 | Linear regression | A taut brass wire stretched between two posts across scattered small brass beads on a dark leather surface |
-- `media/lesson-cai2100c-3-2.jpg` — | 3-2 | The cost function | A brass balance scale with small weights on one pan and a wooden block on the other, leather and gold tones |
-- `media/lesson-cai2100c-3-3.jpg` — | 3-3 | Gradient descent | A small brass ball rolling down a curved wooden ramp toward a brass cup on a walnut desk |
-- `media/lesson-cai2100c-3-4.jpg` — | 3-4 | Multiple features | A brass multi-dial instrument with several small gauges feeding one large brass needle, on a leather desk |
-- `media/lesson-cai2100c-3-5.jpg` — | 3-5 | Scaling and feature choices | Two brass rulers of different lengths laid side by side with a conversion brass slide between them on a leather desk |
-- `media/lesson-cai2100c-4-1.jpg` — | 4-1 | Logistic regression | A brass S-shaped curved rail connecting a low track to a high track on a miniature wooden layout, leather desk |
-- `media/lesson-cai2100c-4-2.jpg` — | 4-2 | Decision boundaries | A brass chalk line stretched across a leather-topped map table separating two groups of small wooden pieces |
-- `media/lesson-cai2100c-4-3.jpg` — | 4-3 | k-nearest neighbors (k-NN) | Several brass pins on a map board with colored thread running from one new pin to the nearest pins, leather desk |
-- `media/lesson-cai2100c-4-4.jpg` — | 4-4 | Decision trees and ensembles | A brass branching candelabra-like tree structure with small numbered tags hanging from each branch, leather desk |
-- `media/lesson-cai2100c-4-5.jpg` — | 4-5 | SVMs and quadratic classifiers (overview) | Two parallel brass rails with a clear wide gap between them and a few small marbles touching the inner edges, leather desk |
-- `media/lesson-cai2100c-4-6.jpg` — | 4-6 | Neural networks from the ground up | A brass loom with threads running through three rows of small brass rings, leather and gold tones |
-- `media/lesson-cai2100c-5-1.jpg` — | 5-1 | Train, validation and test splits | Three wooden trays of different sizes on a leather desk, the smallest sealed with a brass padlock |
-- `media/lesson-cai2100c-5-2.jpg` — | 5-2 | Overfitting and underfitting | A tailor's mannequin wearing a brass-pinned jacket tightly fitted, loose fabric draped nearby, leather and warm light |
-- `media/lesson-cai2100c-5-3.jpg` — | 5-3 | Bias vs variance | A brass seesaw with two small wooden blocks at different heights, perfectly lit on a walnut desk |
-- `media/lesson-cai2100c-5-4.jpg` — | 5-4 | Error analysis and skewed data: precision and recall | A brass sorting tray with two compartments, one holding bright coins and one a few dull stones, under a lamp |
-- `media/lesson-cai2100c-5-5.jpg` — | 5-5 | Evaluating output and writing an eval for ML | A brass inspection bench with a tray of numbered parts and a magnifier under a warm lamp, leather desk |
-- `media/lesson-cai2100c-6-1.jpg` — | 6-1 | Clustering and anomaly detection | A brass compass drawing circles around small groups of wooden beads on a leather map table |
-- `media/lesson-cai2100c-6-2.jpg` — | 6-2 | Recommenders | A brass card-sorting machine with small cards fanned out in a row and one card lifted slightly, leather and gold tones |
-- `media/lesson-cai2100c-6-3.jpg` — | 6-3 | Reinforcement learning intro | A brass maze board with a small wooden marble and a tiny brass bell at the exit, leather desk |
-- `media/lesson-cai2100c-7-1.jpg` — | 7-1 | Bias in data and models | A brass balance scale visibly tipped to one side with two matching stacks of coins, leather desk |
-- `media/lesson-cai2100c-7-2.jpg` — | 7-2 | Emotional intelligence in AI work | Two empty leather armchairs facing each other across a small walnut table with a brass lamp, quiet library |
-- `media/lesson-cai2100c-7-3.jpg` — | 7-3 | Pitfalls and societal impact | A brass weathervane on a window ledge turned toward a dark horizon beyond library windows |
-- `media/lesson-cai2100c-8-1.jpg` — | 8-1 | Deploying a model: save, load, serve | A brass-bound trunk being closed with a wax seal and a shipping tag on a walnut desk |
-- `media/lesson-cai2100c-8-2.jpg` — | 8-2 | PCA and dimensionality (Bachelor's+) | A brass lamp casting a long clear shadow of a complex wire sculpture onto a flat wall, library at night |
-- `media/lesson-cai2100c-8-3.jpg` — | 8-3 | Backpropagation (Bachelor's+, optional) | A brass relay of linked gears running backward across a long workbench, each gear lit by the lamp, leather desk |
-- `media/lesson-cai2100c-9-1.jpg` — | 9-1 | Capstone part 1: plan the lead-scoring model | An architect's drafting table with a unrolled plan, brass compass and a lamp, leather and gold tones |
-- `media/lesson-cai2100c-9-2.jpg` — | 9-2 | Capstone part 2: build, evaluate and write the client report | A finished brass instrument in a fitted leather case beside a wax-sealed rolled report under a lamp |
+- `media/lesson-cai2100c-1-1.jpg` — 1-1 | NumPy arrays vs lists | Brass abacus beside a rolled blueprint and a single brass ruler on a dark walnut desk
+- `media/lesson-cai2100c-1-2.jpg` — 1-2 | pandas: from CSV to data frame | A leather card-catalog drawer pulled open with neatly aligned index cards under a brass lamp
+- `media/lesson-cai2100c-1-3.jpg` — 1-3 | Cleaning: missing data, errors and outliers | A brass sieve over a wooden tray catching a few dull stones among bright coins on a leather desk
+- `media/lesson-cai2100c-1-4.jpg` — 1-4 | Describing data: percentiles, boxplots, histograms | A brass pair of dividers measuring evenly spaced pencil marks along a ruled ledger page
+- `media/lesson-cai2100c-1-5.jpg` — 1-5 | matplotlib charts that tell the truth | A brass pantograph drawing a clean line on graph paper beside an inkwell on a dark walnut desk
+- `media/lesson-cai2100c-2-1.jpg` — 2-1 | Problem statement and scope | A leather notebook with a hand-drawn empty frame and a brass pencil on a walnut desk, a ruler laid across it
+- `media/lesson-cai2100c-2-2.jpg` — 2-2 | Supervised, unsupervised and reinforcement learning | A brass fork in a model railway track with three different small signal lamps on leather-topped desk
+- `media/lesson-cai2100c-2-3.jpg` — 2-3 | The ML workflow | A closed brass loop of a bicycle chain lying coiled on a walnut desk beside a small oil can
+- `media/lesson-cai2100c-2-4.jpg` — 2-4 | Systems maps and human-centered design | Pegboard with brass pins and taut leather cords joining several small wooden blocks on a walnut desk
+- `media/lesson-cai2100c-3-1.jpg` — 3-1 | Linear regression | A taut brass wire stretched between two posts across scattered small brass beads on a dark leather surface
+- `media/lesson-cai2100c-3-2.jpg` — 3-2 | The cost function | A brass balance scale with small weights on one pan and a wooden block on the other, leather and gold tones
+- `media/lesson-cai2100c-3-3.jpg` — 3-3 | Gradient descent | A small brass ball rolling down a curved wooden ramp toward a brass cup on a walnut desk
+- `media/lesson-cai2100c-3-4.jpg` — 3-4 | Multiple features | A brass multi-dial instrument with several small gauges feeding one large brass needle, on a leather desk
+- `media/lesson-cai2100c-3-5.jpg` — 3-5 | Scaling and feature choices | Two brass rulers of different lengths laid side by side with a conversion brass slide between them on a leather desk
+- `media/lesson-cai2100c-4-1.jpg` — 4-1 | Logistic regression | A brass S-shaped curved rail connecting a low track to a high track on a miniature wooden layout, leather desk
+- `media/lesson-cai2100c-4-2.jpg` — 4-2 | Decision boundaries | A brass chalk line stretched across a leather-topped map table separating two groups of small wooden pieces
+- `media/lesson-cai2100c-4-3.jpg` — 4-3 | k-nearest neighbors (k-NN) | Several brass pins on a map board with colored thread running from one new pin to the nearest pins, leather desk
+- `media/lesson-cai2100c-4-4.jpg` — 4-4 | Decision trees and ensembles | A brass branching candelabra-like tree structure with small numbered tags hanging from each branch, leather desk
+- `media/lesson-cai2100c-4-5.jpg` — 4-5 | SVMs and quadratic classifiers (overview) | Two parallel brass rails with a clear wide gap between them and a few small marbles touching the inner edges, leather desk
+- `media/lesson-cai2100c-4-6.jpg` — 4-6 | Neural networks from the ground up | A brass loom with threads running through three rows of small brass rings, leather and gold tones
+- `media/lesson-cai2100c-5-1.jpg` — 5-1 | Train, validation and test splits | Three wooden trays of different sizes on a leather desk, the smallest sealed with a brass padlock
+- `media/lesson-cai2100c-5-2.jpg` — 5-2 | Overfitting and underfitting | A tailor's mannequin wearing a brass-pinned jacket tightly fitted, loose fabric draped nearby, leather and warm light
+- `media/lesson-cai2100c-5-3.jpg` — 5-3 | Bias vs variance | A brass seesaw with two small wooden blocks at different heights, perfectly lit on a walnut desk
+- `media/lesson-cai2100c-5-4.jpg` — 5-4 | Error analysis and skewed data: precision and recall | A brass sorting tray with two compartments, one holding bright coins and one a few dull stones, under a lamp
+- `media/lesson-cai2100c-5-5.jpg` — 5-5 | Evaluating output and writing an eval for ML | A brass inspection bench with a tray of numbered parts and a magnifier under a warm lamp, leather desk
+- `media/lesson-cai2100c-6-1.jpg` — 6-1 | Clustering and anomaly detection | A brass compass drawing circles around small groups of wooden beads on a leather map table
+- `media/lesson-cai2100c-6-2.jpg` — 6-2 | Recommenders | A brass card-sorting machine with small cards fanned out in a row and one card lifted slightly, leather and gold tones
+- `media/lesson-cai2100c-6-3.jpg` — 6-3 | Reinforcement learning intro | A brass maze board with a small wooden marble and a tiny brass bell at the exit, leather desk
+- `media/lesson-cai2100c-7-1.jpg` — 7-1 | Bias in data and models | A brass balance scale visibly tipped to one side with two matching stacks of coins, leather desk
+- `media/lesson-cai2100c-7-2.jpg` — 7-2 | Emotional intelligence in AI work | Two empty leather armchairs facing each other across a small walnut table with a brass lamp, quiet library
+- `media/lesson-cai2100c-7-3.jpg` — 7-3 | Pitfalls and societal impact | A brass weathervane on a window ledge turned toward a dark horizon beyond library windows
+- `media/lesson-cai2100c-8-1.jpg` — 8-1 | Deploying a model: save, load, serve | A brass-bound trunk being closed with a wax seal and a shipping tag on a walnut desk
+- `media/lesson-cai2100c-8-2.jpg` — 8-2 | PCA and dimensionality (Bachelor's+) | A brass lamp casting a long clear shadow of a complex wire sculpture onto a flat wall, library at night
+- `media/lesson-cai2100c-8-3.jpg` — 8-3 | Backpropagation (Bachelor's+, optional) | A brass relay of linked gears running backward across a long workbench, each gear lit by the lamp, leather desk
+- `media/lesson-cai2100c-9-1.jpg` — 9-1 | Capstone part 1: plan the lead-scoring model | An architect's drafting table with a unrolled plan, brass compass and a lamp, leather and gold tones
+- `media/lesson-cai2100c-9-2.jpg` — 9-2 | Capstone part 2: build, evaluate and write the client report | A finished brass instrument in a fitted leather case beside a wax-sealed rolled report under a lamp
 
 ## cai2300c (38 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-cai2300c-1-1.jpg`
-- `media/lesson-cai2300c-1-2.jpg`
-- `media/lesson-cai2300c-1-3.jpg`
-- `media/lesson-cai2300c-1-4.jpg`
-- `media/lesson-cai2300c-1-5.jpg`
-- `media/lesson-cai2300c-2-1.jpg`
-- `media/lesson-cai2300c-2-2.jpg`
-- `media/lesson-cai2300c-2-3.jpg`
-- `media/lesson-cai2300c-2-4.jpg`
-- `media/lesson-cai2300c-3-1.jpg`
-- `media/lesson-cai2300c-3-2.jpg`
-- `media/lesson-cai2300c-3-3.jpg`
-- `media/lesson-cai2300c-3-4.jpg`
-- `media/lesson-cai2300c-3-5.jpg`
-- `media/lesson-cai2300c-4-1.jpg`
-- `media/lesson-cai2300c-4-2.jpg`
-- `media/lesson-cai2300c-4-3.jpg`
-- `media/lesson-cai2300c-4-4.jpg`
-- `media/lesson-cai2300c-4-5.jpg`
-- `media/lesson-cai2300c-4-6.jpg`
-- `media/lesson-cai2300c-5-1.jpg`
-- `media/lesson-cai2300c-5-2.jpg`
-- `media/lesson-cai2300c-5-3.jpg`
-- `media/lesson-cai2300c-5-4.jpg`
-- `media/lesson-cai2300c-5-5.jpg`
-- `media/lesson-cai2300c-5-6.jpg`
-- `media/lesson-cai2300c-5-7.jpg`
-- `media/lesson-cai2300c-6-1.jpg`
-- `media/lesson-cai2300c-6-2.jpg`
-- `media/lesson-cai2300c-6-3.jpg`
-- `media/lesson-cai2300c-6-4.jpg`
-- `media/lesson-cai2300c-6-5.jpg`
-- `media/lesson-cai2300c-7-1.jpg`
-- `media/lesson-cai2300c-7-2.jpg`
-- `media/lesson-cai2300c-7-3.jpg`
-- `media/lesson-cai2300c-8-1.jpg`
-- `media/lesson-cai2300c-8-2.jpg`
-- `media/lesson-cai2300c-8-3.jpg`
+- `media/lesson-cai2300c-1-1.jpg` — 1-1 (#1) | What NLP is, and where it's used | A tall stack of paper letters sorted into three wooden trays, dark walnut, warm brass lamp, no text visible
+- `media/lesson-cai2300c-1-2.jpg` — 1-2 (#2) | Cleaning and tokenizing text | Brass letterpress type blocks sorted into small wooden compartments, dark walnut, warm lamp, no readable words
+- `media/lesson-cai2300c-1-3.jpg` — 1-3 (#3) | Bag-of-words | A leather pouch tipped over spilling brass letter tiles beside neat piles, dark walnut, warm lamp, no readable words
+- `media/lesson-cai2300c-1-4.jpg` — 1-4 (#4) | TF-IDF weighting and vectors | A brass balance scale weighing small wooden blocks against one glowing-free brass weight, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-1-5.jpg` — 1-5 (#5) | The NLTK workflow | An open wooden toolbox holding brass hand tools laid out neatly, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-2-1.jpg` — 2-1 (#6) | Distance measures | Brass dividers measuring the distance between two pins on an old map, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-2-2.jpg` — 2-2 (#7) | Cosine similarity | Two brass pointer needles on an old compass dial pointing almost the same direction, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-2-3.jpg` — 2-3 (#8) | NLP datasets and sources | An antique wooden card catalog drawer pulled open showing index cards, dark walnut, warm lamp, no readable words
+- `media/lesson-cai2300c-2-4.jpg` — 2-4 (#9) | The NLP data pipeline | A miniature brass conveyor track carrying small wooden blocks through three brass gates, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-3-1.jpg` — 3-1 (#10) | Text classifiers | A brass sorting machine dropping small wooden tokens into three blank trays, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-3-2.jpg` — 3-2 (#11) | Sentiment analysis | An antique brass dial gauge whose needle rests in the middle, dark walnut, warm lamp, no text on dial
+- `media/lesson-cai2300c-3-3.jpg` — 3-3 (#12) | n-gram language models | A chain of wooden dominoes where each tile links to the next, dark walnut, warm lamp, no dots or text
+- `media/lesson-cai2300c-3-4.jpg` — 3-4 (#13) | Named entity recognition | A printed page where a few phrases are marked by a brass ruler and pencil underline, dark walnut, warm lamp, no readable text
+- `media/lesson-cai2300c-3-5.jpg` — 3-5 (#14) | Language detection, transliteration, translation | Two old keys engraved with different letter shapes lying beside a brass bridge model, dark walnut, warm lamp, no readable text
+- `media/lesson-cai2300c-4-1.jpg` — 4-1 (#15) | Neural nets recap | A small train of interlocking brass gears of different sizes, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-4-2.jpg` — 4-2 (#16) | Word embeddings | An old brass star map where small pins cluster in groups, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-4-3.jpg` — 4-3 (#17) | RNNs and sequence models | A long paper ribbon passing through a brass reading head, a small leather notebook beside it, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-4-4.jpg` — 4-4 (#18) | LSTMs | An open leather notebook, a brass pen and a small eraser, three tiny brass latches on the notebook cover, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-4-5.jpg` — 4-5 (#19) | The vanishing gradient problem | A row of brass lamps along a long shelf, each dimmer than the last, dark walnut, no neon, no text
+- `media/lesson-cai2300c-4-6.jpg` — 4-6 (#20) | A character-level model from scratch | A wooden tally board covered in neat rows of small brass beads, dark walnut, warm lamp, no text or letters
+- `media/lesson-cai2300c-5-1.jpg` — 5-1 (#21) | Attention in plain words | Several brass desk lamps of different brightness aimed at a line of wooden figures, dark walnut, no neon, no text
+- `media/lesson-cai2300c-5-2.jpg` — 5-2 (#22) | Self-attention step by step | A wooden card index where each card has a small brass tab and a matching brass key beside it, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-5-3.jpg` — 5-3 (#23) | The transformer block | A tall stack of identical wooden trays each holding brass parts, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-5-4.jpg` — 5-4 (#24) | Tokenizers and BPE | An old printer's type case with compartments of lead letters and a few merged pairs, dark walnut, warm lamp, no readable words
+- `media/lesson-cai2300c-5-5.jpg` — 5-5 (#25) | BERT and encoders | A printed page where a few words are covered by small brass tabs, dark walnut, warm lamp, no readable text
+- `media/lesson-cai2300c-5-6.jpg` — 5-6 (#26) | GPT and decoders | A vintage brass typewriter mid-sentence, one blank sheet half typed with no readable words, dark walnut, warm lamp
+- `media/lesson-cai2300c-5-7.jpg` — 5-7 (#27) | Pretrained models compared | Four different brass hand tools laid side by side on a leather mat, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-6-1.jpg` — 6-1 (#28) | Zero-shot, one-shot and few-shot prompting | Three small index cards fanned out showing a pattern of brass pins, then a blank card at the end, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-6-2.jpg` — 6-2 (#29) | Embeddings and semantic search | Brass pins on a map and a magnet pulling the nearest three pins toward it, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-6-3.jpg` — 6-3 (#30) | RAG: chunking, retrieval, BM25 vs vectors | A brass lantern lighting only a few books pulled from a long dark library shelf, dark walnut, no neon, no text
+- `media/lesson-cai2300c-6-4.jpg` — 6-4 (#31) | Fine-tuning ideas and LoRA | A brass tuning fork beside a large brass instrument and a tiny adjustable screw added to it, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-6-5.jpg` — 6-5 (#32) | Evaluating LLM output | A leather ledger holding a neat column of tick marks made by a brass stamp, a brass loupe on top, dark walnut, warm lamp, no readable text
+- `media/lesson-cai2300c-7-1.jpg` — 7-1 (#33) | Chatbot types and a cosine-similarity chatbot | A wooden cabinet of blank drawers where one drawer is open with a neat folded note, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-7-2.jpg` — 7-2 (#34) | Deploying a chatbot | A miniature wooden shop front with a brass open sign (blank), a key hanging on a hook beside it, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-7-3.jpg` — 7-3 (#35) | Ethics: bias, privacy and hallucination | An old brass balance scale where one pan holds a small stack of sealed envelopes, dark walnut, warm lamp, no text
+- `media/lesson-cai2300c-8-1.jpg` — 8-1 (#36) | Plan the client-document search assistant | A leather portfolio, a brass compass and a hand-drawn floor plan on graph paper with no readable text, dark walnut, warm lamp
+- `media/lesson-cai2300c-8-2.jpg` — 8-2 (#37) | Build retrieval and answers with citations | Several book pages fanned out, each marked with a numbered brass tab in the margin and no readable text, dark walnut, warm lamp
+- `media/lesson-cai2300c-8-3.jpg` — 8-3 (#38) | Evaluate it with a test set and write the report | A printed report in a leather folder next to a brass loupe and a ruler, no readable text, dark walnut, warm lamp
 
 ## cai2820c (36 missing)
 - `media/lesson-cai2820c-1-1.jpg` — - **1-1 Forming a team and roles**: Photoreal night desk with four labeled index cards laid out like a small org chart, dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field.
@@ -176,555 +176,555 @@ Shared style (paste at the start of every prompt): "Photoreal photograph, moody 
 
 ## cai2840c (30 missing)
 Shared style (paste first): "Photoreal photograph, 16:9, natural warm lighting, no neon, no glowing screens, no text or letters, no people's faces, shallow depth of field."
-- `media/lesson-cai2840c-1-1.jpg` — | 1-1 | What computer vision is and where it is used | A weathered wooden workbench with a loose spread of printed floor-sample photographs and a brass magnifying glass |
-- `media/lesson-cai2840c-1-2.jpg` — | 1-2 | Images as numbers: pixels and channels | A close-up of a woven linen cloth with every thread clearly visible, a brass magnifier resting on it |
-- `media/lesson-cai2840c-1-3.jpg` — | 1-3 | Math you need: vectors, matrices and the convolution idea | A graph-paper notebook with hand-drawn grids and a brass ruler, pencil across it |
-- `media/lesson-cai2840c-1-4.jpg` — | 1-4 | A short history and social impact | An old wooden camera on a tripod beside a stack of vintage photo prints on a library table |
-- `media/lesson-cai2840c-2-1.jpg` — | 2-1 | Steps of a computer vision project | A carpenter's blueprint spread flat with a pencil, tape measure and a stack of index cards in sequence |
-- `media/lesson-cai2840c-2-2.jpg` — | 2-2 | Collecting and labeling data, with ethics | Rows of labeled manila folders and wooden sample boards on a shelf, tags without readable text |
-- `media/lesson-cai2840c-2-3.jpg` — | 2-3 | Preprocessing and augmentation | Printed floor photos cropped with a brass paper trimmer, offcuts on the desk |
-- `media/lesson-cai2840c-2-4.jpg` — | 2-4 | Imbalanced data | A scale balance with a heavy pile of plain wood blocks on one side and a single small cracked tile on the other |
-- `media/lesson-cai2840c-2-5.jpg` — | 2-5 | Segmentation: image versus color | Colored tile samples sorted into separate neat groups on a table |
-- `media/lesson-cai2840c-3-1.jpg` — | 3-1 | From pixels to features | Close-up of oak plank grain showing edges and rings in warm light |
-- `media/lesson-cai2840c-3-2.jpg` — | 3-2 | Convolution and pooling | A small wooden frame placed over one patch of a printed photo, brass magnifier above |
-- `media/lesson-cai2840c-3-3.jpg` — | 3-3 | Activation functions | A brass valve and gauge on a workshop pipe, no glow |
-- `media/lesson-cai2840c-3-4.jpg` — | 3-4 | Building a CNN | Stacked wooden building blocks forming a clear layered tower on a workbench |
-- `media/lesson-cai2840c-3-5.jpg` — | 3-5 | Hyperparameters and training | A brass dial with a hand-turned knob and a stopwatch beside an open ledger |
-- `media/lesson-cai2840c-3-6.jpg` — | 3-6 | Famous architectures (overview) | A row of antique wooden hand tools of increasing size laid out on green felt |
-- `media/lesson-cai2840c-3-7.jpg` — | 3-7 | Reading a confusion matrix | A wooden grid tray with four compartments holding sorted screws and washers |
-- `media/lesson-cai2840c-4-1.jpg` — | 4-1 | What transfer learning is | A well-used apprentice's toolbox handed across a workbench, no faces visible |
-- `media/lesson-cai2840c-4-2.jpg` — | 4-2 | Fine-tuning a pretrained model | A craftsman's hands, no face, swapping the end cap on a brass pipe fitting |
-- `media/lesson-cai2840c-4-3.jpg` — | 4-3 | Small-data tricks | A handful of sample boards laid out on a large empty table, soft daylight |
-- `media/lesson-cai2840c-5-1.jpg` — | 5-1 | OpenCV-style library tour | A tidy wall of hand tools and measuring instruments, each in its place |
-- `media/lesson-cai2840c-5-2.jpg` — | 5-2 | Deep learning libraries | A brass toolbox open to show organized drawers of parts, workshop light |
-- `media/lesson-cai2840c-5-3.jpg` — | 5-3 | Vendor vision APIs and Claude's image input | A brass post box with a letter slot on a workshop wall, envelope half inside, no text |
-- `media/lesson-cai2840c-6-1.jpg` — | 6-1 | GANs: two networks that compete | Two identical wooden chess pieces facing each other on a board, side lighting |
-- `media/lesson-cai2840c-6-2.jpg` — | 6-2 | Diffusion models: a first look (Bachelor's+) | A glass of clear water with a drop of ink clouding it, macro photo |
-- `media/lesson-cai2840c-6-3.jpg` — | 6-3 | Edge AI and IoT deployment | A weatherproof camera mounted on a steel post at a building site, daylight, no people |
-- `media/lesson-cai2840c-7-1.jpg` — | 7-1 | Face recognition, bias and surveillance | A wooden scale of justice on a desk beside a closed brass padlock, library light |
-- `media/lesson-cai2840c-7-2.jpg` — | 7-2 | Where CV is going, and its limits | A road stretching toward a horizon at dawn with a fork, wide landscape photo |
-- `media/lesson-cai2840c-8-1.jpg` — | 8-1 | Capstone 1: plan the image tagger | A large sheet of planning paper on a drafting table with pinned floor samples and a pencil |
-- `media/lesson-cai2840c-8-2.jpg` — | 8-2 | Capstone 2: build and train on a small set | A workshop bench with sample boards sorted in labeled trays and a closed laptop beside them |
-- `media/lesson-cai2840c-8-3.jpg` — | 8-3 | Capstone 3: evaluate, deploy, document | A finished binder and a stack of sorted floor sample boards on a clean desk, morning light |
+- `media/lesson-cai2840c-1-1.jpg` — 1-1 | What computer vision is and where it is used | A weathered wooden workbench with a loose spread of printed floor-sample photographs and a brass magnifying glass
+- `media/lesson-cai2840c-1-2.jpg` — 1-2 | Images as numbers: pixels and channels | A close-up of a woven linen cloth with every thread clearly visible, a brass magnifier resting on it
+- `media/lesson-cai2840c-1-3.jpg` — 1-3 | Math you need: vectors, matrices and the convolution idea | A graph-paper notebook with hand-drawn grids and a brass ruler, pencil across it
+- `media/lesson-cai2840c-1-4.jpg` — 1-4 | A short history and social impact | An old wooden camera on a tripod beside a stack of vintage photo prints on a library table
+- `media/lesson-cai2840c-2-1.jpg` — 2-1 | Steps of a computer vision project | A carpenter's blueprint spread flat with a pencil, tape measure and a stack of index cards in sequence
+- `media/lesson-cai2840c-2-2.jpg` — 2-2 | Collecting and labeling data, with ethics | Rows of labeled manila folders and wooden sample boards on a shelf, tags without readable text
+- `media/lesson-cai2840c-2-3.jpg` — 2-3 | Preprocessing and augmentation | Printed floor photos cropped with a brass paper trimmer, offcuts on the desk
+- `media/lesson-cai2840c-2-4.jpg` — 2-4 | Imbalanced data | A scale balance with a heavy pile of plain wood blocks on one side and a single small cracked tile on the other
+- `media/lesson-cai2840c-2-5.jpg` — 2-5 | Segmentation: image versus color | Colored tile samples sorted into separate neat groups on a table
+- `media/lesson-cai2840c-3-1.jpg` — 3-1 | From pixels to features | Close-up of oak plank grain showing edges and rings in warm light
+- `media/lesson-cai2840c-3-2.jpg` — 3-2 | Convolution and pooling | A small wooden frame placed over one patch of a printed photo, brass magnifier above
+- `media/lesson-cai2840c-3-3.jpg` — 3-3 | Activation functions | A brass valve and gauge on a workshop pipe, no glow
+- `media/lesson-cai2840c-3-4.jpg` — 3-4 | Building a CNN | Stacked wooden building blocks forming a clear layered tower on a workbench
+- `media/lesson-cai2840c-3-5.jpg` — 3-5 | Hyperparameters and training | A brass dial with a hand-turned knob and a stopwatch beside an open ledger
+- `media/lesson-cai2840c-3-6.jpg` — 3-6 | Famous architectures (overview) | A row of antique wooden hand tools of increasing size laid out on green felt
+- `media/lesson-cai2840c-3-7.jpg` — 3-7 | Reading a confusion matrix | A wooden grid tray with four compartments holding sorted screws and washers
+- `media/lesson-cai2840c-4-1.jpg` — 4-1 | What transfer learning is | A well-used apprentice's toolbox handed across a workbench, no faces visible
+- `media/lesson-cai2840c-4-2.jpg` — 4-2 | Fine-tuning a pretrained model | A craftsman's hands, no face, swapping the end cap on a brass pipe fitting
+- `media/lesson-cai2840c-4-3.jpg` — 4-3 | Small-data tricks | A handful of sample boards laid out on a large empty table, soft daylight
+- `media/lesson-cai2840c-5-1.jpg` — 5-1 | OpenCV-style library tour | A tidy wall of hand tools and measuring instruments, each in its place
+- `media/lesson-cai2840c-5-2.jpg` — 5-2 | Deep learning libraries | A brass toolbox open to show organized drawers of parts, workshop light
+- `media/lesson-cai2840c-5-3.jpg` — 5-3 | Vendor vision APIs and Claude's image input | A brass post box with a letter slot on a workshop wall, envelope half inside, no text
+- `media/lesson-cai2840c-6-1.jpg` — 6-1 | GANs: two networks that compete | Two identical wooden chess pieces facing each other on a board, side lighting
+- `media/lesson-cai2840c-6-2.jpg` — 6-2 | Diffusion models: a first look (Bachelor's+) | A glass of clear water with a drop of ink clouding it, macro photo
+- `media/lesson-cai2840c-6-3.jpg` — 6-3 | Edge AI and IoT deployment | A weatherproof camera mounted on a steel post at a building site, daylight, no people
+- `media/lesson-cai2840c-7-1.jpg` — 7-1 | Face recognition, bias and surveillance | A wooden scale of justice on a desk beside a closed brass padlock, library light
+- `media/lesson-cai2840c-7-2.jpg` — 7-2 | Where CV is going, and its limits | A road stretching toward a horizon at dawn with a fork, wide landscape photo
+- `media/lesson-cai2840c-8-1.jpg` — 8-1 | Capstone 1: plan the image tagger | A large sheet of planning paper on a drafting table with pinned floor samples and a pencil
+- `media/lesson-cai2840c-8-2.jpg` — 8-2 | Capstone 2: build and train on a small set | A workshop bench with sample boards sorted in labeled trays and a closed laptop beside them
+- `media/lesson-cai2840c-8-3.jpg` — 8-3 | Capstone 3: evaluate, deploy, document | A finished binder and a stack of sorted floor sample boards on a clean desk, morning light
 
 ## cgs1060c (28 missing)
-- `media/lesson-cgs1060c-1-1.jpg`
-- `media/lesson-cgs1060c-1-2.jpg`
-- `media/lesson-cgs1060c-1-3.jpg`
-- `media/lesson-cgs1060c-1-4.jpg`
-- `media/lesson-cgs1060c-2-1.jpg`
-- `media/lesson-cgs1060c-2-2.jpg`
-- `media/lesson-cgs1060c-2-3.jpg`
-- `media/lesson-cgs1060c-3-1.jpg`
-- `media/lesson-cgs1060c-3-2.jpg`
-- `media/lesson-cgs1060c-3-3.jpg`
-- `media/lesson-cgs1060c-4-1.jpg`
-- `media/lesson-cgs1060c-4-2.jpg`
-- `media/lesson-cgs1060c-4-3.jpg`
-- `media/lesson-cgs1060c-5-1.jpg`
-- `media/lesson-cgs1060c-5-2.jpg`
-- `media/lesson-cgs1060c-5-3.jpg`
-- `media/lesson-cgs1060c-5-4.jpg`
-- `media/lesson-cgs1060c-6-1.jpg`
-- `media/lesson-cgs1060c-6-2.jpg`
-- `media/lesson-cgs1060c-6-3.jpg`
-- `media/lesson-cgs1060c-6-4.jpg`
-- `media/lesson-cgs1060c-7-1.jpg`
-- `media/lesson-cgs1060c-7-2.jpg`
-- `media/lesson-cgs1060c-8-1.jpg`
-- `media/lesson-cgs1060c-8-2.jpg`
-- `media/lesson-cgs1060c-8-3.jpg`
-- `media/lesson-cgs1060c-8-4.jpg`
-- `media/lesson-cgs1060c-9-1.jpg`
+- `media/lesson-cgs1060c-1-1.jpg` — Prompt: Photoreal photograph, open laptop with its back panel removed beside a RAM stick and an SSD on a clean desk, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Open laptop with its back panel removed beside a ram stick and an ssd on a clean desk.
+- `media/lesson-cgs1060c-1-2.jpg` — Prompt: Photoreal photograph, neatly labeled stacks of manila folders and a laptop showing a folder tree, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Neatly labeled stacks of manila folders and a laptop showing a folder tree.
+- `media/lesson-cgs1060c-1-3.jpg` — Prompt: Photoreal photograph, three different laptops side by side on a desk, each running a different desktop, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Three different laptops side by side on a desk, each running a different desktop.
+- `media/lesson-cgs1060c-1-4.jpg` — Prompt: Photoreal photograph, a home router with cables beside a laptop and a phone on a wooden desk, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A home router with cables beside a laptop and a phone on a wooden desk.
+- `media/lesson-cgs1060c-2-1.jpg` — Prompt: Photoreal photograph, hands holding a magnifying glass over a printed web address on a sheet of paper, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Hands holding a magnifying glass over a printed web address on a sheet of paper.
+- `media/lesson-cgs1060c-2-2.jpg` — Prompt: Photoreal photograph, a data center aisle with rows of server racks lit by cool daylight from skylights, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A data center aisle with rows of server racks lit by cool daylight from skylights.
+- `media/lesson-cgs1060c-2-3.jpg` — Prompt: Photoreal photograph, a small shop counter with packaged parcels and a laptop open to a product page, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A small shop counter with packaged parcels and a laptop open to a product page.
+- `media/lesson-cgs1060c-3-1.jpg` — Prompt: Photoreal photograph, a phone on a desk next to a notebook and a coffee, screen showing a settings list, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A phone on a desk next to a notebook and a coffee, screen showing a settings list.
+- `media/lesson-cgs1060c-3-2.jpg` — Prompt: Photoreal photograph, a tidy desk with an open laptop, a paper calendar and a pen, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A tidy desk with an open laptop, a paper calendar and a pen.
+- `media/lesson-cgs1060c-3-3.jpg` — Prompt: Photoreal photograph, a young professional photographing a team lunch with a phone in a bright cafe, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A young professional photographing a team lunch with a phone in a bright cafe.
+- `media/lesson-cgs1060c-4-1.jpg` — Prompt: Photoreal photograph, a brass padlock on a laptop keyboard with soft window light, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A brass padlock on a laptop keyboard with soft window light.
+- `media/lesson-cgs1060c-4-2.jpg` — Prompt: Photoreal photograph, a fishing hook dangling in front of an envelope on a desk, shallow depth of field, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A fishing hook dangling in front of an envelope on a desk, shallow depth of field.
+- `media/lesson-cgs1060c-4-3.jpg` — Prompt: Photoreal photograph, a hardware security key and a laptop on a desk beside a locked filing cabinet, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A hardware security key and a laptop on a desk beside a locked filing cabinet.
+- `media/lesson-cgs1060c-5-1.jpg` — Prompt: Photoreal photograph, index card drawers and a laptop, suggesting organized records, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Index card drawers and a laptop, suggesting organized records.
+- `media/lesson-cgs1060c-5-2.jpg` — Prompt: Photoreal photograph, a wall of printed charts with one circled in red marker, office daylight, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A wall of printed charts with one circled in red marker, office daylight.
+- `media/lesson-cgs1060c-5-3.jpg` — Prompt: Photoreal photograph, a whiteboard with a hand-drawn flowchart and a marker in the tray, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A whiteboard with a hand-drawn flowchart and a marker in the tray.
+- `media/lesson-cgs1060c-5-4.jpg` — Prompt: Photoreal photograph, close-up of hands typing on a laptop beside a notebook with handwritten steps, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Close-up of hands typing on a laptop beside a notebook with handwritten steps.
+- `media/lesson-cgs1060c-6-1.jpg` — Prompt: Photoreal photograph, a printed report with a coffee mug and a pen on a clean desk, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A printed report with a coffee mug and a pen on a clean desk.
+- `media/lesson-cgs1060c-6-2.jpg` — Prompt: Photoreal photograph, a laptop with a spreadsheet of numbers, a calculator beside it, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A laptop with a spreadsheet of numbers, a calculator beside it.
+- `media/lesson-cgs1060c-6-3.jpg` — Prompt: Photoreal photograph, a printed bar chart and line chart spread on a desk with a ruler, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A printed bar chart and line chart spread on a desk with a ruler.
+- `media/lesson-cgs1060c-6-4.jpg` — Prompt: Photoreal photograph, a presenter's hands pointing at a blank projector screen in a small meeting room, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A presenter's hands pointing at a blank projector screen in a small meeting room.
+- `media/lesson-cgs1060c-7-1.jpg` — Prompt: Photoreal photograph, a person reviewing a printed page with a pen while a laptop glows beside it, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A person reviewing a printed page with a pen while a laptop glows beside it.
+- `media/lesson-cgs1060c-7-2.jpg` — Prompt: Photoreal photograph, a camera, a notebook and a stamped copyright page on a table, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A camera, a notebook and a stamped copyright page on a table.
+- `media/lesson-cgs1060c-8-1.jpg` — Prompt: Photoreal photograph, a laptop in a dim-but-daylit room with a plain terminal window, no readable text, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A laptop in a dim-but-daylit room with a plain terminal window, no readable text.
+- `media/lesson-cgs1060c-8-2.jpg` — Prompt: Photoreal photograph, sticky notes arranged as branching paths on a glass wall, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: Sticky notes arranged as branching paths on a glass wall.
+- `media/lesson-cgs1060c-8-3.jpg` — Prompt: Photoreal photograph, a cardboard shipping box being sealed next to a laptop, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A cardboard shipping box being sealed next to a laptop.
+- `media/lesson-cgs1060c-8-4.jpg` — Prompt: Photoreal photograph, a transparent glass cube with printed circuit boards inside on a desk, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A transparent glass cube with printed circuit boards inside on a desk.
+- `media/lesson-cgs1060c-9-1.jpg` — Prompt: Photoreal photograph, a new MacBook unboxed on a clean desk with a notebook and pen, natural daylight, shallow depth of field, calm and professional, 16:9, no text, no logos. Alt text: A new macbook unboxed on a clean desk with a notebook and pen.
 
 ## cgs1540c (38 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers in the image, shallow depth of field, 16:9."
-- `media/lesson-cgs1540c-1-1.jpg` — | 1-1 | Data vs information, and why databases | A leather ledger with handwritten entries beside a loose pile of receipts on a walnut desk |
-- `media/lesson-cgs1540c-1-2.jpg` — | 1-2 | Spreadsheet or database? And how apps talk to one | A brass ledger book beside a steel filing cabinet with a tall brass-trimmed server cabinet behind them, dark walnut study desk |
-- `media/lesson-cgs1540c-1-3.jpg` — | 1-3 | Database models compared | Four different brass containers on a shelf: a filing drawer, a stack of index cards, a coat-check ticket rack and a ball of linked string |
-- `media/lesson-cgs1540c-1-4.jpg` — | 1-4 | Transactions in plain words | Two brass scales exchanging coins through a small hinged gate, caught mid-motion |
-- `media/lesson-cgs1540c-2-1.jpg` — | 2-1 | Use cases and requirements | A hand-written list of customer requests clipped to a wooden clipboard beside a pencil |
-- `media/lesson-cgs1540c-2-2.jpg` — | 2-2 | Business rules and the data dictionary | A leather-bound rulebook open on a walnut desk with a brass stamp and index cards, dark study |
-- `media/lesson-cgs1540c-2-3.jpg` — | 2-3 | Entities, attributes and relationships | Labeled wooden boxes and small paper tags arranged on a workshop bench |
-- `media/lesson-cgs1540c-2-4.jpg` — | 2-4 | ER diagrams | A sketched diagram of boxes and connecting lines on tracing paper beside a brass compass |
-- `media/lesson-cgs1540c-2-5.jpg` — | 2-5 | Conceptual, logical and physical design | Three stacked brass drafting plates, a sketch, a blueprint and a metal model, on a dark walnut desk |
-- `media/lesson-cgs1540c-2-6.jpg` — | 2-6 | Keys and referential integrity | A brass key hanging from a labeled tag next to a matching brass lock plate on dark wood |
-- `media/lesson-cgs1540c-2-7.jpg` — | 2-7 | Redundancy and why it bites | Several identical index cards with slightly different handwriting stacked untidily on a leather desk |
-- `media/lesson-cgs1540c-2-8.jpg` — | 2-8 | Normalization to 3NF | A tall cabinet with neatly labeled drawers, one drawer pulled open to reveal sorted cards |
-- `media/lesson-cgs1540c-2-9.jpg` — | 2-9 | When to denormalize on purpose | A brass pocket scale weighing a tall ledger stack against a small flat summary card, dark walnut desk |
-- `media/lesson-cgs1540c-2-10.jpg` — | 2-10 | Tricky attributes and cardinality | A brass bridge connecting two wooden shelves with small wooden blocks crossing it |
-- `media/lesson-cgs1540c-3-1.jpg` — | 3-1 | CREATE TABLE and data types | An empty ruled ledger page with column headings drawn in ink and a fountain pen resting on it |
-- `media/lesson-cgs1540c-3-2.jpg` — | 3-2 | Constraints | A brass gate with a latch that only opens for a matching tag, on a leather-topped counter |
-- `media/lesson-cgs1540c-3-3.jpg` — | 3-3 | INSERT, UPDATE and DELETE | A brass stamp, an eraser and a pencil laid side by side on a dark wood desk |
-- `media/lesson-cgs1540c-3-4.jpg` — | 3-4 | SELECT and WHERE | A brass magnifying glass over one highlighted line of a printed ledger |
-- `media/lesson-cgs1540c-3-5.jpg` — | 3-5 | Sorting, grouping and aggregates | Small piles of brass coins sorted into groups beside a mechanical adding machine, no numbers visible |
-- `media/lesson-cgs1540c-3-6.jpg` — | 3-6 | Joins | Two leather ledgers connected by a ribbon sewn between matching entries |
-- `media/lesson-cgs1540c-3-7.jpg` — | 3-7 | Subqueries | A small wooden box nested inside a larger wooden box, the lid of the inner one open |
-- `media/lesson-cgs1540c-3-8.jpg` — | 3-8 | Views, ALTER and safe changes | A carpenter's workbench with a hinged panel being fitted onto a cabinet, brass hinges and a plane |
-- `media/lesson-cgs1540c-4-1.jpg` — | 4-1 | Indexes: the B-tree and bitmap ideas | The tabbed alphabet index at the edge of a thick leather book, a finger resting on a tab |
-- `media/lesson-cgs1540c-4-2.jpg` — | 4-2 | Reading a query plan | An architect's drawn blueprint of a route through a workshop with a brass pointer on it |
-- `media/lesson-cgs1540c-4-3.jpg` — | 4-3 | Transactions and ACID | A brass safe with a carved wax seal on its door beside a lit candle-less brass lamp |
-- `media/lesson-cgs1540c-4-4.jpg` — | 4-4 | Concurrency, locks and MVCC | Two hands reaching for one brass lever at the same time on a worktable, a moment before contact |
-- `media/lesson-cgs1540c-4-5.jpg` — | 4-5 | Security: permissions and SQL injection | A brass padlock and key beside a steel vault door ajar, dark walnut study desk |
-- `media/lesson-cgs1540c-5-1.jpg` — | 5-1 | Storage, pages and the buffer pool | Rows of identical leather-bound pages being slid into a wooden rack, a small brass lamp beside it |
-- `media/lesson-cgs1540c-5-2.jpg` — | 5-2 | Hash tables and index structures | A wooden pigeonhole cabinet with brass number plates and a few cards sitting in the slots |
-- `media/lesson-cgs1540c-5-3.jpg` — | 5-3 | How joins and sorts really run | Two sorted stacks of index cards being interleaved by hand on a leather desk |
-- `media/lesson-cgs1540c-5-4.jpg` — | 5-4 | Logging, recovery and distributed databases | A brass-bound logbook with ribbon markers and a wall of leather volumes behind it |
-- `media/lesson-cgs1540c-6-1.jpg` — | 6-1 | OLAP, warehouses, data marts and dimensions | A long library table with a large leather ledger at center and smaller labeled ledgers fanned around it |
-- `media/lesson-cgs1540c-6-2.jpg` — | 6-2 | Data mining in one lesson | A brass sieve over a table of mixed gold and dark beads, a few beads grouped by color |
-- `media/lesson-cgs1540c-6-3.jpg` — | 6-3 | ETL, ELT and dashboards | A brass funnel pouring sorted coins into labeled glass jars on a dark walnut desk |
-- `media/lesson-cgs1540c-6-4.jpg` — | 6-4 | NoSQL and vector databases for AI | A brass compass over a scatter of small brass pins on a dark walnut desk, a map of nearby ideas |
-- `media/lesson-cgs1540c-6-5.jpg` — | 6-5 | Databases in the cloud, and who works with them | A brass cloud-shaped weathervane above a row of small brass desk lamps, dark walnut study desk |
-- `media/lesson-cgs1540c-7-1.jpg` — | 7-1 | Capstone part 1: design Mr. Wood's database | Architect style plans of a small furniture workshop and a paper ER-style sketch pinned to a drafting table |
-- `media/lesson-cgs1540c-7-2.jpg` — | 7-2 | Capstone part 2: load, query and expose it to Claude through MCP | A fitted leather case holding a brass key and a sealed envelope, beside a workbench lamp |
+- `media/lesson-cgs1540c-1-1.jpg` — 1-1 | Data vs information, and why databases | A leather ledger with handwritten entries beside a loose pile of receipts on a walnut desk
+- `media/lesson-cgs1540c-1-2.jpg` — 1-2 | Spreadsheet or database? And how apps talk to one | A brass ledger book beside a steel filing cabinet with a tall brass-trimmed server cabinet behind them, dark walnut study desk
+- `media/lesson-cgs1540c-1-3.jpg` — 1-3 | Database models compared | Four different brass containers on a shelf: a filing drawer, a stack of index cards, a coat-check ticket rack and a ball of linked string
+- `media/lesson-cgs1540c-1-4.jpg` — 1-4 | Transactions in plain words | Two brass scales exchanging coins through a small hinged gate, caught mid-motion
+- `media/lesson-cgs1540c-2-1.jpg` — 2-1 | Use cases and requirements | A hand-written list of customer requests clipped to a wooden clipboard beside a pencil
+- `media/lesson-cgs1540c-2-2.jpg` — 2-2 | Business rules and the data dictionary | A leather-bound rulebook open on a walnut desk with a brass stamp and index cards, dark study
+- `media/lesson-cgs1540c-2-3.jpg` — 2-3 | Entities, attributes and relationships | Labeled wooden boxes and small paper tags arranged on a workshop bench
+- `media/lesson-cgs1540c-2-4.jpg` — 2-4 | ER diagrams | A sketched diagram of boxes and connecting lines on tracing paper beside a brass compass
+- `media/lesson-cgs1540c-2-5.jpg` — 2-5 | Conceptual, logical and physical design | Three stacked brass drafting plates, a sketch, a blueprint and a metal model, on a dark walnut desk
+- `media/lesson-cgs1540c-2-6.jpg` — 2-6 | Keys and referential integrity | A brass key hanging from a labeled tag next to a matching brass lock plate on dark wood
+- `media/lesson-cgs1540c-2-7.jpg` — 2-7 | Redundancy and why it bites | Several identical index cards with slightly different handwriting stacked untidily on a leather desk
+- `media/lesson-cgs1540c-2-8.jpg` — 2-8 | Normalization to 3NF | A tall cabinet with neatly labeled drawers, one drawer pulled open to reveal sorted cards
+- `media/lesson-cgs1540c-2-9.jpg` — 2-9 | When to denormalize on purpose | A brass pocket scale weighing a tall ledger stack against a small flat summary card, dark walnut desk
+- `media/lesson-cgs1540c-2-10.jpg` — 2-10 | Tricky attributes and cardinality | A brass bridge connecting two wooden shelves with small wooden blocks crossing it
+- `media/lesson-cgs1540c-3-1.jpg` — 3-1 | CREATE TABLE and data types | An empty ruled ledger page with column headings drawn in ink and a fountain pen resting on it
+- `media/lesson-cgs1540c-3-2.jpg` — 3-2 | Constraints | A brass gate with a latch that only opens for a matching tag, on a leather-topped counter
+- `media/lesson-cgs1540c-3-3.jpg` — 3-3 | INSERT, UPDATE and DELETE | A brass stamp, an eraser and a pencil laid side by side on a dark wood desk
+- `media/lesson-cgs1540c-3-4.jpg` — 3-4 | SELECT and WHERE | A brass magnifying glass over one highlighted line of a printed ledger
+- `media/lesson-cgs1540c-3-5.jpg` — 3-5 | Sorting, grouping and aggregates | Small piles of brass coins sorted into groups beside a mechanical adding machine, no numbers visible
+- `media/lesson-cgs1540c-3-6.jpg` — 3-6 | Joins | Two leather ledgers connected by a ribbon sewn between matching entries
+- `media/lesson-cgs1540c-3-7.jpg` — 3-7 | Subqueries | A small wooden box nested inside a larger wooden box, the lid of the inner one open
+- `media/lesson-cgs1540c-3-8.jpg` — 3-8 | Views, ALTER and safe changes | A carpenter's workbench with a hinged panel being fitted onto a cabinet, brass hinges and a plane
+- `media/lesson-cgs1540c-4-1.jpg` — 4-1 | Indexes: the B-tree and bitmap ideas | The tabbed alphabet index at the edge of a thick leather book, a finger resting on a tab
+- `media/lesson-cgs1540c-4-2.jpg` — 4-2 | Reading a query plan | An architect's drawn blueprint of a route through a workshop with a brass pointer on it
+- `media/lesson-cgs1540c-4-3.jpg` — 4-3 | Transactions and ACID | A brass safe with a carved wax seal on its door beside a lit candle-less brass lamp
+- `media/lesson-cgs1540c-4-4.jpg` — 4-4 | Concurrency, locks and MVCC | Two hands reaching for one brass lever at the same time on a worktable, a moment before contact
+- `media/lesson-cgs1540c-4-5.jpg` — 4-5 | Security: permissions and SQL injection | A brass padlock and key beside a steel vault door ajar, dark walnut study desk
+- `media/lesson-cgs1540c-5-1.jpg` — 5-1 | Storage, pages and the buffer pool | Rows of identical leather-bound pages being slid into a wooden rack, a small brass lamp beside it
+- `media/lesson-cgs1540c-5-2.jpg` — 5-2 | Hash tables and index structures | A wooden pigeonhole cabinet with brass number plates and a few cards sitting in the slots
+- `media/lesson-cgs1540c-5-3.jpg` — 5-3 | How joins and sorts really run | Two sorted stacks of index cards being interleaved by hand on a leather desk
+- `media/lesson-cgs1540c-5-4.jpg` — 5-4 | Logging, recovery and distributed databases | A brass-bound logbook with ribbon markers and a wall of leather volumes behind it
+- `media/lesson-cgs1540c-6-1.jpg` — 6-1 | OLAP, warehouses, data marts and dimensions | A long library table with a large leather ledger at center and smaller labeled ledgers fanned around it
+- `media/lesson-cgs1540c-6-2.jpg` — 6-2 | Data mining in one lesson | A brass sieve over a table of mixed gold and dark beads, a few beads grouped by color
+- `media/lesson-cgs1540c-6-3.jpg` — 6-3 | ETL, ELT and dashboards | A brass funnel pouring sorted coins into labeled glass jars on a dark walnut desk
+- `media/lesson-cgs1540c-6-4.jpg` — 6-4 | NoSQL and vector databases for AI | A brass compass over a scatter of small brass pins on a dark walnut desk, a map of nearby ideas
+- `media/lesson-cgs1540c-6-5.jpg` — 6-5 | Databases in the cloud, and who works with them | A brass cloud-shaped weathervane above a row of small brass desk lamps, dark walnut study desk
+- `media/lesson-cgs1540c-7-1.jpg` — 7-1 | Capstone part 1: design Mr. Wood's database | Architect style plans of a small furniture workshop and a paper ER-style sketch pinned to a drafting table
+- `media/lesson-cgs1540c-7-2.jpg` — 7-2 | Capstone part 2: load, query and expose it to Claude through MCP | A fitted leather case holding a brass key and a sealed envelope, beside a workbench lamp
 
 ## cop1047c (29 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-python-1-1.jpg` — | 1-1 | Functions, variables and input | A brass fountain pen and an open leather ledger with a blank line, beside a small inkwell |
-- `media/lesson-python-1-2.jpg` — | 1-2 | Strings, casting and f-strings | Brass letterpress type blocks spelling words on a walnut desk next to an open notebook |
-- `media/lesson-python-1-3.jpg` — | 1-3 | Numbers and operators | A brass abacus and a ledger book on a dark walnut desk under a lamp |
-- `media/lesson-python-1-4.jpg` — | 1-4 | Pseudocode and breaking problems down | A hand sketching boxes and arrows on graph paper beside a fountain pen on a leather desk |
-- `media/lesson-python-2-1.jpg` — | 2-1 | Conditionals and Boolean logic | A brass railway switch lever at a fork of two tracks in a dim study, leather and gold tones |
-- `media/lesson-python-2-2.jpg` — | 2-2 | while loops and input validation | A brass gear mechanism turning inside a glass-fronted clock on a bookshelf, leather and gold tones |
-- `media/lesson-python-2-3.jpg` — | 2-3 | for loops and range | A row of identical brass keys hanging on a leather board, each catching lamp light |
-- `media/lesson-python-2-4.jpg` — | 2-4 | Debugging: read the error, then investigate | A brass magnifying glass over a printed page of code on a leather desk, warm lamp light |
-- `media/lesson-python-3-1.jpg` — | 3-1 | Functions: parameters, return and scope | A small brass machine with one slot in and one slot out, a coin going in, leather and gold tones |
-- `media/lesson-python-3-2.jpg` — | 3-2 | Exceptions: try, except, else, raise | A small brass safety net stretched under a miniature tightrope between two bookends, a tiny wooden acrobat figure |
-- `media/lesson-python-4-1.jpg` — | 4-1 | Lists, tuples and slicing | A leather filing box with numbered brass tabs and index cards on a walnut desk |
-- `media/lesson-python-4-2.jpg` — | 4-2 | Dictionaries and sets | An antique card catalog drawer open to labeled index cards under a brass lamp |
-- `media/lesson-python-4-3.jpg` — | 4-3 | Records and comprehensions | A long wooden drawer of uniform index cards, neatly stacked, in a library at night |
-- `media/lesson-python-4-4.jpg` — | 4-4 | Libraries, modules and writing your own | A wall of leather-bound reference volumes with gold spines in a night library |
-- `media/lesson-python-5-1.jpg` — | 5-1 | Reading and writing text files | An open ledger book and a brass inkwell on a leather desk, warm lamp light |
-- `media/lesson-python-5-2.jpg` — | 5-2 | CSV files | Stacked sheets of ruled paper with faint pencil marks under a brass lamp on a dark desk |
-- `media/lesson-python-5-3.jpg` — | 5-3 | JSON | Nested wooden boxes of decreasing size on a leather desk, one box open showing a smaller box |
-- `media/lesson-python-5-4.jpg` — | 5-4 | Regular expressions | A brass sieve catching small gold pieces over a leather-topped table |
-- `media/lesson-python-6-1.jpg` — | 6-1 | Tests with assert and pytest | A brass balance scale weighing a small machine part on a leather desk |
-- `media/lesson-python-6-2.jpg` — | 6-2 | Test-first and testing for errors | A drafting table with a blueprint and a brass compass under a lamp, leather and gold tones |
-- `media/lesson-python-6-3.jpg` — | 6-3 | The terminal and the command line | A brass telegraph key and a coil of cable on a dark leather desk, warm lamp light |
-- `media/lesson-python-6-4.jpg` — | 6-4 | Git and GitHub | A brass-bound ledger with a ribbon bookmark and several wax-sealed pages on a leather desk |
-- `media/lesson-python-6-5.jpg` — | 6-5 | Virtual environments, packages and secrets | A glass terrarium sealed with brass fittings holding a small model workshop on a leather desk |
-- `media/lesson-python-7-1.jpg` — | 7-1 | Classes and objects | A brass stamp press making identical seals from one engraved die on a leather desk |
-- `media/lesson-python-7-2.jpg` — | 7-2 | Et cetera: type hints, docstrings, *args and lambda | A leather toolroll opened on a walnut desk with brass tools neatly arranged |
-- `media/lesson-python-7-3.jpg` — | 7-3 | Calling a web API with requests | A brass pneumatic tube system with message canisters in a night library, leather and gold tones |
-- `media/lesson-python-7-4.jpg` — | 7-4 | Calling an AI model and checking its answers | A brass inspection bench with a magnifier and a row of blank round gauges in a dim workshop |
-- `media/lesson-python-8-1.jpg` — | 8-1 | Capstone part 1: design the Gradebook | Architect style plans of a small workshop pinned to a leather-topped drafting table under a brass lamp |
-- `media/lesson-python-8-2.jpg` — | 8-2 | Capstone part 2: test, document and ship | A finished brass instrument in a fitted leather case beside a wax-sealed rolled certificate under a lamp |
+- `media/lesson-python-1-1.jpg` — 1-1 | Functions, variables and input | A brass fountain pen and an open leather ledger with a blank line, beside a small inkwell
+- `media/lesson-python-1-2.jpg` — 1-2 | Strings, casting and f-strings | Brass letterpress type blocks spelling words on a walnut desk next to an open notebook
+- `media/lesson-python-1-3.jpg` — 1-3 | Numbers and operators | A brass abacus and a ledger book on a dark walnut desk under a lamp
+- `media/lesson-python-1-4.jpg` — 1-4 | Pseudocode and breaking problems down | A hand sketching boxes and arrows on graph paper beside a fountain pen on a leather desk
+- `media/lesson-python-2-1.jpg` — 2-1 | Conditionals and Boolean logic | A brass railway switch lever at a fork of two tracks in a dim study, leather and gold tones
+- `media/lesson-python-2-2.jpg` — 2-2 | while loops and input validation | A brass gear mechanism turning inside a glass-fronted clock on a bookshelf, leather and gold tones
+- `media/lesson-python-2-3.jpg` — 2-3 | for loops and range | A row of identical brass keys hanging on a leather board, each catching lamp light
+- `media/lesson-python-2-4.jpg` — 2-4 | Debugging: read the error, then investigate | A brass magnifying glass over a printed page of code on a leather desk, warm lamp light
+- `media/lesson-python-3-1.jpg` — 3-1 | Functions: parameters, return and scope | A small brass machine with one slot in and one slot out, a coin going in, leather and gold tones
+- `media/lesson-python-3-2.jpg` — 3-2 | Exceptions: try, except, else, raise | A small brass safety net stretched under a miniature tightrope between two bookends, a tiny wooden acrobat figure
+- `media/lesson-python-4-1.jpg` — 4-1 | Lists, tuples and slicing | A leather filing box with numbered brass tabs and index cards on a walnut desk
+- `media/lesson-python-4-2.jpg` — 4-2 | Dictionaries and sets | An antique card catalog drawer open to labeled index cards under a brass lamp
+- `media/lesson-python-4-3.jpg` — 4-3 | Records and comprehensions | A long wooden drawer of uniform index cards, neatly stacked, in a library at night
+- `media/lesson-python-4-4.jpg` — 4-4 | Libraries, modules and writing your own | A wall of leather-bound reference volumes with gold spines in a night library
+- `media/lesson-python-5-1.jpg` — 5-1 | Reading and writing text files | An open ledger book and a brass inkwell on a leather desk, warm lamp light
+- `media/lesson-python-5-2.jpg` — 5-2 | CSV files | Stacked sheets of ruled paper with faint pencil marks under a brass lamp on a dark desk
+- `media/lesson-python-5-3.jpg` — 5-3 | JSON | Nested wooden boxes of decreasing size on a leather desk, one box open showing a smaller box
+- `media/lesson-python-5-4.jpg` — 5-4 | Regular expressions | A brass sieve catching small gold pieces over a leather-topped table
+- `media/lesson-python-6-1.jpg` — 6-1 | Tests with assert and pytest | A brass balance scale weighing a small machine part on a leather desk
+- `media/lesson-python-6-2.jpg` — 6-2 | Test-first and testing for errors | A drafting table with a blueprint and a brass compass under a lamp, leather and gold tones
+- `media/lesson-python-6-3.jpg` — 6-3 | The terminal and the command line | A brass telegraph key and a coil of cable on a dark leather desk, warm lamp light
+- `media/lesson-python-6-4.jpg` — 6-4 | Git and GitHub | A brass-bound ledger with a ribbon bookmark and several wax-sealed pages on a leather desk
+- `media/lesson-python-6-5.jpg` — 6-5 | Virtual environments, packages and secrets | A glass terrarium sealed with brass fittings holding a small model workshop on a leather desk
+- `media/lesson-python-7-1.jpg` — 7-1 | Classes and objects | A brass stamp press making identical seals from one engraved die on a leather desk
+- `media/lesson-python-7-2.jpg` — 7-2 | Et cetera: type hints, docstrings, *args and lambda | A leather toolroll opened on a walnut desk with brass tools neatly arranged
+- `media/lesson-python-7-3.jpg` — 7-3 | Calling a web API with requests | A brass pneumatic tube system with message canisters in a night library, leather and gold tones
+- `media/lesson-python-7-4.jpg` — 7-4 | Calling an AI model and checking its answers | A brass inspection bench with a magnifier and a row of blank round gauges in a dim workshop
+- `media/lesson-python-8-1.jpg` — 8-1 | Capstone part 1: design the Gradebook | Architect style plans of a small workshop pinned to a leather-topped drafting table under a brass lamp
+- `media/lesson-python-8-2.jpg` — 8-2 | Capstone part 2: test, document and ship | A finished brass instrument in a fitted leather case beside a wax-sealed rolled certificate under a lamp
 
 ## cop2664 (26 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-ios-1-1.jpg` — | 1-1 | Setup: Xcode and the simulator | Photoreal brass tools and a blueprint beside an open laptop-shaped leather folder |
-- `media/lesson-ios-1-2.jpg` — | 1-2 | Variables, types and optionals | A brass-hinged wooden box, lid half open, with an empty velvet lining inside |
-- `media/lesson-ios-1-3.jpg` — | 1-3 | Control flow and functions | A brass railway switch lever at a fork of two tracks in a dim study |
-- `media/lesson-ios-1-4.jpg` — | 1-4 | Structs, classes and enums | Two identical brass keys on a leather board, one hanging separately from the other |
-- `media/lesson-ios-1-5.jpg` — | 1-5 | Protocols and generics | A drawer of brass-labelled index cards, all cut to one standard shape |
-- `media/lesson-ios-1-6.jpg` — | 1-6 | Closures and error handling | A brass safety net stretched under a miniature tightrope between two bookends |
-- `media/lesson-ios-2-1.jpg` — | 2-1 | Views and modifiers | A brass-framed blank card on an easel with a pencil and ruler beside it |
-- `media/lesson-ios-2-2.jpg` — | 2-2 | Stacks and layout | Three stacked brass trays, each holding a different small object, on a leather desk |
-- `media/lesson-ios-2-3.jpg` — | 2-3 | State and bindings | A brass dial gauge and a hand turning a small knob on a leather panel |
-- `media/lesson-ios-2-4.jpg` — | 2-4 | Lists and navigation | A stack of ledger books, one open, with a brass bookmark ribbon |
-- `media/lesson-ios-2-5.jpg` — | 2-5 | Sheets, alerts and pickers | A brass bell on a leather desk next to a small hinged wooden panel |
-- `media/lesson-ios-3-1.jpg` — | 3-1 | Model-view separation (MVVM) | A drafting table split into two clear halves, one with a floor plan and one with tools |
-- `media/lesson-ios-3-2.jpg` — | 3-2 | Data flow end to end | A brass pipe system feeding one central tank with several branches on a leather-topped table |
-- `media/lesson-ios-3-3.jpg` — | 3-3 | App lifecycle | A brass pocket watch lying open on a ledger, hands showing mid-hour |
-- `media/lesson-ios-3-4.jpg` — | 3-4 | Animation | A brass clock mechanism with gears mid-turn behind a glass face |
-- `media/lesson-ios-3-5.jpg` — | 3-5 | Orientation, iPad and accessibility | A brass magnifier over large large blank brass plates and a small raised-dot plate |
-- `media/lesson-ios-4-1.jpg` — | 4-1 | Persistence with SwiftData | A brass-bound archive cabinet with drawers partly open on a dim library floor |
-- `media/lesson-ios-4-2.jpg` — | 4-2 | Searching and predicates | A brass sieve over a wooden tray catching only larger coins on a leather table |
-- `media/lesson-ios-4-3.jpg` — | 4-3 | Calling an API with async/await | A brass telegraph key with a coiled wire running off the edge of the desk |
-- `media/lesson-ios-4-4.jpg` — | 4-4 | Secrets and privacy on a phone | A brass padlock and a small iron key on a dark leather ledger |
-- `media/lesson-ios-5-1.jpg` — | 5-1 | Inheritance, polymorphism and OO design | A brass family-tree frame on a leather desk with one trunk and three small branches |
-- `media/lesson-ios-5-2.jpg` — | 5-2 | Files, saving data and the pasteboard | A brass-cornered document box with one sheet being slid in beside a leather clipboard |
-- `media/lesson-ios-5-3.jpg` — | 5-3 | Page control, progress indicators and custom controls | A row of brass dials, a small slider track and a leather page-turn card on a dark desk |
-- `media/lesson-ios-6-1.jpg` — | 6-1 | Capstone 1: plan the iPhone app | A hand sketching three boxes with arrows on graph paper beside a fountain pen |
-- `media/lesson-ios-6-2.jpg` — | 6-2 | Capstone 2: build the core screens | A half-built brass model of a house on a drafting table with tools laid out |
-- `media/lesson-ios-6-3.jpg` — | 6-3 | Capstone 3: test on a device and write the README | A leather folder with a brass clasp and a sealed envelope on a walnut desk |
+- `media/lesson-ios-1-1.jpg` — 1-1 | Setup: Xcode and the simulator | Photoreal brass tools and a blueprint beside an open laptop-shaped leather folder
+- `media/lesson-ios-1-2.jpg` — 1-2 | Variables, types and optionals | A brass-hinged wooden box, lid half open, with an empty velvet lining inside
+- `media/lesson-ios-1-3.jpg` — 1-3 | Control flow and functions | A brass railway switch lever at a fork of two tracks in a dim study
+- `media/lesson-ios-1-4.jpg` — 1-4 | Structs, classes and enums | Two identical brass keys on a leather board, one hanging separately from the other
+- `media/lesson-ios-1-5.jpg` — 1-5 | Protocols and generics | A drawer of brass-labelled index cards, all cut to one standard shape
+- `media/lesson-ios-1-6.jpg` — 1-6 | Closures and error handling | A brass safety net stretched under a miniature tightrope between two bookends
+- `media/lesson-ios-2-1.jpg` — 2-1 | Views and modifiers | A brass-framed blank card on an easel with a pencil and ruler beside it
+- `media/lesson-ios-2-2.jpg` — 2-2 | Stacks and layout | Three stacked brass trays, each holding a different small object, on a leather desk
+- `media/lesson-ios-2-3.jpg` — 2-3 | State and bindings | A brass dial gauge and a hand turning a small knob on a leather panel
+- `media/lesson-ios-2-4.jpg` — 2-4 | Lists and navigation | A stack of ledger books, one open, with a brass bookmark ribbon
+- `media/lesson-ios-2-5.jpg` — 2-5 | Sheets, alerts and pickers | A brass bell on a leather desk next to a small hinged wooden panel
+- `media/lesson-ios-3-1.jpg` — 3-1 | Model-view separation (MVVM) | A drafting table split into two clear halves, one with a floor plan and one with tools
+- `media/lesson-ios-3-2.jpg` — 3-2 | Data flow end to end | A brass pipe system feeding one central tank with several branches on a leather-topped table
+- `media/lesson-ios-3-3.jpg` — 3-3 | App lifecycle | A brass pocket watch lying open on a ledger, hands showing mid-hour
+- `media/lesson-ios-3-4.jpg` — 3-4 | Animation | A brass clock mechanism with gears mid-turn behind a glass face
+- `media/lesson-ios-3-5.jpg` — 3-5 | Orientation, iPad and accessibility | A brass magnifier over large large blank brass plates and a small raised-dot plate
+- `media/lesson-ios-4-1.jpg` — 4-1 | Persistence with SwiftData | A brass-bound archive cabinet with drawers partly open on a dim library floor
+- `media/lesson-ios-4-2.jpg` — 4-2 | Searching and predicates | A brass sieve over a wooden tray catching only larger coins on a leather table
+- `media/lesson-ios-4-3.jpg` — 4-3 | Calling an API with async/await | A brass telegraph key with a coiled wire running off the edge of the desk
+- `media/lesson-ios-4-4.jpg` — 4-4 | Secrets and privacy on a phone | A brass padlock and a small iron key on a dark leather ledger
+- `media/lesson-ios-5-1.jpg` — 5-1 | Inheritance, polymorphism and OO design | A brass family-tree frame on a leather desk with one trunk and three small branches
+- `media/lesson-ios-5-2.jpg` — 5-2 | Files, saving data and the pasteboard | A brass-cornered document box with one sheet being slid in beside a leather clipboard
+- `media/lesson-ios-5-3.jpg` — 5-3 | Page control, progress indicators and custom controls | A row of brass dials, a small slider track and a leather page-turn card on a dark desk
+- `media/lesson-ios-6-1.jpg` — 6-1 | Capstone 1: plan the iPhone app | A hand sketching three boxes with arrows on graph paper beside a fountain pen
+- `media/lesson-ios-6-2.jpg` — 6-2 | Capstone 2: build the core screens | A half-built brass model of a house on a drafting table with tools laid out
+- `media/lesson-ios-6-3.jpg` — 6-3 | Capstone 3: test on a device and write the README | A leather folder with a brass clasp and a sealed envelope on a walnut desk
 
 ## cts1145 (38 missing)
 Shared style (paste first): "Photoreal photograph, Miami bayfront at golden hour dusk, warm orange and soft blue sky, matching a skyline backdrop, no neon, no glowing screens, no text or letters or logos in the image, shallow depth of field, 16:9."
-- `media/lesson-cts1145-1-1.jpg` — | 1-1 | What "the cloud" means | A single glass sphere holding a faint reflection of a city skyline, resting on a stone ledge above the bay |
-- `media/lesson-cts1145-1-2.jpg` — | 1-2 | Five essential characteristics | Five brass keys on a ring hanging from a hook, each key a different shape, soft sunset light |
-- `media/lesson-cts1145-1-3.jpg` — | 1-3 | IaaS, PaaS and SaaS | Three nested wooden trays on a cafe table, the top one empty, the middle one half filled with fruit, the bottom one full, bay view behind |
-- `media/lesson-cts1145-1-4.jpg` — | 1-4 | Public, private, hybrid, community | Four glass doors in a row along a waterfront building, one wide open, one half open, one closed, one with a gate beside it |
-- `media/lesson-cts1145-1-5.jpg` — | 1-5 | Virtual machines vs containers | A row of identical shipping containers stacked at a port beside one large building with separate floors, golden hour |
-- `media/lesson-cts1145-2-1.jpg` — | 2-1 | Benefits and costs of the cloud | An old brass scale with a small stack of coins on one side and a set of keys on the other, balcony railing and skyline blurred behind |
-- `media/lesson-cts1145-2-2.jpg` — | 2-2 | Migration: why, how, risks | A hand placing a small wooden ship model on a nautical chart beside a compass, harbor lights soft in the background |
-- `media/lesson-cts1145-2-3.jpg` — | 2-3 | Pricing models and billing basics | A cafe receipt spike and a small brass bell on a counter with a street of lit shop windows out of focus |
-- `media/lesson-cts1145-2-4.jpg` — | 2-4 | Writing a one-page migration proposal | A neat single sheet of paper with a pen and reading glasses on a clean desk by a window facing the skyline |
-- `media/lesson-cts1145-2-5.jpg` — | 2-5 | The 7 Rs: ways to move a system to the cloud | Seven different wooden crates on a pier, each marked only by a distinct rope knot, bay at dusk |
-- `media/lesson-cts1145-2-6.jpg` — | 2-6 | Business continuity and disaster recovery | A sandbag wall beside a waterfront shop with a lit window and an emergency kit on a bench |
-- `media/lesson-cts1145-2-7.jpg` — | 2-7 | Vendor lock-in and exit plans | A heavy brass padlock beside an open wooden door on a bayfront pier at dusk |
-- `media/lesson-cts1145-2-8.jpg` — | 2-8 | Writing a one-page migration proposal | A neat single sheet of paper with a pen and reading glasses on a clean desk by a window facing the skyline |
-- `media/lesson-cts1145-3-1.jpg` — | 3-1 | Who the big vendors are | Three distinct tall towers of different materials, glass, stone and steel, standing side by side against a dusk sky |
-- `media/lesson-cts1145-3-2.jpg` — | 3-2 | Compute, storage, networking and databases | Four wooden crates of different shapes labeled only by their shapes on a waterfront dock at golden hour, no text |
-- `media/lesson-cts1145-3-3.jpg` — | 3-3 | Regions and availability zones | A map-like aerial of coastal city districts with a few separate buildings lit up, tilt shift look, dusk |
-- `media/lesson-cts1145-3-4.jpg` — | 3-4 | Choosing a vendor | A person at a table comparing three sample swatches of different fabrics with a lamp and window skyline view |
-- `media/lesson-cts1145-3-5.jpg` — | 3-5 | Support plans and billing tools | A pair of headphones resting on a service counter bell beside a small potted plant, evening light |
-- `media/lesson-cts1145-3-6.jpg` — | 3-6 | SLAs: what an uptime promise really means | A framed certificate-style document on a desk beside an analog stopwatch and brass pen |
-- `media/lesson-cts1145-3-7.jpg` — | 3-7 | AI services in the cloud | A brass compass resting on a stack of blueprints beside a window over the bay at dusk |
-- `media/lesson-cts1145-4-1.jpg` — | 4-1 | The shared responsibility model | A house with two front doors, one locked and one slightly ajar, joined by a garden path at dusk |
-- `media/lesson-cts1145-4-2.jpg` — | 4-2 | Identity and least privilege | A ring of different small brass keys on a hook, only one key lit by the light, soft bokeh behind |
-- `media/lesson-cts1145-4-3.jpg` — | 4-3 | Secrets and keys: never in code | A small combination padlock and a handwritten blank paper tag on a stone wall, dusk light |
-- `media/lesson-cts1145-4-4.jpg` — | 4-4 | Compliance and data protection basics | A sealed envelope with a plain wax seal on a dark desk, a magnifying glass resting beside it |
-- `media/lesson-cts1145-5-1.jpg` — | 5-1 | Data center parts and design | The inside of a modern equipment hall with tall metal racks in rows and soft ceiling lights, no screens showing text, clean and photoreal |
-- `media/lesson-cts1145-5-2.jpg` — | 5-2 | Virtual networking and storage | A tidy bundle of thin cables fanning out of a wall panel into three separate colored conduit tubes, shallow depth of field |
-- `media/lesson-cts1145-5-3.jpg` — | 5-3 | Monitoring, scripting, ITIL and troubleshooting | A mechanic's hands pointing a small flashlight into an open panel, a notepad and pen nearby, warm evening garage light |
-- `media/lesson-cts1145-5-4.jpg` — | 5-4 | DNS and load balancers | A friendly host at the entrance of a busy waterfront restaurant directing guests to different tables |
-- `media/lesson-cts1145-5-5.jpg` — | 5-5 | High availability and auto-scaling | Identical wooden boats being added one by one along a long pier as evening crowds arrive |
-- `media/lesson-cts1145-5-6.jpg` — | 5-6 | Serverless | A food truck window lit only when a customer arrives, a quiet empty street behind it at dusk |
-- `media/lesson-cts1145-5-7.jpg` — | 5-7 | Monitoring, scripting, ITIL and troubleshooting | A mechanic's hands pointing a small flashlight into an open panel |
-- `media/lesson-cts1145-5-8.jpg` — | 5-8 | DevOps, CI/CD and infrastructure as code | A tidy assembly line of identical brass keys passing under a lamp, one inspector's hand at the end |
-- `media/lesson-cts1145-6-1.jpg` — | 6-1 | Incident logging and documentation | An open leather notebook with a pen lying across a blank ruled page on a desk, soft lamp and window light |
-- `media/lesson-cts1145-6-2.jpg` — | 6-2 | Licensing, IP and codes of conduct | A stack of printed pages with a paper clip and a pen on a clean wooden desk, shallow depth of field |
-- `media/lesson-cts1145-6-3.jpg` — | 6-3 | Explaining cloud to non-technical people | Two people at a waterfront cafe table, one sketching a simple diagram on a napkin, the other nodding |
-- `media/lesson-cts1145-7-1.jpg` — | 7-1 | Plan the deploy | A drafting table with an unrolled blank blueprint and a compass, city lights through the window behind |
-- `media/lesson-cts1145-7-2.jpg` — | 7-2 | Deploy one real app with secrets stored safely | A small boat leaving a dock into calm bay water at golden hour, a single lantern on the bow |
-- `media/lesson-cts1145-7-3.jpg` — | 7-3 | CLF-C02 practice by domain | A framed blank certificate on a wall beside a plant, soft evening window light |
+- `media/lesson-cts1145-1-1.jpg` — 1-1 | What "the cloud" means | A single glass sphere holding a faint reflection of a city skyline, resting on a stone ledge above the bay
+- `media/lesson-cts1145-1-2.jpg` — 1-2 | Five essential characteristics | Five brass keys on a ring hanging from a hook, each key a different shape, soft sunset light
+- `media/lesson-cts1145-1-3.jpg` — 1-3 | IaaS, PaaS and SaaS | Three nested wooden trays on a cafe table, the top one empty, the middle one half filled with fruit, the bottom one full, bay view behind
+- `media/lesson-cts1145-1-4.jpg` — 1-4 | Public, private, hybrid, community | Four glass doors in a row along a waterfront building, one wide open, one half open, one closed, one with a gate beside it
+- `media/lesson-cts1145-1-5.jpg` — 1-5 | Virtual machines vs containers | A row of identical shipping containers stacked at a port beside one large building with separate floors, golden hour
+- `media/lesson-cts1145-2-1.jpg` — 2-1 | Benefits and costs of the cloud | An old brass scale with a small stack of coins on one side and a set of keys on the other, balcony railing and skyline blurred behind
+- `media/lesson-cts1145-2-2.jpg` — 2-2 | Migration: why, how, risks | A hand placing a small wooden ship model on a nautical chart beside a compass, harbor lights soft in the background
+- `media/lesson-cts1145-2-3.jpg` — 2-3 | Pricing models and billing basics | A cafe receipt spike and a small brass bell on a counter with a street of lit shop windows out of focus
+- `media/lesson-cts1145-2-4.jpg` — 2-4 | Writing a one-page migration proposal | A neat single sheet of paper with a pen and reading glasses on a clean desk by a window facing the skyline
+- `media/lesson-cts1145-2-5.jpg` — 2-5 | The 7 Rs: ways to move a system to the cloud | Seven different wooden crates on a pier, each marked only by a distinct rope knot, bay at dusk
+- `media/lesson-cts1145-2-6.jpg` — 2-6 | Business continuity and disaster recovery | A sandbag wall beside a waterfront shop with a lit window and an emergency kit on a bench
+- `media/lesson-cts1145-2-7.jpg` — 2-7 | Vendor lock-in and exit plans | A heavy brass padlock beside an open wooden door on a bayfront pier at dusk
+- `media/lesson-cts1145-2-8.jpg` — 2-8 | Writing a one-page migration proposal | A neat single sheet of paper with a pen and reading glasses on a clean desk by a window facing the skyline
+- `media/lesson-cts1145-3-1.jpg` — 3-1 | Who the big vendors are | Three distinct tall towers of different materials, glass, stone and steel, standing side by side against a dusk sky
+- `media/lesson-cts1145-3-2.jpg` — 3-2 | Compute, storage, networking and databases | Four wooden crates of different shapes labeled only by their shapes on a waterfront dock at golden hour, no text
+- `media/lesson-cts1145-3-3.jpg` — 3-3 | Regions and availability zones | A map-like aerial of coastal city districts with a few separate buildings lit up, tilt shift look, dusk
+- `media/lesson-cts1145-3-4.jpg` — 3-4 | Choosing a vendor | A person at a table comparing three sample swatches of different fabrics with a lamp and window skyline view
+- `media/lesson-cts1145-3-5.jpg` — 3-5 | Support plans and billing tools | A pair of headphones resting on a service counter bell beside a small potted plant, evening light
+- `media/lesson-cts1145-3-6.jpg` — 3-6 | SLAs: what an uptime promise really means | A framed certificate-style document on a desk beside an analog stopwatch and brass pen
+- `media/lesson-cts1145-3-7.jpg` — 3-7 | AI services in the cloud | A brass compass resting on a stack of blueprints beside a window over the bay at dusk
+- `media/lesson-cts1145-4-1.jpg` — 4-1 | The shared responsibility model | A house with two front doors, one locked and one slightly ajar, joined by a garden path at dusk
+- `media/lesson-cts1145-4-2.jpg` — 4-2 | Identity and least privilege | A ring of different small brass keys on a hook, only one key lit by the light, soft bokeh behind
+- `media/lesson-cts1145-4-3.jpg` — 4-3 | Secrets and keys: never in code | A small combination padlock and a handwritten blank paper tag on a stone wall, dusk light
+- `media/lesson-cts1145-4-4.jpg` — 4-4 | Compliance and data protection basics | A sealed envelope with a plain wax seal on a dark desk, a magnifying glass resting beside it
+- `media/lesson-cts1145-5-1.jpg` — 5-1 | Data center parts and design | The inside of a modern equipment hall with tall metal racks in rows and soft ceiling lights, no screens showing text, clean and photoreal
+- `media/lesson-cts1145-5-2.jpg` — 5-2 | Virtual networking and storage | A tidy bundle of thin cables fanning out of a wall panel into three separate colored conduit tubes, shallow depth of field
+- `media/lesson-cts1145-5-3.jpg` — 5-3 | Monitoring, scripting, ITIL and troubleshooting | A mechanic's hands pointing a small flashlight into an open panel, a notepad and pen nearby, warm evening garage light
+- `media/lesson-cts1145-5-4.jpg` — 5-4 | DNS and load balancers | A friendly host at the entrance of a busy waterfront restaurant directing guests to different tables
+- `media/lesson-cts1145-5-5.jpg` — 5-5 | High availability and auto-scaling | Identical wooden boats being added one by one along a long pier as evening crowds arrive
+- `media/lesson-cts1145-5-6.jpg` — 5-6 | Serverless | A food truck window lit only when a customer arrives, a quiet empty street behind it at dusk
+- `media/lesson-cts1145-5-7.jpg` — 5-7 | Monitoring, scripting, ITIL and troubleshooting | A mechanic's hands pointing a small flashlight into an open panel
+- `media/lesson-cts1145-5-8.jpg` — 5-8 | DevOps, CI/CD and infrastructure as code | A tidy assembly line of identical brass keys passing under a lamp, one inspector's hand at the end
+- `media/lesson-cts1145-6-1.jpg` — 6-1 | Incident logging and documentation | An open leather notebook with a pen lying across a blank ruled page on a desk, soft lamp and window light
+- `media/lesson-cts1145-6-2.jpg` — 6-2 | Licensing, IP and codes of conduct | A stack of printed pages with a paper clip and a pen on a clean wooden desk, shallow depth of field
+- `media/lesson-cts1145-6-3.jpg` — 6-3 | Explaining cloud to non-technical people | Two people at a waterfront cafe table, one sketching a simple diagram on a napkin, the other nodding
+- `media/lesson-cts1145-7-1.jpg` — 7-1 | Plan the deploy | A drafting table with an unrolled blank blueprint and a compass, city lights through the window behind
+- `media/lesson-cts1145-7-2.jpg` — 7-2 | Deploy one real app with secrets stored safely | A small boat leaving a dock into calm bay water at golden hour, a single lantern on the bow
+- `media/lesson-cts1145-7-3.jpg` — 7-3 | CLF-C02 practice by domain | A framed blank certificate on a wall beside a plant, soft evening window light
 
 ## cts1800 (36 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-cts1800-1-1.jpg` — | 1-1 | How the web works: browser, server, URL | A brass pneumatic tube system with a sealed canister arriving at a wooden desk |
-- `media/lesson-cts1800-1-2.jpg` — | 1-2 | History and who builds the web | A glass case of old brass instruments and early typewriters in a quiet museum room |
-- `media/lesson-cts1800-1-3.jpg` — | 1-3 | Design basics: audience, usability, accessibility | A drafting table with a hand sketching a layout on graph paper beside a brass ruler |
-- `media/lesson-cts1800-1-4.jpg` — | 1-4 | Ethics, law and security basics | A brass padlock on a leather ledger beside a wax seal and a quill |
-- `media/lesson-cts1800-2-1.jpg` — | 2-1 | Page structure | A wooden architect's scale model of a house frame with beams and no walls, on a leather desk |
-- `media/lesson-cts1800-2-2.jpg` — | 2-2 | Text, lists and images | A letterpress tray of brass type beside a printed menu card and a small plate of pastries |
-- `media/lesson-cts1800-2-3.jpg` — | 2-3 | Links and navigation | A brass compass on an antique map with a thread tracing a route between two pins |
-- `media/lesson-cts1800-2-4.jpg` — | 2-4 | Files, folders and paths | An antique wooden filing cabinet with labeled brass drawer pulls, one drawer open |
-- `media/lesson-cts1800-2-5.jpg` — | 2-5 | Tables, and why layout is not their job | A hand-ruled ledger with neat columns and rows under a brass lamp |
-- `media/lesson-cts1800-3-1.jpg` — | 3-1 | Selectors and rules | A set of brass paint stamps in labeled leather rolls, one pressed on paper in forest green |
-- `media/lesson-cts1800-3-2.jpg` — | 3-2 | Inline, embedded and external CSS | Three labeled wooden drawers holding fabric swatches, one pulled halfway out |
-- `media/lesson-cts1800-3-3.jpg` — | 3-3 | The box model | A leather picture frame with a mat, glass and wooden border shown in cross-section, on a desk |
-- `media/lesson-cts1800-3-4.jpg` — | 3-4 | Layout with flexbox and grid | Wooden blocks arranged neatly in a row and a grid on a walnut table |
-- `media/lesson-cts1800-3-5.jpg` — | 3-5 | Responsive design for phones | A small wooden dollhouse chair next to a full-size chair of the same design |
-- `media/lesson-cts1800-3-6.jpg` — | 3-6 | Templates and reuse | A brass stencil plate laid over a sheet of paper, repeating a pattern |
-- `media/lesson-cts1800-4-1.jpg` — | 4-1 | Variables and functions | A brass mechanical calculator with a small notebook of formulas |
-- `media/lesson-cts1800-4-2.jpg` — | 4-2 | The DOM | A branching wooden tree model with brass labels on each branch |
-- `media/lesson-cts1800-4-3.jpg` — | 4-3 | Events and dynamic elements | A brass doorbell button mounted on a walnut door frame, warm hall light |
-- `media/lesson-cts1800-4-4.jpg` — | 4-4 | Forms and validation | A hand-lettered guest book beside a brass pen and a stack of envelopes |
-- `media/lesson-cts1800-4-5.jpg` — | 4-5 | Calling an API with fetch | A brass telephone switchboard with cables connecting two sockets |
-- `media/lesson-cts1800-5-1.jpg` — | 5-1 | Uploading, secure transfer and hosting | A wooden shipping crate with brass fittings on a loading dock at dusk |
-- `media/lesson-cts1800-5-2.jpg` — | 5-2 | Testing and broken-link checks | A brass magnifying glass above a checklist with check marks, on a leather desk |
-- `media/lesson-cts1800-5-3.jpg` — | 5-3 | Analytics and statistics | A brass desk barometer-style gauge on a walnut desk beside a notebook of tallies |
-- `media/lesson-cts1800-6-1.jpg` — | 6-1 | Managing client expectations | Two coffee cups and a signed paper contract on a walnut table, warm lamp light |
-- `media/lesson-cts1800-6-2.jpg` — | 6-2 | Licensing, IP and accessibility law basics | A brass scale of justice on a library table next to a stack of bound books |
-- `media/lesson-cts1800-7-1.jpg` — | 7-1 | React: components, props and state | Stacks of identical wooden building blocks each stamped differently, a tidy workbench |
-- `media/lesson-cts1800-7-2.jpg` — | 7-2 | Talking to a server | A brass pneumatic tube junction with two labeled tubes and arriving canisters |
-- `media/lesson-cts1800-7-3.jpg` — | 7-3 | Next.js overview | A wooden blueprint cabinet with rolled plans and a brass key |
-- `media/lesson-cts1800-8-1.jpg` — | 8-1 | Plan the rebuild of one client site | An architect's desk with floor plan sheets, a ruler and a pencil, warm lamp light |
-- `media/lesson-cts1800-8-2.jpg` — | 8-2 | Build and deploy it in Next.js | A finished wooden model house on a plinth beside a brass key and a ribbon |
-- `media/lesson-cts1800-9-1.jpg`
-- `media/lesson-cts1800-9-2.jpg`
-- `media/lesson-cts1800-9-3.jpg`
-- `media/lesson-cts1800-9-4.jpg`
-- `media/lesson-cts1800-9-5.jpg`
-- `media/lesson-cts1800-9-6.jpg`
+- `media/lesson-cts1800-1-1.jpg` — 1-1 | How the web works: browser, server, URL | A brass pneumatic tube system with a sealed canister arriving at a wooden desk
+- `media/lesson-cts1800-1-2.jpg` — 1-2 | History and who builds the web | A glass case of old brass instruments and early typewriters in a quiet museum room
+- `media/lesson-cts1800-1-3.jpg` — 1-3 | Design basics: audience, usability, accessibility | A drafting table with a hand sketching a layout on graph paper beside a brass ruler
+- `media/lesson-cts1800-1-4.jpg` — 1-4 | Ethics, law and security basics | A brass padlock on a leather ledger beside a wax seal and a quill
+- `media/lesson-cts1800-2-1.jpg` — 2-1 | Page structure | A wooden architect's scale model of a house frame with beams and no walls, on a leather desk
+- `media/lesson-cts1800-2-2.jpg` — 2-2 | Text, lists and images | A letterpress tray of brass type beside a printed menu card and a small plate of pastries
+- `media/lesson-cts1800-2-3.jpg` — 2-3 | Links and navigation | A brass compass on an antique map with a thread tracing a route between two pins
+- `media/lesson-cts1800-2-4.jpg` — 2-4 | Files, folders and paths | An antique wooden filing cabinet with labeled brass drawer pulls, one drawer open
+- `media/lesson-cts1800-2-5.jpg` — 2-5 | Tables, and why layout is not their job | A hand-ruled ledger with neat columns and rows under a brass lamp
+- `media/lesson-cts1800-3-1.jpg` — 3-1 | Selectors and rules | A set of brass paint stamps in labeled leather rolls, one pressed on paper in forest green
+- `media/lesson-cts1800-3-2.jpg` — 3-2 | Inline, embedded and external CSS | Three labeled wooden drawers holding fabric swatches, one pulled halfway out
+- `media/lesson-cts1800-3-3.jpg` — 3-3 | The box model | A leather picture frame with a mat, glass and wooden border shown in cross-section, on a desk
+- `media/lesson-cts1800-3-4.jpg` — 3-4 | Layout with flexbox and grid | Wooden blocks arranged neatly in a row and a grid on a walnut table
+- `media/lesson-cts1800-3-5.jpg` — 3-5 | Responsive design for phones | A small wooden dollhouse chair next to a full-size chair of the same design
+- `media/lesson-cts1800-3-6.jpg` — 3-6 | Templates and reuse | A brass stencil plate laid over a sheet of paper, repeating a pattern
+- `media/lesson-cts1800-4-1.jpg` — 4-1 | Variables and functions | A brass mechanical calculator with a small notebook of formulas
+- `media/lesson-cts1800-4-2.jpg` — 4-2 | The DOM | A branching wooden tree model with brass labels on each branch
+- `media/lesson-cts1800-4-3.jpg` — 4-3 | Events and dynamic elements | A brass doorbell button mounted on a walnut door frame, warm hall light
+- `media/lesson-cts1800-4-4.jpg` — 4-4 | Forms and validation | A hand-lettered guest book beside a brass pen and a stack of envelopes
+- `media/lesson-cts1800-4-5.jpg` — 4-5 | Calling an API with fetch | A brass telephone switchboard with cables connecting two sockets
+- `media/lesson-cts1800-5-1.jpg` — 5-1 | Uploading, secure transfer and hosting | A wooden shipping crate with brass fittings on a loading dock at dusk
+- `media/lesson-cts1800-5-2.jpg` — 5-2 | Testing and broken-link checks | A brass magnifying glass above a checklist with check marks, on a leather desk
+- `media/lesson-cts1800-5-3.jpg` — 5-3 | Analytics and statistics | A brass desk barometer-style gauge on a walnut desk beside a notebook of tallies
+- `media/lesson-cts1800-6-1.jpg` — 6-1 | Managing client expectations | Two coffee cups and a signed paper contract on a walnut table, warm lamp light
+- `media/lesson-cts1800-6-2.jpg` — 6-2 | Licensing, IP and accessibility law basics | A brass scale of justice on a library table next to a stack of bound books
+- `media/lesson-cts1800-7-1.jpg` — 7-1 | React: components, props and state | Stacks of identical wooden building blocks each stamped differently, a tidy workbench
+- `media/lesson-cts1800-7-2.jpg` — 7-2 | Talking to a server | A brass pneumatic tube junction with two labeled tubes and arriving canisters
+- `media/lesson-cts1800-7-3.jpg` — 7-3 | Next.js overview | A wooden blueprint cabinet with rolled plans and a brass key
+- `media/lesson-cts1800-8-1.jpg` — 8-1 | Plan the rebuild of one client site | An architect's desk with floor plan sheets, a ruler and a pencil, warm lamp light
+- `media/lesson-cts1800-8-2.jpg` — 8-2 | Build and deploy it in Next.js | A finished wooden model house on a plinth beside a brass key and a ribbon
+- `media/lesson-cts1800-9-1.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Your setup: editor, live preview and DevTools", made of brass instruments, paper and leather objects.
+- `media/lesson-cts1800-9-2.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Git and GitHub for a site", made of brass instruments, paper and leather objects.
+- `media/lesson-cts1800-9-3.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Type, color and a little motion", made of brass instruments, paper and leather objects.
+- `media/lesson-cts1800-9-4.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Media, semantic HTML and search basics", made of brass instruments, paper and leather objects.
+- `media/lesson-cts1800-9-5.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Speed and Lighthouse", made of brass instruments, paper and leather objects.
+- `media/lesson-cts1800-9-6.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Saving small data in the browser", made of brass instruments, paper and leather objects.
 
 ## enc1101 (32 missing)
-- `media/lesson-english-1-1.jpg`
-- `media/lesson-english-1-2.jpg`
-- `media/lesson-english-1-3.jpg`
-- `media/lesson-english-2-1.jpg`
-- `media/lesson-english-2-2.jpg`
-- `media/lesson-english-2-3.jpg`
-- `media/lesson-english-2-4.jpg`
-- `media/lesson-english-2-5.jpg`
-- `media/lesson-english-3-1.jpg`
-- `media/lesson-english-3-2.jpg`
-- `media/lesson-english-3-3.jpg`
-- `media/lesson-english-3-4.jpg`
-- `media/lesson-english-4-1.jpg`
-- `media/lesson-english-4-2.jpg`
-- `media/lesson-english-4-3.jpg`
-- `media/lesson-english-4-4.jpg`
-- `media/lesson-english-5-1.jpg`
-- `media/lesson-english-5-2.jpg`
-- `media/lesson-english-5-3.jpg`
-- `media/lesson-english-5-4.jpg`
-- `media/lesson-english-5-5.jpg`
-- `media/lesson-english-6-1.jpg`
-- `media/lesson-english-6-2.jpg`
-- `media/lesson-english-6-3.jpg`
-- `media/lesson-english-6-4.jpg`
-- `media/lesson-english-6-5.jpg`
-- `media/lesson-english-6-6.jpg`
-- `media/lesson-english-7-1.jpg`
-- `media/lesson-english-7-2.jpg`
-- `media/lesson-english-7-3.jpg`
-- `media/lesson-english-8-1.jpg`
-- `media/lesson-english-8-2.jpg`
+- `media/lesson-english-1-1.jpg` — Prompt: Photorealistic photograph, a brass-and-leather antique speaking trumpet and a parchment scroll on a dark walnut desk in a night library. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-1-2.jpg` — Prompt: Photorealistic photograph, a brass magnifying glass resting on an open book with pencil annotations in a dim library. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-1-3.jpg` — Prompt: Photorealistic photograph, two chairs facing each other across a small leather-topped table with a brass lamp, a laptop on one side and a notebook on the other. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-2-1.jpg` — Prompt: Photorealistic photograph, a leather notebook with a hand-drawn outline, a brass pencil and a fountain pen on a walnut desk lit by a green banker lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-2-2.jpg` — Prompt: Photorealistic photograph, a brass balance scale with a leather-bound book on one pan and a gold pocket watch on the other, on a dark walnut desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-2-3.jpg` — Prompt: Photorealistic photograph, an open brass-hinged door in a library wall with warm lamp light spilling through, leather armchair beside it. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-2-4.jpg` — Prompt: Photorealistic photograph, three leather-bound books fanned out showing different page layouts with brass bookmarks. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-2-5.jpg` — Prompt: Photorealistic photograph, a leather notebook with a numbered list of questions beside a brass microphone and a stack of index cards on a dark walnut desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-3-1.jpg` — Prompt: Photorealistic photograph, a stack of old newspapers and a leather folder with a brass magnifier beside a green lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-3-2.jpg` — Prompt: Photorealistic photograph, index cards with handwritten quotes fanned across a leather desk pad beside a brass pen stand. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-3-3.jpg` — Prompt: Photorealistic photograph, a long scroll being folded into a small leather folio on a walnut desk beside a brass paperweight. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-3-4.jpg` — Prompt: Photorealistic photograph, a neatly stacked set of citation cards and a leather-bound style manual with a brass ruler on a walnut desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-4-1.jpg` — Prompt: Photorealistic photograph, a precision brass scalpel and a magnifier beside a printed paragraph with ink corrections on a dark desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-4-2.jpg` — Prompt: Photorealistic photograph, two gold rulers laid parallel on a leather desk pad next to a brass pen. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-4-3.jpg` — Prompt: Photorealistic photograph, brass type slugs of commas, periods and semicolons arranged on a dark walnut tray under lamp light. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-4-4.jpg` — Prompt: Photorealistic photograph, a draft page with red ink edits, a brass loupe and a mug on a leather desk at night. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-5-1.jpg` — Prompt: Photorealistic photograph, a brass-bound pocket dictionary and a glossary index card box on a dark walnut desk beside a green lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-5-2.jpg` — Prompt: Photorealistic photograph, a brass lever being pulled by a hand in a leather glove, with a clear line of light running from it across a dark desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-5-3.jpg` — Prompt: Photorealistic photograph, a long brass chain being cut into short links on a leather work mat with small pliers under a warm lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-5-4.jpg` — Prompt: Photorealistic photograph, a leather-bound ledger open to a ruled table with brass dividers and a fountain pen resting on it. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-5-5.jpg` — Prompt: Photorealistic photograph, a stack of neatly squared pages with brass paper clips and a lamp throwing a clean circle of light on a leather desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-1.jpg` — Prompt: Photorealistic photograph, a leather portfolio open on a walnut desk showing a one-page document with a brass paperweight on the corner. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-2.jpg` — Prompt: Photorealistic photograph, a single clean page on a leather desk pad with a brass pen and a small stack of index cards labeled In and Out. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-3.jpg` — Prompt: Photorealistic photograph, a brass desk telephone beside a small stack of printed one-page updates and a pen on a dark leather desk. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-4.jpg` — Prompt: Photorealistic photograph, a leather-bound manual and a brass key lying on a clean desk with a small label reading Handoff. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-5.jpg` — Prompt: Photorealistic photograph, a cracked brass gear on a velvet cloth beside a notebook with a timeline sketched in ink under a lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-6-6.jpg` — Prompt: Photorealistic photograph, a leather-bound journal and a brass loupe over a printed page with red check marks, beside a closed laptop. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-7-1.jpg` — Prompt: Photorealistic photograph, a pencil, a gold-rimmed magnifier and a printed page being read aloud under a lamp, brass bell beside it. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-7-2.jpg` — Prompt: Photorealistic photograph, a tall leather-bound manual with brass tabs and a table of contents page open on a library table. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-7-3.jpg` — Prompt: Photorealistic photograph, a drafting table with a brass compass, a ruler and a hand-drawn system diagram on cream paper under a lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-8-1.jpg` — Prompt: Photorealistic photograph, a leather portfolio, a brass pen and a rough sketch of an art gallery website on cream paper under a warm lamp. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
+- `media/lesson-english-8-2.jpg` — Prompt: Photorealistic photograph, a finished one-page document on a leather desk with a brass pen, a cup of tea and a small clock showing late evening. Night library mood, dark walnut and aged leather with brass details, warm lamp glow, shallow depth of field, no text, no neon, 3:2.
 
 ## geb1432 (34 missing)
-- `media/lesson-business-1-1.jpg`
-- `media/lesson-business-1-2.jpg`
-- `media/lesson-business-1-3.jpg`
-- `media/lesson-business-1-4.jpg`
-- `media/lesson-business-2-1.jpg`
-- `media/lesson-business-2-2.jpg`
-- `media/lesson-business-2-3.jpg`
-- `media/lesson-business-3-1.jpg`
-- `media/lesson-business-3-2.jpg`
-- `media/lesson-business-3-3.jpg`
-- `media/lesson-business-3-4.jpg`
-- `media/lesson-business-4-1.jpg`
-- `media/lesson-business-4-2.jpg`
-- `media/lesson-business-4-3.jpg`
-- `media/lesson-business-4-4.jpg`
-- `media/lesson-business-4-5.jpg`
-- `media/lesson-business-5-1.jpg`
-- `media/lesson-business-5-2.jpg`
-- `media/lesson-business-5-3.jpg`
-- `media/lesson-business-5-4.jpg`
-- `media/lesson-business-6-1.jpg`
-- `media/lesson-business-6-2.jpg`
-- `media/lesson-business-6-3.jpg`
-- `media/lesson-business-6-4.jpg`
-- `media/lesson-business-7-1.jpg`
-- `media/lesson-business-7-2.jpg`
-- `media/lesson-business-7-3.jpg`
-- `media/lesson-business-7-4.jpg`
-- `media/lesson-business-7-5.jpg`
-- `media/lesson-business-8-1.jpg`
-- `media/lesson-business-8-2.jpg`
-- `media/lesson-business-8-3.jpg`
-- `media/lesson-business-8-4.jpg`
-- `media/lesson-business-8-5.jpg`
+- `media/lesson-business-1-1.jpg` — Prompt: Photoreal study desk at night: leather-bound book open to a hand-drawn timeline, a brass gear, and a tablet glowing softly with a factory floor. Warm lamp light, dark walnut, aged brass. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-1-2.jpg` — Prompt: Photoreal moonlit library desk: open leather notebook with a hand-drawn tree of five branches, a brass compass, a small wooden robot figurine. Warm lamp, dark leather and gold. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-1-3.jpg` — Prompt: Photoreal dark leather desk: seven brass tokens in a line on a green leather pad, each with a different plain engraved symbol (no letters), a brass magnifying glass, warm lamp light. No neon. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-1-4.jpg` — Prompt: Photoreal desk: a small articulated wooden artist hand holding a brass key above an open leather ledger, a stack of paper tickets beside it. Night library, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-2-1.jpg` — Prompt: Photoreal leather desk: brass four-compartment organizer with a fountain pen, a compass, a stopwatch and a small gavel, warm lamp light, bookshelves behind. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-2-2.jpg` — Prompt: Photoreal desk: a brass chess knight on a folded old paper map, a tiny brass scale beside it, leather blotter, warm lamp, dark library. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-2-3.jpg` — Prompt: Photoreal desk: brass balance scale with a stack of printed reports on one pan and a small tablet on the other, level. Leather blotter, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-3-1.jpg` — Prompt: Photoreal desk: a brass three-pan balance with a small globe, a tiny carved figure and a gold coin, moonlit window, warm lamp, leather and walnut. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-3-2.jpg` — Prompt: Photoreal desk: brass magnifying glass over a row of identical small wooden figures, one a slightly different color. Leather desk, warm lamp, night library. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-3-3.jpg` — Prompt: Photoreal desk: brass padlock, a rubber stamp, a stack of papers tied with ribbon, and a tiny brass model of a server building. Warm lamp, dark leather. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-3-4.jpg` — Prompt: Photoreal desk: open ring binder with four brass index tabs, brass compass and magnifying glass, leather blotter, moonlit window, warm lamp. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-4-1.jpg` — Prompt: Photoreal desk: brass six-compartment file box with small folder tabs (no text), a wooden carved handshake, a name placard blank, leather blotter, warm lamp. No neon. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-4-2.jpg` — Prompt: Photoreal desk: brass scale with a folded blank paper on one pan and a small padlock on the other, wooden figures behind. Leather and walnut, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-4-3.jpg` — Prompt: Photoreal desk: leather folio, a blank page sliding out, brass magnifying glass and stamp, warm lamp, moonlit window. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-4-4.jpg` — Prompt: Photoreal desk: a small brass shop-front model, brass megaphone, four plain brass tokens in a row, leather blotter, warm lamp. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-4-5.jpg` — Prompt: Photoreal desk: brass ear trumpet beside a stack of paper cards and a small brass radio tower model, leather blotter, warm lamp. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-5-1.jpg` — Prompt: Photoreal desk: brass miniature conveyor with tiny wooden crates, a brass caliper, ledgers, warm lamp, leather and walnut. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-5-2.jpg` — Prompt: Photoreal desk: a brass-painted hard hat, safety glasses, a small articulated robot-arm model, ledger, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-5-3.jpg` — Prompt: Photoreal desk: brass abacus, open leather ledger with blank columns, gold fountain pen, warm lamp, moonlit window. No neon, no readable numbers. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-5-4.jpg` — Prompt: Photoreal desk: small brass vault-door model, brass scales, stack of gold coins, leather ledger, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-6-1.jpg` — Prompt: Photoreal desk: open leather notebook with a fountain pen, four brass tabs in a row, small vintage typewriter, warm lamp, moonlit window. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-6-2.jpg` — Prompt: Photoreal desk: brass magnifying glass on a printed page with red pencil ticks (no readable words), fountain pen, leather blotter, warm lamp. No neon. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-6-3.jpg` — Prompt: Photoreal desk: a vintage brass adding machine and a small typewriter side by side, loose wooden letter tiles, warm lamp, night library. No neon, no readable words. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-6-4.jpg` — Prompt: Photoreal desk: a tiny brass staircase with steep steps next to a large slow brass gear, leather blotter, warm lamp, night library. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-7-1.jpg` — Prompt: Photoreal desk: three-tier brass tray holding a stack of letters on top, a gear in the middle and a small gavel at the bottom. Leather and walnut, warm lamp. No neon. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-7-2.jpg` — Prompt: Photoreal library: a card-catalog cabinet with one drawer pulled out showing index cards, a brass magnifying glass on a leather desk, warm lamp. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-7-3.jpg` — Prompt: Photoreal desk: brass dial gauge with colored zones (no numbers), signed paper and fountain pen, leather blotter, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-7-4.jpg` — Prompt: Photoreal desk: brass adding machine with a paper tape, small stack of gold coins, fountain pen, leather ledger, warm lamp. No neon, no readable numbers. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-7-5.jpg` — Prompt: Photoreal desk: a small brass lever next to a big brass wheel, a row of eight plain brass tokens, leather blotter, warm lamp. No neon, no numbers readable. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-8-1.jpg` — Prompt: Photoreal desk: open leather folio with a simple four-box grid drawn in ink (no words), a fountain pen, brass paperweight, warm lamp. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-8-2.jpg` — Prompt: Photoreal desk: a miniature white gallery room with tiny framed paintings (abstract, no recognizable artworks) and a small spotlight, leather blotter, night library. No neon, no readable text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-8-3.jpg` — Prompt: Photoreal desk: fanned oak floorboard sample strips in several tones, leather ledger, brass ruler, small tablet with a blank screen. Warm lamp, walnut. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-8-4.jpg` — Prompt: Photoreal desk: small camera on a mini tripod, vintage brass microphone, a paper form with a signature line (no readable text), warm lamp. No neon. Photographic, 8k, shallow depth of field, 16:9.
+- `media/lesson-business-8-5.jpg` — Prompt: Photoreal desk: a closed leather folio with a brass wax seal, fountain pen, small wooden carved handshake, moonlit window, warm lamp. No neon, no text. Photographic, 8k, shallow depth of field, 16:9.
 
 ## mac1105 (29 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text, numbers or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-mac1105-1-1.jpg` — | 1-1 | a worn leather toolbox open on a desk, brass wrench and ruler inside |
-- `media/lesson-mac1105-1-2.jpg` — | 1-2 | a brass pocket compass beside two small brass pins on a map, equal distance each side |
-- `media/lesson-mac1105-1-3.jpg` — | 1-3 | a wooden corridor-shaped slot between two brass bookends, a marble resting inside |
-- `media/lesson-mac1105-2-1.jpg` — | 2-1 | a curled brass spiral spring standing on end beside an antique mirror |
-- `media/lesson-mac1105-2-2.jpg` — | 2-2 | two interlocking brass gears with a leather strap, one gear a mirror image |
-- `media/lesson-mac1105-3-1.jpg` — | 3-1 | a brass vending-style slot machine mechanism on a desk, a single coin entering one slot |
-- `media/lesson-mac1105-3-2.jpg` — | 3-2 | a wooden stage-light frame with a narrow brass window and a ray of lamp light through it |
-- `media/lesson-mac1105-3-3.jpg` — | 3-3 | two brass funnels connected end to end, a marble rolling through both |
-- `media/lesson-mac1105-3-4.jpg` — | 3-4 | an antique key and its matching lock side by side on leather, brass chain between |
-- `media/lesson-mac1105-3-5.jpg` — | 3-5 | a brass sliding ruler mechanism on a walnut rail, a small arch-shaped template at three positions |
-- `media/lesson-mac1105-3-6.jpg` — | 3-6 | a hinged wooden folding screen with two panels, one smooth and one angled |
-- `media/lesson-mac1105-4-1.jpg` — | 4-1 | a brass toolkit with three different-sized brass keys fanned out on a leather mat |
-- `media/lesson-mac1105-4-2.jpg` — | 4-2 | a brass balance with one empty pan and one weighted pan, a plumb line hanging |
-- `media/lesson-mac1105-4-3.jpg` — | 4-3 | an arched stone bridge model made of small wooden blocks on a desk |
-- `media/lesson-mac1105-4-4.jpg` — | 4-4 | a brass cannon-shaped desk toy launching a small ball in an arc, motion blur trail, no text |
-- `media/lesson-mac1105-5-1.jpg` — | 5-1 | two brass rulers crossing on a green leather blotter, lamp glint at the crossing |
-- `media/lesson-mac1105-5-2.jpg` — | 5-2 | three brass rods meeting at one point above a walnut board, thin chains attached |
-- `media/lesson-mac1105-5-3.jpg` — | 5-3 | three translucent amber glass panes overlapping on a desk, shared overlap glowing softly |
-- `media/lesson-mac1105-6-1.jpg` — | 6-1 | a stack of brass coins doubling in height left to right, five stacks, lamp light |
-- `media/lesson-mac1105-6-2.jpg` — | 6-2 | a brass slide rule resting on a leather book, tick marks unreadable |
-- `media/lesson-mac1105-6-3.jpg` — | 6-3 | a brass hourglass beside a pocket watch, sand halfway through |
-- `media/lesson-mac1105-6-4.jpg` — | 6-4 | a row of candles in brass holders, each shorter than the one before, wax pooled |
-- `media/lesson-mac1105-7-1.jpg` — | 7-1 | a long flexible brass wire bent into a wavy curve over a walnut board |
-- `media/lesson-mac1105-7-2.jpg` — | 7-2 | a brass wire curve rising toward a thin brass rail it never touches |
-- `media/lesson-mac1105-7-3.jpg` — | 7-3 | a leather ruler divided into three sections with brass tabs, one section tinted |
-- `media/lesson-mac1105-8-1.jpg` — | 8-1 | a large brass drafting compass drawing a circle on parchment, small brass pins marking two points |
-- `media/lesson-mac1105-9-1.jpg` — | 9-1 | three brass arrows of different lengths resting on a leather mat, arranged in a fan |
-- `media/lesson-mac1105-9-2.jpg` — | 9-2 | a small brass marble rolling down a smooth curved wooden valley toward its lowest point |
-- `media/lesson-mac1105-10-1.jpg` — | 10-1 | an open leather portfolio with loose parchment sheets and a brass pen, tidy stack beside it |
+- `media/lesson-mac1105-1-1.jpg` — 1-1 | a worn leather toolbox open on a desk, brass wrench and ruler inside
+- `media/lesson-mac1105-1-2.jpg` — 1-2 | a brass pocket compass beside two small brass pins on a map, equal distance each side
+- `media/lesson-mac1105-1-3.jpg` — 1-3 | a wooden corridor-shaped slot between two brass bookends, a marble resting inside
+- `media/lesson-mac1105-2-1.jpg` — 2-1 | a curled brass spiral spring standing on end beside an antique mirror
+- `media/lesson-mac1105-2-2.jpg` — 2-2 | two interlocking brass gears with a leather strap, one gear a mirror image
+- `media/lesson-mac1105-3-1.jpg` — 3-1 | a brass vending-style slot machine mechanism on a desk, a single coin entering one slot
+- `media/lesson-mac1105-3-2.jpg` — 3-2 | a wooden stage-light frame with a narrow brass window and a ray of lamp light through it
+- `media/lesson-mac1105-3-3.jpg` — 3-3 | two brass funnels connected end to end, a marble rolling through both
+- `media/lesson-mac1105-3-4.jpg` — 3-4 | an antique key and its matching lock side by side on leather, brass chain between
+- `media/lesson-mac1105-3-5.jpg` — 3-5 | a brass sliding ruler mechanism on a walnut rail, a small arch-shaped template at three positions
+- `media/lesson-mac1105-3-6.jpg` — 3-6 | a hinged wooden folding screen with two panels, one smooth and one angled
+- `media/lesson-mac1105-4-1.jpg` — 4-1 | a brass toolkit with three different-sized brass keys fanned out on a leather mat
+- `media/lesson-mac1105-4-2.jpg` — 4-2 | a brass balance with one empty pan and one weighted pan, a plumb line hanging
+- `media/lesson-mac1105-4-3.jpg` — 4-3 | an arched stone bridge model made of small wooden blocks on a desk
+- `media/lesson-mac1105-4-4.jpg` — 4-4 | a brass cannon-shaped desk toy launching a small ball in an arc, motion blur trail, no text
+- `media/lesson-mac1105-5-1.jpg` — 5-1 | two brass rulers crossing on a green leather blotter, lamp glint at the crossing
+- `media/lesson-mac1105-5-2.jpg` — 5-2 | three brass rods meeting at one point above a walnut board, thin chains attached
+- `media/lesson-mac1105-5-3.jpg` — 5-3 | three translucent amber glass panes overlapping on a desk, shared overlap glowing softly
+- `media/lesson-mac1105-6-1.jpg` — 6-1 | a stack of brass coins doubling in height left to right, five stacks, lamp light
+- `media/lesson-mac1105-6-2.jpg` — 6-2 | a brass slide rule resting on a leather book, tick marks unreadable
+- `media/lesson-mac1105-6-3.jpg` — 6-3 | a brass hourglass beside a pocket watch, sand halfway through
+- `media/lesson-mac1105-6-4.jpg` — 6-4 | a row of candles in brass holders, each shorter than the one before, wax pooled
+- `media/lesson-mac1105-7-1.jpg` — 7-1 | a long flexible brass wire bent into a wavy curve over a walnut board
+- `media/lesson-mac1105-7-2.jpg` — 7-2 | a brass wire curve rising toward a thin brass rail it never touches
+- `media/lesson-mac1105-7-3.jpg` — 7-3 | a leather ruler divided into three sections with brass tabs, one section tinted
+- `media/lesson-mac1105-8-1.jpg` — 8-1 | a large brass drafting compass drawing a circle on parchment, small brass pins marking two points
+- `media/lesson-mac1105-9-1.jpg` — 9-1 | three brass arrows of different lengths resting on a leather mat, arranged in a fan
+- `media/lesson-mac1105-9-2.jpg` — 9-2 | a small brass marble rolling down a smooth curved wooden valley toward its lowest point
+- `media/lesson-mac1105-10-1.jpg` — 10-1 | an open leather portfolio with loose parchment sheets and a brass pen, tidy stack beside it
 
 ## mad2104 (34 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text, numbers or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-mad2104-1-1.jpg`
-- `media/lesson-mad2104-1-2.jpg`
-- `media/lesson-mad2104-1-3.jpg`
-- `media/lesson-mad2104-1-4.jpg`
-- `media/lesson-mad2104-1-5.jpg`
-- `media/lesson-mad2104-2-1.jpg`
-- `media/lesson-mad2104-2-2.jpg`
-- `media/lesson-mad2104-2-3.jpg`
-- `media/lesson-mad2104-2-4.jpg`
-- `media/lesson-mad2104-2-5.jpg`
-- `media/lesson-mad2104-2-6.jpg`
-- `media/lesson-mad2104-3-1.jpg`
-- `media/lesson-mad2104-3-2.jpg`
-- `media/lesson-mad2104-3-3.jpg`
-- `media/lesson-mad2104-3-4.jpg`
-- `media/lesson-mad2104-3-5.jpg`
-- `media/lesson-mad2104-4-1.jpg`
-- `media/lesson-mad2104-4-2.jpg`
-- `media/lesson-mad2104-4-3.jpg`
-- `media/lesson-mad2104-4-4.jpg`
-- `media/lesson-mad2104-4-5.jpg`
-- `media/lesson-mad2104-5-1.jpg`
-- `media/lesson-mad2104-5-2.jpg`
-- `media/lesson-mad2104-5-3.jpg`
-- `media/lesson-mad2104-6-1.jpg`
-- `media/lesson-mad2104-6-2.jpg`
-- `media/lesson-mad2104-6-3.jpg`
-- `media/lesson-mad2104-6-4.jpg`
-- `media/lesson-mad2104-7-1.jpg`
-- `media/lesson-mad2104-7-2.jpg`
-- `media/lesson-mad2104-7-3.jpg`
-- `media/lesson-mad2104-7-4.jpg`
-- `media/lesson-mad2104-8-1.jpg`
-- `media/lesson-mad2104-8-2.jpg`
+- `media/lesson-mad2104-1-1.jpg` — 1-1 Propositions and truth tables | a brass three-way switch panel with two toggles up and one down on a walnut board
+- `media/lesson-mad2104-1-2.jpg` — 1-2 Logical equivalences and De Morgan | two matching brass keys on a leather mat, one reflected in a small mirror
+- `media/lesson-mad2104-1-3.jpg` — 1-3 Predicates and quantifiers | a brass magnifying glass over a long row of identical brass tags on a rail, one tag tarnished
+- `media/lesson-mad2104-1-4.jpg` — 1-4 Rules of inference | three brass dominoes standing in a line, the first tipping toward the second
+- `media/lesson-mad2104-1-5.jpg` — 1-5 Boolean algebra and circuits | a small brass relay board with copper wires, two switches joined to one unlit lamp
+- `media/lesson-mad2104-2-1.jpg` — 2-1 Sets and set operations | two overlapping translucent amber glass discs on a desk, the overlap glowing
+- `media/lesson-mad2104-2-2.jpg` — 2-2 Functions: one-to-one, onto, bijection | a brass sorting funnel sending marbles into blank brass cups, two marbles in one cup
+- `media/lesson-mad2104-2-3.jpg` — 2-3 Sequences and summation | a staircase of stacked brass coins, each step one coin taller
+- `media/lesson-mad2104-2-4.jpg` — 2-4 Big-O: how fast things grow | three brass gears of increasing size on a rail, the largest barely fitting the frame
+- `media/lesson-mad2104-2-5.jpg` — 2-5 Binary relations and their properties | a wooden rack of brass tags joined by thin chains, link arrows pointing one way
+- `media/lesson-mad2104-2-6.jpg` — 2-6 Relations as matrices and digraphs | a grid of brass pegs on a walnut board with thin threads joining some pegs
+- `media/lesson-mad2104-3-1.jpg` — 3-1 What a proof is | an open leather ledger with a brass pen and a wax seal, pages blank
+- `media/lesson-mad2104-3-2.jpg` — 3-2 Direct and indirect proofs | a brass key beside a keyhole with a straight thread running from key to hole
+- `media/lesson-mad2104-3-3.jpg` — 3-3 Proof by contradiction | a brass balance tipped to one side, one pan empty and shadowed
+- `media/lesson-mad2104-3-4.jpg` — 3-4 Mathematical induction | a long line of upright wooden dominoes fading into darkness
+- `media/lesson-mad2104-3-5.jpg` — 3-5 Recursive definitions and recurrences | nested brass boxes each holding a smaller box, five visible
+- `media/lesson-mad2104-4-1.jpg` — 4-1 Basic counting rules | three brass combination dials on a walnut panel in a row
+- `media/lesson-mad2104-4-2.jpg` — 4-2 Permutations and combinations | five brass tokens arranged on green felt, a second row nearby in a different order
+- `media/lesson-mad2104-4-3.jpg` — 4-3 Binomial coefficients and Pascal's triangle | a pyramid of brass coins in rows increasing by one, five rows
+- `media/lesson-mad2104-4-4.jpg` — 4-4 Inclusion-exclusion | two overlapping brass rings on parchment with marbles in each ring and in the overlap
+- `media/lesson-mad2104-4-5.jpg` — 4-5 The pigeonhole principle | a wooden pigeonhole cabinet with twelve slots and thirteen brass tokens, one slot holding two
+- `media/lesson-mad2104-5-1.jpg` — 5-1 Divisibility and modular arithmetic | a numeral-free brass clock face beside a pocket watch, hands overlapping
+- `media/lesson-mad2104-5-2.jpg` — 5-2 The idea behind cryptography | an antique brass padlock with a matching key on velvet, keyhole glinting
+- `media/lesson-mad2104-5-3.jpg` — 5-3 Discrete probability | two brass dice on green felt, soft lamp shadows
+- `media/lesson-mad2104-6-1.jpg` — 6-1 Graph basics and representations | a brass network of small pegs joined by thin chains on a walnut board
+- `media/lesson-mad2104-6-2.jpg` — 6-2 Graph isomorphism | two identical chain-and-peg networks side by side, one rotated
+- `media/lesson-mad2104-6-3.jpg` — 6-3 Trees | a small tabletop tree made of brass wire, branches splitting evenly
+- `media/lesson-mad2104-6-4.jpg` — 6-4 State machines and invariants | a brass marble on a miniature track with switches and gates, like a tiny railway layout
+- `media/lesson-mad2104-7-1.jpg` — 7-1 Capstone part 1: model the workflow | a drafting table with a pencil, blank sheets and brass pegs arranged as a layout
+- `media/lesson-mad2104-7-2.jpg` — 7-2 Capstone part 2: check and test it | a brass magnifying glass over a peg-and-chain layout, one peg marked with a ribbon
+- `media/lesson-mad2104-7-3.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Trees", made of brass instruments, paper and leather objects.
+- `media/lesson-mad2104-7-4.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "State machines and invariants", made of brass instruments, paper and leather objects.
+- `media/lesson-mad2104-8-1.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Capstone part 1: model the workflow", made of brass instruments, paper and leather objects.
+- `media/lesson-mad2104-8-2.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Capstone part 2: check and test it", made of brass instruments, paper and leather objects.
 
 ## phi2010 (29 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers in the image, shallow depth of field, 16:9."
-- `media/lesson-phi2010-1-1.jpg` — | 1-1 | What philosophy is and does | A pair of hands setting a brass compass on a map of unmarked islands |
-- `media/lesson-phi2010-1-2.jpg` — | 1-2 | Arguments: premises and conclusions | A ledger page with two columns of short brass-pinned notes feeding into one larger note |
-- `media/lesson-phi2010-1-3.jpg` — | 1-3 | Deductive vs inductive reasoning | A set of identical brass weights on a balance with one slightly different weight set apart |
-- `media/lesson-phi2010-1-4.jpg` — | 1-4 | Common fallacies and how to spot them | A cracked brass bridge section being tested with a small hammer, other planks intact |
-- `media/lesson-phi2010-1-5.jpg`
-- `media/lesson-phi2010-1-6.jpg`
-- `media/lesson-phi2010-1-7.jpg`
-- `media/lesson-phi2010-1-8.jpg`
-- `media/lesson-phi2010-2-1.jpg` — | 2-1 | What is knowledge? | A stopped brass pocket watch lying on an open leather notebook |
-- `media/lesson-phi2010-2-2.jpg` — | 2-2 | Rationalism vs empiricism | A brass sextant and a drafting compass lying across a worn leather notebook |
-- `media/lesson-phi2010-2-3.jpg` — | 2-3 | Skepticism, and how to trust AI output | A magnifying glass resting over one line of an open leather ledger |
-- `media/lesson-phi2010-2-4.jpg`
-- `media/lesson-phi2010-2-5.jpg`
-- `media/lesson-phi2010-3-1.jpg` — | 3-1 | Metaphysics: what exists? | A wooden ship model with several planks laid beside it on a workshop table |
-- `media/lesson-phi2010-3-2.jpg` — | 3-2 | Mind and body | An old anatomical brass model of a head beside a closed wooden music box |
-- `media/lesson-phi2010-3-3.jpg` — | 3-3 | Free will and determinism | A brass clockwork mechanism with one gear lifted slightly out of place |
-- `media/lesson-phi2010-3-4.jpg`
-- `media/lesson-phi2010-3-5.jpg`
-- `media/lesson-phi2010-4-1.jpg` — | 4-1 | Utilitarianism | A brass balance scale with two unequal piles of small wooden blocks |
-- `media/lesson-phi2010-4-2.jpg` — | 4-2 | Kantian duty | A brass key beside a matching lock plate on dark wood, nothing else |
-- `media/lesson-phi2010-4-3.jpg` — | 4-3 | Virtue ethics and hedonism | An open leather notebook with a hand-drawn line between two ink marks and a brass pen |
-- `media/lesson-phi2010-4-4.jpg` — | 4-4 | Weighing frameworks on a dilemma | Three brass lamps of different heights lighting one open book from three angles |
-- `media/lesson-phi2010-5-1.jpg` — | 5-1 | Justice and political philosophy | A brass scale with a cloth draped over its central pillar, two small wooden figures on either side |
-- `media/lesson-phi2010-5-2.jpg` — | 5-2 | Aesthetics: what makes art and beauty? | A drafting table with a blank canvas on an easel and several brass-handled brushes |
-- `media/lesson-phi2010-5-3.jpg` — | 5-3 | Philosophy of religion (a neutral survey) | A candle, a closed old book and a pair of reading glasses on a stone windowsill |
-- `media/lesson-phi2010-6-1.jpg` — | 6-1 | Writing a philosophy paper: claim, objection, reply | A hand-corrected typed page with a brass paperweight and a fountain pen |
-- `media/lesson-phi2010-7-1.jpg` — | 7-1 | AI, moral status and accountability | A small brass automaton at a crossing beside empty wooden signposts |
-- `media/lesson-phi2010-7-2.jpg` — | 7-2 | Feed the client ethics checklist | A single-page checklist on a clipboard with three brass-ringed circles drawn on it |
-- `media/lesson-phi2010-8-1.jpg` — | 8-1 | Capstone: the argument audit and client ethics checklist | A finished one-page report with a brass seal beside a pen on dark wood |
+- `media/lesson-phi2010-1-1.jpg` — 1-1 | What philosophy is and does | A pair of hands setting a brass compass on a map of unmarked islands
+- `media/lesson-phi2010-1-2.jpg` — 1-2 | Arguments: premises and conclusions | A ledger page with two columns of short brass-pinned notes feeding into one larger note
+- `media/lesson-phi2010-1-3.jpg` — 1-3 | Deductive vs inductive reasoning | A set of identical brass weights on a balance with one slightly different weight set apart
+- `media/lesson-phi2010-1-4.jpg` — 1-4 | Common fallacies and how to spot them | A cracked brass bridge section being tested with a small hammer, other planks intact
+- `media/lesson-phi2010-1-5.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Thought experiments", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-1-6.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "The big branches mapped", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-1-7.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Steelmanning the other side", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-1-8.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Weighing evidence", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-2-1.jpg` — 2-1 | What is knowledge? | A stopped brass pocket watch lying on an open leather notebook
+- `media/lesson-phi2010-2-2.jpg` — 2-2 | Rationalism vs empiricism | A brass sextant and a drafting compass lying across a worn leather notebook
+- `media/lesson-phi2010-2-3.jpg` — 2-3 | Skepticism, and how to trust AI output | A magnifying glass resting over one line of an open leather ledger
+- `media/lesson-phi2010-2-4.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Common fallacies", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-2-5.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Evaluating evidence", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-3-1.jpg` — 3-1 | Metaphysics: what exists? | A wooden ship model with several planks laid beside it on a workshop table
+- `media/lesson-phi2010-3-2.jpg` — 3-2 | Mind and body | An old anatomical brass model of a head beside a closed wooden music box
+- `media/lesson-phi2010-3-3.jpg` — 3-3 | Free will and determinism | A brass clockwork mechanism with one gear lifted slightly out of place
+- `media/lesson-phi2010-3-4.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Virtue ethics", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-3-5.jpg` — (draft prompt, none was written) Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers, shallow depth of field, 16:9. Scene: a still life on the desk that stands for "Applied ethics: AI and technology", made of brass instruments, paper and leather objects.
+- `media/lesson-phi2010-4-1.jpg` — 4-1 | Utilitarianism | A brass balance scale with two unequal piles of small wooden blocks
+- `media/lesson-phi2010-4-2.jpg` — 4-2 | Kantian duty | A brass key beside a matching lock plate on dark wood, nothing else
+- `media/lesson-phi2010-4-3.jpg` — 4-3 | Virtue ethics and hedonism | An open leather notebook with a hand-drawn line between two ink marks and a brass pen
+- `media/lesson-phi2010-4-4.jpg` — 4-4 | Weighing frameworks on a dilemma | Three brass lamps of different heights lighting one open book from three angles
+- `media/lesson-phi2010-5-1.jpg` — 5-1 | Justice and political philosophy | A brass scale with a cloth draped over its central pillar, two small wooden figures on either side
+- `media/lesson-phi2010-5-2.jpg` — 5-2 | Aesthetics: what makes art and beauty? | A drafting table with a blank canvas on an easel and several brass-handled brushes
+- `media/lesson-phi2010-5-3.jpg` — 5-3 | Philosophy of religion (a neutral survey) | A candle, a closed old book and a pair of reading glasses on a stone windowsill
+- `media/lesson-phi2010-6-1.jpg` — 6-1 | Writing a philosophy paper: claim, objection, reply | A hand-corrected typed page with a brass paperweight and a fountain pen
+- `media/lesson-phi2010-7-1.jpg` — 7-1 | AI, moral status and accountability | A small brass automaton at a crossing beside empty wooden signposts
+- `media/lesson-phi2010-7-2.jpg` — 7-2 | Feed the client ethics checklist | A single-page checklist on a clipboard with three brass-ringed circles drawn on it
+- `media/lesson-phi2010-8-1.jpg` — 8-1 | Capstone: the argument audit and client ethics checklist | A finished one-page report with a brass seal beside a pen on dark wood
 
 ## phi2680 (34 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, no people, shallow depth of field, 16:9."
-- `media/lesson-ethics-1-1.jpg` — | 1-1 | Argument or assertion? Valid or sound? | Two brass scales on a walnut desk, one holding a stack of papers and one holding a single sheet, under a green banker lamp |
-- `media/lesson-ethics-1-2.jpg` — | 1-2 | Alleged or proven? Separate the facts from the claims | A magnifying glass resting on a printed legal document and a brass pen on a dark leather desk pad |
-- `media/lesson-ethics-1-3.jpg` — | 1-3 | Using AI better: your thinking first, then the tool | A leather notebook with handwritten notes beside a closed laptop on a walnut desk with a brass lamp |
-- `media/lesson-ethics-2-1.jpg` — | 2-1 | Utilitarianism: Bentham and Mill | An antique brass balance scale weighing small glass beads on a leather-topped desk in a dim library |
-- `media/lesson-ethics-2-2.jpg` — | 2-2 | Kant: duty, universal rules and treating people as ends | A carved wooden ruler, a brass compass and an open book on a dark desk, all laid out in a perfectly straight line |
-- `media/lesson-ethics-2-3.jpg` — | 2-3 | Aristotle: virtue, habit and the sweet spot | A marble bust beside a brass astrolabe and a stack of old leather books under warm library lamplight |
-- `media/lesson-ethics-2-4.jpg` — | 2-4 | Egoism and Ayn Rand: is self-interest enough? | A single gold coin standing on edge on a dark leather desk beside a closed brass-bound book, one lamp lighting only it |
-- `media/lesson-ethics-3-1.jpg` — | 3-1 | Rights: negative, positive and claim rights | A signed contract with a brass fountain pen and a wax seal on a dark walnut desk, lit by a green banker lamp |
-- `media/lesson-ethics-3-2.jpg` — | 3-2 | Locke: consent, property and who owns your data | A quill and inkwell next to a hand-written parchment and an antique brass key on a dark wooden desk |
-- `media/lesson-ethics-3-3.jpg` — | 3-3 | Hobbes: the social contract and the sovereign | A weathered copy of a large old book with a brass seal on a dark desk, a heavy chain draped across it |
-- `media/lesson-ethics-3-4.jpg` — | 3-4 | Accountability and responsibility: who owns the harm? | A brass nameplate on an empty leather chair at the head of a long dark wooden table in a quiet library |
-- `media/lesson-ethics-3-5.jpg` — | 3-5 | Rawls: the veil of ignorance and fair AI | A heavy dark velvet curtain half drawn in front of a brass scale on a polished library table, soft lamp light |
-- `media/lesson-ethics-3-6.jpg` — | 3-6 | Care ethics: relationships, dependence and who gets looked after | Two hands resting on an old wooden table around a small brass lamp and a folded blanket in a quiet library corner |
-- `media/lesson-ethics-4-1.jpg` — | 4-1 | Han: when everything is smooth, what do you lose? | A rough wooden board next to a polished glass sphere on a dark library desk with a warm lamp |
-- `media/lesson-ethics-4-2.jpg` — | 4-2 | Beauvoir: keep your goals yours | An open notebook with a hand-drawn route map and a brass compass on a dark walnut desk beside a lamp |
-- `media/lesson-ethics-4-3.jpg` — | 4-3 | Gramsci: "AI is inevitable" and who benefits | A stack of old printed newspapers with a magnifying glass and a brass bell on a dark library desk |
-- `media/lesson-ethics-4-4.jpg` — | 4-4 | Latour: trace the network, not just the person | A web of brass pins and red thread across a corkboard map, with small figurines and machine parts, lit by a green lamp |
-- `media/lesson-ethics-4-5.jpg` — | 4-5 | Foucault: power, surveillance and "who is to blame?" | A circular iron-framed watchtower model with small lit windows on a dark desk, a brass lamp casting long shadows |
-- `media/lesson-ethics-4-6.jpg` — | 4-6 | Lanier and Weyl: "AI" as ideology and data dignity | A leather ledger with gold-edged pages beside a small brass machine gear on a dark desk with a warm lamp |
-- `media/lesson-ethics-4-7.jpg` — | 4-7 | Ortega y Gasset: you are you and your circumstances | An old map and a brass compass on a dark desk with a window behind showing a distant city at night |
-- `media/lesson-ethics-5-1.jpg` — | 5-1 | Bias and discrimination: the Colosseum and the Octagon | Two brass scales on a long dark wooden table, one balanced and one visibly tilted, with a stack of papers behind them |
-- `media/lesson-ethics-5-2.jpg` — | 5-2 | Privacy and autonomy: what you collect and what you steer | A small brass padlock and a leather folder with a sealed tab on a dark desk, with a lamp reflecting in polished wood |
-- `media/lesson-ethics-5-3.jpg` — | 5-3 | Transparency and explainability: can you say why? | A clear glass cube resting on a dark desk with a small brass gear visible inside and a lamp reflecting through it |
-- `media/lesson-ethics-5-4.jpg` — | 5-4 | Moral status: can an AI matter morally? | A small humanoid wooden mannequin seated at a dark library desk beside an open book and a brass lamp |
-- `media/lesson-ethics-5-5.jpg` — | 5-5 | The singularity and transhumanism: hype, risk and judgment | A telescope pointed at a window with a faint glowing star and an old clock face on a dark library desk |
-- `media/lesson-ethics-5-6.jpg` — | 5-6 | A guilty mind: intent, companies and AI | A wooden gavel and an open law book with a brass scale in the background on a dark walnut desk |
-- `media/lesson-ethics-6-1.jpg` — | 6-1 | NIST AI Risk Management Framework: Govern, Map, Measure, Manage | A four-section brass-cornered binder open on a dark walnut desk with a single lamp and a sharpened pencil |
-- `media/lesson-ethics-6-2.jpg` — | 6-2 | Rights-based versus risk-based: two ways to judge an AI system | Two leather folders on a dark walnut desk, one stamped with a balance scale and one with a bar chart, under a brass lamp |
-- `media/lesson-ethics-6-3.jpg` — | 6-3 | Chatbot risks: the NIST Generative AI Profile | An open binder with a list of twelve numbered tabs on a dark walnut desk next to a brass lamp and a red pencil |
-- `media/lesson-ethics-7-1.jpg` — | 7-1 | Face and voice consent | A signed release form with a brass pen, a small microphone and a printed portrait photo on a dark leather desk |
-- `media/lesson-ethics-7-2.jpg` — | 7-2 | Client data: handling, least privilege and separation | A row of labeled locked brass-cornered boxes on a dark library shelf with a single key hanging from one of them |
-- `media/lesson-ethics-7-3.jpg` — | 7-3 | Honest delivery: limits, disclosure and when to say no | A closed leather folder with a brass seal and a pen set aside on a dark desk, an empty chair behind it in lamplight |
-- `media/lesson-ethics-8-1.jpg` — | 8-1 | Capstone, part 1: plan the Responsible-AI checklist | A blank checklist form on a clipboard with a brass pen and a ruler on a dark walnut desk, lit by a green lamp |
-- `media/lesson-ethics-8-2.jpg` — | 8-2 | Capstone, part 2: test it on a case and hand it over | A completed one-page checklist with ticks and a signature beside a brass stamp and a sealed envelope on a dark desk |
+- `media/lesson-ethics-1-1.jpg` — 1-1 | Argument or assertion? Valid or sound? | Two brass scales on a walnut desk, one holding a stack of papers and one holding a single sheet, under a green banker lamp
+- `media/lesson-ethics-1-2.jpg` — 1-2 | Alleged or proven? Separate the facts from the claims | A magnifying glass resting on a printed legal document and a brass pen on a dark leather desk pad
+- `media/lesson-ethics-1-3.jpg` — 1-3 | Using AI better: your thinking first, then the tool | A leather notebook with handwritten notes beside a closed laptop on a walnut desk with a brass lamp
+- `media/lesson-ethics-2-1.jpg` — 2-1 | Utilitarianism: Bentham and Mill | An antique brass balance scale weighing small glass beads on a leather-topped desk in a dim library
+- `media/lesson-ethics-2-2.jpg` — 2-2 | Kant: duty, universal rules and treating people as ends | A carved wooden ruler, a brass compass and an open book on a dark desk, all laid out in a perfectly straight line
+- `media/lesson-ethics-2-3.jpg` — 2-3 | Aristotle: virtue, habit and the sweet spot | A marble bust beside a brass astrolabe and a stack of old leather books under warm library lamplight
+- `media/lesson-ethics-2-4.jpg` — 2-4 | Egoism and Ayn Rand: is self-interest enough? | A single gold coin standing on edge on a dark leather desk beside a closed brass-bound book, one lamp lighting only it
+- `media/lesson-ethics-3-1.jpg` — 3-1 | Rights: negative, positive and claim rights | A signed contract with a brass fountain pen and a wax seal on a dark walnut desk, lit by a green banker lamp
+- `media/lesson-ethics-3-2.jpg` — 3-2 | Locke: consent, property and who owns your data | A quill and inkwell next to a hand-written parchment and an antique brass key on a dark wooden desk
+- `media/lesson-ethics-3-3.jpg` — 3-3 | Hobbes: the social contract and the sovereign | A weathered copy of a large old book with a brass seal on a dark desk, a heavy chain draped across it
+- `media/lesson-ethics-3-4.jpg` — 3-4 | Accountability and responsibility: who owns the harm? | A brass nameplate on an empty leather chair at the head of a long dark wooden table in a quiet library
+- `media/lesson-ethics-3-5.jpg` — 3-5 | Rawls: the veil of ignorance and fair AI | A heavy dark velvet curtain half drawn in front of a brass scale on a polished library table, soft lamp light
+- `media/lesson-ethics-3-6.jpg` — 3-6 | Care ethics: relationships, dependence and who gets looked after | Two hands resting on an old wooden table around a small brass lamp and a folded blanket in a quiet library corner
+- `media/lesson-ethics-4-1.jpg` — 4-1 | Han: when everything is smooth, what do you lose? | A rough wooden board next to a polished glass sphere on a dark library desk with a warm lamp
+- `media/lesson-ethics-4-2.jpg` — 4-2 | Beauvoir: keep your goals yours | An open notebook with a hand-drawn route map and a brass compass on a dark walnut desk beside a lamp
+- `media/lesson-ethics-4-3.jpg` — 4-3 | Gramsci: "AI is inevitable" and who benefits | A stack of old printed newspapers with a magnifying glass and a brass bell on a dark library desk
+- `media/lesson-ethics-4-4.jpg` — 4-4 | Latour: trace the network, not just the person | A web of brass pins and red thread across a corkboard map, with small figurines and machine parts, lit by a green lamp
+- `media/lesson-ethics-4-5.jpg` — 4-5 | Foucault: power, surveillance and "who is to blame?" | A circular iron-framed watchtower model with small lit windows on a dark desk, a brass lamp casting long shadows
+- `media/lesson-ethics-4-6.jpg` — 4-6 | Lanier and Weyl: "AI" as ideology and data dignity | A leather ledger with gold-edged pages beside a small brass machine gear on a dark desk with a warm lamp
+- `media/lesson-ethics-4-7.jpg` — 4-7 | Ortega y Gasset: you are you and your circumstances | An old map and a brass compass on a dark desk with a window behind showing a distant city at night
+- `media/lesson-ethics-5-1.jpg` — 5-1 | Bias and discrimination: the Colosseum and the Octagon | Two brass scales on a long dark wooden table, one balanced and one visibly tilted, with a stack of papers behind them
+- `media/lesson-ethics-5-2.jpg` — 5-2 | Privacy and autonomy: what you collect and what you steer | A small brass padlock and a leather folder with a sealed tab on a dark desk, with a lamp reflecting in polished wood
+- `media/lesson-ethics-5-3.jpg` — 5-3 | Transparency and explainability: can you say why? | A clear glass cube resting on a dark desk with a small brass gear visible inside and a lamp reflecting through it
+- `media/lesson-ethics-5-4.jpg` — 5-4 | Moral status: can an AI matter morally? | A small humanoid wooden mannequin seated at a dark library desk beside an open book and a brass lamp
+- `media/lesson-ethics-5-5.jpg` — 5-5 | The singularity and transhumanism: hype, risk and judgment | A telescope pointed at a window with a faint glowing star and an old clock face on a dark library desk
+- `media/lesson-ethics-5-6.jpg` — 5-6 | A guilty mind: intent, companies and AI | A wooden gavel and an open law book with a brass scale in the background on a dark walnut desk
+- `media/lesson-ethics-6-1.jpg` — 6-1 | NIST AI Risk Management Framework: Govern, Map, Measure, Manage | A four-section brass-cornered binder open on a dark walnut desk with a single lamp and a sharpened pencil
+- `media/lesson-ethics-6-2.jpg` — 6-2 | Rights-based versus risk-based: two ways to judge an AI system | Two leather folders on a dark walnut desk, one stamped with a balance scale and one with a bar chart, under a brass lamp
+- `media/lesson-ethics-6-3.jpg` — 6-3 | Chatbot risks: the NIST Generative AI Profile | An open binder with a list of twelve numbered tabs on a dark walnut desk next to a brass lamp and a red pencil
+- `media/lesson-ethics-7-1.jpg` — 7-1 | Face and voice consent | A signed release form with a brass pen, a small microphone and a printed portrait photo on a dark leather desk
+- `media/lesson-ethics-7-2.jpg` — 7-2 | Client data: handling, least privilege and separation | A row of labeled locked brass-cornered boxes on a dark library shelf with a single key hanging from one of them
+- `media/lesson-ethics-7-3.jpg` — 7-3 | Honest delivery: limits, disclosure and when to say no | A closed leather folder with a brass seal and a pen set aside on a dark desk, an empty chair behind it in lamplight
+- `media/lesson-ethics-8-1.jpg` — 8-1 | Capstone, part 1: plan the Responsible-AI checklist | A blank checklist form on a clipboard with a brass pen and a ruler on a dark walnut desk, lit by a green lamp
+- `media/lesson-ethics-8-2.jpg` — 8-2 | Capstone, part 2: test it on a case and hand it over | A completed one-page checklist with ticks and a signature beside a brass stamp and a sealed envelope on a dark desk
 
 ## phy1020 (22 missing)
 Shared style (paste at the start of every prompt): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters in the image, shallow depth of field, 16:9."
-- `media/lesson-phy1020-1-1.jpg`
-- `media/lesson-phy1020-1-2.jpg`
-- `media/lesson-phy1020-1-3.jpg`
-- `media/lesson-phy1020-2-1.jpg`
-- `media/lesson-phy1020-2-2.jpg`
-- `media/lesson-phy1020-2-3.jpg`
-- `media/lesson-phy1020-2-4.jpg`
-- `media/lesson-phy1020-3-1.jpg`
-- `media/lesson-phy1020-3-2.jpg`
-- `media/lesson-phy1020-3-3.jpg`
-- `media/lesson-phy1020-4-1.jpg`
-- `media/lesson-phy1020-4-2.jpg`
-- `media/lesson-phy1020-4-3.jpg`
-- `media/lesson-phy1020-5-1.jpg`
-- `media/lesson-phy1020-5-2.jpg`
-- `media/lesson-phy1020-5-3.jpg`
-- `media/lesson-phy1020-5-4.jpg`
-- `media/lesson-phy1020-6-1.jpg`
-- `media/lesson-phy1020-6-2.jpg`
-- `media/lesson-phy1020-7-1.jpg`
-- `media/lesson-phy1020-7-2.jpg`
-- `media/lesson-phy1020-8-1.jpg`
+- `media/lesson-phy1020-1-1.jpg` — 1-1 The scientific method | an open leather lab notebook with a hand-drawn flow of five boxes, a brass magnifying glass, two small glass flasks
+- `media/lesson-phy1020-1-2.jpg` — 1-2 Scientific notation | a brass slide ruler beside a leather ledger with a long row of tiny numerals blurred, a brass abacus
+- `media/lesson-phy1020-1-3.jpg` — 1-3 Units and conversions | a brass measuring tape, a small brass balance with weights, and a glass beaker on walnut
+- `media/lesson-phy1020-2-1.jpg` — 2-1 Position, speed and velocity | a small wooden toy car on a long walnut track with brass distance markers, a brass stopwatch
+- `media/lesson-phy1020-2-2.jpg` — 2-2 Acceleration | a brass ball partway down a wooden ramp with faint motion streaks, a brass stopwatch beside it
+- `media/lesson-phy1020-2-3.jpg` — 2-3 Force and Newton's laws | a heavy brass weight on a wooden cart with a taut rope pulling it, a brass spring scale hanging beside
+- `media/lesson-phy1020-2-4.jpg` — 2-4 Mass vs weight | a brass spring scale holding a small brass weight, and an old globe of the Earth and a small plaster moon beside it
+- `media/lesson-phy1020-3-1.jpg` — 3-1 Energy | a brass pendulum (Newton's cradle) swinging on a walnut desk, one ball lifted, lamp glint on the spheres
+- `media/lesson-phy1020-3-2.jpg` — 3-2 Linear momentum | two brass carts on a wooden track about to touch, tiny brass spheres between them
+- `media/lesson-phy1020-3-3.jpg` — 3-3 Angular momentum | a brass gyroscope spinning on a leather blotter, a faint blur of rotation
+- `media/lesson-phy1020-4-1.jpg` — 4-1 Density, pressure, Pascal and Archimedes | a brass balance scale, one pan holding a block of wood floating in a glass of water beside it
+- `media/lesson-phy1020-4-2.jpg` — 4-2 Bernoulli's principle | a glass tube narrowing in the middle with a thin stream of amber liquid, brass stand
+- `media/lesson-phy1020-4-3.jpg` — 4-3 Thermodynamics and heat transfer | a copper kettle with faint steam beside a brass thermometer and a thick book, lamp light
+- `media/lesson-phy1020-5-1.jpg` — 5-1 Charge, field and potential | a glass rod and silk cloth on a walnut desk with small paper scraps lifting toward the rod
+- `media/lesson-phy1020-5-2.jpg` — 5-2 Current, Ohm's law and circuits | a small brass-and-wood breadboard with a few resistors and wires, a brass multimeter dial, no readable text
+- `media/lesson-phy1020-5-3.jpg` — 5-3 AC versus DC | a brass transformer core wound with two copper coils on a leather mat
+- `media/lesson-phy1020-5-4.jpg` — 5-4 Magnetism and induction | a horseshoe magnet with iron filings forming field lines on white paper, copper wire coil beside it
+- `media/lesson-phy1020-6-1.jpg` — 6-1 Reflection and refraction | a glass block on dark leather with a thin beam of warm light bending as it enters, a brass-framed mirror
+- `media/lesson-phy1020-6-2.jpg` — 6-2 Interference, diffraction and instruments | a brass-framed lens focusing a warm lamp beam onto a sheet of paper, a small brass microscope behind
+- `media/lesson-phy1020-7-1.jpg` — 7-1 Relativity | a brass pocket watch and a second brass clock side by side, slightly different positions of the hands, a thin ring-shaped glass orb
+- `media/lesson-phy1020-7-2.jpg` — 7-2 Atomic, nuclear and particle physics | a brass model of an atom: small amber center sphere and thin brass rings with tiny spheres on them, library shelves behind
+- `media/lesson-phy1020-8-1.jpg` — 8-1 Physics behind devices and sensors | a small server board with brass heat sink, a brass thermometer and a copper pipe, warm lamp, no glowing screens
 
 ## pos2041 (41 missing)
 Shared style (paste first): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no readable text or letters, shallow depth of field, 16:9."
-- `media/lesson-pos2041-1-1.jpg` — | 1-1 | a wooden ballot box with a brass slot beside a stack of blank paper slips |
-- `media/lesson-pos2041-1-2.jpg` — | 1-2 | a plaster bust of a classical figure beside an old scroll and a quill |
-- `media/lesson-pos2041-1-3.jpg` — | 1-3 | a small ceramic teacup tipped on a dark harbor chart, brass spyglass |
-- `media/lesson-pos2041-2-1.jpg` — | 2-1 | a quill and an inkwell over aged parchment sheets, a brass candlestick |
-- `media/lesson-pos2041-2-2.jpg` — | 2-2 | a loose bundle of thirteen brass keys tied with frayed twine, one key missing its teeth |
-- `media/lesson-pos2041-2-3.jpg` — | 2-3 | a round walnut table with leather-bound folios and brass inkwells set as if after a meeting |
-- `media/lesson-pos2041-2-4.jpg` — | 2-4 | Federalists and Anti-Federalists | A candlelit table with two stacks of pamphlets, one tied with blue ribbon and one with red, beside a quill |
-- `media/lesson-pos2041-3-1.jpg` — | 3-1 | a seven-drawer brass-handled oak cabinet, one drawer slightly open |
-- `media/lesson-pos2041-3-2.jpg` — | 3-2 | a brass balance scale with three equal pans on one stand |
-- `media/lesson-pos2041-3-3.jpg` — | 3-3 | a ten-pane glass case holding a rolled parchment, brass hinges |
-- `media/lesson-pos2041-3-4.jpg` — | 3-4 | Enumerated, implied and reserved powers | A brass key ring with four keys of different sizes laid on a map of the states |
-- `media/lesson-pos2041-3-5.jpg` — | 3-5 | Federalism in court: McCulloch and the Commerce Clause | A heavy brass scale holding a small coin on one side and a ledger on the other, no readable text |
-- `media/lesson-pos2041-3-6.jpg` — | 3-6 | State and local government in Florida | A brass-framed map of a long peninsula with small pins in a wooden tray, no readable text |
-- `media/lesson-pos2041-4-1.jpg` — | 4-1 | two brass bells of different sizes on a marble pedestal beside a gavel |
-- `media/lesson-pos2041-4-2.jpg` — | 4-2 | a brass desk seal and sealing wax beside a leather portfolio |
-- `media/lesson-pos2041-4-3.jpg` — | 4-3 | a wooden judge's gavel on a sound block beside a closed law book |
-- `media/lesson-pos2041-4-4.jpg` — | 4-4 | Congress and tech regulation | A stack of thick bound statute volumes beside a small brass circuit board, no readable text |
-- `media/lesson-pos2041-5-1.jpg` — | 5-1 | a brass barometer beside a stack of old newspapers (no readable text) |
-- `media/lesson-pos2041-5-2.jpg` — | 5-2 | two brass lapel pins on a leather blotter, a small ballot slip |
-- `media/lesson-pos2041-5-3.jpg` — | 5-3 | a brass ballot urn beside a map of overlapping state shapes (no labels) |
-- `media/lesson-pos2041-6-1.jpg` — | 6-1 | an open leather book with a brass bookmark, balanced scale shadow on the wall |
-- `media/lesson-pos2041-6-2.jpg` — | 6-2 | a walnut desk with a flowchart of small wooden blocks in five steps |
-- `media/lesson-pos2041-6-3.jpg` — | 6-3 | Landmark Supreme Court cases | A row of six leather-bound volumes with brass spine tabs, no readable text |
-- `media/lesson-pos2041-6-4.jpg` — | 6-4 | Courts, technology and the Fourth Amendment | A wooden phone booth miniature with a brass handset beside a sealed envelope, no readable text |
-- `media/lesson-pos2041-7-1.jpg` — | 7-1 | a magnifying glass over a printed one-page memo (no readable text) and a brass pen |
-- `media/lesson-pos2041-7-2.jpg` — | 7-2 | Parties, interest groups and voting | two brass lapel pins on a leather blotter, a small ballot slip |
-- `media/lesson-pos2041-7-3.jpg` — | 7-3 | How federal elections work | a brass ballot urn beside a map of overlapping state shapes (no labels) |
-- `media/lesson-pos2041-7-4.jpg` — | 7-4 | Interest groups and lobbying | A brass-bound ledger of signatures and a stack of letters on a walnut desk, no readable text |
-- `media/lesson-pos2041-7-5.jpg` — | 7-5 | Media, social media and misinformation | A wooden newsstand rack with folded unlabeled papers and a magnifying glass |
-- `media/lesson-pos2041-8-1.jpg` — | 8-1 | Civil liberties and civil rights | an open leather book with a brass bookmark, balanced scale shadow on the wall |
-- `media/lesson-pos2041-8-2.jpg` — | 8-2 | The First Amendment | A brass tray with five small different objects in a row: a quill, a bell, a scroll, a lantern, a key |
-- `media/lesson-pos2041-8-3.jpg` — | 8-3 | Due process and the rights of the accused | A balance scale next to a small locked brass box and a pair of reading glasses on a ledger |
-- `media/lesson-pos2041-8-4.jpg` — | 8-4 | Equal protection and the civil rights movement | A row of three wooden school desks of equal size lit by a brass lamp, no readable text |
-- `media/lesson-pos2041-8-5.jpg` — | 8-5 | Privacy and data rights | A brass padlock resting on an open ledger with a thin chain looped around a stack of cards |
-- `media/lesson-pos2041-8-6.jpg` — | 8-6 | How policy is made, and the range of political views | a walnut desk with a flowchart of small wooden blocks in five steps |
-- `media/lesson-pos2041-8-7.jpg` — | 8-7 | AI policy in the U.S. | A glass-topped table with three separate stacks of papers labeled only by colored ribbons, brass lamp |
-- `media/lesson-pos2041-9-1.jpg` — | 9-1 | The Florida Civic Literacy Exam: what it covers and how to pass | A leather planner with four ribbon tabs of different colors and a brass pen on a desk |
-- `media/lesson-pos2041-9-2.jpg` — | 9-2 | FCLE practice: founding documents | A glass-fronted cabinet holding six rolled parchments with brass labels (no text) on a walnut shelf |
-- `media/lesson-pos2041-9-3.jpg` — | 9-3 | FCLE practice: landmark cases | Twenty small brass tags in a wooden tray, each different in shape, no readable text |
-- `media/lesson-pos2041-9-4.jpg` — | 9-4 | FCLE practice: landmark laws, actions and a full review | A ring of brass map pins around an old rolled map on a walnut table, no readable text |
-- `media/lesson-pos2041-10-1.jpg` — | 10-1 | FDE capstone: which U.S. rules touch client AI work | a magnifying glass over a printed one-page memo (no readable text) and a brass pen |
+- `media/lesson-pos2041-1-1.jpg` — 1-1 | a wooden ballot box with a brass slot beside a stack of blank paper slips
+- `media/lesson-pos2041-1-2.jpg` — 1-2 | a plaster bust of a classical figure beside an old scroll and a quill
+- `media/lesson-pos2041-1-3.jpg` — 1-3 | a small ceramic teacup tipped on a dark harbor chart, brass spyglass
+- `media/lesson-pos2041-2-1.jpg` — 2-1 | a quill and an inkwell over aged parchment sheets, a brass candlestick
+- `media/lesson-pos2041-2-2.jpg` — 2-2 | a loose bundle of thirteen brass keys tied with frayed twine, one key missing its teeth
+- `media/lesson-pos2041-2-3.jpg` — 2-3 | a round walnut table with leather-bound folios and brass inkwells set as if after a meeting
+- `media/lesson-pos2041-2-4.jpg` — 2-4 | Federalists and Anti-Federalists | A candlelit table with two stacks of pamphlets, one tied with blue ribbon and one with red, beside a quill
+- `media/lesson-pos2041-3-1.jpg` — 3-1 | a seven-drawer brass-handled oak cabinet, one drawer slightly open
+- `media/lesson-pos2041-3-2.jpg` — 3-2 | a brass balance scale with three equal pans on one stand
+- `media/lesson-pos2041-3-3.jpg` — 3-3 | a ten-pane glass case holding a rolled parchment, brass hinges
+- `media/lesson-pos2041-3-4.jpg` — 3-4 | Enumerated, implied and reserved powers | A brass key ring with four keys of different sizes laid on a map of the states
+- `media/lesson-pos2041-3-5.jpg` — 3-5 | Federalism in court: McCulloch and the Commerce Clause | A heavy brass scale holding a small coin on one side and a ledger on the other, no readable text
+- `media/lesson-pos2041-3-6.jpg` — 3-6 | State and local government in Florida | A brass-framed map of a long peninsula with small pins in a wooden tray, no readable text
+- `media/lesson-pos2041-4-1.jpg` — 4-1 | two brass bells of different sizes on a marble pedestal beside a gavel
+- `media/lesson-pos2041-4-2.jpg` — 4-2 | a brass desk seal and sealing wax beside a leather portfolio
+- `media/lesson-pos2041-4-3.jpg` — 4-3 | a wooden judge's gavel on a sound block beside a closed law book
+- `media/lesson-pos2041-4-4.jpg` — 4-4 | Congress and tech regulation | A stack of thick bound statute volumes beside a small brass circuit board, no readable text
+- `media/lesson-pos2041-5-1.jpg` — 5-1 | a brass barometer beside a stack of old newspapers (no readable text)
+- `media/lesson-pos2041-5-2.jpg` — 5-2 | two brass lapel pins on a leather blotter, a small ballot slip
+- `media/lesson-pos2041-5-3.jpg` — 5-3 | a brass ballot urn beside a map of overlapping state shapes (no labels)
+- `media/lesson-pos2041-6-1.jpg` — 6-1 | an open leather book with a brass bookmark, balanced scale shadow on the wall
+- `media/lesson-pos2041-6-2.jpg` — 6-2 | a walnut desk with a flowchart of small wooden blocks in five steps
+- `media/lesson-pos2041-6-3.jpg` — 6-3 | Landmark Supreme Court cases | A row of six leather-bound volumes with brass spine tabs, no readable text
+- `media/lesson-pos2041-6-4.jpg` — 6-4 | Courts, technology and the Fourth Amendment | A wooden phone booth miniature with a brass handset beside a sealed envelope, no readable text
+- `media/lesson-pos2041-7-1.jpg` — 7-1 | a magnifying glass over a printed one-page memo (no readable text) and a brass pen
+- `media/lesson-pos2041-7-2.jpg` — 7-2 | Parties, interest groups and voting | two brass lapel pins on a leather blotter, a small ballot slip
+- `media/lesson-pos2041-7-3.jpg` — 7-3 | How federal elections work | a brass ballot urn beside a map of overlapping state shapes (no labels)
+- `media/lesson-pos2041-7-4.jpg` — 7-4 | Interest groups and lobbying | A brass-bound ledger of signatures and a stack of letters on a walnut desk, no readable text
+- `media/lesson-pos2041-7-5.jpg` — 7-5 | Media, social media and misinformation | A wooden newsstand rack with folded unlabeled papers and a magnifying glass
+- `media/lesson-pos2041-8-1.jpg` — 8-1 | Civil liberties and civil rights | an open leather book with a brass bookmark, balanced scale shadow on the wall
+- `media/lesson-pos2041-8-2.jpg` — 8-2 | The First Amendment | A brass tray with five small different objects in a row: a quill, a bell, a scroll, a lantern, a key
+- `media/lesson-pos2041-8-3.jpg` — 8-3 | Due process and the rights of the accused | A balance scale next to a small locked brass box and a pair of reading glasses on a ledger
+- `media/lesson-pos2041-8-4.jpg` — 8-4 | Equal protection and the civil rights movement | A row of three wooden school desks of equal size lit by a brass lamp, no readable text
+- `media/lesson-pos2041-8-5.jpg` — 8-5 | Privacy and data rights | A brass padlock resting on an open ledger with a thin chain looped around a stack of cards
+- `media/lesson-pos2041-8-6.jpg` — 8-6 | How policy is made, and the range of political views | a walnut desk with a flowchart of small wooden blocks in five steps
+- `media/lesson-pos2041-8-7.jpg` — 8-7 | AI policy in the U.S. | A glass-topped table with three separate stacks of papers labeled only by colored ribbons, brass lamp
+- `media/lesson-pos2041-9-1.jpg` — 9-1 | The Florida Civic Literacy Exam: what it covers and how to pass | A leather planner with four ribbon tabs of different colors and a brass pen on a desk
+- `media/lesson-pos2041-9-2.jpg` — 9-2 | FCLE practice: founding documents | A glass-fronted cabinet holding six rolled parchments with brass labels (no text) on a walnut shelf
+- `media/lesson-pos2041-9-3.jpg` — 9-3 | FCLE practice: landmark cases | Twenty small brass tags in a wooden tray, each different in shape, no readable text
+- `media/lesson-pos2041-9-4.jpg` — 9-4 | FCLE practice: landmark laws, actions and a full review | A ring of brass map pins around an old rolled map on a walnut table, no readable text
+- `media/lesson-pos2041-10-1.jpg` — 10-1 | FDE capstone: which U.S. rules touch client AI work | a magnifying glass over a printed one-page memo (no readable text) and a brass pen
 
 ## sta2023 (30 missing)
 Shared style (paste first): "Photoreal photograph, moody night library study desk, dark walnut and aged leather, warm brass lamp light, no neon, no glowing screens, no text or letters or numbers in the image, shallow depth of field, 16:9."
-- `media/lesson-sta2023-1-1.jpg` — | 1-1 | a brass magnifying glass over a small pile of marbles next to a large leather jar full of marbles |
-- `media/lesson-sta2023-1-2.jpg` — | 1-2 | a leather ledger beside colored glass tokens sorted into labeled brass trays, one tray empty |
-- `media/lesson-sta2023-1-3.jpg` — | 1-3 | a brass desk set with a stack of ledger sheets and a few small wooden blocks of different heights lined up |
-- `media/lesson-sta2023-1-4.jpg` — | 1-4 | a brass ruler laid across the bottom of a tall and a short leather book stack, the ruler hiding the base of both |
-- `media/lesson-sta2023-2-1.jpg` — | 2-1 | a brass balance beam resting on a single central pivot with five wooden weights |
-- `media/lesson-sta2023-2-2.jpg` — | 2-2 | a row of brass pegs where some pegs sit tightly together and others far apart on a walnut board |
-- `media/lesson-sta2023-2-3.jpg` — | 2-3 | a brass measuring tape stretched from a center mark out to a distant brass pin on walnut |
-- `media/lesson-sta2023-2-4.jpg` — | 2-4 | a leather bell-shaped mound of brass sand with two nested brass rings around it, side lit |
-- `media/lesson-sta2023-3-1.jpg` — | 3-1 | three leather satchels, four brass keys and five small wooden boxes arranged in a grid on a desk |
-- `media/lesson-sta2023-3-2.jpg` — | 3-2 | a row of five wooden blocks, two lifted out and placed in front, others waiting behind |
-- `media/lesson-sta2023-3-3.jpg` — | 3-3 | two ivory dice on green felt beside a small leather cup, no markings readable |
-- `media/lesson-sta2023-3-4.jpg` — | 3-4 | two brass rings on green leather, partly overlapping, warm lamp glint where they meet |
-- `media/lesson-sta2023-3-5.jpg` — | 3-5 | a dark leather sieve over a brass tray with a few bright brass beads caught among many dull ones |
-- `media/lesson-sta2023-4-1.jpg` — | 4-1 | a brass abacus with uneven rows of wooden beads and a leather notebook |
-- `media/lesson-sta2023-4-2.jpg` — | 4-2 | a wooden pegboard where brass balls fall through pegs into slots, forming a mound |
-- `media/lesson-sta2023-4-3.jpg` — | 4-3 | a smooth bell-shaped hill carved from dark walnut, with brass pins marking its slopes |
-- `media/lesson-sta2023-4-4.jpg` — | 4-4 | many small wooden bowls each holding a few beads, with one larger brass bowl in front collecting averaged piles |
-- `media/lesson-sta2023-5-1.jpg` — | 5-1 | a brass net held over a dark pond that reflects the lamp, one brass coin glimmering below |
-- `media/lesson-sta2023-5-2.jpg` — | 5-2 | a brass caliper measuring a small stack of coins, a leather notebook beside |
-- `media/lesson-sta2023-5-3.jpg` — | 5-3 | a jar of red and white wooden beads with a brass scoop holding a sample |
-- `media/lesson-sta2023-5-4.jpg` — | 5-4 | two brass scales side by side with slightly different stacks of coins, a thin brass ruler between them |
-- `media/lesson-sta2023-6-1.jpg` — | 6-1 | a brass gavel and a leather book on a walnut desk, a lamp behind |
-- `media/lesson-sta2023-6-2.jpg` — | 6-2 | two brass keys, one fitting a lock and one not, beside an open padlock |
-- `media/lesson-sta2023-6-3.jpg` — | 6-3 | a tall stack of leather books with a single book far over to one side, warm side light |
-- `media/lesson-sta2023-6-4.jpg` — | 6-4 | a brass scale weighing a small walnut block against a reference brass weight, ruler beside |
-- `media/lesson-sta2023-6-5.jpg` — | 6-5 | two identical wooden boxes with brass hinges side by side, each with a different color ribbon, on a leather blotter |
-- `media/lesson-sta2023-7-1.jpg` — | 7-1 | a leather corkboard-like surface with brass pins forming a loose diagonal band, strings not connected |
-- `media/lesson-sta2023-7-2.jpg` — | 7-2 | a single taut brass wire stretched through a loose cloud of brass pins on walnut |
-- `media/lesson-sta2023-8-1.jpg` — | 8-1 | a leather notebook open to graph paper with no readable marks, a stack of small paper slips beside it, a brass pencil |
-- `media/lesson-sta2023-8-2.jpg` — | 8-2 | a brass magnifier resting on top of an open leather folder, a small brass lock and a pen beside |
+- `media/lesson-sta2023-1-1.jpg` — 1-1 | a brass magnifying glass over a small pile of marbles next to a large leather jar full of marbles
+- `media/lesson-sta2023-1-2.jpg` — 1-2 | a leather ledger beside colored glass tokens sorted into labeled brass trays, one tray empty
+- `media/lesson-sta2023-1-3.jpg` — 1-3 | a brass desk set with a stack of ledger sheets and a few small wooden blocks of different heights lined up
+- `media/lesson-sta2023-1-4.jpg` — 1-4 | a brass ruler laid across the bottom of a tall and a short leather book stack, the ruler hiding the base of both
+- `media/lesson-sta2023-2-1.jpg` — 2-1 | a brass balance beam resting on a single central pivot with five wooden weights
+- `media/lesson-sta2023-2-2.jpg` — 2-2 | a row of brass pegs where some pegs sit tightly together and others far apart on a walnut board
+- `media/lesson-sta2023-2-3.jpg` — 2-3 | a brass measuring tape stretched from a center mark out to a distant brass pin on walnut
+- `media/lesson-sta2023-2-4.jpg` — 2-4 | a leather bell-shaped mound of brass sand with two nested brass rings around it, side lit
+- `media/lesson-sta2023-3-1.jpg` — 3-1 | three leather satchels, four brass keys and five small wooden boxes arranged in a grid on a desk
+- `media/lesson-sta2023-3-2.jpg` — 3-2 | a row of five wooden blocks, two lifted out and placed in front, others waiting behind
+- `media/lesson-sta2023-3-3.jpg` — 3-3 | two ivory dice on green felt beside a small leather cup, no markings readable
+- `media/lesson-sta2023-3-4.jpg` — 3-4 | two brass rings on green leather, partly overlapping, warm lamp glint where they meet
+- `media/lesson-sta2023-3-5.jpg` — 3-5 | a dark leather sieve over a brass tray with a few bright brass beads caught among many dull ones
+- `media/lesson-sta2023-4-1.jpg` — 4-1 | a brass abacus with uneven rows of wooden beads and a leather notebook
+- `media/lesson-sta2023-4-2.jpg` — 4-2 | a wooden pegboard where brass balls fall through pegs into slots, forming a mound
+- `media/lesson-sta2023-4-3.jpg` — 4-3 | a smooth bell-shaped hill carved from dark walnut, with brass pins marking its slopes
+- `media/lesson-sta2023-4-4.jpg` — 4-4 | many small wooden bowls each holding a few beads, with one larger brass bowl in front collecting averaged piles
+- `media/lesson-sta2023-5-1.jpg` — 5-1 | a brass net held over a dark pond that reflects the lamp, one brass coin glimmering below
+- `media/lesson-sta2023-5-2.jpg` — 5-2 | a brass caliper measuring a small stack of coins, a leather notebook beside
+- `media/lesson-sta2023-5-3.jpg` — 5-3 | a jar of red and white wooden beads with a brass scoop holding a sample
+- `media/lesson-sta2023-5-4.jpg` — 5-4 | two brass scales side by side with slightly different stacks of coins, a thin brass ruler between them
+- `media/lesson-sta2023-6-1.jpg` — 6-1 | a brass gavel and a leather book on a walnut desk, a lamp behind
+- `media/lesson-sta2023-6-2.jpg` — 6-2 | two brass keys, one fitting a lock and one not, beside an open padlock
+- `media/lesson-sta2023-6-3.jpg` — 6-3 | a tall stack of leather books with a single book far over to one side, warm side light
+- `media/lesson-sta2023-6-4.jpg` — 6-4 | a brass scale weighing a small walnut block against a reference brass weight, ruler beside
+- `media/lesson-sta2023-6-5.jpg` — 6-5 | two identical wooden boxes with brass hinges side by side, each with a different color ribbon, on a leather blotter
+- `media/lesson-sta2023-7-1.jpg` — 7-1 | a leather corkboard-like surface with brass pins forming a loose diagonal band, strings not connected
+- `media/lesson-sta2023-7-2.jpg` — 7-2 | a single taut brass wire stretched through a loose cloud of brass pins on walnut
+- `media/lesson-sta2023-8-1.jpg` — 8-1 | a leather notebook open to graph paper with no readable marks, a stack of small paper slips beside it, a brass pencil
+- `media/lesson-sta2023-8-2.jpg` — 8-2 | a brass magnifier resting on top of an open leather folder, a small brass lock and a pen beside
