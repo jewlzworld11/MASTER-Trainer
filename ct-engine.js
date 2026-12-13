@@ -395,7 +395,7 @@
   /* ---------- "Stuck? Refresh it": shared TOPIC_LINKS.json (one file for every trainer) ---------- */
   var TL = null, TLP = null;
   function topics() { if (!TLP) TLP = fetch('TOPIC_LINKS.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { TL = j; return j; }).catch(function () { TL = { topics: {} }; return TL; }); return TLP; }
-  var TYPE_LBL = { video: 'Video', reading: 'Reading', practice: 'Practice' };
+  var TYPE_LBL = { video: 'Video', reading: 'Reading', practice: 'Practice', podcast: 'Podcast' };
   function clock(s) { s = s | 0; var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x; }
   function stuckHtml(L0) { return L0.refresh ? '<details class="stuck" id="stuck" data-topic="' + esc(L0.refresh) + '"><summary><span class="stuck-q">Stuck?</span> <span class="stuck-a">Refresh it</span></summary><div class="stuck-body" id="stuck-body"><p class="note">Loading…</p></div></details>' : ''; }
   function fillStuck(L0) {
@@ -404,11 +404,11 @@
       var t = j.topics && j.topics[L0.refresh], b = $('#stuck-body'); if (!b) return;
       if (!t) { var d = $('#stuck'); if (d) d.hidden = true; var bt = $('[data-act="stuck"]'); if (bt) bt.hidden = true; return; }
       var off = navigator.onLine === false;
-      b.innerHTML = '<div class="recap"><h4>30-second recap · ' + esc(t.title) + '</h4><p>' + rich(t.recap.p) + '</p><pre class="recap-ex"><code>' + esc(t.recap.ex) + '</code></pre></div>' +
+      b.innerHTML = '<div class="recap"><h4>30-second recap · ' + esc(t.title) + '</h4><p>' + rich(t.recap.p) + '</p>' + (!t.recap.ex ? '' : t.recap.exKind === 'tip' ? '<p class="recap-tip"><b>Remember:</b> ' + rich(t.recap.ex) + '</p>' : '<pre class="recap-ex"><code>' + esc(t.recap.ex) + '</code></pre>') + '</div>' +
         '<h4 class="rf-h">Hear it from another teacher</h4>' + (off ? '<p class="note">You are offline. These links need internet. The recap above works without it.</p>' : '') +
         '<ul class="rf-list">' + t.options.map(function (o, i) {
-          var time = o.mins ? 'about ' + o.mins + ' min' : (o.timeNote || ''), at = o.type === 'video' && o.yt ? 'opens at ' + clock(o.yt.start) : (o.partway ? 'topic starts partway in' : (o.section ? 'jumps to the section' : ''));
-          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at].filter(Boolean).join(' · ')) + '</span></a></li>';
+          var time = o.mins ? 'about ' + o.mins + ' min' : (o.timeNote || ''), at = o.type === 'video' && o.yt ? (o.yt.start > 0 ? 'opens at ' + clock(o.yt.start) : 'whole video') : (o.partway ? 'topic starts partway in' : (o.section ? 'jumps to the section' : ''));
+          return '<li><a class="rf-opt" data-rf="' + i + '" href="' + esc(o.link) + '" target="_blank" rel="noopener" data-mt-ext><span class="rf-type rf-' + esc(o.type) + '">' + esc(TYPE_LBL[o.type] || o.type) + '</span><b>' + esc(o.title) + '</b><span class="rf-meta">' + esc([o.src, time, at, o.note].filter(Boolean).join(' · ')) + '</span></a></li>';
         }).join('') + '</ul>' +
         '<p class="note rf-mark" id="rf-mark">' + (S.rf[L0.id] ? 'Marked for review: a question from this lesson will come back in a later quiz.' : 'If you open one, this lesson is marked so a question from it comes back in a later quiz.') + '</p>' +
         '<div class="actions"><button type="button" class="btn" data-act="stuck-back">Back to my lesson</button></div>';
