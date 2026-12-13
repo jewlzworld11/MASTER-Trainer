@@ -1296,7 +1296,12 @@ window.CT = {
       "by": "Stanford Civic Online Reasoning",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "Fm0MpfKIs5w",
+       "t": "Evaluating Sources and Fact Checking: Crash Course Navigating Digital Information",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "cai1001c.literacy"
     }

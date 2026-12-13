@@ -432,7 +432,12 @@ window.CT = {
       "u": "https://docs.opencv.org/4.x/d3/df2/tutorial_py_basic_ops.html",
       "by": "OpenCV",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "06OHflWNCOE",
+       "t": "Digital Images",
+       "by": "Computerphile"
+      }
      },
      "refresh": "cai2840c.1_2",
      "img": "media/lesson-cai2840c-1-2.jpg",
@@ -572,7 +577,12 @@ window.CT = {
       "u": "https://www.3blue1brown.com/topics/linear-algebra",
       "by": "3Blue1Brown",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "KuXjwB4LzSA",
+       "t": "But what is a convolution?",
+       "by": "3Blue1Brown"
+      }
      },
      "refresh": "cai2840c.1_3",
      "img": "media/lesson-cai2840c-1-3.jpg",
@@ -1290,7 +1300,12 @@ window.CT = {
       "u": "https://docs.pytorch.org/vision/stable/transforms.html",
       "by": "PyTorch",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "JI8saFjK84o",
+       "t": "Data Augmentation",
+       "by": "DeepLearning.AI"
+      }
      },
      "refresh": "cai2840c.2_3",
      "img": "media/lesson-cai2840c-2-3.jpg",
@@ -1571,7 +1586,12 @@ window.CT = {
       "u": "https://docs.opencv.org/4.x/d6/d00/tutorial_py_root.html",
       "by": "OpenCV",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "5QUmlXBb0MY",
+       "t": "Image Segmentation, Semantic Segmentation, Instance Segmentation",
+       "by": "LearnOpenCV"
+      }
      },
      "refresh": "cai2840c.2_5",
      "img": "media/lesson-cai2840c-2-5.jpg",
@@ -2738,7 +2758,12 @@ window.CT = {
       "u": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html",
       "by": "scikit-learn",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "Kdsp6soqA7o",
+       "t": "Machine Learning Fundamentals: The Confusion Matrix",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai2840c.3_7",
      "img": "media/lesson-cai2840c-3-7.jpg",
@@ -2977,9 +3002,9 @@ window.CT = {
       "tag": "Free",
       "s": "Exact page for this topic.",
       "yt": {
-       "id": "yofjFQddwHE",
-       "t": "Transfer Learning (C3W2L07)",
-       "by": "DeepLearning.AI"
+       "id": "BqqfQnyjmgg",
+       "t": "What is Transfer Learning?",
+       "by": "Hugging Face"
       }
      },
      "refresh": "cai2840c.4_1",
@@ -3123,7 +3148,12 @@ window.CT = {
       "u": "https://docs.pytorch.org/tutorials/beginner/transfer_learning_tutorial.html",
       "by": "PyTorch",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "yofjFQddwHE",
+       "t": "Transfer Learning",
+       "by": "DeepLearning.AI"
+      }
      },
      "refresh": "cai2840c.4_2",
      "img": "media/lesson-cai2840c-4-2.jpg",
@@ -3797,7 +3827,12 @@ window.CT = {
       "u": "https://academy.claude.com/",
       "by": "Anthropic",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "fnFpE6UEd_I",
+       "t": "What Is Amazon Rekognition?",
+       "by": "Amazon Web Services"
+      }
      },
      "refresh": "cai2840c.5_3",
      "img": "media/lesson-cai2840c-5-3.jpg",

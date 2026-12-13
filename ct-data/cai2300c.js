@@ -515,7 +515,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/2.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "fOvTtapxa9c",
+       "t": "Natural Language Processing: Crash Course Computer Science",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-cai2300c-1-2.jpg",
      "imgAlt": "Illustration for: Cleaning and tokenizing text",
@@ -1352,7 +1357,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "e9U0QAFbfLI",
+       "t": "Cosine Similarity, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-2-2.jpg",
      "imgAlt": "Illustration for: Cosine similarity",
@@ -3378,7 +3388,12 @@ window.CT = {
       "u": "https://karpathy.ai/zero-to-hero.html",
       "by": "Andrej Karpathy",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "qhXZsFVxGKo",
+       "t": "Vanishing/Exploding Gradients",
+       "by": "DeepLearning.AI"
+      }
      },
      "img": "media/lesson-cai2300c-4-5.jpg",
      "imgAlt": "Illustration for: The vanishing gradient problem",
@@ -4397,7 +4412,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/9.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "GDN649X_acE",
+       "t": "Encoder-Only Transformers (like BERT) for RAG, Clearly Explained",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2300c-5-5.jpg",
      "imgAlt": "Illustration for: BERT and encoders",
@@ -5105,7 +5125,12 @@ window.CT = {
       "u": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
       "by": "Jurafsky and Martin, Speech and Language Processing",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "gl1r1XV0SLw",
+       "t": "What is a Vector Database? Powering Semantic Search",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-6-2.jpg",
      "imgAlt": "Illustration for: Embeddings and semantic search",
@@ -5564,7 +5589,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "trfUBIDeI1Y",
+       "t": "LLM as a Judge: Scaling AI Evaluation Strategies",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2300c-6-5.jpg",
      "imgAlt": "Illustration for: Evaluating LLM output",

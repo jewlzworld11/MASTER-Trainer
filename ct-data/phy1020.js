@@ -238,7 +238,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/1-2-the-scientific-methods",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "N6IAzlugWw0",
+       "t": "The scientific method",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "PHY 1020 General Education Physics",
@@ -391,7 +396,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "WwmJ5nMmigQ",
+       "t": "Scientific Notation - Explained",
+       "by": "Veritasium"
+      }
      },
      "refresh": "phy1020.1_2",
      "img": "media/lesson-phy1020-1-2.jpg",
@@ -539,7 +549,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "vWovdihteqs",
+       "t": "Dimensional Analysis",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "PHY 1020 General Education Physics",
@@ -951,7 +966,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/3-1-acceleration",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Official free textbook section. Read it after the lesson and try its practice problems."
+      "s": "Official free textbook section. Read it after the lesson and try its practice problems.",
+      "yt": {
+       "id": "P0UYC8S4kUI",
+       "t": "Physics - Acceleration and Velocity - One Dimensional Motion",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "phy1020.2_2",
      "img": "media/lesson-phy1020-2-2.jpg",
@@ -1252,7 +1272,12 @@ window.CT = {
       "u": "https://openstax.org/books/physics/pages/7-2-newtons-law-of-universal-gravitation-and-einsteins-theory-of-general-relativity",
       "by": "OpenStax",
       "tag": "Free textbook",
-      "s": "Closest section in the free book (covers the topic, maybe partway)."
+      "s": "Closest section in the free book (covers the topic, maybe partway).",
+      "yt": {
+       "id": "_Z0X0yE8Ioc",
+       "t": "The Difference Between Mass and Weight",
+       "by": "Veritasium"
+      }
      },
      "refresh": "phy1020.2_4",
      "img": "media/lesson-phy1020-2-4.jpg",

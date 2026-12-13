@@ -941,7 +941,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/pages/readings/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Official page for this topic (covers it partway)."
+      "s": "Official page for this topic (covers it partway).",
+      "yt": {
+       "id": "gI-qXk7XojA",
+       "t": "Boolean Logic and Logic Gates: Crash Course Computer Science",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "mad2104.1_5",
      "img": "media/lesson-mad2104-1-5.jpg",
@@ -1244,7 +1249,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "xZELQc11ACY",
+       "t": "Intersection of Sets, Union of Sets and Venn Diagrams",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "mad2104.2_1",
      "img": "media/lesson-mad2104-2-1.jpg",
@@ -1670,7 +1680,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture06-2024feb27_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "g2o22C3CRfU",
+       "t": "Big-O Notation in 100 Seconds",
+       "by": "Fireship"
+      }
      },
      "refresh": "mad2104.2_4",
      "img": "media/lesson-mad2104-2-4.jpg",
@@ -2821,7 +2836,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture07-2024feb29_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "IFHZQ6MaG6w",
+       "t": "Recursive Formulas For Sequences",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "mad2104.3_5",
      "img": "media/lesson-mad2104-3-5.jpg",
@@ -3239,7 +3259,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture16-2024apr11_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "XJnIdRXUi7A",
+       "t": "Permutations and Combinations Tutorial",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "refresh": "mad2104.4_2",
      "img": "media/lesson-mad2104-4-2.jpg",
@@ -3379,7 +3404,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "XMriWTvPXHI",
+       "t": "The mathematical secrets of Pascal's triangle",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "mad2104.4_3",
      "img": "media/lesson-mad2104-4-3.jpg",
@@ -3519,7 +3549,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "51-b2mgZVNY",
+       "t": "Inclusion-Exclusion Example",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.4_4",
      "img": "media/lesson-mad2104-4-4.jpg",
@@ -4190,7 +4225,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture18-2024apr23_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "mrCxwEZ_22o",
+       "t": "Introduction to discrete probability distributions",
+       "by": "Khan Academy"
+      }
      },
      "refresh": "mad2104.5_3",
      "img": "media/lesson-mad2104-5-3.jpg",

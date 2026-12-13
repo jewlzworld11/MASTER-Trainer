@@ -4342,7 +4342,12 @@ window.CT = {
       "u": "https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8312.pdf",
       "by": "NIST",
       "tag": "Free",
-      "s": "Explanation, meaningful, explanation accuracy and knowledge limits."
+      "s": "Explanation, meaningful, explanation accuracy and knowledge limits.",
+      "yt": {
+       "id": "jFHPEQi55Ko",
+       "t": "What is Explainable AI?",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.5-3"
     },
@@ -4643,7 +4648,12 @@ window.CT = {
       "u": "https://philosophybites.com/podcast/david-chalmers-on-the-singularity/",
       "by": "Philosophy Bites",
       "tag": "Free",
-      "s": "A philosopher asks what happens if machines become smarter than us."
+      "s": "A philosopher asks what happens if machines become smarter than us.",
+      "yt": {
+       "id": "5TNAz1HYg18",
+       "t": "The Singularity, Skynet, and the Future of Computing",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "eth.5-5"
     },
