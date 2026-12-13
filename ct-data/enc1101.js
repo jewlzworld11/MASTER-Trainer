@@ -773,7 +773,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/audience",
       "by": "Google",
       "tag": "Free course",
-      "s": "Write for the reader you actually have: who they are, what they know, and what they need to do."
+      "s": "Write for the reader you actually have: who they are, what they know, and what they need to do.",
+      "yt": {
+       "id": "qWMj1iGsqbY",
+       "t": "How to Incorporate Audience Into Your Writing",
+       "by": "Purdue OWL"
+      }
      },
      "refresh": "en.audience",
      "img": "media/lesson-english-1-3.jpg",
@@ -4452,7 +4457,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/paragraphs",
       "by": "Google",
       "tag": "Free course",
-      "s": "Write a strong opening sentence, keep one topic, size the paragraph, and answer what, why and how."
+      "s": "Write a strong opening sentence, keep one topic, size the paragraph, and answer what, why and how.",
+      "yt": {
+       "id": "iUX8Vu5nOeI",
+       "t": "Organization at the Paragraph Level",
+       "by": "Purdue OWL"
+      }
      },
      "id": "5-5",
      "img": "media/lesson-english-5-5.jpg",
@@ -4724,7 +4734,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/one/documents",
       "by": "Google",
       "tag": "Free course",
-      "s": "State scope and audience, summarize key points at the start, and write for what the reader needs to do."
+      "s": "State scope and audience, summarize key points at the start, and write for what the reader needs to do.",
+      "yt": {
+       "id": "MmblkD_PaYU",
+       "t": "Purdue OWL: Memo Writing Part 1",
+       "by": "Purdue OWL"
+      }
      },
      "id": "6-1",
      "img": "media/lesson-english-6-1.jpg",
@@ -5036,7 +5051,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/effective-e-mail-communication/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Subject lines, tone and structure for professional email."
+      "s": "Subject lines, tone and structure for professional email.",
+      "yt": {
+       "id": "ehIHi8ja3g8",
+       "t": "Purdue OWL: Memo Writing Part 3",
+       "by": "Purdue OWL"
+      }
      },
      "id": "6-3",
      "img": "media/lesson-english-6-3.jpg",
@@ -5785,7 +5805,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/two/editing",
       "by": "Google",
       "tag": "Free course",
-      "s": "Adopt a style guide, think like the reader, read aloud, step away, change context and find a peer editor."
+      "s": "Adopt a style guide, think like the reader, read aloud, step away, change context and find a peer editor.",
+      "yt": {
+       "id": "OtUyJjJ_Hik",
+       "t": "Purdue OWL Vidcast: Cutting While Revising",
+       "by": "Purdue OWL"
+      }
      },
      "id": "7-1",
      "img": "media/lesson-english-7-1.jpg",

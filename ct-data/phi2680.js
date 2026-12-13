@@ -3135,7 +3135,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/gramsci/#Hege",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "How power runs on consent and culture."
+      "s": "How power runs on consent and culture.",
+      "yt": {
+       "id": "9H6fPhXiIuA",
+       "t": "Episode #131 ... Gramsci - Cultural Hegemony",
+       "by": "Philosophize This!"
+      }
      },
      "refresh": "eth.4-3"
     },
@@ -3589,7 +3594,12 @@ window.CT = {
       "u": "https://www.wired.com/story/opinion-ai-is-an-ideology-not-a-technology/",
       "by": "WIRED (Jaron Lanier and Glen Weyl)",
       "tag": "Free",
-      "s": "Short opinion piece, free to read at the time of checking."
+      "s": "Short opinion piece, free to read at the time of checking.",
+      "yt": {
+       "id": "W2OwzfEaasI",
+       "t": "Data Dignity and the Inversion of AI - Jaron Lanier",
+       "by": "CITRIS and the Banatao Institute (UC Berkeley)"
+      }
      },
      "refresh": "eth.4-6"
     },

@@ -2,22 +2,17 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (51)
+## Video search: none found yet (44)
 - COP 1047C 8-1 Capstone part 1: design the Gradebook
 - Placement test prep 7-2 Functions and function notation
 - Placement test prep 7-3 Exponential growth and logarithms
 - Placement test prep 8-1 Mock test and score plan
-- ENC 1101 1-3 Audience Switch
 - ENC 1101 2-5 Your essay method: questions, your own words, assemble
 - ENC 1101 5-1 Words: define terms, stay consistent, tame acronyms
 - ENC 1101 5-4 Lists and tables
-- ENC 1101 5-5 Paragraphs that work
-- ENC 1101 6-1 Documents: scope, audience, key points first
 - ENC 1101 6-2 The one-page scope doc
-- ENC 1101 6-3 The status update
 - ENC 1101 6-4 The handoff README
 - ENC 1101 6-5 The blameless postmortem
-- ENC 1101 7-1 Self-editing toolkit
 - ENC 1101 7-2 Organizing large documents
 - ENC 1101 7-3 Illustrations and diagrams
 - ENC 1101 8-1 Capstone part 1: plan David's scope doc
@@ -27,9 +22,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHI 2680 2-4 Egoism and Ayn Rand: is self-interest enough?
 - PHI 2680 3-1 Rights: negative, positive and claim rights
 - PHI 2680 3-6 Care ethics: relationships, dependence and who gets looked after
-- PHI 2680 4-3 Gramsci: "AI is inevitable" and who benefits
 - PHI 2680 4-4 Latour: trace the network, not just the person
-- PHI 2680 4-6 Lanier and Weyl: "AI" as ideology and data dignity
 - PHI 2680 4-7 Ortega y Gasset: you are you and your circumstances
 - PHI 2680 5-3 Transparency and explainability: can you say why?
 - PHI 2680 5-5 The singularity and transhumanism: hype, risk and judgment
@@ -55,7 +48,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - GEB 1432 8-4 Case file: Twin Capture Kit and consent
 - GEB 1432 8-5 Capstone: write your client discovery template
 
-## Video found, no verified start time yet (74)
+## Video found, no verified start time yet (81)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - COP 1047C 7-4 Calling an AI model and checking its answers (Evaluate prompts in the Anthropic Console, Anthropic)
 - Placement test prep 1-1 Fractions, decimals and negatives (Negative Numbers, The Organic Chemistry Tutor)
@@ -86,6 +79,7 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - Placement test prep 7-4 Vectors: the idea behind AI math (Vectors | Chapter 1, Essence of linear algebra, 3Blue1Brown on YouTube)
 - ENC 1101 1-1 Rhetoric 101 (How to use rhetoric to get what you want - Camille Langston, TED-Ed)
 - ENC 1101 1-2 Read Like an Investigator (What is Close Reading?, Oregon State Guide to English Literary Terms)
+- ENC 1101 1-3 Audience Switch (How to Incorporate Audience Into Your Writing, Purdue OWL)
 - ENC 1101 2-1 Pick and Plan (Drafting a Research Question, York University Writing Centre on YouTube)
 - ENC 1101 2-2 Claim, Evidence, So What (How to Write a STRONG Thesis Statement, Scribbr)
 - ENC 1101 2-3 Open, Close, Connect (Writing Essay Introductions, Writing Center video)
@@ -100,14 +94,20 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - ENC 1101 4-4 Revise, Edit, Peer-Review (Revising, Editing & Proofreading, Writing Center)
 - ENC 1101 5-2 Active voice (Grammar: Active and Passive Voice, Purdue OWL)
 - ENC 1101 5-3 Clear, short sentences (Sentence Clarity, Purdue OWL)
+- ENC 1101 5-5 Paragraphs that work (Organization at the Paragraph Level, Purdue OWL)
+- ENC 1101 6-1 Documents: scope, audience, key points first (Purdue OWL: Memo Writing Part 1, Purdue OWL)
+- ENC 1101 6-3 The status update (Purdue OWL: Memo Writing Part 3, Purdue OWL)
 - ENC 1101 6-6 Writing with AI, honestly (Academic Integrity 3: AI and Academic Integrity, Yale Poorvu Center)
+- ENC 1101 7-1 Self-editing toolkit (Purdue OWL Vidcast: Cutting While Revising, Purdue OWL)
 - PHI 2680 1-1 Argument or assertion? Valid or sound? (Critical Thinking: Fundamentals, Validity, Wireless Philosophy)
 - PHI 2680 2-3 Aristotle: virtue, habit and the sweet spot (PHILOSOPHY - The Good Life: Aristotle, Wireless Philosophy)
 - PHI 2680 3-3 Hobbes: the social contract and the sovereign (Contractarianism: Crash Course Philosophy #37, CrashCourse)
 - PHI 2680 3-4 Accountability and responsibility: who owns the harm? (PHILOSOPHY - Ethics: The Problem of Moral Luck, Wireless Philosophy)
 - PHI 2680 4-1 Han: when everything is smooth, what do you lose? (Byung-Chul Han, The Burnout Society (Overthink), Overthink Podcast (hosted by philosophy professors))
 - PHI 2680 4-2 Beauvoir: keep your goals yours (Beauvoir: ambiguity and existential ethics (Overthink), Overthink Podcast (hosted by philosophy professors))
+- PHI 2680 4-3 Gramsci: "AI is inevitable" and who benefits (Episode #131 ... Gramsci - Cultural Hegemony, Philosophize This!)
 - PHI 2680 4-5 Foucault: power, surveillance and "who is to blame?" (Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt), Columbia Center for Contemporary Critical Thought)
+- PHI 2680 4-6 Lanier and Weyl: "AI" as ideology and data dignity (Data Dignity and the Inversion of AI - Jaron Lanier, CITRIS and the Banatao Institute (UC Berkeley))
 - PHI 2680 5-1 Bias and discrimination: the Colosseum and the Octagon (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
 - PHI 2680 5-2 Privacy and autonomy: what you collect and what you steer (Security vs. Privacy, IBM Technology)
 - PHI 2680 5-4 Moral status: can an AI matter morally? (PHILOSOPHY - Ethics: Moral Status, Wireless Philosophy)
