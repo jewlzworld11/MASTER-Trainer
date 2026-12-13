@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><body>
+<script>
+window.__u=[];const t0=performance.now();
+const fake={speaking:false,getVoices(){return [{name:'Test A',lang:'en-US'},{name:'Test B',lang:'en-GB'}]},cancel(){},pause(){},resume(){},addEventListener(){},
+speak(u){__u.push({t:u.text,rate:u.rate,at:Math.round(performance.now()-t0)});setTimeout(()=>u.onend&&u.onend({}),150)}};
+Object.defineProperty(window,'speechSynthesis',{value:fake});
+window.SpeechSynthesisUtterance=function(t){this.text=t};
+</script>
+<section><h2>Loops 🔁</h2><p>A loop repeats work. It stops when the test fails.</p><p>Use <code>for i in range(3)</code> or <code>len()</code> here.</p>
+<table><tr><th>Name</th><th>Type</th></tr><tr><td>x</td><td>int</td></tr></table><pre>for x in y:
+  print(x)</pre><button>Open lesson</button><p>Final line → done ✅</p></section>
+<script src="/mt-voice.js"></script>
