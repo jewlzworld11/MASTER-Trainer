@@ -161,12 +161,16 @@ window.JW_CONFIG = {
     { id: 'mac1105', name: "College Algebra", code: 'MAC 1105', semester: 'su27', color: '#FF9E45', status: 'active', engine: 'ct',
       trainer: 'mac1105.html',
       units: [
-        { id: "eqs", name: "Unit 1 \u00b7 Equations, Absolute Value & Complex Numbers" },
-        { id: "functions", name: "Unit 2 \u00b7 Functions & Graphs" },
-        { id: "quad", name: "Unit 3 \u00b7 Quadratics" },
-        { id: "poly", name: "Unit 4 \u00b7 Polynomials, Rationals & Systems" },
-        { id: "explog", name: "Unit 5 \u00b7 Exponentials & Logarithms" },
-        { id: "geo", name: "Unit 6 \u00b7 Circles, Distance & Midpoints" }
+        { id: "br", name: "Unit 1 \u00b7 Warm-up bridge: absolute value" },
+        { id: "cx", name: "Unit 2 \u00b7 Complex numbers" },
+        { id: "fn", name: "Unit 3 \u00b7 Functions" },
+        { id: "qd", name: "Unit 4 \u00b7 Quadratics" },
+        { id: "sy", name: "Unit 5 \u00b7 Systems of equations and inequalities" },
+        { id: "el", name: "Unit 6 \u00b7 Exponentials and logarithms" },
+        { id: "pr", name: "Unit 7 \u00b7 Polynomial and rational functions" },
+        { id: "ci", name: "Unit 8 \u00b7 Circles, distance and midpoint" },
+        { id: "ml", name: "Unit 9 \u00b7 Bachelor's+: the math behind machine learning" },
+        { id: "cap", name: "Unit 10 \u00b7 Capstone: the Math-for-ML cheat sheet and checker" }
       ] },
     { id: 'cgs1060c', name: "Intro to Computer Technology", code: 'CGS 1060C', semester: 'su27', color: '#6FC3FF', status: 'active', engine: 'ct',
       trainer: 'cgs1060c.html',
