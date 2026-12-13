@@ -4036,7 +4036,12 @@ window.CT = {
       "by": "Google SRE Book",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "u57EnkQaUTY",
+       "t": "What is Prompt Caching? Optimize LLM Latency with Caching",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-5-2.jpg",
      "imgAlt": "Photoreal brass stopwatch next to a stack of coins on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4561,8 +4566,8 @@ window.CT = {
       "s": "Exact page for this topic.",
       "mins": 20,
       "yt": {
-       "id": "0oeD2Wf25wY",
-       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "id": "yh-3WU1FKrk",
+       "t": "What is Responsible AI? A Guide to AI Governance",
        "by": "IBM Technology"
       }
      },

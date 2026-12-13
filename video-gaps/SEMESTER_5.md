@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (77)
+## Video search: none found yet (76)
 - CAI 2820C 1-1 Forming a team and roles
 - CAI 2820C 1-2 Communication and tracking progress
 - CAI 2820C 1-3 Purpose, scope and deliverables
@@ -20,7 +20,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2820C 4-3 Error analysis
 - CAI 2820C 4-6 CI for evals
 - CAI 2820C 5-1 Deployment options
-- CAI 2820C 5-2 Cost and latency
 - CAI 2820C 5-4 User feedback loops
 - CAI 2820C 6-2 Client data separation, consent, least privilege
 - CAI 2820C 6-3 Pitfalls and societal limits
@@ -81,7 +80,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHY 1020 7-2 Atomic, nuclear and particle physics
 - PHY 1020 8-1 Physics behind devices and sensors
 
-## Video found, no verified start time yet (44)
+## Video found, no verified start time yet (45)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - CAI 2820C 2-3 Human-centered and design thinking (The Explainer: What Is Design Thinking?, Harvard Business Review)
 - CAI 2820C 3-5 RAG and agents (What is Retrieval-Augmented Generation (RAG)?, IBM Technology)
@@ -89,8 +88,9 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - CAI 2820C 4-4 LLM-as-judge and its biases (LLM as a Judge: Scaling AI Evaluation Strategies, IBM Technology)
 - CAI 2820C 4-5 Traces and observability (Rogue AI Agents: How AI Observability Builds Autonomy, IBM Technology)
 - CAI 2820C 4-7 Safety and adversarial tests (prompt injection) (What Is a Prompt Injection Attack?, IBM Technology)
+- CAI 2820C 5-2 Cost and latency (What is Prompt Caching? Optimize LLM Latency with Caching, IBM Technology)
 - CAI 2820C 5-3 Guardrails, caching, monitoring (Security & AI Governance: Reducing Risks in AI Systems, IBM Technology)
-- CAI 2820C 6-1 AI risk management frameworks (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
+- CAI 2820C 6-1 AI risk management frameworks (What is Responsible AI? A Guide to AI Governance, IBM Technology)
 - MAD 2104 1-1 Propositions and truth tables (Intro to Logical Statements, Dr. Trefor Bazett)
 - MAD 2104 1-3 Predicates and quantifiers (Universal and Existential Quantifiers, Dr. Trefor Bazett)
 - MAD 2104 1-4 Rules of inference (Logical Arguments - Modus Ponens & Modus Tollens, Dr. Trefor Bazett)
@@ -101,7 +101,7 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - MAD 2104 4-5 The pigeonhole principle (3.5.1 The Pigeonhole Principle: Video, MIT OpenCourseWare)
 - MAD 2104 5-1 Divisibility and modular arithmetic (Quotient-Remainder Theorem and Modular Arithmetic, Dr. Trefor Bazett)
 - MAD 2104 6-1 Vectors and the dot product (Vectors, Chapter 1, Essence of linear algebra, 3Blue1Brown)
-- MAD 2104 6-3 Matrix multiplication (Matrix multiplication as composition, Chapter 4, Essence of linear algebra)
+- MAD 2104 6-3 Matrix multiplication (Matrix multiplication as composition (Essence of linear algebra, chapter 4), 3Blue1Brown)
 - PHI 2010 1-2 Arguments: premises and conclusions (How to Argue - Philosophical Reasoning: Crash Course Philosophy, CrashCourse)
 - PHI 2010 1-3 Deductive vs inductive reasoning (How to Argue - Induction & Abduction: Crash Course Philosophy, CrashCourse)
 - PHI 2010 2-1 What is knowledge? (The Meaning of Knowledge: Crash Course Philosophy, CrashCourse)
