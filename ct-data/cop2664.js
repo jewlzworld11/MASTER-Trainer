@@ -5,7 +5,8 @@ window.CT = {
  "code": "COP 2664 / COP 2658",
  "term": "Spring 2027",
  "color": "#D4A34B",
- "bg": "fde",
+ "bg": "ios",
+ "holo": "media/holo-ios-hero.webp",
  "title": [
   "iPhone",
   "Apps"
