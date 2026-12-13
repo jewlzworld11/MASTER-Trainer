@@ -1,0 +1,665 @@
+# VIDEO_GAPS
+
+Generated 2026-12-13 for the nightly build to keep working through.
+
+## Video search: none found yet (558)
+- Placement test prep 1-1 Fractions, decimals and negatives
+- Placement test prep 1-2 Absolute value
+- Placement test prep 1-3 Percents and percent change
+- Placement test prep 1-4 Ratios, rates and unit conversion
+- Placement test prep 1-5 Proportions
+- Placement test prep 2-1 Exponent rules
+- Placement test prep 2-2 Square roots and simplifying radicals
+- Placement test prep 2-3 Fractional exponents
+- Placement test prep 2-4 Scientific notation
+- Placement test prep 3-1 Algebraic expressions
+- Placement test prep 3-2 Solving linear equations
+- Placement test prep 3-3 Linear inequalities
+- Placement test prep 3-4 Systems of two equations
+- Placement test prep 4-1 Slope and graphing lines
+- Placement test prep 4-2 Equations of lines
+- Placement test prep 4-3 Linear models and word problems
+- Placement test prep 4-4 Graphing inequalities and systems
+- Placement test prep 5-1 Sets and set notation
+- Placement test prep 5-2 Probability
+- Placement test prep 5-3 Mean, median, mode and spread
+- Placement test prep 5-4 Reading histograms, box plots and scatterplots
+- Placement test prep 6-1 Perimeter, area, circles and volume
+- Placement test prep 6-2 Pythagorean theorem and distance
+- Placement test prep 6-3 Transformations
+- Placement test prep 7-1 Factoring and quadratics
+- Placement test prep 7-2 Functions and function notation
+- Placement test prep 7-3 Exponential growth and logarithms
+- Placement test prep 8-1 Mock test and score plan
+- CAI 1001C 1-2 A short history of AI
+- CAI 1001C 1-4 The AI project cycle
+- CAI 1001C 1-5 Supervised, unsupervised and reinforcement learning
+- CAI 1001C 1-6 Digital literacy: judging sources and AI output
+- CAI 1001C 2-1 Where data comes from
+- CAI 1001C 2-2 Getting data: datasets, APIs, licenses and consent
+- CAI 1001C 2-3 Cleaning and transforming data
+- CAI 1001C 2-4 Visualizing data
+- CAI 1001C 2-5 Splitting data into train and test
+- CAI 1001C 3-1 What a classifier does
+- CAI 1001C 3-2 Judging a classifier: accuracy, confusion matrix, precision and recall
+- CAI 1001C 3-3 Supervised learning: classification vs. regression
+- CAI 1001C 3-4 How networks learn: loss, gradient descent and overfitting
+- CAI 1001C 3-10 A neural network classifier in Python, then compare every model
+- CAI 1001C 4-2 Face recognition and its limits
+- CAI 1001C 4-6 Build a small chatbot in Python
+- CAI 1001C 5-1 Robotics: sensing, planning, reinforcement learning and self-driving
+- CAI 1001C 5-5 Self-driving cars: levels of autonomy and the impact on society
+- CAI 1001C 6-1 Privacy, fairness and bias
+- CAI 1001C 6-2 Ethics at build, rollout and run
+- CAI 1001C 6-3 AI law: NIST AI RMF, the EU AI Act and US state laws
+- CAI 1001C 6-4 Enterprise readiness: scale, trade-offs and data pipelines
+- CAI 1001C 6-5 Scoping an AI project with a real client
+- CAI 1001C 6-6 Build, buy or rent: choosing the AI approach
+- CAI 1001C 6-7 Measuring success and handing the project off
+- CAI 1001C 7-1 Your first API request, key safety and multi-turn chat
+- CAI 1001C 7-2 System prompts, temperature, streaming and structured output
+- CAI 1001C 7-3 Prompt engineering techniques
+- CAI 1001C 7-4 Prompt evals: datasets and grading
+- CAI 1001C 7-5 Tool use: schemas and message blocks
+- CAI 1001C 7-6 Multiple tools, parallel calls and strict schemas
+- CAI 1001C 7-7 RAG basics: chunking, embeddings and search
+- CAI 1001C 7-8 Model Context Protocol: servers, clients and the three primitives
+- CAI 1001C 7-9 Agents versus workflows: chain, route and parallelize
+- CAI 1001C 8-1 Capstone M3, part 1: plan the tool-using agent
+- CAI 1001C 8-2 Capstone M3, part 2: build and score it
+- CAI 2100C 1-1 NumPy arrays vs lists
+- CAI 2100C 1-2 pandas: from CSV to data frame
+- CAI 2100C 1-3 Cleaning: missing data, errors and outliers
+- CAI 2100C 1-4 Describing data: percentiles, boxplots, histograms
+- CAI 2100C 1-5 matplotlib charts that tell the truth
+- CAI 2100C 2-1 Problem statement and scope
+- CAI 2100C 2-2 Supervised, unsupervised and reinforcement learning
+- CAI 2100C 2-3 The ML workflow
+- CAI 2100C 2-4 Systems maps and human-centered design
+- CAI 2100C 3-1 Linear regression
+- CAI 2100C 3-3 Gradient descent
+- CAI 2100C 3-4 Multiple features
+- CAI 2100C 3-5 Scaling and feature choices
+- CAI 2100C 5-1 Train, validation and test splits
+- CAI 2100C 5-2 Overfitting and underfitting
+- CAI 2100C 5-4 Error analysis and skewed data: precision and recall
+- CAI 2100C 5-5 Evaluating output and writing an eval for ML
+- CAI 2100C 6-1 Clustering and anomaly detection
+- CAI 2100C 6-2 Recommenders
+- CAI 2100C 7-1 Bias in data and models
+- CAI 2100C 7-2 Emotional intelligence in AI work
+- CAI 2100C 7-3 Pitfalls and societal impact
+- CAI 2100C 8-1 Deploying a model: save, load, serve
+- CAI 2100C 8-2 PCA and dimensionality (Bachelor's+)
+- CAI 2100C 9-1 Capstone part 1: plan the lead-scoring model
+- CAI 2100C 9-2 Capstone part 2: build, evaluate and write the client report
+- CAI 2300C 1-1 What NLP is, and where it's used
+- CAI 2300C 1-2 Cleaning and tokenizing text
+- CAI 2300C 1-3 Bag-of-words
+- CAI 2300C 1-4 TF-IDF weighting and vectors
+- CAI 2300C 1-5 The NLTK workflow
+- CAI 2300C 2-1 Distance measures
+- CAI 2300C 2-2 Cosine similarity
+- CAI 2300C 2-3 NLP datasets and sources
+- CAI 2300C 2-4 The NLP data pipeline
+- CAI 2300C 3-1 Text classifiers
+- CAI 2300C 3-2 Sentiment analysis
+- CAI 2300C 3-3 n-gram language models
+- CAI 2300C 3-4 Named entity recognition
+- CAI 2300C 3-5 Language detection, transliteration, translation
+- CAI 2300C 4-1 Neural nets recap
+- CAI 2300C 4-2 Word embeddings
+- CAI 2300C 4-3 RNNs and sequence models
+- CAI 2300C 4-4 LSTMs
+- CAI 2300C 4-5 The vanishing gradient problem
+- CAI 2300C 4-6 A character-level model from scratch
+- CAI 2300C 5-1 Attention in plain words
+- CAI 2300C 5-2 Self-attention step by step
+- CAI 2300C 5-3 The transformer block
+- CAI 2300C 5-4 Tokenizers and BPE
+- CAI 2300C 5-5 BERT and encoders
+- CAI 2300C 5-6 GPT and decoders
+- CAI 2300C 5-7 Pretrained models compared
+- CAI 2300C 6-1 Zero-shot, one-shot and few-shot prompting
+- CAI 2300C 6-2 Embeddings and semantic search
+- CAI 2300C 6-3 RAG: chunking, retrieval, BM25 vs vectors
+- CAI 2300C 6-4 Fine-tuning ideas and LoRA
+- CAI 2300C 6-5 Evaluating LLM output
+- CAI 2300C 7-1 Chatbot types and a cosine-similarity chatbot
+- CAI 2300C 7-2 Deploying a chatbot
+- CAI 2300C 7-3 Ethics: bias, privacy and hallucination
+- CAI 2300C 8-1 Plan the client-document search assistant
+- CAI 2300C 8-2 Build retrieval and answers with citations
+- CAI 2300C 8-3 Evaluate it with a test set and write the report
+- CAI 2820C 1-1 Forming a team and roles
+- CAI 2820C 1-2 Communication and tracking progress
+- CAI 2820C 1-3 Purpose, scope and deliverables
+- CAI 2820C 1-4 Milestones and acceptance criteria
+- CAI 2820C 1-5 Security practices for a project
+- CAI 2820C 2-1 Client discovery interview
+- CAI 2820C 2-2 Problem statement and success metric
+- CAI 2820C 2-3 Human-centered and design thinking
+- CAI 2820C 2-4 ROI and when not to build
+- CAI 2820C 3-1 Data acquisition
+- CAI 2820C 3-2 Exploration and visualization
+- CAI 2820C 3-3 Model choice: classical, deep, LLM
+- CAI 2820C 3-4 Prompting and structured output
+- CAI 2820C 3-5 RAG and agents
+- CAI 2820C 3-6 Dashboards for clients
+- CAI 2820C 4-1 Why evals
+- CAI 2820C 4-2 Test sets and synthetic data
+- CAI 2820C 4-3 Error analysis
+- CAI 2820C 4-4 LLM-as-judge and its biases
+- CAI 2820C 4-5 Traces and observability
+- CAI 2820C 4-6 CI for evals
+- CAI 2820C 4-7 Safety and adversarial tests (prompt injection)
+- CAI 2820C 5-1 Deployment options
+- CAI 2820C 5-2 Cost and latency
+- CAI 2820C 5-3 Guardrails, caching, monitoring
+- CAI 2820C 5-4 User feedback loops
+- CAI 2820C 6-1 AI risk management frameworks
+- CAI 2820C 6-2 Client data separation, consent, least privilege
+- CAI 2820C 6-3 Pitfalls and societal limits
+- CAI 2820C 7-1 The formal report
+- CAI 2820C 7-2 The handoff doc
+- CAI 2820C 7-3 Presenting to a non-technical audience
+- CAI 2820C 8-1 Capstone: scope the real client system
+- CAI 2820C 8-2 Capstone: build
+- CAI 2820C 8-3 Capstone: eval report
+- CAI 2820C 8-4 Capstone: handoff and presentation
+- CAI 2840C 1-2 Images as numbers: pixels and channels
+- CAI 2840C 1-3 Math you need: vectors, matrices and the convolution idea
+- CAI 2840C 1-4 A short history and social impact
+- CAI 2840C 2-1 Steps of a computer vision project
+- CAI 2840C 2-2 Collecting and labeling data, with ethics
+- CAI 2840C 2-3 Preprocessing and augmentation
+- CAI 2840C 2-4 Imbalanced data
+- CAI 2840C 2-5 Segmentation: image versus color
+- CAI 2840C 3-1 From pixels to features
+- CAI 2840C 3-2 Convolution and pooling
+- CAI 2840C 3-3 Activation functions
+- CAI 2840C 3-4 Building a CNN
+- CAI 2840C 3-5 Hyperparameters and training
+- CAI 2840C 3-6 Famous architectures (overview)
+- CAI 2840C 3-7 Reading a confusion matrix
+- CAI 2840C 4-1 What transfer learning is
+- CAI 2840C 4-2 Fine-tuning a pretrained model
+- CAI 2840C 4-3 Small-data tricks
+- CAI 2840C 5-1 OpenCV-style library tour
+- CAI 2840C 5-2 Deep learning libraries
+- CAI 2840C 5-3 Vendor vision APIs and Claude's image input
+- CAI 2840C 6-1 GANs: two networks that compete
+- CAI 2840C 6-2 Diffusion models: a first look (Bachelor's+)
+- CAI 2840C 6-3 Edge AI and IoT deployment
+- CAI 2840C 7-1 Face recognition, bias and surveillance
+- CAI 2840C 7-2 Where CV is going, and its limits
+- CAI 2840C 8-1 Capstone 1: plan the image tagger
+- CAI 2840C 8-2 Capstone 2: build and train on a small set
+- CAI 2840C 8-3 Capstone 3: evaluate, deploy, document
+- CGS 1060C 1-1 Devices, hardware and software
+- CGS 1060C 1-2 Files, folders and storage
+- CGS 1060C 1-3 Operating systems
+- CGS 1060C 1-4 Networks and the internet
+- CGS 1060C 2-1 URLs, browsers and searching well
+- CGS 1060C 2-2 Cloud models in plain words
+- CGS 1060C 2-3 E-commerce models
+- CGS 1060C 3-1 Phone productivity and privacy setup
+- CGS 1060C 3-2 Email, calendar, tasks and etiquette
+- CGS 1060C 3-3 Social media: etiquette, privacy, networking
+- CGS 1060C 4-1 Confidentiality, integrity, availability
+- CGS 1060C 4-2 Threats: malware, hacking, DDoS, phishing
+- CGS 1060C 4-3 Protecting yourself and client data
+- CGS 1060C 5-1 What a database is
+- CGS 1060C 5-2 Big data and decisions
+- CGS 1060C 5-3 Algorithms and the software process
+- CGS 1060C 5-4 A first coding activity
+- CGS 1060C 6-1 Word processing and citations
+- CGS 1060C 6-2 Spreadsheet formulas
+- CGS 1060C 6-3 Spreadsheet charts and tables
+- CGS 1060C 6-4 Presentations
+- CGS 1060C 7-1 AI uses, risks and benefits
+- CGS 1060C 7-2 Privacy, IP, plagiarism, accessibility and legal sharing
+- CGS 1060C 8-1 The command line and shell basics
+- CGS 1060C 8-2 Git workflow and versioning
+- CGS 1060C 8-3 Packaging and shipping code; code quality
+- CGS 1060C 8-4 How a program becomes a running process
+- CGS 1060C 9-1 Capstone: dev setup on the MacBook
+- CGS 1540C 1-3 Database models compared
+- CGS 1540C 1-4 Transactions in plain words
+- CGS 1540C 5-1 Storage, pages and the buffer pool
+- CGS 1540C 5-2 Hash tables and index structures
+- CGS 1540C 5-3 How joins and sorts really run
+- CGS 1540C 5-4 Logging, recovery and distributed databases
+- CGS 1540C 6-1 OLAP, warehouses, data marts and dimensions
+- CGS 1540C 6-2 Data mining in one lesson
+- CGS 1540C 6-3 ETL, ELT and dashboards
+- CGS 1540C 6-4 NoSQL and vector databases for AI
+- CGS 1540C 6-5 Databases in the cloud, and who works with them
+- CGS 1540C 7-2 Capstone part 2: load, query and expose it to Claude through MCP
+- COP 1047C 6-4 Git and GitHub
+- COP 1047C 6-5 Virtual environments, packages and secrets
+- COP 1047C 7-4 Calling an AI model and checking its answers
+- COP 1047C 8-1 Capstone part 1: design the Gradebook
+- COP 1047C 8-2 Capstone part 2: test, document and ship
+- COP 2664 / COP 2658 1-1 Setup: Xcode and the simulator
+- COP 2664 / COP 2658 1-2 Variables, types and optionals
+- COP 2664 / COP 2658 1-3 Control flow and functions
+- COP 2664 / COP 2658 1-4 Structs, classes and enums
+- COP 2664 / COP 2658 1-5 Protocols and generics
+- COP 2664 / COP 2658 1-6 Closures and error handling
+- COP 2664 / COP 2658 2-1 Views and modifiers
+- COP 2664 / COP 2658 2-2 Stacks and layout
+- COP 2664 / COP 2658 2-3 State and bindings
+- COP 2664 / COP 2658 2-4 Lists and navigation
+- COP 2664 / COP 2658 2-5 Sheets, alerts and pickers
+- COP 2664 / COP 2658 3-1 Model-view separation (MVVM)
+- COP 2664 / COP 2658 3-2 Data flow end to end
+- COP 2664 / COP 2658 3-3 App lifecycle
+- COP 2664 / COP 2658 3-4 Animation
+- COP 2664 / COP 2658 3-5 Orientation, iPad and accessibility
+- COP 2664 / COP 2658 4-1 Persistence with SwiftData
+- COP 2664 / COP 2658 4-2 Searching and predicates
+- COP 2664 / COP 2658 4-3 Calling an API with async/await
+- COP 2664 / COP 2658 4-4 Secrets and privacy on a phone
+- COP 2664 / COP 2658 5-1 Inheritance, polymorphism and object-oriented design
+- COP 2664 / COP 2658 5-2 Files, saving data and the pasteboard
+- COP 2664 / COP 2658 5-3 Page control, progress indicators and custom controls
+- COP 2664 / COP 2658 6-1 Capstone 1: plan the iPhone app
+- COP 2664 / COP 2658 6-2 Capstone 2: build the core screens
+- COP 2664 / COP 2658 6-3 Capstone 3: test on a device and write the README
+- CTS 1145 1-4 Public, private, hybrid, community
+- CTS 1145 2-2 CapEx, OpEx and total cost of ownership
+- CTS 1145 2-5 The 7 Rs: ways to move a system to the cloud
+- CTS 1145 2-6 Business continuity and disaster recovery
+- CTS 1145 2-7 Vendor lock-in and exit plans
+- CTS 1145 2-8 Writing a one-page migration proposal
+- CTS 1145 3-1 Who the big vendors are
+- CTS 1145 3-2 Compute, storage, networking and databases
+- CTS 1145 3-4 Choosing a vendor
+- CTS 1145 3-5 Support plans and billing tools
+- CTS 1145 3-6 SLAs: what an uptime promise really means
+- CTS 1145 3-7 AI services in the cloud
+- CTS 1145 4-2 Identity and least privilege
+- CTS 1145 4-3 Secrets and keys: never in code
+- CTS 1145 4-4 Compliance and data protection basics
+- CTS 1145 5-2 Power, cooling and the energy cost of AI
+- CTS 1145 5-3 Virtual networking and storage
+- CTS 1145 5-5 High availability and auto-scaling
+- CTS 1145 5-7 Monitoring, scripting, ITIL and troubleshooting
+- CTS 1145 6-1 Incident logging and documentation
+- CTS 1145 6-2 Licensing, IP and codes of conduct
+- CTS 1145 6-3 Explaining cloud to non-technical people
+- CTS 1145 7-1 Plan the deploy
+- CTS 1145 7-2 Deploy one real app with secrets stored safely
+- CTS 1145 7-3 CLF-C02 practice by domain
+- CTS 1800 1-1 How the web works: browser, server, URL
+- CTS 1800 1-2 History and who builds the web
+- CTS 1800 1-3 Design basics: audience, usability, accessibility
+- CTS 1800 1-4 Ethics, law and security basics
+- CTS 1800 2-1 Page structure
+- CTS 1800 2-2 Text, lists and images
+- CTS 1800 2-3 Links and navigation
+- CTS 1800 2-4 Files, folders and paths
+- CTS 1800 2-5 Tables, and why layout is not their job
+- CTS 1800 3-1 Selectors and rules
+- CTS 1800 3-2 Inline, embedded and external CSS
+- CTS 1800 3-3 The box model
+- CTS 1800 3-4 Layout with flexbox and grid
+- CTS 1800 3-5 Responsive design for phones
+- CTS 1800 3-6 Templates and reuse
+- CTS 1800 4-1 Variables and functions
+- CTS 1800 4-2 The DOM
+- CTS 1800 4-3 Events and dynamic elements
+- CTS 1800 4-4 Forms and validation
+- CTS 1800 4-5 Calling an API with fetch
+- CTS 1800 5-1 Uploading, secure transfer and hosting
+- CTS 1800 5-2 Testing and broken-link checks
+- CTS 1800 5-3 Analytics and statistics
+- CTS 1800 9-1 Your setup: editor, live preview and DevTools
+- CTS 1800 9-2 Git and GitHub for a site
+- CTS 1800 9-3 Type, color and a little motion
+- CTS 1800 9-4 Media, semantic HTML and search basics
+- CTS 1800 9-5 Speed and Lighthouse
+- CTS 1800 9-6 Saving small data in the browser
+- CTS 1800 6-1 Managing client expectations
+- CTS 1800 6-2 Licensing, IP and accessibility law basics
+- CTS 1800 7-1 React: components, props and state
+- CTS 1800 7-2 Talking to a server
+- CTS 1800 7-3 Next.js overview
+- CTS 1800 8-1 Plan the rebuild of one client site
+- CTS 1800 8-2 Build and deploy it in Next.js
+- ENC 1101 1-1 Rhetoric 101
+- ENC 1101 1-3 Audience Switch
+- ENC 1101 2-3 Open, Close, Connect
+- ENC 1101 2-5 Your essay method: questions, your own words, assemble
+- ENC 1101 3-1 Source Detective
+- ENC 1101 3-2 Notes and Quote Sandwich
+- ENC 1101 3-3 Summary Sprint
+- ENC 1101 3-4 MLA + Annotated Bib
+- ENC 1101 4-1 Sentence Surgery
+- ENC 1101 4-2 Sentence Surgery 2
+- ENC 1101 4-3 Punctuation and Word Choice
+- ENC 1101 4-4 Revise, Edit, Peer-Review
+- ENC 1101 5-1 Words: define terms, stay consistent, tame acronyms
+- ENC 1101 5-2 Active voice
+- ENC 1101 5-3 Clear, short sentences
+- ENC 1101 5-4 Lists and tables
+- ENC 1101 5-5 Paragraphs that work
+- ENC 1101 6-1 Documents: scope, audience, key points first
+- ENC 1101 6-2 The one-page scope doc
+- ENC 1101 6-3 The status update
+- ENC 1101 6-4 The handoff README
+- ENC 1101 6-5 The blameless postmortem
+- ENC 1101 6-6 Writing with AI, honestly
+- ENC 1101 7-1 Self-editing toolkit
+- ENC 1101 7-2 Organizing large documents
+- ENC 1101 7-3 Illustrations and diagrams
+- ENC 1101 8-1 Capstone part 1: plan David's scope doc
+- ENC 1101 8-2 Capstone part 2: write, edit and test it on a stranger
+- GEB 1432 1-1 Industry 4.0 and the enhanced workforce
+- GEB 1432 1-2 What AI is: stages and branches
+- GEB 1432 1-4 Agentic AI and why businesses use AI
+- GEB 1432 2-3 Decisions: big data, the 4 Vs and the balanced approach
+- GEB 1432 3-1 Business ethics and the triple bottom line
+- GEB 1432 3-2 Bias: how AI picks it up and how to prevent it
+- GEB 1432 3-3 Responsible use: deepfakes, IP, hidden costs and governments
+- GEB 1432 3-4 NIST AI Risk Management Framework: Govern, Map, Measure, Manage
+- GEB 1432 4-1 HR: the six functions and where AI helps
+- GEB 1432 4-2 AI in HR: advantages, risks and what governments do
+- GEB 1432 4-3 Hiring from the other side: ATS and your resume
+- GEB 1432 5-1 Operations: manufacturing, supply chain and quality
+- GEB 1432 5-2 AI in operations: advantages, risks and governments
+- GEB 1432 5-4 The financial industry: sectors, AI uses and regulators
+- GEB 1432 6-2 Review, Verify, Refine, Repeat: the three-part write-up
+- GEB 1432 6-3 Predictive vs generative AI, hallucinations and tokens
+- GEB 1432 7-2 RAG: answering from your own documents
+- GEB 1432 7-3 Cost of Being Wrong and who signs off
+- GEB 1432 8-1 The client discovery template: problem, data, metric, ROI
+- GEB 1432 8-2 Case file: David Banegas art gallery
+- GEB 1432 8-3 Case file: Mr. Wood (customer and job database, floor tagger)
+- GEB 1432 8-4 Case file: Twin Capture Kit and consent
+- GEB 1432 8-5 Capstone: write your client discovery template
+- MAC 1105 1-1 Placement refresher: what you already own
+- MAC 1105 1-2 Absolute value equations
+- MAC 1105 1-3 Absolute value inequalities
+- MAC 1105 2-1 Square roots of negatives, i and its powers
+- MAC 1105 2-2 Operating on complex numbers
+- MAC 1105 3-1 What a function is, and f(x) notation
+- MAC 1105 3-2 Vertical line test, domain and range
+- MAC 1105 3-3 Combining and composing functions
+- MAC 1105 3-4 Inverse functions
+- MAC 1105 3-5 Graph transformations
+- MAC 1105 3-6 Symmetry and piecewise functions
+- MAC 1105 4-1 Solving quadratics: factor, complete the square, formula
+- MAC 1105 4-2 The discriminant
+- MAC 1105 4-3 Graphing quadratics and key features
+- MAC 1105 4-4 Maximums, minimums and word problems
+- MAC 1105 5-1 Systems of two equations
+- MAC 1105 5-2 Systems of three equations
+- MAC 1105 5-3 Systems of inequalities
+- MAC 1105 6-1 Exponential functions and graphs
+- MAC 1105 6-2 Logarithms and their properties
+- MAC 1105 6-3 Solving exponential and logarithmic equations
+- MAC 1105 6-4 Growth and decay models
+- MAC 1105 7-1 Polynomial graphs and zeros
+- MAC 1105 7-2 Rational functions: domain and asymptotes
+- MAC 1105 7-3 Polynomial and rational inequalities
+- MAC 1105 8-1 Distance, midpoint and circle equations
+- MAC 1105 9-1 Vectors, dot products and matrices: a first look
+- MAC 1105 9-2 Functions as models: slope and gradient descent
+- MAC 1105 10-1 Capstone: your Math-for-ML cheat sheet and checker
+- MAD 2104 1-1 Propositions and truth tables
+- MAD 2104 1-2 Logical equivalences and De Morgan
+- MAD 2104 1-3 Predicates and quantifiers
+- MAD 2104 1-4 Rules of inference
+- MAD 2104 1-5 Boolean algebra and circuits
+- MAD 2104 2-1 Sets and set operations
+- MAD 2104 2-2 Functions: one-to-one, onto, bijection
+- MAD 2104 2-3 Sequences and summation
+- MAD 2104 2-4 Big-O: how fast things grow
+- MAD 2104 2-5 Binary relations and their properties
+- MAD 2104 2-6 Relations as matrices and digraphs
+- MAD 2104 3-1 What a proof is
+- MAD 2104 3-2 Direct and indirect proofs
+- MAD 2104 3-3 Proof by contradiction
+- MAD 2104 3-4 Mathematical induction
+- MAD 2104 3-5 Recursive definitions and recurrences
+- MAD 2104 4-1 Basic counting rules
+- MAD 2104 4-2 Permutations and combinations
+- MAD 2104 4-3 Binomial coefficients and Pascal's triangle
+- MAD 2104 4-4 Inclusion-exclusion
+- MAD 2104 4-5 The pigeonhole principle
+- MAD 2104 5-1 Divisibility and modular arithmetic
+- MAD 2104 5-2 The idea behind cryptography
+- MAD 2104 5-3 Discrete probability
+- MAD 2104 6-1 Vectors and the dot product
+- MAD 2104 6-2 Matrices and basic arithmetic
+- MAD 2104 6-3 Matrix multiplication
+- MAD 2104 6-4 Matrices in AI and in graphs
+- MAD 2104 7-1 Graph basics and representations
+- MAD 2104 7-2 Graph isomorphism
+- MAD 2104 7-3 Trees
+- MAD 2104 7-4 State machines and invariants
+- MAD 2104 8-1 Capstone part 1: model the workflow
+- MAD 2104 8-2 Capstone part 2: check and test it
+- PHI 2010 1-1 What philosophy is and does
+- PHI 2010 1-2 Arguments: premises and conclusions
+- PHI 2010 1-3 Deductive vs inductive reasoning
+- PHI 2010 1-4 Common fallacies and how to spot them
+- PHI 2010 1-5 Socratic questioning
+- PHI 2010 1-6 Thought experiments
+- PHI 2010 1-7 Steelmanning the other side
+- PHI 2010 1-8 Weighing evidence
+- PHI 2010 2-1 What is knowledge?
+- PHI 2010 2-2 Rationalism vs empiricism
+- PHI 2010 2-3 Skepticism, and how to trust AI output
+- PHI 2010 2-4 Science and how we know things
+- PHI 2010 2-5 Trust, testimony and misinformation
+- PHI 2010 3-1 Metaphysics: what exists?
+- PHI 2010 3-2 Mind and body
+- PHI 2010 3-3 Free will and determinism
+- PHI 2010 3-4 Consciousness and thinking machines
+- PHI 2010 3-5 Personal identity
+- PHI 2010 4-1 Utilitarianism
+- PHI 2010 4-2 Kantian duty
+- PHI 2010 4-3 Virtue ethics and hedonism
+- PHI 2010 4-4 Weighing frameworks on a dilemma
+- PHI 2010 5-1 Justice and political philosophy
+- PHI 2010 5-2 Aesthetics: what makes art and beauty?
+- PHI 2010 5-3 Philosophy of religion (a neutral survey)
+- PHI 2010 6-1 Writing a philosophy paper: claim, objection, reply
+- PHI 2010 7-1 AI, moral status and accountability
+- PHI 2010 7-2 Feed the client ethics checklist
+- PHI 2010 8-1 Capstone: the argument audit and client ethics checklist
+- PHI 2680 1-2 Alleged or proven? Separate the facts from the claims
+- PHI 2680 1-3 Using AI better: your thinking first, then the tool
+- PHI 2680 2-3 Aristotle: virtue, habit and the sweet spot
+- PHI 2680 2-4 Egoism and Ayn Rand: is self-interest enough?
+- PHI 2680 3-1 Rights: negative, positive and claim rights
+- PHI 2680 3-3 Hobbes: the social contract and the sovereign
+- PHI 2680 3-4 Accountability and responsibility: who owns the harm?
+- PHI 2680 3-6 Care ethics: relationships, dependence and who gets looked after
+- PHI 2680 4-3 Gramsci: "AI is inevitable" and who benefits
+- PHI 2680 4-4 Latour: trace the network, not just the person
+- PHI 2680 4-6 Lanier and Weyl: "AI" as ideology and data dignity
+- PHI 2680 4-7 Ortega y Gasset: you are you and your circumstances
+- PHI 2680 5-1 Bias and discrimination: the Colosseum and the Octagon
+- PHI 2680 5-2 Privacy and autonomy: what you collect and what you steer
+- PHI 2680 5-3 Transparency and explainability: can you say why?
+- PHI 2680 5-4 Moral status: can an AI matter morally?
+- PHI 2680 5-5 The singularity and transhumanism: hype, risk and judgment
+- PHI 2680 5-6 A guilty mind: intent, companies and AI
+- PHI 2680 6-1 NIST AI Risk Management Framework: Govern, Map, Measure, Manage
+- PHI 2680 6-2 Rights-based versus risk-based: two ways to judge an AI system
+- PHI 2680 6-3 Chatbot risks: the NIST Generative AI Profile
+- PHI 2680 7-1 Face and voice consent
+- PHI 2680 7-2 Client data: handling, least privilege and separation
+- PHI 2680 7-3 Honest delivery: limits, disclosure and when to say no
+- PHI 2680 8-1 Capstone, part 1: plan the Responsible-AI checklist
+- PHI 2680 8-2 Capstone, part 2: test it on a case and hand it over
+- PHY 1020 1-1 The scientific method
+- PHY 1020 1-2 Scientific notation
+- PHY 1020 1-3 Units and conversions
+- PHY 1020 2-1 Position, speed and velocity
+- PHY 1020 2-2 Acceleration
+- PHY 1020 2-3 Force and Newton's laws
+- PHY 1020 2-4 Mass vs weight
+- PHY 1020 3-1 Energy
+- PHY 1020 3-2 Linear momentum
+- PHY 1020 3-3 Angular momentum
+- PHY 1020 4-1 Density, pressure, Pascal and Archimedes
+- PHY 1020 4-2 Bernoulli's principle
+- PHY 1020 4-3 Thermodynamics and heat transfer
+- PHY 1020 5-1 Charge, field and potential
+- PHY 1020 5-2 Current, Ohm's law and circuits
+- PHY 1020 5-3 AC versus DC
+- PHY 1020 5-4 Magnetism and induction
+- PHY 1020 6-1 Reflection and refraction
+- PHY 1020 6-2 Interference, diffraction and instruments
+- PHY 1020 7-1 Relativity
+- PHY 1020 7-2 Atomic, nuclear and particle physics
+- PHY 1020 8-1 Physics behind devices and sensors
+- POS 2041 2-1 The Declaration of Independence
+- POS 2041 3-1 Reading the Constitution, article by article
+- POS 2041 3-3 The Bill of Rights and later amendments
+- POS 2041 3-5 Federalism in court: McCulloch and the Commerce Clause
+- POS 2041 3-6 State and local government in Florida
+- POS 2041 8-5 Privacy and data rights
+- POS 2041 8-7 AI policy in the U.S.
+- POS 2041 9-1 The Florida Civic Literacy Exam: what it covers and how to pass
+- POS 2041 9-2 FCLE practice: founding documents
+- POS 2041 9-3 FCLE practice: landmark cases
+- POS 2041 9-4 FCLE practice: landmark laws, actions and a full review
+- POS 2041 10-1 FDE capstone: which U.S. rules touch client AI work
+- STA 2023 1-1 Terms: population, sample, variable
+- STA 2023 1-2 Types of data and good sampling
+- STA 2023 1-3 Tables and graphs
+- STA 2023 1-4 Spotting misleading charts
+- STA 2023 2-1 Center: mean, median, mode
+- STA 2023 2-2 Spread: range, variance, standard deviation
+- STA 2023 2-3 z-scores and position
+- STA 2023 2-4 The empirical rule and Chebyshev
+- STA 2023 3-1 The counting principle
+- STA 2023 3-2 Permutations and combinations
+- STA 2023 3-3 Sample spaces and events
+- STA 2023 3-4 Compound probability
+- STA 2023 3-5 Conditional probability and Bayes-style thinking
+- STA 2023 4-1 Discrete distributions
+- STA 2023 4-2 The binomial distribution
+- STA 2023 4-3 The normal distribution
+- STA 2023 4-4 The central limit theorem and the normal approximation
+- STA 2023 5-1 The confidence interval idea
+- STA 2023 5-2 Confidence interval for a mean (z and t)
+- STA 2023 5-3 Confidence interval for a proportion
+- STA 2023 5-4 Confidence interval for a difference of means
+- STA 2023 6-1 The logic of a hypothesis test
+- STA 2023 6-2 Type I and Type II errors
+- STA 2023 6-3 p-values: read them correctly
+- STA 2023 6-4 Tests of means
+- STA 2023 6-5 Tests of proportions and A/B tests
+- STA 2023 7-1 Scatter plots and correlation
+- STA 2023 7-2 Linear regression: a first look
+- STA 2023 8-1 Plan: how many cases before a pass rate means something
+- STA 2023 8-2 Upgrade M2 with confidence intervals
+
+## Video found, no verified start time yet (98)
+Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
+- Placement test prep 7-4 Vectors: the idea behind AI math (Vectors | Chapter 1, Essence of linear algebra, 3Blue1Brown on YouTube)
+- CAI 1001C 1-3 AI history II: deep learning, transformers, generative AI and agents (2012 to now) (Transformers, the tech behind LLMs (Deep Learning Ch. 5), 3Blue1Brown)
+- CAI 1001C 3-5 Linear classifiers (StatQuest: Logistic Regression, StatQuest)
+- CAI 1001C 3-6 k-nearest neighbor (StatQuest: K-nearest neighbors, StatQuest)
+- CAI 1001C 3-7 Decision trees (Decision and Classification Trees, Clearly Explained, StatQuest)
+- CAI 1001C 3-8 Support vector machines and quadratic classifiers (Support Vector Machines Part 1: Main Ideas, StatQuest)
+- CAI 1001C 3-9 Neural networks, first look (But what is a neural network? (Ch. 1), 3Blue1Brown)
+- CAI 1001C 4-5 Speech recognition and speech synthesis (Lecture 12: End-to-end models for speech processing, Stanford CS224S)
+- CAI 1001C 5-4 Humans and robots working together (Understanding people for better human-robot interaction, Henny Admoni (talk))
+- CAI 2100C 4-1 Logistic regression (StatQuest: Logistic Regression, StatQuest)
+- CAI 2100C 4-3 k-nearest neighbors (k-NN) (StatQuest: K-nearest neighbors, StatQuest)
+- CAI 2100C 4-4 Decision trees and ensembles (Decision and Classification Trees, Clearly Explained, StatQuest)
+- CAI 2100C 4-5 SVMs and quadratic classifiers (overview) (Support Vector Machines Part 1: Main Ideas, StatQuest)
+- CAI 2100C 4-6 Neural networks from the ground up (But what is a neural network? (Ch. 1), 3Blue1Brown)
+- CAI 2100C 5-3 Bias vs variance (Machine Learning Fundamentals: Bias and Variance, StatQuest)
+- CAI 2100C 8-3 Backpropagation (Bachelor's+, optional) (Gradient descent, how neural networks learn (Ch. 2), 3Blue1Brown)
+- COP 1047C 1-1 Functions, variables and input (CS50P - Lecture 0 - Functions, Variables, CS50 on YouTube)
+- COP 1047C 1-2 Strings, casting and f-strings (CS50P - Lecture 0 - Functions, Variables, CS50 on YouTube)
+- COP 1047C 1-3 Numbers and operators (CS50P - Lecture 0 - Functions, Variables, CS50 on YouTube)
+- COP 1047C 1-4 Pseudocode and breaking problems down (CS50P - Lecture 0 - Functions, Variables, CS50 on YouTube)
+- COP 1047C 2-1 Conditionals and Boolean logic (CS50P - Lecture 1 - Conditionals, CS50 on YouTube)
+- COP 1047C 2-2 while loops and input validation (CS50P - Lecture 2 - Loops, CS50 on YouTube)
+- COP 1047C 2-3 for loops and range (CS50P - Lecture 2 - Loops, CS50 on YouTube)
+- COP 1047C 2-4 Debugging: read the error, then investigate (Lecture 4: Debugging and Profiling, Missing Semester on YouTube)
+- COP 1047C 3-1 Functions: parameters, return and scope (CS50P - Lecture 0 - Functions, Variables, CS50 on YouTube)
+- COP 1047C 3-2 Exceptions: try, except, else, raise (CS50P - Lecture 3 - Exceptions, CS50 on YouTube)
+- COP 1047C 4-1 Lists, tuples and slicing (CS50P - Lecture 2 - Loops, CS50 on YouTube)
+- COP 1047C 4-2 Dictionaries and sets (CS50P - Lecture 2 - Loops, CS50 on YouTube)
+- COP 1047C 4-3 Records and comprehensions (CS50P - Lecture 9 - Et Cetera, CS50 on YouTube)
+- COP 1047C 4-4 Libraries, modules and writing your own (CS50P - Lecture 4 - Libraries, CS50 on YouTube)
+- COP 1047C 5-1 Reading and writing text files (CS50P - Lecture 6 - File I/O, CS50 on YouTube)
+- COP 1047C 5-2 CSV files (CS50P - Lecture 6 - File I/O, CS50 on YouTube)
+- COP 1047C 5-3 JSON (CS50P - Lecture 4 - Libraries, CS50 on YouTube)
+- COP 1047C 5-4 Regular expressions (CS50P - Lecture 7 - Regular Expressions, CS50 on YouTube)
+- COP 1047C 6-1 Tests with assert and pytest (CS50P - Lecture 5 - Unit Tests, CS50 on YouTube)
+- COP 1047C 6-2 Test-first and testing for errors (CS50P - Lecture 5 - Unit Tests, CS50 on YouTube)
+- COP 1047C 6-3 The terminal and the command line (Lecture 1: Course Overview + Introduction to the Shell, Missing Semester on YouTube)
+- COP 1047C 7-1 Classes and objects (CS50P - Lecture 8 - Object-Oriented Programming, CS50 on YouTube)
+- COP 1047C 7-2 Et cetera: type hints, docstrings, *args and lambda (CS50P - Lecture 9 - Et Cetera, CS50 on YouTube)
+- COP 1047C 7-3 Calling a web API with requests (CS50P - Lecture 4 - Libraries, CS50 on YouTube)
+- CTS 1145 1-1 What "the cloud" means (What is Cloud Computing? (AWS), Amazon Web Services)
+- CTS 1145 1-5 Virtual machines vs containers (Containers vs VMs: What's the difference?, IBM Technology)
+- CTS 1145 2-4 Migration: why, how, risks (What is Cloud Migration?, IBM Technology)
+- CTS 1145 5-4 DNS and load balancers (What is a Load Balancer?, IBM Technology)
+- CTS 1145 5-6 Serverless (What is Serverless?, IBM Technology)
+- CTS 1145 5-8 DevOps, CI/CD and infrastructure as code (What is Infrastructure as Code?, IBM Technology)
+- ENC 1101 1-2 Read Like an Investigator (Description Versus Analysis, York University Writing Centre on YouTube)
+- ENC 1101 2-1 Pick and Plan (Drafting a Research Question, York University Writing Centre on YouTube)
+- ENC 1101 2-2 Claim, Evidence, So What (Writing a Thesis Statement, York University Writing Centre on YouTube)
+- ENC 1101 2-4 Shapes of an Essay (Organizing Your Argument, York University Writing Centre on YouTube)
+- GEB 1432 1-3 The 7 patterns of AI (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
+- GEB 1432 2-1 Managers and the four functions (POLC) (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
+- GEB 1432 2-2 Strategy: Porter and the AI-ready culture (The Five Competitive Forces That Shape Strategy, Harvard Business Review on YouTube)
+- GEB 1432 4-4 Marketing: big data, the 4Ps and personalization (Leveraging AI for Marketing, HBS Online on YouTube)
+- GEB 1432 4-5 Digital channels, social intelligence and marketing risks (Sunil Gupta on Marketing in the Age of AI, HBS Online on YouTube)
+- GEB 1432 5-3 Corporate finance and AI (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
+- GEB 1432 6-1 Prompts that work: Role, Context, Constraints, Format (Prompting 101 | Code w/ Claude, Anthropic on YouTube)
+- GEB 1432 6-4 Westerman's Law and the Zero Value Axiom (Leading digital transformation | George Westerman, MIT Sloan School of Management on YouTube)
+- GEB 1432 7-1 Three-tier design: LLM, rules and a human (Building more effective AI agents, Anthropic on YouTube)
+- GEB 1432 7-4 Unit economics: does the AI pay for itself? (Andrew Ng: Artificial Intelligence is the New Electricity, Stanford Graduate School of Business)
+- GEB 1432 7-5 Small t change and Kotter's 8 steps (Kotter's 8 Steps for Leading Change, Kotter on YouTube)
+- PHI 2680 1-1 Argument or assertion? Valid or sound? (Critical Thinking: Fundamentals, Validity, Wireless Philosophy)
+- PHI 2680 2-1 Utilitarianism: Bentham and Mill (Justice, Episode 2: Putting a Price Tag on Life, Harvard University (Michael Sandel))
+- PHI 2680 2-2 Kant: duty, universal rules and treating people as ends (Justice, Episode 6: Mind Your Motive, Harvard University (Michael Sandel))
+- PHI 2680 3-2 Locke: consent, property and who owns your data (Justice, Episode 4: This Land Is My Land, Harvard University (Michael Sandel))
+- PHI 2680 3-5 Rawls: the veil of ignorance and fair AI (Justice, Episode 8: What's a Fair Start?, Harvard University (Michael Sandel))
+- PHI 2680 4-1 Han: when everything is smooth, what do you lose? (Byung-Chul Han, The Burnout Society (Overthink), Overthink Podcast (hosted by philosophy professors))
+- PHI 2680 4-2 Beauvoir: keep your goals yours (Beauvoir: ambiguity and existential ethics (Overthink), Overthink Podcast (hosted by philosophy professors))
+- PHI 2680 4-5 Foucault: power, surveillance and "who is to blame?" (Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt), Columbia Center for Contemporary Critical Thought)
+- POS 2041 1-1 What democracy is, and its forms (What did democracy really mean in Athens?, TED-Ed)
+- POS 2041 1-2 The ideas behind it: Greece, Rome, England, the Enlightenment (Lecture 15: Constitutional Government: Locke’s Second Treatise, Open Yale Courses (PLSC 114))
+- POS 2041 1-3 From colonies to independence (Tea, Taxes, and the American Revolution, Crash Course World History)
+- POS 2041 2-2 The Articles of Confederation, and why they failed (The Constitution, the Articles, and Federalism, Crash Course U.S. History)
+- POS 2041 2-3 The Philadelphia Convention and its compromises (Constitutional Compromises, Crash Course Government and Politics)
+- POS 2041 2-4 Federalists and Anti-Federalists (Where US Politics Came From, Crash Course U.S. History)
+- POS 2041 3-2 Federalism, separation of powers, checks and balances (Separation of Powers and Checks and Balances, Crash Course Government and Politics)
+- POS 2041 3-4 Enumerated, implied and reserved powers (Federalism, Crash Course Government and Politics)
+- POS 2041 4-1 Congress (The Bicameral Congress, Crash Course Government and Politics)
+- POS 2041 4-2 Committees and leadership (Congressional Committees, Crash Course Government and Politics)
+- POS 2041 4-3 Representation and redistricting (Gerrymandering, Crash Course Government and Politics)
+- POS 2041 4-4 Congress and tech regulation (Congressional Delegation, Crash Course Government and Politics)
+- POS 2041 5-1 The Presidency and the bureaucracy (Presidential Power, Crash Course Government and Politics)
+- POS 2041 5-2 Executive orders, the cabinet and checks on the President (Presidential Powers 2, Crash Course Government and Politics)
+- POS 2041 5-3 Agencies and rulemaking: the FTC and the FCC (Types of Bureaucracies, Crash Course Government and Politics)
+- POS 2041 6-1 The courts and judicial review (Judicial Review, Crash Course Government and Politics)
+- POS 2041 6-2 The federal courts and how the Supreme Court decides (Structure of the Court System, Crash Course Government and Politics)
+- POS 2041 6-3 Landmark Supreme Court cases (Civil Rights & Liberties, Crash Course Government and Politics)
+- POS 2041 6-4 Courts, technology and the Fourth Amendment (Search and Seizure, Crash Course Government and Politics)
+- POS 2041 7-1 Public opinion and the media (Public Opinion, Crash Course Government and Politics)
+- POS 2041 7-2 Parties, interest groups and voting (Political Parties, Crash Course Government and Politics)
+- POS 2041 7-3 How federal elections work (Election Basics, Crash Course Government and Politics)
+- POS 2041 7-4 Interest groups and lobbying (Interest Groups, Crash Course Government and Politics)
+- POS 2041 7-5 Media, social media and misinformation (Media Institution, Crash Course Government and Politics)
+- POS 2041 8-1 Civil liberties and civil rights (Civil Rights & Liberties, Crash Course Government and Politics)
+- POS 2041 8-2 The First Amendment (Freedom of Speech, Crash Course Government and Politics)
+- POS 2041 8-3 Due process and the rights of the accused (Due Process of Law, Crash Course Government and Politics)
+- POS 2041 8-4 Equal protection and the civil rights movement (Equal Protection, Crash Course Government and Politics)
+- POS 2041 8-6 How policy is made, and the range of political views (Political Ideology, Crash Course Government and Politics)
+
