@@ -7,6 +7,7 @@ const CT=JSON.parse(s.slice(i+12).replace(/;\s*$/,''));const L={};for(const u of
 let n=0,miss=[];
 for(const line of fs.readFileSync(mapf,'utf8').split('\n')){if(!line.trim()||line[0]==='#')continue;
  const [lhs,rest]=line.split('|').length>1?[line.split('|')[0],line.split('|').slice(1)]:[line,null];
+ if(line.startsWith('REMOVE ')){const rid=line.split(/\s+/)[1];const rl=L[rid];if(rl&&rl.best&&rl.best.yt){const y=rl.best.yt.id;delete rl.best.yt;if(rl.best.u&&rl.best.u.includes(y))delete rl.best;n++}else miss.push(rid);continue}
  const [id,vid,a,b]=lhs.trim().split(/\s+/);const l=L[id];if(!l){miss.push(id);continue}
  const meta=rest?{t:rest[0].trim(),by:rest[1].trim()}:reg[vid];if(!meta){miss.push(id+':'+vid);continue}
  const yt={id:vid};const st=sec(a),en=sec(b);if(st)yt.start=st;if(st!==null&&en&&en>(st||0))yt.end=en;if(st===0&&en)yt.end=en;

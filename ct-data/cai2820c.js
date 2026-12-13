@@ -359,7 +359,12 @@ window.CT = {
       "by": "Google SRE Book",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "Vxw0nE1qfZc",
+       "t": "Data Scientist vs. AI Engineer",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-1-1.jpg",
      "imgAlt": "Photoreal night desk with four labeled index cards laid out like a small org chart, dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -502,7 +507,12 @@ window.CT = {
       "by": "Google Technical Writing One",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "4Ugsu2n2cLE",
+       "t": "What is Agile?",
+       "by": "Atlassian"
+      }
      },
      "img": "media/lesson-cai2820c-1-2.jpg",
      "imgAlt": "Photoreal wall with a simple task board made of paper notes in three columns, dark walnut desk below, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -645,7 +655,12 @@ window.CT = {
       "by": "Google Technical Writing One",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "1hHMwLxN6EM",
+       "t": "Michael Seibel - How to Plan an MVP",
+       "by": "Y Combinator"
+      }
      },
      "img": "media/lesson-cai2820c-1-3.jpg",
      "imgAlt": "Photoreal desk with a signed one-page agreement and a pen beside a closed laptop, dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -928,7 +943,12 @@ window.CT = {
       "by": "NIST Computer Security Resource Center",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 5
+      "mins": 5,
+      "yt": {
+       "id": "4QXtObc61Lw",
+       "t": "Security and AI Governance: Reducing Risks in AI Systems",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-1-5.jpg",
      "imgAlt": "Photoreal brass padlock on a dark walnut desk beside a closed laptop, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -1315,7 +1335,12 @@ window.CT = {
       "by": "Google People + AI Guidebook",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 20
+      "mins": 20,
+      "yt": {
+       "id": "rweAtunTny0",
+       "t": "Writing a Problem Statement",
+       "by": "Stanford Medicine"
+      }
      },
      "img": "media/lesson-cai2820c-2-2.jpg",
      "imgAlt": "Photoreal single index card with a short pencil-written sentence under a lamp on dark walnut, no readable text. Wide 16:9, shallow depth of field",
@@ -1597,7 +1622,12 @@ window.CT = {
       "by": "Google Rules of Machine Learning",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "FtYKoDomUp8",
+       "t": "From pilot to production: Driving ROI with genAI",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-2-4.jpg",
      "imgAlt": "Photoreal brass balance scale on a dark walnut desk with small stacks of coins on each side, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2122,7 +2152,12 @@ window.CT = {
       "by": "Google Rules of Machine Learning",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "zYGDpG-pTho",
+       "t": "RAG vs Fine-Tuning vs Prompt Engineering",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-3-3.jpg",
      "imgAlt": "Photoreal three small toolboxes side by side on a dark walnut bench, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2261,7 +2296,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "vD0E3EUb8-8",
+       "t": "Context Engineering vs. Prompt Engineering",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-3-4.jpg",
      "imgAlt": "Photoreal typewriter-style keyboard and a printed form with empty labeled boxes on dark walnut, no readable text. Wide 16:9, shallow depth of field",
@@ -2547,7 +2587,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "r5_34YnCmMY",
+       "t": "Telling Stories with Data in 3 Steps",
+       "by": "Harvard Business Review"
+      }
      },
      "img": "media/lesson-cai2820c-3-6.jpg",
      "imgAlt": "Photoreal tablet leaning on a dark walnut desk showing a simple plain chart, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -2940,7 +2985,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "HIusawrGBN4",
+       "t": "What is Synthetic Data?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-2.jpg",
      "imgAlt": "Photoreal two separate card boxes on a dark walnut desk, one open and one sealed with a ribbon, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3896,7 +3946,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "-x9bVcEmkUk",
+       "t": "AI Model Life Cycle: From Planning to Deployment",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-5-1.jpg",
      "imgAlt": "Photoreal small server rack and a paper map with a route drawn on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4707,7 +4762,12 @@ window.CT = {
       "by": "NIST Computer Security Resource Center",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 5
+      "mins": 5,
+      "yt": {
+       "id": "jnP9AgtX0qo",
+       "t": "Can Your AI Use Sensitive Data Safely?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-6-2.jpg",
      "imgAlt": "Photoreal two separate locked filing cabinets side by side on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -5361,7 +5421,12 @@ window.CT = {
       "by": "Google Technical Writing One",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "0Vjh5d5rez0",
+       "t": "Want to Give a Great Presentation? Use Ugly Sketches",
+       "by": "TED"
+      }
      },
      "img": "media/lesson-cai2820c-7-3.jpg",
      "imgAlt": "Photoreal small lectern with a printed one-page outline, dark walnut, warm lamp, empty chairs in the soft background, no readable text. Wide 16:9, shallow depth of field",
