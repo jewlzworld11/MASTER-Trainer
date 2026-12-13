@@ -433,3 +433,8 @@ html.cc:not(#_z) .crumbs li:last-child button { color: #1B1008; background: line
 html.cc:not(#_z) .crumbs button, html.cc:not(#_z) .crumbs li:last-child button { max-width: none; overflow: visible; text-overflow: clip; }
 .crumbs button .ct { display: block; max-width: 44vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .crumbs li:last-child button .ct { max-width: 72vw; }
+
+/* swipe between lessons: the browser must never claim a sideways drag on the lesson, or Android cancels the touch. Boxes that scroll sideways keep their own panning. */
+#panel { touch-action: pan-y pinch-zoom; }
+#panel pre, #panel textarea, #panel input, #panel select, #panel .crumbs, .crumbs ol, #panel [data-xscroll] { touch-action: auto; }
+.crumbs { touch-action: auto; }

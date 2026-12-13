@@ -46,7 +46,7 @@ body.phone #stage #wide{display:none}
 /* phones: when the picture is a little narrower than the screen (short screens with browser bars showing), the room continues
    on each side as a mirror of the picture's own edge, so there are never empty bands. Not tappable, desktop never shows it. */
 #stage img.mir{display:none;pointer-events:none;width:100%;max-width:none}
-body.phone #stage img.mir{display:block;transform:scaleX(-1)}
+body.phone #stage img.mir{display:none}  /* off 2026-12-13: three big pictures inside the zoomed stage is a suspect for the S25 book not drawing; the blurred ambient picture already fills thin side gaps */
 #stage #mirL{left:-100%;right:auto}#stage #mirR{left:100%;right:auto}
 body.wideok #stage #wide{opacity:1}
 body.wideok:not(.phone) #still{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5.86%,#000 94.14%,transparent)}
@@ -1086,7 +1086,6 @@ function fit() {
      cropping the sign or the books; the blurred ambient picture fills the thin side gaps. */
   let phoneTop = null;
   if (PHONE) {
-    $('#mirL').src = $('#mirR').src = L.img;
     const need = PH_BOTTOM - PH_TOP, room = vh - PH_BAR - PH_EDGE;
     S = Math.max(Math.min(S, room / need), vw / IW * .72);
     const lo = Math.max(PH_EDGE - PH_TOP * S, vh - IH * S), hi = Math.min(vh - PH_BAR - PH_BOTTOM * S, 0);
