@@ -1001,9 +1001,10 @@ window.CT = {
       "s": "Bentham in the first half, then Mill in the second half. Free to watch.",
       "yt": {
        "id": "0O2Rq4HJBxw",
-       "t": "Justice, Episode 2: Putting a Price Tag on Life",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 82,
+       "end": 2886,
+       "t": "Justice: What's The Right Thing To Do? Episode 02: Putting a Price Tag on Life",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.2-1"
@@ -1158,9 +1159,9 @@ window.CT = {
       "s": "Sandel introduces Kant and why he rejects utilitarianism.",
       "yt": {
        "id": "8rv-4aUbZxQ",
-       "t": "Justice, Episode 6: Mind Your Motive",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 544,
+       "t": "Justice: What's The Right Thing To Do? Episode 06: Mind Your Motive",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.2-2"
@@ -1316,7 +1317,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/aristotle-ethics/#DoctMean",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "How virtue sits between excess and deficiency."
+      "s": "How virtue sits between excess and deficiency.",
+      "yt": {
+       "id": "VFPBf1AZOQg",
+       "t": "PHILOSOPHY - The Good Life: Aristotle",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.2-3"
     },
@@ -1908,9 +1914,10 @@ window.CT = {
       "s": "Sandel on Locke and the idea of owning what you mix your labor with.",
       "yt": {
        "id": "MGyygiXMzRk",
-       "t": "Justice, Episode 4: This Land Is My Land",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 151,
+       "end": 2044,
+       "t": "Justice: What's The Right Thing To Do? Episode 04: This Land Is My Land",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.3-2"
@@ -2063,7 +2070,12 @@ window.CT = {
       "u": "https://philosophybites.com/podcast/quentin-skinner-on-hobbes-on-the-state/",
       "by": "Philosophy Bites",
       "tag": "Free",
-      "s": "A leading historian on how Hobbes saw the state."
+      "s": "A leading historian on how Hobbes saw the state.",
+      "yt": {
+       "id": "2Co6pNvd9mc",
+       "t": "Contractarianism: Crash Course Philosophy #37",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "eth.3-3"
     },
@@ -2210,7 +2222,12 @@ window.CT = {
       "u": "https://philosophybites.com/podcast/stephen-darwall-on-moral-accountability/",
       "by": "Philosophy Bites",
       "tag": "Free",
-      "s": "What it means to hold someone accountable."
+      "s": "What it means to hold someone accountable.",
+      "yt": {
+       "id": "HvqJ-s26ol4",
+       "t": "PHILOSOPHY - Ethics: The Problem of Moral Luck",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.3-4"
     },
@@ -2360,9 +2377,10 @@ window.CT = {
       "s": "Sandel on Rawls and the veil of ignorance.",
       "yt": {
        "id": "VcL66zx_6No",
-       "t": "Justice, Episode 8: What's a Fair Start?",
-       "by": "Harvard University (Michael Sandel)",
-       "start": 0
+       "start": 96,
+       "end": 1512,
+       "t": "Justice: What's The Right Thing To Do? Episode 08: What's a Fair Start?",
+       "by": "Harvard University"
       }
      },
      "refresh": "eth.3-5"
@@ -3117,7 +3135,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/gramsci/#Hege",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "How power runs on consent and culture."
+      "s": "How power runs on consent and culture.",
+      "yt": {
+       "id": "9H6fPhXiIuA",
+       "t": "Episode #131 ... Gramsci - Cultural Hegemony",
+       "by": "Philosophize This!"
+      }
      },
      "refresh": "eth.4-3"
     },
@@ -3421,9 +3444,10 @@ window.CT = {
       "s": "A professor leads a close reading of the book that introduced the panopticon.",
       "yt": {
        "id": "-QJ-xMd9XsY",
-       "t": "Discipline & Punish by Michel Foucault (Columbia, Bernard Harcourt)",
-       "by": "Columbia Center for Contemporary Critical Thought",
-       "start": 0
+       "start": 1133,
+       "end": 1835,
+       "t": "Discipline & Punish by Michel Foucault (Bernard E. Harcourt lecture)",
+       "by": "Columbia Center for Contemporary Critical Thought"
       }
      },
      "refresh": "eth.4-5"
@@ -3571,7 +3595,12 @@ window.CT = {
       "u": "https://www.wired.com/story/opinion-ai-is-an-ideology-not-a-technology/",
       "by": "WIRED (Jaron Lanier and Glen Weyl)",
       "tag": "Free",
-      "s": "Short opinion piece, free to read at the time of checking."
+      "s": "Short opinion piece, free to read at the time of checking.",
+      "yt": {
+       "id": "W2OwzfEaasI",
+       "t": "Data Dignity and the Inversion of AI - Jaron Lanier",
+       "by": "CITRIS and the Banatao Institute (UC Berkeley)"
+      }
      },
      "refresh": "eth.4-6"
     },
@@ -4009,7 +4038,12 @@ window.CT = {
       "u": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
       "by": "NIST",
       "tag": "Free",
-      "s": "Names three kinds of bias: systemic, statistical and human. Long; start with the summary."
+      "s": "Names three kinds of bias: systemic, statistical and human. Long; start with the summary.",
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+       "by": "CrashCourse"
+      }
      },
      "refresh": "eth.5-1"
     },
@@ -4156,7 +4190,12 @@ window.CT = {
       "u": "https://www.ftc.gov/business-guidance/resources/protecting-personal-information-guide-business",
       "by": "U.S. Federal Trade Commission",
       "tag": "Free",
-      "s": "Five plain principles: take stock, scale down, lock it, pitch it, plan ahead."
+      "s": "Five plain principles: take stock, scale down, lock it, pitch it, plan ahead.",
+      "yt": {
+       "id": "x3rg8bttldg",
+       "t": "Security vs. Privacy",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.5-2"
     },
@@ -4453,7 +4492,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/ethics-ai/#MorStaMacEthRes",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Whether machines could be moral agents or patients."
+      "s": "Whether machines could be moral agents or patients.",
+      "yt": {
+       "id": "smuhAjyRbw0",
+       "t": "PHILOSOPHY - Ethics: Moral Status",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.5-4"
     },
@@ -5036,7 +5080,12 @@ window.CT = {
       "u": "https://www.nist.gov/itl/ai-risk-management-framework",
       "by": "NIST",
       "tag": "Free",
-      "s": "The official home of the framework, with the PDF, playbook and profiles."
+      "s": "The official home of the framework, with the PDF, playbook and profiles.",
+      "yt": {
+       "id": "0oeD2Wf25wY",
+       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.6-1"
     },
@@ -5611,7 +5660,12 @@ window.CT = {
       "u": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0540/Sections/0540.08.html",
       "by": "Florida Legislature",
       "tag": "Free",
-      "s": "Short statute. Needs express consent for commercial use of a likeness. Not legal advice."
+      "s": "Short statute. Needs express consent for commercial use of a likeness. Not legal advice.",
+      "yt": {
+       "id": "cVvJgdm19Ak",
+       "t": "Unmask The DeepFake: Defending Against Generative AI Attacks",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.7-1"
     },
