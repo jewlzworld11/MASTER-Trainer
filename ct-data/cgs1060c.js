@@ -1181,7 +1181,12 @@ window.CT = {
       "by": "Google Cloud",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "kzKFuHk8ovk",
+       "t": "What is Google Cloud?",
+       "by": "Google Cloud Tech"
+      }
      },
      "cards": [
       [
@@ -1719,7 +1724,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "1XctnF7C74s",
+       "t": "8 Email Etiquette Tips - How to Write Better Emails",
+       "by": "Harvard Business Review"
+      }
      },
      "refresh": "cgs1060c.3_2"
     },
@@ -2638,7 +2648,12 @@ window.CT = {
       "by": "Harvard CS50 SQL",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 6
+      "mins": 6,
+      "yt": {
+       "id": "OqjJjpjDRLc",
+       "t": "What is a Relational Database?",
+       "by": "IBM Technology"
+      }
      },
      "cards": [
       [
@@ -2798,7 +2813,12 @@ window.CT = {
       "by": "Microsoft Learn",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "HRfR4dJoKDc",
+       "t": "Big Data Explained",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cgs1060c.5_2"
     },
@@ -3497,7 +3517,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "ZwiQ0W5lTEg",
+       "t": "Excel Formulas and Functions - Tutorial for Beginners",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_2"
     },
@@ -3647,7 +3672,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "eHtZrIb0oWY",
+       "t": "Excel Charts and Graphs Tutorial",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_3"
     },
@@ -3776,7 +3806,12 @@ window.CT = {
       "u": "https://www.mdc.edu/asa/documents/competencies/pdf/CGS1060C%20Introduction%20to%20Computer%20Technology%20and%20Applications.pdf",
       "by": "Miami Dade College",
       "tag": "Official",
-      "s": "Official page, the topic starts partway in."
+      "s": "Official page, the topic starts partway in.",
+      "yt": {
+       "id": "zcITARGg3CQ",
+       "t": "PowerPoint Tips & Tricks",
+       "by": "Kevin Stratvert"
+      }
      },
      "refresh": "cgs1060c.6_4"
     }

@@ -1306,7 +1306,12 @@ window.CT = {
       "by": "Elements of AI (Univ. of Helsinki)",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "Gv9_4yMHFhI",
+       "t": "A Gentle Introduction to Machine Learning",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-2-2.jpg",
      "imgAlt": "Brass track fork with signal lamps",
@@ -3701,7 +3706,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 8
+      "mins": 8,
+      "yt": {
+       "id": "EuBBz3bI-aA",
+       "t": "Machine Learning Fundamentals: Bias and Variance",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "img": "media/lesson-cai2100c-5-2.jpg",
      "imgAlt": "Tight-fit jacket on a mannequin",
@@ -4890,7 +4900,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "gV0_raKR2UQ",
+       "t": "Algorithmic Bias and Fairness: Crash Course AI #18",
+       "by": "CrashCourse"
+      }
      },
      "img": "media/lesson-cai2100c-7-1.jpg",
      "imgAlt": "Tipped brass scale with coin stacks",
