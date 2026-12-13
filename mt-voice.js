@@ -7,9 +7,12 @@
    Settings are saved in this browser only. */
 (function () {
   'use strict';
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') return;
   if (window.__mtVoice) return; window.__mtVoice = true;
-  var synth = window.speechSynthesis;
+  /* Some viewers (the Claude phone app, some in-app browsers) have no speech engine at all. The buttons still show, and say so when tapped,
+     instead of the read-aloud silently disappearing. */
+  var HAS_SYNTH = ('speechSynthesis' in window) && typeof SpeechSynthesisUtterance !== 'undefined';
+  var synth = HAS_SYNTH ? window.speechSynthesis : { getVoices: function () { return []; }, cancel: function () {}, speak: function () {}, pause: function () {}, resume: function () {} };
+  if (!HAS_SYNTH) window.SpeechSynthesisUtterance = function (t) { this.text = t; };
 
   /* ---------- pronunciation fixes: [written, spoken, caseSensitive] ---------- */
   var PRON = [
@@ -187,9 +190,9 @@
   paintRate();
   function paintEngine() {
     engEl.textContent = useClaude() ? 'Reading aloud · Claude voice' : 'Reading aloud · device voice';
-    vhelp.textContent = CT && !ctOff
+    var st = status(); vhelp.textContent = (st.speechEngine ? st.deviceVoices + ' device voice' + (st.deviceVoices === 1 ? '' : 's') + ' found. ' : 'No speech engine in this viewer. ') + (CT && !ctOff
       ? 'Claude voices sound the most natural. Device voices come from your phone or computer.'
-      : 'Claude voices work when this page is open on claude.ai in Chrome or Edge, or in the Claude desktop app. Here you get your device’s voices.';
+      : 'Claude voices work when this page is open on claude.ai in Chrome or Edge, or in the Claude desktop app. Here you get your device’s voices.');
   }
   function note(t) { noteEl.textContent = t || ''; noteEl.hidden = !t; }
   function opt(v, label, sel) { return '<option value="' + v.replace(/"/g, '&quot;') + '"' + (sel ? ' selected' : '') + '>' + label.replace(/</g, '&lt;') + '</option>'; }
@@ -244,7 +247,9 @@
     u.rate = it.hd ? Math.max(0.6, S.rate * HEAD_RATE) : S.rate; u.pitch = 1;
     u.onend = function () { if (my !== state.token) return; state.i++; if (it.pause) { clearTimeout(state.gap); state.gap = setTimeout(function () { if (my === state.token) speakChunk(); }, it.pause); } else speakChunk(); };
     u.onerror = function (e) { if (my !== state.token) return; if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; state.i++; speakChunk(); };
+    u.onstart = function () { if (my === state.token) { state.started = true; if (state.warned) { state.warned = false; note(''); } } };
     synth.speak(u);
+    if (!state.started && !state.warned) setTimeout(function () { if (my === state.token && state.on && !state.paused && !state.started) { state.warned = true; note('No sound yet. If you hear nothing, this viewer may block speech: try Chrome or Safari, or check the phone volume.'); } }, 3500);
   }
   function restartChunk() { state.token++; clearTimeout(state.gap); synth.cancel(); setTimeout(speakChunk, 60); }
   /* Claude voice: one paragraph per line, up to 100 lines; must start straight from the tap */
@@ -292,6 +297,10 @@
   function start(text, title, btn, scope) {
     var said = speakable(text);
     var claude = useClaude();
+    if (!claude && !HAS_SYNTH) {
+      bar.hidden = false; bar.classList.add('paused'); whatEl.textContent = title || 'Read aloud'; engEl.textContent = 'Read-aloud not available here';
+      note('This viewer has no speech engine. Open the trainer in Chrome or Safari to hear it.'); return;
+    }
     var parts = claude ? claudeLines(said) : chunk(said);
     if (!parts.length) return;
     if (state.on && state.engine === 'device') { state.token++; clearTimeout(state.gap); synth.cancel(); }
@@ -498,5 +507,8 @@
     start(t, t.length > 60 ? t.slice(0, 57) + '…' : t, null, null);
   });
 
-  window.MTVoice = { speak: function (t, title) { start(String(t), title); }, stop: function () { stop(); }, speakable: speakable };
+  function status() {
+    return { speechEngine: HAS_SYNTH, deviceVoices: HAS_SYNTH ? englishVoices().length : 0, claudeVoice: !!CT && !ctOff, saved: { rate: S.rate, voice: S.voice } };
+  }
+  window.MTVoice = { status: status, speak: function (t, title) { start(String(t), title); }, stop: function () { stop(); }, speakable: speakable };
 })();
