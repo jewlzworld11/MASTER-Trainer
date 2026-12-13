@@ -260,3 +260,9 @@ html.cc:not(#_z) .cc-bottom.cc-docked > .cc-home { flex: 0 0 auto; }
 html.cc.cc-nobg .mtp { margin-top: 18px !important; }
 .cc-orb.cc-holo > .cc-crest b, .cc-orb.cc-holo > .cc-crest small { display: none; }
 .cc-orb.cc-holo > .cc-crest svg { width: 64%; height: 64%; opacity: .55; }
+
+/* touch screens: small unit number chips get a 44px tap area without changing how they look */
+@media (pointer: coarse) {
+  html.cc:not(#_z) .mtp-u { position: relative; }
+  html.cc:not(#_z) .mtp-u::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
+}
