@@ -4733,8 +4733,8 @@ window.CT = {
       "s": "The matrix chapter page was not opened; this is the series start.",
       "yt": {
        "id": "XkY2DOUCWMU",
-       "t": "Matrix multiplication as composition",
-       "by": "Chapter 4, Essence of linear algebra"
+       "t": "Matrix multiplication as composition (Essence of linear algebra, chapter 4)",
+       "by": "3Blue1Brown"
       }
      },
      "refresh": "mad2104.6_3",
