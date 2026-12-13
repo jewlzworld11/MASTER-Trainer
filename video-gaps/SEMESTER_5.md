@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (87)
+## Video search: none found yet (77)
 - CAI 2820C 1-1 Forming a team and roles
 - CAI 2820C 1-2 Communication and tracking progress
 - CAI 2820C 1-3 Purpose, scope and deliverables
@@ -10,7 +10,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2820C 1-5 Security practices for a project
 - CAI 2820C 2-1 Client discovery interview
 - CAI 2820C 2-2 Problem statement and success metric
-- CAI 2820C 2-3 Human-centered and design thinking
 - CAI 2820C 2-4 ROI and when not to build
 - CAI 2820C 3-1 Data acquisition
 - CAI 2820C 3-2 Exploration and visualization
@@ -19,10 +18,7 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2820C 3-6 Dashboards for clients
 - CAI 2820C 4-2 Test sets and synthetic data
 - CAI 2820C 4-3 Error analysis
-- CAI 2820C 4-4 LLM-as-judge and its biases
-- CAI 2820C 4-5 Traces and observability
 - CAI 2820C 4-6 CI for evals
-- CAI 2820C 4-7 Safety and adversarial tests (prompt injection)
 - CAI 2820C 5-1 Deployment options
 - CAI 2820C 5-2 Cost and latency
 - CAI 2820C 5-4 User feedback loops
@@ -36,14 +32,10 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2820C 8-3 Capstone: eval report
 - CAI 2820C 8-4 Capstone: handoff and presentation
 - MAD 2104 1-2 Logical equivalences and De Morgan
-- MAD 2104 1-3 Predicates and quantifiers
-- MAD 2104 1-4 Rules of inference
 - MAD 2104 1-5 Boolean algebra and circuits
 - MAD 2104 2-1 Sets and set operations
-- MAD 2104 2-2 Functions: one-to-one, onto, bijection
 - MAD 2104 2-3 Sequences and summation
 - MAD 2104 2-4 Big-O: how fast things grow
-- MAD 2104 2-5 Binary relations and their properties
 - MAD 2104 2-6 Relations as matrices and digraphs
 - MAD 2104 3-1 What a proof is
 - MAD 2104 3-2 Direct and indirect proofs
@@ -52,8 +44,6 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - MAD 2104 4-2 Permutations and combinations
 - MAD 2104 4-3 Binomial coefficients and Pascal's triangle
 - MAD 2104 4-4 Inclusion-exclusion
-- MAD 2104 4-5 The pigeonhole principle
-- MAD 2104 5-1 Divisibility and modular arithmetic
 - MAD 2104 5-2 The idea behind cryptography
 - MAD 2104 5-3 Discrete probability
 - MAD 2104 6-2 Matrices and basic arithmetic
@@ -91,15 +81,25 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - PHY 1020 7-2 Atomic, nuclear and particle physics
 - PHY 1020 8-1 Physics behind devices and sensors
 
-## Video found, no verified start time yet (34)
+## Video found, no verified start time yet (44)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
+- CAI 2820C 2-3 Human-centered and design thinking (The Explainer: What Is Design Thinking?, Harvard Business Review)
 - CAI 2820C 3-5 RAG and agents (What is Retrieval-Augmented Generation (RAG)?, IBM Technology)
 - CAI 2820C 4-1 Why evals (Evaluate prompts in the Anthropic Console, Anthropic)
-- CAI 2820C 5-3 Guardrails, caching, monitoring (Building more effective AI agents, Anthropic)
+- CAI 2820C 4-4 LLM-as-judge and its biases (LLM as a Judge: Scaling AI Evaluation Strategies, IBM Technology)
+- CAI 2820C 4-5 Traces and observability (Rogue AI Agents: How AI Observability Builds Autonomy, IBM Technology)
+- CAI 2820C 4-7 Safety and adversarial tests (prompt injection) (What Is a Prompt Injection Attack?, IBM Technology)
+- CAI 2820C 5-3 Guardrails, caching, monitoring (Security & AI Governance: Reducing Risks in AI Systems, IBM Technology)
 - CAI 2820C 6-1 AI risk management frameworks (Mastering AI Risk: NIST's Risk Management Framework, IBM Technology)
 - MAD 2104 1-1 Propositions and truth tables (Intro to Logical Statements, Dr. Trefor Bazett)
+- MAD 2104 1-3 Predicates and quantifiers (Universal and Existential Quantifiers, Dr. Trefor Bazett)
+- MAD 2104 1-4 Rules of inference (Logical Arguments - Modus Ponens & Modus Tollens, Dr. Trefor Bazett)
+- MAD 2104 2-2 Functions: one-to-one, onto, bijection (Surjective (onto) and injective (one-to-one) functions, Khan Academy)
+- MAD 2104 2-5 Binary relations and their properties (Reflexive, Symmetric, and Transitive Relations, Dr. Trefor Bazett)
 - MAD 2104 3-3 Proof by contradiction (1.2.1 Proof by Contradiction, MIT OpenCourseWare)
-- MAD 2104 3-4 Mathematical induction (Lecture 2: Contradiction and Induction, MIT OpenCourseWare)
+- MAD 2104 3-4 Mathematical induction (Intro to Mathematical Induction, Dr. Trefor Bazett)
+- MAD 2104 4-5 The pigeonhole principle (3.5.1 The Pigeonhole Principle: Video, MIT OpenCourseWare)
+- MAD 2104 5-1 Divisibility and modular arithmetic (Quotient-Remainder Theorem and Modular Arithmetic, Dr. Trefor Bazett)
 - MAD 2104 6-1 Vectors and the dot product (Vectors, Chapter 1, Essence of linear algebra, 3Blue1Brown)
 - MAD 2104 6-3 Matrix multiplication (Matrix multiplication as composition, Chapter 4, Essence of linear algebra)
 - PHI 2010 1-2 Arguments: premises and conclusions (How to Argue - Philosophical Reasoning: Crash Course Philosophy, CrashCourse)

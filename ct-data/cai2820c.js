@@ -1453,7 +1453,12 @@ window.CT = {
       "by": "Google People + AI Guidebook",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 15
+      "mins": 15,
+      "yt": {
+       "id": "_WI3B54m6SU",
+       "t": "The Explainer: What Is Design Thinking?",
+       "by": "Harvard Business Review"
+      }
      },
      "img": "media/lesson-cai2820c-2-3.jpg",
      "imgAlt": "Photoreal desk with paper wireframe sketches and sticky notes laid out in a row, dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3213,7 +3218,12 @@ window.CT = {
       "by": "Claude Academy",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "trfUBIDeI1Y",
+       "t": "LLM as a Judge: Scaling AI Evaluation Strategies",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-4.jpg",
      "imgAlt": "Photoreal small wooden gavel next to a printed checklist on dark walnut, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3351,7 +3361,12 @@ window.CT = {
       "by": "Google SRE Book",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 25
+      "mins": 25,
+      "yt": {
+       "id": "UjQBgwTcvng",
+       "t": "Rogue AI Agents: How AI Observability Builds Autonomy",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-5.jpg",
      "imgAlt": "Photoreal long strip of paper tape unrolled across a dark walnut desk with small marks, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -3627,7 +3642,12 @@ window.CT = {
       "by": "NIST",
       "tag": "Free",
       "s": "Official page for this topic (book or repo, starts partway in).",
-      "mins": 40
+      "mins": 40,
+      "yt": {
+       "id": "jrHRe9lSqqA",
+       "t": "What Is a Prompt Injection Attack?",
+       "by": "IBM Technology"
+      }
      },
      "img": "media/lesson-cai2820c-4-7.jpg",
      "imgAlt": "Photoreal brass lock with a crowbar leaning against a dark walnut door frame, warm lamp, no readable text. Wide 16:9, shallow depth of field",
@@ -4157,9 +4177,9 @@ window.CT = {
       "s": "Exact page for this topic.",
       "mins": 8,
       "yt": {
-       "id": "uhJJgc-0iTQ",
-       "t": "Building more effective AI agents",
-       "by": "Anthropic"
+       "id": "4QXtObc61Lw",
+       "t": "Security & AI Governance: Reducing Risks in AI Systems",
+       "by": "IBM Technology"
       }
      },
      "img": "media/lesson-cai2820c-5-3.jpg",

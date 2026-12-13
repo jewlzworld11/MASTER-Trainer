@@ -643,7 +643,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "GJpezCUMOxA",
+       "t": "Universal and Existential Quantifiers",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_3",
      "img": "media/lesson-mad2104-1-3.jpg",
@@ -787,7 +792,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "NTSZMdGlo4g",
+       "t": "Logical Arguments - Modus Ponens & Modus Tollens",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.1_4",
      "img": "media/lesson-mad2104-1-4.jpg",
@@ -1374,7 +1384,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture01-2024feb06_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "xKNX8BUWR0g",
+       "t": "Surjective (onto) and injective (one-to-one) functions",
+       "by": "Khan Academy"
+      }
      },
      "refresh": "mad2104.2_2",
      "img": "media/lesson-mad2104-2-2.jpg",
@@ -1796,7 +1811,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture15-2024apr09_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "q0xN_N7l_Kw",
+       "t": "Reflexive, Symmetric, and Transitive Relations",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.2_5",
      "img": "media/lesson-mad2104-2-5.jpg",
@@ -2654,9 +2674,9 @@ window.CT = {
       "tag": "Free",
       "s": "Exact lecture matched by title. Not watched in full.",
       "yt": {
-       "id": "_NYsYuzMLs0",
-       "t": "Lecture 2: Contradiction and Induction",
-       "by": "MIT OpenCourseWare"
+       "id": "GdM_iA1Zek4",
+       "t": "Intro to Mathematical Induction",
+       "by": "Dr. Trefor Bazett"
       }
      },
      "refresh": "mad2104.3_4",
@@ -3639,7 +3659,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture17-2024apr16_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Nearest lecture by title; the topic may start partway in."
+      "s": "Nearest lecture by title; the topic may start partway in.",
+      "yt": {
+       "id": "4Dz4vNUxnZM",
+       "t": "3.5.1 The Pigeonhole Principle: Video",
+       "by": "MIT OpenCourseWare"
+      }
      },
      "refresh": "mad2104.4_5",
      "img": "media/lesson-mad2104-4-5.jpg",
@@ -3881,7 +3906,12 @@ window.CT = {
       "u": "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/resources/61200-sp24-lecture08-2024mar05_mp4/",
       "by": "MIT OpenCourseWare 6.1200J",
       "tag": "Free",
-      "s": "Exact lecture matched by title. Not watched in full."
+      "s": "Exact lecture matched by title. Not watched in full.",
+      "yt": {
+       "id": "jCUOhbk1O_o",
+       "t": "Quotient-Remainder Theorem and Modular Arithmetic",
+       "by": "Dr. Trefor Bazett"
+      }
      },
      "refresh": "mad2104.5_1",
      "img": "media/lesson-mad2104-5-1.jpg",
