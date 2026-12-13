@@ -56,7 +56,9 @@
     [/°F/g, ' degrees Fahrenheit'], [/°/g, ' degrees'], [/→/g, ', then, '], [/←/g, ', from, '], [/⇒/g, ', so, '],
     [/==/g, ' equals equals '], [/!=/g, ' not equal to '], [/<=/g, ' less than or equal to '], [/>=/g, ' greater than or equal to '],
     [/\+=/g, ' plus equals '], [/-=/g, ' minus equals '], [/\s&\s/g, ' and '], [/\s·\s/g, ', '], [/\bw\/\s/g, 'with '],
-    [/(\d)\s?–\s?(\d)/g, '$1 to $2'], [/\s[–—]\s/g, ', ']
+    [/(\d)\s?–\s?(\d)/g, '$1 to $2'], [/\s[–—]\s/g, ', '],
+    [/(\d)\s?%/g, '$1 percent'], [/\b(\w+)\/(\w+)\b/g, '$1 or $2'],
+    [/[`*_#~^|\\{}\[\]<>=\/@]/g, ' '], [/\s[-+]\s/g, ' '], [/…/g, '.']
   ];
   function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
   var RULES = PRON.map(function (p) {
@@ -65,15 +67,17 @@
   function speakable(t) {
     SYMBOLS.forEach(function (s) { t = t.replace(s[0], s[1]); });
     RULES.forEach(function (r) { t = t.replace(r.re, function (m, pre) { return pre + r.to; }); });
-    return t.replace(/\s+/g, ' ').replace(/\s+,/g, ',').replace(/,\s*([.!?])/g, '$1').replace(/,\s*,/g, ',').trim();
+    return t.replace(/\s+/g, ' ').replace(/\s+([,.!?;:])/g, '$1').replace(/,\s*([.!?])/g, '$1').replace(/,\s*,/g, ',').trim();
   }
 
   /* ---------- settings (this browser only) ---------- */
   var KEY = 'mt.voice';
-  var S = { rate: 1, voice: '' };
+  var S = { rate: 0.9, voice: '' };
   try { var saved = JSON.parse(localStorage.getItem(KEY) || '{}'); if (saved && typeof saved === 'object') { if (saved.rate) S.rate = +saved.rate; if (saved.voice) S.voice = String(saved.voice); } } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
-  var RATES = [0.75, 1, 1.25, 1.5];
+  var RATES = [0.75, 0.9, 1, 1.25, 1.5];
+  /* pacing (ms): after each sentence, after a paragraph, after a heading; headings are read slower than the body */
+  var PAUSE = { sentence: 420, para: 800, head: 1000 }, HEAD_RATE = 0.85, PM = '\uE000', HM = '\uE001';
   var voices = [];
   function englishVoices() { return voices.filter(function (v) { return /^en(-|_|$)/i.test(v.lang); }); }
   function pickVoice() {
@@ -171,7 +175,7 @@
       '<button type="button" class="mtv-c play" data-a="pause" aria-label="Pause">' + SVG.pause + '</button>' +
       '<button type="button" class="mtv-c" data-a="stop" aria-label="Stop">' + SVG.stop + '</button>' +
       '<button type="button" class="mtv-c" data-a="rate" aria-label="Speed"></button>' +
-      '<button type="button" class="mtv-c" data-a="voice" aria-label="Choose voice" aria-expanded="false">' + SVG.gear + '</button>' +
+      '<button type="button" class="mtv-c" data-a="voice" aria-label="Voice and speed settings" aria-expanded="false">' + SVG.gear + '</button>' +
     '</span>' +
     '<div class="mtv-voices" hidden><label for="mtv-voice">Voice</label><select id="mtv-voice"></select>' +
       '<p class="mtv-vhelp"></p></div>';
@@ -203,36 +207,55 @@
 
   /* ---------- the reader ---------- */
   var state = { on: false, paused: false, chunks: [], i: 0, base: 0, token: 0, btn: null, scope: null, engine: 'device' };
-  function chunk(text, max) {
-    max = max || 240;
-    var parts = text.split(/(?<=[.!?;:])\s+/), out = [], cur = '';
-    parts.forEach(function (p) {
-      while (p.length > max) { var cut = p.lastIndexOf(',', max - 20); if (cut < max / 3) cut = p.lastIndexOf(' ', max - 20); if (cut < 40) cut = max - 20; out.push((cur + ' ' + p.slice(0, cut + 1)).trim()); cur = ''; p = p.slice(cut + 1).trim(); }
-      if ((cur + ' ' + p).length > max) { if (cur) out.push(cur.trim()); cur = p; } else cur = (cur + ' ' + p).trim();
+  /* Splits the text into short spoken pieces. Each piece = {t, pause, hd}: pause is the silence after it (ms), hd = a heading (read slower).
+     PM marks the end of a paragraph, HM the end of a heading. */
+  function pieces(text, max) {
+    max = max || 240; var out = [];
+    function splitLong(p) {
+      var r = [];
+      while (p.length > max) { var cut = p.lastIndexOf(',', max - 20); if (cut < max / 3) cut = p.lastIndexOf(' ', max - 20); if (cut < 40) cut = max - 20; r.push(p.slice(0, cut + 1).trim()); p = p.slice(cut + 1).trim(); }
+      if (p) r.push(p); return r;
+    }
+    text.split(new RegExp('(?<=[' + PM + HM + '])')).forEach(function (seg) {
+      var end = /\uE001$/.test(seg) ? 'head' : /\uE000$/.test(seg) ? 'para' : '';
+      var body = seg.replace(/[\uE000\uE001]/g, '').trim(); if (!body) return;
+      var sents = body.split(/(?<=[.!?;:])\s+/).reduce(function (a, p) { return a.concat(splitLong(p)); }, []).filter(function (c) { return /[\p{L}\p{N}]/u.test(c); });
+      sents.forEach(function (c, i) {
+        var last = i === sents.length - 1;
+        out.push({ t: c, hd: end === 'head', pause: last ? (end === 'head' ? PAUSE.head : PAUSE.para) : PAUSE.sentence });
+      });
     });
-    if (cur.trim()) out.push(cur.trim());
-    return out.filter(function (c) { return /[\p{L}\p{N}]/u.test(c); });
+    if (out.length) out[out.length - 1].pause = 0;
+    return out;
+  }
+  /* device voice: one short piece at a time */
+  function chunk(text) { return pieces(text, 240); }
+  /* Claude voice: one line per sentence (up to 100 lines); if the section is longer, one line per paragraph */
+  function claudeLines(text) {
+    var ps = pieces(text, 400);
+    if (ps.length <= 100) return ps.map(function (p) { return { t: p.t, id: '' }; });
+    return text.split(new RegExp('[' + PM + HM + ']')).map(function (t) { return { t: t.trim(), id: '' }; }).filter(function (l) { return /[\p{L}\p{N}]/u.test(l.t); }).slice(0, 100);
   }
   function speakChunk() {
     if (!state.on || state.paused || state.engine !== 'device') return;
     if (state.i >= state.chunks.length) { stop(); return; }
-    var my = state.token, u = new SpeechSynthesisUtterance(state.chunks[state.i]);
+    var my = state.token, it = state.chunks[state.i], u = new SpeechSynthesisUtterance(it.t);
     var v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-    u.rate = S.rate; u.pitch = 1;
-    u.onend = function () { if (my !== state.token) return; state.i++; speakChunk(); };
+    u.rate = it.hd ? Math.max(0.6, S.rate * HEAD_RATE) : S.rate; u.pitch = 1;
+    u.onend = function () { if (my !== state.token) return; state.i++; if (it.pause) { clearTimeout(state.gap); state.gap = setTimeout(function () { if (my === state.token) speakChunk(); }, it.pause); } else speakChunk(); };
     u.onerror = function (e) { if (my !== state.token) return; if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; state.i++; speakChunk(); };
     synth.speak(u);
   }
-  function restartChunk() { state.token++; synth.cancel(); setTimeout(speakChunk, 60); }
+  function restartChunk() { state.token++; clearTimeout(state.gap); synth.cancel(); setTimeout(speakChunk, 60); }
   /* Claude voice: one paragraph per line, up to 100 lines; must start straight from the tap */
   function ctSpeakFrom(i) {
     state.base = i; state.i = i;
-    var lines = state.chunks.slice(i).map(function (t, k) { return { text: t, id: 'p' + (i + k) }; });
+    var lines = state.chunks.slice(i).map(function (c, k) { return { text: c.t, id: 'p' + (i + k) }; });
     CT.speak(lines, { voice: ctVoice(), rate: S.rate, language: 'en' }).catch(ctError);
   }
   function toDevice(why) {
     // keep going from the same spot with the device voice
-    var rest = state.chunks.slice(state.i).join(' ');
+    var rest = state.chunks.slice(state.i).map(function (c) { return c.t; }).join(PM);
     state.engine = 'device'; state.chunks = chunk(rest); state.i = 0; state.token++;
     note(why); paintEngine(); engEl.textContent = 'Reading aloud · device voice';
     setTimeout(speakChunk, 60);
@@ -269,9 +292,9 @@
   function start(text, title, btn, scope) {
     var said = speakable(text);
     var claude = useClaude();
-    var parts = claude ? chunk(said, 900).slice(0, 100) : chunk(said);
+    var parts = claude ? claudeLines(said) : chunk(said);
     if (!parts.length) return;
-    if (state.on && state.engine === 'device') { state.token++; synth.cancel(); }
+    if (state.on && state.engine === 'device') { state.token++; clearTimeout(state.gap); synth.cancel(); }
     if (state.on && state.engine === 'claude' && !claude && CT) CT.stop().catch(function () {});
     if (state.btn) state.btn.setAttribute('aria-pressed', 'false');
     if (state.scope) state.scope.classList.remove('mtv-reading');
@@ -282,11 +305,11 @@
     note(''); paintEngine();
     bar.hidden = false; bar.classList.remove('paused'); paintPause();
     if (claude) ctSpeakFrom(0);                      // straight from the tap, as the Claude voice requires
-    else { synth.cancel(); setTimeout(speakChunk, 60); }
+    else { synth.cancel(); setTimeout(speakChunk, 400); }  /* a short breath before the first word */
   }
   function stop(quiet) {
     if (state.engine === 'claude' && CT && state.on) CT.stop().catch(function () {});
-    state.token++; synth.cancel();
+    state.token++; clearTimeout(state.gap); synth.cancel();
     if (quiet) { if (state.btn) state.btn.setAttribute('aria-pressed', 'false'); if (state.scope) state.scope.classList.remove('mtv-reading'); state.on = false; return; }
     finish();
   }
@@ -307,7 +330,7 @@
       }
       // device voice: pause = cancel and remember the spot (speechSynthesis.pause is unreliable on phones)
       state.paused = !state.paused; paintPause();
-      if (state.paused) { state.token++; synth.cancel(); } else { state.token++; speakChunk(); }
+      if (state.paused) { state.token++; clearTimeout(state.gap); synth.cancel(); } else { state.token++; speakChunk(); }
     }
     else if (a === 'back') {
       if (!state.on) return;
@@ -354,7 +377,7 @@
   function sectionText(h) { return walkText(scopeOf(h), h); }
   function blockText(el) { return walkText(el, null); }
   function walkText(scope, h) {
-    var L = h ? level(h) : 0, out = h ? [headText(h) + '.'] : [];
+    var L = h ? level(h) : 0, out = h ? [headText(h) + '.', HM] : [];
     var w = document.createTreeWalker(scope, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT);
     function skipSubtree() { while (!w.nextSibling()) { if (!w.parentNode()) return false; } return true; }
     var ok;
@@ -364,16 +387,27 @@
       if (n.nodeType === 3) { if (n.nodeValue.trim()) out.push(n.nodeValue); ok = !!w.nextNode(); continue; }
       if (h && /^H[1-6]$/.test(n.tagName) && level(n) <= L && n !== h) break;
       if (n.matches(SKIP) || !visible(n)) { ok = skipSubtree(); continue; }
-      if (n.tagName === 'PRE') { out.push('\n', 'There\'s a code example here on screen.', '\n'); ok = skipSubtree(); continue; }
+      if (n.tagName === 'TABLE') {
+        var hs = [].slice.call(n.querySelectorAll('th')).map(function (c) { return clean(c.textContent); }).filter(Boolean).slice(0, 6), rows = n.querySelectorAll('tr').length;
+        out.push('\n', 'There\'s a table here on screen' + (hs.length ? ' with the columns ' + hs.join(', ') : '') + (rows > 1 ? ', and ' + rows + ' rows' : '') + '.', '\n'); ok = skipSubtree(); continue;
+      }
+      if (n.tagName === 'CODE' && n.parentElement && n.parentElement.tagName !== 'PRE') {
+        var ct = clean(n.textContent);
+        if (/^[A-Za-z_][\w.]*(\(\))?$/.test(ct)) out.push(' ' + ct.replace(/\(\)$/, '').replace(/[_.]/g, ' ') + ' ');
+        else out.push(' a short piece of code ');
+        ok = skipSubtree(); continue;
+      }
+      if ((n.tagName === 'BUTTON' || n.getAttribute('role') === 'button' || (n.classList && n.classList.contains('btn'))) && !n.closest('.q,.qcard,.opts,.choices,[role="radiogroup"],[role="listbox"]') && clean(n.textContent).split(' ').length <= 5) { ok = skipSubtree(); continue; }
+      if (n.tagName === 'PRE') { out.push('\n', 'There\'s a code example here on screen. Read it on the page.', '\n'); ok = skipSubtree(); continue; }
       if (BLOCK.test(n.tagName) || n.tagName === 'BUTTON' || !/^(inline|contents)$/.test(getComputedStyle(n).display)) out.push('\n');
       ok = !!w.nextNode();
     }
     var text = '', last = '';
     out.forEach(function (p) {
-      if (p === '\n') { if (text.trim() && !/[.!?:;,]\s*$/.test(text)) text += '.'; text += ' '; return; }
+      if (p === '\n') { if (text.trim() && !/[.!?:;,]\s*$/.test(text.replace(/[\uE000\uE001]/g, ''))) text += '.'; if (text.trim() && !/[\uE000\uE001]\s*$/.test(text)) text += PM; text += ' '; return; }
       text += p; last = p;
     });
-    return { text: clean(text).replace(/\s+([.,;:!?])/g, '$1').replace(/,\s*\./g, '.').replace(/([.!?])\.+/g, '$1'), scope: scope };
+    return { text: clean(text).replace(/\s+([.,;:!?])/g, '$1').replace(/\.\s*(\uE000)\s*\./g, '.$1').replace(/,\s*\./g, '.').replace(/([.!?])\.+/g, '$1'), scope: scope };
   }
 
   /* ---------- speaker buttons on every heading ---------- */

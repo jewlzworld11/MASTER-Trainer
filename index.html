@@ -952,15 +952,30 @@ function flipTo(target) {
   const tick = () => { if (!done && v.duration && v.currentTime >= v.duration * .66) later(); };
   const end = () => {
     if (done) return; done = true;
-    v.removeEventListener('ended', end); v.removeEventListener('playing', show); v.removeEventListener('timeupdate', tick);
+    v.removeEventListener('ended', end); v.removeEventListener('playing', onPlaying); v.removeEventListener('loadedmetadata', rate); v.removeEventListener('timeupdate', tick);
     later(); setTimeout(() => { v.classList.remove('on'); v.pause(); }, 60);
   };
-  v.addEventListener('playing', show); v.addEventListener('ended', end); v.addEventListener('timeupdate', tick);
+  /* Safari: it can ignore or reset playbackRate, and it is slower to start a clip that was never loaded.
+     So the rate is set again on every start event, the stop time follows the clip's real length, and if the
+     clip never starts the page still turns with a CSS flip instead of just jumping. */
+  const rate = () => { try { if (v.playbackRate !== 3) v.playbackRate = 3; } catch (e) {} };
+  const onPlaying = () => { rate(); show(); };
+  v.addEventListener('playing', onPlaying); v.addEventListener('loadedmetadata', rate); v.addEventListener('ended', end); v.addEventListener('timeupdate', tick);
   try { v.currentTime = 0; } catch (e) {}
-  v.playbackRate = 3;   /* the 3-second clip plays in about 1 second, like a real page flip */
-  const p = v.play(); if (p && p.then) p.then(() => { if (!v.paused) requestAnimationFrame(show); }).catch(end);
-  /* never wait on a clip that is slow to start */
-  setTimeout(() => { if (!shown) end(); }, 350); setTimeout(end, 1150);
+  rate();   /* the 3-second clip plays in about 1 second, like a real page flip */
+  const p = v.play(); if (p && p.then) p.then(() => { rate(); if (!v.paused) requestAnimationFrame(show); }).catch(() => { cssFlip(); end(); });
+  /* fallback if the clip is slow to start: turn the page with CSS */
+  setTimeout(() => { if (!shown && !done) { cssFlip(); end(); } }, 900);
+  /* last stop: clip length at the speed it really plays at, plus a margin (never cut a clip that is still turning) */
+  const cap = () => { const d = v.duration || 3.1, r = v.playbackRate || 1; return Math.min(4200, d / r * 1000 + 500); };
+  setTimeout(() => { if (done) return; if (shown && !v.ended && v.currentTime < (v.duration || 3) - .05 && cap() > 1200) setTimeout(end, Math.max(0, cap() - 1150)); else end(); }, 1150);
+  function cssFlip() {
+    if (v.classList.contains('on') || !R.animate) return;
+    const a = fwd ? R : L; a.style.transformOrigin = fwd ? 'left center' : 'right center';
+    const k = fwd ? [{ transform: 'perspective(900px) rotateY(-80deg)', opacity: 0 }, { transform: 'perspective(900px) rotateY(0)', opacity: 1 }]
+                  : [{ transform: 'perspective(900px) rotateY(80deg)', opacity: 0 }, { transform: 'perspective(900px) rotateY(0)', opacity: 1 }];
+    try { a.animate(k, { duration: 520, easing: 'ease-out' }); } catch (e) {}
+  }
 }
 const RED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 function warmTurns() { document.querySelectorAll('.turnv').forEach(v => { if (v.preload !== 'auto') { v.preload = 'auto'; v.load(); } }); }
