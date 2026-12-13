@@ -15342,6 +15342,3264 @@
     }
    ]
   },
+  "cai2100c.numpy": {
+   "title": "NumPy arrays vs lists",
+   "recap": {
+    "p": "A NumPy array holds numbers of one type, so math applies to every item at once. Shape tells you rows and columns, and counting starts at 0.",
+    "ex": "a = np.array([10, 20, 30]); a * 2   # [20 40 60]"
+   },
+   "options": [
+    {
+     "src": "NumPy docs",
+     "type": "reading",
+     "mins": 25,
+     "title": "NumPy: the absolute basics for beginners",
+     "link": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.pandas": {
+   "title": "pandas: from CSV to data frame",
+   "recap": {
+    "p": "pandas loads a table into a data frame with named columns. Load with read_csv, then look with head, info and describe before you change anything.",
+    "ex": "df = pd.read_csv('leads.csv'); df.head()"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "10 minutes to pandas",
+     "link": "https://pandas.pydata.org/docs/user_guide/10min.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "How do I read and write tabular data?",
+     "link": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.clean": {
+   "title": "Cleaning data",
+   "recap": {
+    "p": "Real data has blanks, impossible values and outliers. Look first, decide what each blank means, fix it in a way you can explain, and log every change. Fit any fill value on training data only.",
+    "ex": "df['pages'] = df['pages'].fillna(df['pages'].median())"
+   },
+   "options": [
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Working with missing data: dropping",
+     "link": "https://pandas.pydata.org/docs/user_guide/missing_data.html#dropping-missing-data",
+     "section": "dropping-missing-data",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Imputation of missing values",
+     "link": "https://scikit-learn.org/stable/modules/impute.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Cleaning: handling missing values",
+     "link": "https://www.kaggle.com/code/alexisbcook/handling-missing-values",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.describe": {
+   "title": "Describing data",
+   "recap": {
+    "p": "The median is the middle value and the IQR is the spread of the middle half; both ignore outliers. A histogram shows the shape and a boxplot flags points far from the middle.",
+    "ex": "df['pages'].describe()"
+   },
+   "options": [
+    {
+     "src": "OpenIntro Statistics (free book)",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenIntro Statistics: book page (chapters on summarizing data)",
+     "link": "https://www.openintro.org/book/os/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "10 minutes to pandas",
+     "link": "https://pandas.pydata.org/docs/user_guide/10min.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.plot": {
+   "title": "matplotlib charts that tell the truth",
+   "recap": {
+    "p": "A chart answers one question with labeled axes and an honest scale. Bar charts start at zero, and every axis says its unit.",
+    "ex": "plt.hist(df['pages']); plt.xlabel('Pages viewed'); plt.show()"
+   },
+   "options": [
+    {
+     "src": "Matplotlib docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Quick start: labelling plots",
+     "link": "https://matplotlib.org/stable/users/explain/quick_start.html#labelling-plots",
+     "section": "labelling-plots",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 25,
+     "title": "Data Visualization: hello seaborn",
+     "link": "https://www.kaggle.com/code/alexisbcook/hello-seaborn",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "pandas docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Chart visualization",
+     "link": "https://pandas.pydata.org/docs/user_guide/visualization.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.problem": {
+   "title": "Problem statement and scope",
+   "recap": {
+    "p": "Write the problem in one line: the target to predict, the inputs, the decision it supports and how you will know it worked. If a simple rule already does the job, skip machine learning.",
+    "ex": "Target: bought (yes/no). Inputs: source, pages viewed. Decision: who gets a call first."
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.paradigms": {
+   "title": "Supervised, unsupervised and reinforcement learning",
+   "recap": {
+    "p": "Supervised learning has labeled answers to learn from, unsupervised finds structure with no labels, and reinforcement learning learns from rewards by trial. Pick by asking what you have labels for.",
+    "ex": "Spam or not spam, with labeled emails -> supervised"
+   },
+   "options": [
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The types of machine learning",
+     "link": "https://course.elementsofai.com/4/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 7,
+     "title": "Lecture 4: Supervised learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=75s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 75
+     },
+     "timestamp": "1:15",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.workflow": {
+   "title": "The ML workflow",
+   "recap": {
+    "p": "Frame it, collect and clean data, split, build a baseline, train, check on validation, test once, deploy, monitor. The baseline tells you whether the model earns its place.",
+    "ex": "baseline = df['bought'].mode()[0]"
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 15,
+     "title": "ML Phase I: your first pipeline",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#ml_phase_i_your_first_pipeline",
+     "section": "ml_phase_i_your_first_pipeline",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.sysmap": {
+   "title": "Systems maps and human-centered design",
+   "recap": {
+    "p": "A model sits inside a system: data in, a prediction, a person or rule that acts on it, and feedback. Map who is affected and who makes the final call.",
+    "ex": "Lead form -> model score -> rep decides -> outcome logged"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.linreg": {
+   "title": "Linear regression",
+   "recap": {
+    "p": "Linear regression predicts a number with a straight line, y = w*x + b. Training picks the w and b that fit the examples best.",
+    "ex": "LinearRegression().fit(X, y).predict([[5]])"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Regression",
+     "link": "https://course.elementsofai.com/4/3",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Linear models",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.cost": {
+   "title": "The cost function",
+   "recap": {
+    "p": "The cost function turns all your mistakes into one number. Mean squared error squares each miss and averages them, and training tries to make it small.",
+    "ex": "mse = ((y - y_hat) ** 2).mean()"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 3,
+     "title": "Lecture 4: Regression",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=2371s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 2371
+     },
+     "timestamp": "39:31",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.gradient": {
+   "title": "Gradient descent",
+   "recap": {
+    "p": "Gradient descent finds a low cost by stepping downhill: new w = w - alpha * slope. The learning rate alpha sets the step size; too big overshoots, too small crawls.",
+    "ex": "w = w - 0.1 * (2 * w)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear regression: gradient descent",
+     "link": "https://developers.google.com/machine-learning/crash-course/linear-regression/gradient-descent",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 24,
+     "title": "Gradient Descent, Step-by-Step",
+     "link": "https://www.youtube.com/watch?v=sDv4f4s2SB8",
+     "yt": {
+      "id": "sDv4f4s2SB8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2100c.multi": {
+   "title": "Multiple features",
+   "recap": {
+    "p": "With many features, the prediction is the dot product of the weights and the feature values, plus b. Same idea, more columns.",
+    "ex": "y_hat = np.dot(w, x) + b"
+   },
+   "options": [
+    {
+     "src": "NumPy docs",
+     "type": "reading",
+     "mins": 25,
+     "title": "NumPy: the absolute basics for beginners",
+     "link": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Linear models",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": null,
+     "title": "Vectors, Chapter 1 of Essence of linear algebra",
+     "link": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "yt": {
+      "id": "fNk_zzaMoSs",
+      "start": 0
+     },
+     "timeNote": "time varies",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2100c.scale": {
+   "title": "Scaling and feature choices",
+   "recap": {
+    "p": "Features on different ranges slow learning and distort distance-based models. Min-max scaling squeezes values into 0 to 1; fit the scaler on training data only.",
+    "ex": "x_scaled = (x - x_min) / (x_max - x_min)"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Preprocessing data (scaling)",
+     "link": "https://scikit-learn.org/stable/modules/preprocessing.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Numerical data: scrubbing",
+     "link": "https://developers.google.com/machine-learning/crash-course/numerical-data/scrubbing",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.logreg": {
+   "title": "Logistic regression",
+   "recap": {
+    "p": "Logistic regression predicts a probability from 0 to 1 by passing a linear score through the sigmoid. A threshold you choose turns it into a yes or no.",
+    "ex": "LogisticRegression().fit(X_train, y_train).predict_proba(X_test)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://developers.google.com/machine-learning/crash-course/logistic-regression",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.boundary": {
+   "title": "Decision boundaries",
+   "recap": {
+    "p": "A decision boundary is where the model switches from one class to the other. For a linear model it is a straight line, where w.x + b = 0.",
+    "ex": "w = [1, 1]; b = -10   # boundary: x1 + x2 = 10"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 20,
+     "title": "Lecture 4: Perceptron learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=750s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 750
+     },
+     "timestamp": "12:30",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Classifier comparison example",
+     "link": "https://scikit-learn.org/stable/auto_examples/classification/plot_classifier_comparison.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.knn": {
+   "title": "k-nearest neighbors",
+   "recap": {
+    "p": "k-NN labels a new point by a vote of its k closest training points. It has no training step, needs scaled features and gets slow on big data.",
+    "ex": "KNeighborsClassifier(n_neighbors=3).fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "StatQuest: K-nearest neighbors",
+     "link": "https://www.youtube.com/watch?v=HVXime0nQeI",
+     "yt": {
+      "id": "HVXime0nQeI",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 4,
+     "title": "Lecture 4: Nearest-neighbor classification",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=491s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 491
+     },
+     "timestamp": "8:11",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Nearest neighbors classification",
+     "link": "https://scikit-learn.org/stable/modules/neighbors.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "The nearest neighbor classifier",
+     "link": "https://course.elementsofai.com/4/2",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.trees": {
+   "title": "Decision trees and ensembles",
+   "recap": {
+    "p": "A decision tree asks a chain of yes/no questions, picking splits that make groups purer (lower Gini). One tree overfits; a forest averages many trees.",
+    "ex": "RandomForestClassifier(n_estimators=200).fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 18,
+     "title": "Decision and Classification Trees, Clearly Explained",
+     "link": "https://www.youtube.com/watch?v=_L39rN6gz7Y",
+     "yt": {
+      "id": "_L39rN6gz7Y",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Decision trees: classification",
+     "link": "https://scikit-learn.org/stable/modules/tree.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ensembles: random forests and boosting",
+     "link": "https://scikit-learn.org/stable/modules/ensemble.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Kaggle Learn",
+     "type": "practice",
+     "mins": 20,
+     "title": "How models work (decision trees)",
+     "link": "https://www.kaggle.com/code/dansbecker/how-models-work",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.svm": {
+   "title": "SVMs and quadratic classifiers",
+   "recap": {
+    "p": "An SVM draws the boundary with the widest margin; only the points on the margin, the support vectors, define it. A kernel lets the boundary bend.",
+    "ex": "SVC(kernel='rbf').fit(X, y)"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 21,
+     "title": "Support Vector Machines Part 1: Main Ideas",
+     "link": "https://www.youtube.com/watch?v=efR1C6CvhmE",
+     "yt": {
+      "id": "efR1C6CvhmE",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 6,
+     "title": "Lecture 4: Support vector machines",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=1999s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 1999
+     },
+     "timestamp": "33:19",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "SVM classification",
+     "link": "https://scikit-learn.org/stable/modules/svm.html#classification",
+     "section": "classification",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Linear and quadratic discriminant analysis",
+     "link": "https://scikit-learn.org/stable/modules/lda_qda.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.nn": {
+   "title": "Neural networks from the ground up",
+   "recap": {
+    "p": "A neural network stacks layers of weighted sums followed by an activation such as ReLU, which lets it bend its predictions into complex shapes. Each unit is a small logistic-regression-like step.",
+    "ex": "out = max(0, np.dot(w, x) + b)   # ReLU"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Elements of AI (Univ. of Helsinki)",
+     "type": "reading",
+     "mins": 10,
+     "title": "Neural network basics",
+     "link": "https://course.elementsofai.com/5/1",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural network models (supervised)",
+     "link": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.splits": {
+   "title": "Train, validation and test splits",
+   "recap": {
+    "p": "Train to fit, validate to choose, test once to report. If you peek at the test set while tuning, its score stops telling the truth.",
+    "ex": "train_test_split(X, y, test_size=0.2, random_state=42)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Datasets: dividing the original dataset",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/dividing-datasets",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 6,
+     "title": "Machine Learning Fundamentals: Cross Validation",
+     "link": "https://www.youtube.com/watch?v=fSytzGwwBVw",
+     "yt": {
+      "id": "fSytzGwwBVw",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 5,
+     "title": "train_test_split",
+     "link": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Cross-validation",
+     "link": "https://scikit-learn.org/stable/modules/cross_validation.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.overfit": {
+   "title": "Overfitting and underfitting",
+   "recap": {
+    "p": "Overfitting is strong on training data and weak on new data; underfitting is weak on both. Compare training and validation scores to tell which you have.",
+    "ex": "print(model.score(X_train, y_train), model.score(X_val, y_val))"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Validation curves and learning curves",
+     "link": "https://scikit-learn.org/stable/modules/learning_curve.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    }
+   ]
+  },
+  "cai2100c.biasvar": {
+   "title": "Bias vs variance",
+   "recap": {
+    "p": "High bias means the model is too simple (both errors high). High variance means it memorized (training error low, validation error high). Compare to a human or baseline to choose the fix.",
+    "ex": "gap = val_error - train_error"
+   },
+   "options": [
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: Bias and Variance",
+     "link": "https://www.youtube.com/watch?v=EuBBz3bI-aA",
+     "yt": {
+      "id": "EuBBz3bI-aA",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Overfitting: model complexity",
+     "link": "https://developers.google.com/machine-learning/crash-course/overfitting/model-complexity",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.prf": {
+   "title": "Precision, recall and skewed data",
+   "recap": {
+    "p": "Precision is the share of flagged items that are right; recall is the share of real positives you caught. With rare positives accuracy hides failure, so report both.",
+    "ex": "precision = tp / (tp + fp); recall = tp / (tp + fn)"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Accuracy, recall, precision and related metrics",
+     "link": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 7,
+     "title": "Machine Learning Fundamentals: The Confusion Matrix",
+     "link": "https://www.youtube.com/watch?v=Kdsp6soqA7o",
+     "yt": {
+      "id": "Kdsp6soqA7o",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Classification metrics",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics",
+     "section": "classification-metrics",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.evalml": {
+   "title": "Writing an eval for ML",
+   "recap": {
+    "p": "An eval is a frozen set of labeled cases you rerun after every change and score with a pass rate. Write it before you change the model and keep it away from training.",
+    "ex": "pass_rate = passed / total"
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": null,
+     "title": "Introduction to evals (course)",
+     "link": "https://academy.claude.com/courses/introduction-to-evals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.clustering": {
+   "title": "Clustering and anomaly detection",
+   "recap": {
+    "p": "Clustering groups unlabeled points; k-means moves each center to the mean of its group and repeats. Anomaly detection flags points far from the usual pattern.",
+    "ex": "KMeans(n_clusters=3).fit(X)"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Clustering",
+     "link": "https://scikit-learn.org/stable/modules/clustering.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Novelty and outlier detection",
+     "link": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 5,
+     "title": "Notes 4: Unsupervised learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#unsupervised-learning",
+     "section": "unsupervised-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.recsys": {
+   "title": "Recommenders",
+   "recap": {
+    "p": "A recommender scores how well an item fits a user, often with a dot product of two vectors. Collaborative filtering uses what similar users liked; content filtering uses item features.",
+    "ex": "score = np.dot(user_vec, item_vec)"
+   },
+   "options": [
+    {
+     "src": "DeepLearning.AI",
+     "type": "reading",
+     "mins": null,
+     "title": "Machine Learning Specialization: course outline (Andrew Ng)",
+     "link": "https://www.deeplearning.ai/specializations/machine-learning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.rl": {
+   "title": "Reinforcement learning intro",
+   "recap": {
+    "p": "In reinforcement learning an agent acts, gets rewards and learns a policy that maximizes the return. A discount gamma below 1 values near rewards over far ones.",
+    "ex": "ret = r1 + gamma * r2 + gamma**2 * r3"
+   },
+   "options": [
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 22,
+     "title": "Lecture 4: Q-learning",
+     "link": "https://www.youtube.com/watch?v=-g0iJjnO2_w&t=4796s",
+     "yt": {
+      "id": "-g0iJjnO2_w",
+      "start": 4796
+     },
+     "timestamp": "1:19:56",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 4: Q-learning",
+     "link": "https://cs50.harvard.edu/ai/notes/4/#q-learning",
+     "section": "q-learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face Deep RL Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "A Q-Learning example",
+     "link": "https://huggingface.co/learn/deep-rl-course/unit2/q-learning-example",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.bias": {
+   "title": "Bias in data and models",
+   "recap": {
+    "p": "Models copy the patterns in their data, including unfair ones. Compare error and approval rates across groups, and ask who is missing from the data.",
+    "ex": "df.groupby('source')['approved'].mean()"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fairness: types of bias",
+     "link": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 15,
+     "title": "Ethics of AI and robotics: privacy and data protection",
+     "link": "https://plato.stanford.edu/entries/ethics-ai/#PriDatPro",
+     "section": "PriDatPro",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "MIT Media Lab",
+     "type": "reading",
+     "mins": 10,
+     "title": "Gender Shades: overview",
+     "link": "https://www.media.mit.edu/projects/gender-shades/overview/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.eq": {
+   "title": "Emotional intelligence in AI work",
+   "recap": {
+    "p": "Emotional intelligence in AI work means noticing how a client feels about a result, acknowledging it, then explaining plainly. Trust comes from honest limits, not hype.",
+    "ex": "Acknowledge -> explain -> offer a next step"
+   },
+   "options": [
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "Explainability + Trust",
+     "link": "https://pair.withgoogle.com/chapter/explainability-trust/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.pitfalls": {
+   "title": "Pitfalls and societal impact",
+   "recap": {
+    "p": "Common failures: data leakage, a world that drifts, optimizing the wrong metric, and ignoring who is affected. Monitor after launch and keep a person in the loop.",
+    "ex": "Track weekly precision on new leads; alert when it drops"
+   },
+   "options": [
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 8,
+     "title": "Production ML: monitoring pipelines",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/monitoring",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Human analysis of the system",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#human_analysis_of_the_system",
+     "section": "human_analysis_of_the_system",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen (O’Reilly)",
+     "type": "reading",
+     "mins": null,
+     "title": "AI Engineering: book page",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.deploy": {
+   "title": "Deploying a model",
+   "recap": {
+    "p": "Save the fitted model, load it in a small script and predict one new case. Only load model files you made yourself, and pin library versions.",
+    "ex": "joblib.dump(model, 'model.joblib'); joblib.load('model.joblib')"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model persistence (read the security warning)",
+     "link": "https://scikit-learn.org/stable/model_persistence.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "Production ML systems",
+     "link": "https://developers.google.com/machine-learning/crash-course/production-ml-systems",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2100c.pca": {
+   "title": "PCA and dimensionality",
+   "recap": {
+    "p": "PCA rotates the data onto new axes ordered by how much they vary, so you can keep the first few and drop the rest. Check the explained variance ratio.",
+    "ex": "PCA(n_components=2).fit(X).explained_variance_ratio_"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 15,
+     "title": "Decomposing signals in components (PCA)",
+     "link": "https://scikit-learn.org/stable/modules/decomposition.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "title": "Essence of linear algebra (topic page)",
+     "link": "https://www.3blue1brown.com/topics/linear-algebra",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.backprop": {
+   "title": "Backpropagation",
+   "recap": {
+    "p": "Backpropagation uses the chain rule layer by layer to get the slope of the cost for every weight; gradient descent then updates them.",
+    "ex": "dJ/dx = dJ/du * du/dx"
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": null,
+     "title": "Neural Networks: Zero to Hero (course page)",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2100c.cap1": {
+   "title": "Capstone part 1: plan the model",
+   "recap": {
+    "p": "Plan before code: a one-page PLAN.md with target, inputs, decision, success measure, baseline, split and risks.",
+    "ex": "PLAN.md: target, inputs, decision, baseline, split, metric, risks"
+   },
+   "options": [
+    {
+     "src": "Google Rules of Machine Learning",
+     "type": "reading",
+     "mins": 10,
+     "title": "Before machine learning",
+     "link": "https://developers.google.com/machine-learning/guides/rules-of-ml#before_machine_learning",
+     "section": "before_machine_learning",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google People + AI Guidebook",
+     "type": "reading",
+     "mins": 20,
+     "title": "User Needs + Defining Success",
+     "link": "https://pair.withgoogle.com/chapter/user-needs/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": 5,
+     "title": "CAI 2100C competencies sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/CAI2100C%20Machine%20Learning%20Foundations.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true
+    }
+   ]
+  },
+  "cai2100c.cap2": {
+   "title": "Capstone part 2: build, evaluate, report",
+   "recap": {
+    "p": "Build in order: clean, split, baseline, two models, compare on validation, test once, write the eval file, save the model, write REPORT.md in plain words.",
+    "ex": "python leads.py && python eval.py"
+   },
+   "options": [
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 20,
+     "title": "Metrics and scoring",
+     "link": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model persistence (read the security warning)",
+     "link": "https://scikit-learn.org/stable/model_persistence.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": null,
+     "title": "Introduction to evals (course)",
+     "link": "https://academy.claude.com/courses/introduction-to-evals",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": true,
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.1_1": {
+   "title": "Placement refresher: what you already own",
+   "recap": {
+    "p": "Undo operations in reverse order. To solve 3x + 5 = 29, subtract 5 from both sides, then divide both sides by 3. Whatever you do to one side, do to the other. Slope is rise over run: (y2 − y1) ÷ (x2 − x1). It tells you how much the output changes when the input goes up by 1.",
+    "ex": "3x + 5 = 29 → 3x = 24 → x = 8."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 1.1 Real Numbers: Algebra Essentials",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/1-1-real-numbers-algebra-essentials",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.1_2": {
+   "title": "Absolute value equations",
+   "recap": {
+    "p": "Absolute value |x| is the distance from 0, so it is never negative. |x − 3| is the distance from x to 3. If |A| = k and k is positive, then A = k or A = −k. You split into two equations and solve each. Always isolate the absolute value first.",
+    "ex": "|−7| = 7 and |7| = 7."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.7 Linear Inequalities and Absolute Value Inequalities",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.1_3": {
+   "title": "Absolute value inequalities",
+   "recap": {
+    "p": "|x| < a means −a < x < a. The values are within a of zero. The picture is one connected interval. |x| > a means x  a. The values are far from zero, so the picture is two pieces going outward.",
+    "ex": "|x| < 4 → −4 < x < 4."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.7 Linear Inequalities and Absolute Value Inequalities",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.2_1": {
+   "title": "Square roots of negatives, i and its powers",
+   "recap": {
+    "p": "Real numbers cannot square to a negative. So mathematicians define i as the number with i² = −1, which means i = √−1. The powers of i cycle every 4 steps: i¹ = i, i² = −1, i³ = −i, i⁴ = 1, and then it starts over. To find a big power, divide the exponent by 4 and use the remainder.",
+    "ex": "√−9 = √9 · √−1 = 3i."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.4 Complex Numbers",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.2_2": {
+   "title": "Operating on complex numbers",
+   "recap": {
+    "p": "Combine real parts together and imaginary parts together, like combining like terms. Use FOIL (First, Outer, Inner, Last) like normal binomials, then replace i² with −1.",
+    "ex": "(3 + 4i) + (1 − 6i) = 4 − 2i."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.4 Complex Numbers",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_1": {
+   "title": "What a function is, and f(x) notation",
+   "recap": {
+    "p": "A function is a rule that gives exactly one output for each input. The input is x (the domain value) and the output is f(x), read \"f of x\". To evaluate f at a number, replace every x with that number (use parentheses) and simplify.",
+    "ex": "If f(x) = 2x + 1 then f(3) = 7."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.1 Functions and Function Notation",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_2": {
+   "title": "Vertical line test, domain and range",
+   "recap": {
+    "p": "If any vertical line crosses a graph in more than one point, it is NOT a function, since one x would have two y values. The domain is every input value that works. Two common limits: you cannot divide by 0, and you cannot take the square root of a negative (in real numbers).",
+    "ex": "A circle fails the test. A straight non-vertical line passes it."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.2 Domain and Range",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_3": {
+   "title": "Combining and composing functions",
+   "recap": {
+    "p": "You can add, subtract, multiply or divide functions: (f + g)(x) = f(x) + g(x), and so on. For division, the bottom function cannot be 0. (f ∘ g)(x) = f(g(x)). Do g first, then feed its output into f. The order matters.",
+    "ex": "f(x) = x², g(x) = 3x: (f + g)(x) = x² + 3x."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.4 Composition of Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-4-composition-of-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_4": {
+   "title": "Inverse functions",
+   "recap": {
+    "p": "The inverse f⁻¹ undoes f: f⁻¹(f(x)) = x. If f sends 3 to 7, then f⁻¹ sends 7 back to 3. (The −1 is a label, not an exponent.) Write y = f(x). Swap x and y. Solve for y. That y is f⁻¹(x).",
+    "ex": "f(x) = 2x + 1, f⁻¹(x) = (x − 1)/2."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.7 Inverse Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-7-inverse-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_5": {
+   "title": "Graph transformations",
+   "recap": {
+    "p": "f(x) + k moves the graph up k. f(x − h) moves it right h (the sign feels backwards, but it is x − h). Outside changes move vertically; inside changes move horizontally. −f(x) flips the graph over the x-axis (up becomes down). f(−x) flips it over the y-axis (left becomes right).",
+    "ex": "f(x − 3) shifts right 3."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.5 Transformation of Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-5-transformation-of-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.3_6": {
+   "title": "Symmetry and piecewise functions",
+   "recap": {
+    "p": "f is even if f(−x) = f(x): symmetric about the y-axis (like x²). f is odd if f(−x) = −f(x): symmetric about the origin (like x³). A piecewise function uses different formulas on different intervals. To evaluate, first find which interval the input is in, then use that formula only.",
+    "ex": "f(x) = x⁴ is even. f(x) = x³ is odd."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 3.2 Domain and Range (includes piecewise functions)",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.4_1": {
+   "title": "Solving quadratics: factor, complete the square, formula",
+   "recap": {
+    "p": "A quadratic is ax² + bx + c = 0. If it factors, set each factor to 0. This works because if A·B = 0, then A = 0 or B = 0. Move the constant, add (b/2)² to both sides, then write the left side as a perfect square and take square roots (use ±).",
+    "ex": "x² − 5x + 6 = 0 → (x − 2)(x − 3) = 0 → x = 2 or x = 3."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.5 Quadratic Equations",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.4_2": {
+   "title": "The discriminant",
+   "recap": {
+    "p": "The discriminant is D = b² − 4ac, the part under the square root in the quadratic formula. D > 0: two different real solutions. D = 0: exactly one real solution (repeated). D < 0: no real solutions, but two complex ones.",
+    "ex": "x² + 2x − 3: D = 4 + 12 = 16."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.5 Quadratic Equations",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.4_3": {
+   "title": "Graphing quadratics and key features",
+   "recap": {
+    "p": "y = ax² + bx + c graphs as a parabola. If a > 0 it opens up (a valley), if a < 0 it opens down (a hill). The vertex is the turning point. Its x-coordinate is −b ÷ 2a. Plug that x back into the function for the y-coordinate. The axis of symmetry is the vertical line through it.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 5.1 Quadratic Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.4_4": {
+   "title": "Maximums, minimums and word problems",
+   "recap": {
+    "p": "If a > 0, the vertex is the minimum value. If a < 0, it is the maximum. The value is the y-coordinate of the vertex, and the input that produces it is the x-coordinate. Define a variable, write each part (price, count) in terms of it, multiply to get revenue, expand, then use the vertex formula.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 5.1 Quadratic Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.5_1": {
+   "title": "Systems of two equations",
+   "recap": {
+    "p": "A system is two or more equations that share variables. A solution is a set of values that makes all equations true at once. On a graph, it is where the lines cross. Solve one equation for one variable, then substitute that expression into the other.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 7.1 Systems of Linear Equations: Two Variables",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.5_2": {
+   "title": "Systems of three equations",
+   "recap": {
+    "p": "Use two pairs of equations to eliminate the same variable, which leaves a 2-variable system. Solve that, then back-substitute for the third variable. x + y + z = 6, x − y + z = 2, 2x + y − z = 1. Subtracting the second from the first gives 2y = 4, so y = 2. Then the others become x + z = 4 and 2x − z = −1.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 7.2 Systems of Linear Equations: Three Variables",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/7-2-systems-of-linear-equations-three-variables",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.5_3": {
+   "title": "Systems of inequalities",
+   "recap": {
+    "p": "Graph the boundary line (dashed if , solid if ≤ or ≥). Test a point, such as (0, 0), to decide which side to shade. Graph each inequality. The solution is where all the shadings overlap. A point is in the solution if it satisfies every inequality.",
+    "ex": "y > x: test (0, 0): 0 > 0 is false, so shade the other side."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 7.3 Systems of Nonlinear Equations and Inequalities: Two Variables",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/7-3-systems-of-nonlinear-equations-and-inequalities-two-variables",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.6_1": {
+   "title": "Exponential functions and graphs",
+   "recap": {
+    "p": "An exponential function is f(x) = a · b^x, where a is the starting value, b is the base (the growth factor), and x is in the exponent. The variable is up high, which makes it different from x². If b > 1 the function grows. If 0 < b < 1 it decays toward zero. The y-intercept is a. The x-axis (y = 0) is a horizontal asymptote, which the graph approaches but never touches.",
+    "ex": "f(x) = 3 · 2^x. f(0) = 3, f(1) = 6, f(2) = 12."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 6.2 Graphs of Exponential Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/6-2-graphs-of-exponential-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.6_2": {
+   "title": "Logarithms and their properties",
+   "recap": {
+    "p": "log_b(x) = y means b^y = x. It asks: b to what power equals x? So log_2(8) = 3, because 2³ = 8. The base is b, and x must be positive. ln(x) means log base e, where e ≈ 2.718 is a special constant. The natural log is the inverse of e^x.",
+    "ex": "log_10(1000) = 3. log_5(1) = 0. log_b(b) = 1."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 6.5 Logarithmic Properties",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.6_3": {
+   "title": "Solving exponential and logarithmic equations",
+   "recap": {
+    "p": "If you can write both sides with the same base, set the exponents equal. If the bases do not match, take the log of both sides and use the power rule to bring the exponent down.",
+    "ex": "2^x = 32 → 2^x = 2^5 → x = 5."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 6.6 Exponential and Logarithmic Equations",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/6-6-exponential-and-logarithmic-equations",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.6_4": {
+   "title": "Growth and decay models",
+   "recap": {
+    "p": "A = P(1 + r/n)^(nt): P is the starting amount, r the yearly rate as a decimal, n the compounds per year, and t the years. For yearly compounding, n = 1. A = P e^(rt) is the version for growth that happens constantly. Use it when the problem says \"continuously\".",
+    "ex": "$1,000 at 5% for 10 years: 1000 · 1.05^10 ≈ $1,628.89."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 6.7 Exponential and Logarithmic Models",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/6-7-exponential-and-logarithmic-models",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.7_1": {
+   "title": "Polynomial graphs and zeros",
+   "recap": {
+    "p": "The degree is the highest exponent. Far left and far right, only the leading term matters. Even degree: both ends go the same way (up if the leading coefficient is positive). Odd degree: ends go opposite ways. A zero is an x where f(x) = 0, so it is an x-intercept. Factor and set each factor to 0. A degree-n polynomial has at most n real zeros.",
+    "ex": "x⁴ opens up on both sides. −x³ is up on the left and down on the right."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 5.3 Graphs of Polynomial Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/5-3-graphs-of-polynomial-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.7_2": {
+   "title": "Rational functions: domain and asymptotes",
+   "recap": {
+    "p": "A rational function is a polynomial divided by a polynomial. The domain excludes every x that makes the bottom zero. If the bottom is 0 and the factor does not cancel, the graph shoots up or down along a vertical asymptote. If a factor cancels with the top, there is a hole instead.",
+    "ex": "f(x) = (2x + 1) ÷ (x − 3) cannot use x = 3."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 5.6 Rational Functions",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/5-6-rational-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.7_3": {
+   "title": "Polynomial and rational inequalities",
+   "recap": {
+    "p": "1) Move everything to one side so it compares to 0. 2) Find the zeros (and where a bottom is 0). 3) Mark them on a number line. 4) Test one number in each interval. 5) Write the intervals where the sign is what you want. x² − x − 6 > 0 factors to (x − 3)(x + 2) > 0. The critical points are −2 and 3. Testing 0 gives −6, which is negative. So the positive intervals are outside: x  3.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 5.5 Zeros of Polynomial Functions (finding the critical points)",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.8_1": {
+   "title": "Distance, midpoint and circle equations",
+   "recap": {
+    "p": "The distance between (x1, y1) and (x2, y2) is √((x2 − x1)² + (y2 − y1)²). It is the Pythagorean theorem on the horizontal and vertical gaps. Average the x values and the y values: ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2).",
+    "ex": "(1, 2) to (4, 6): √(9 + 16) = 5."
+   },
+   "options": [
+    {
+     "src": "OpenStax",
+     "type": "reading",
+     "mins": null,
+     "title": "OpenStax College Algebra 2e · 2.1 The Rectangular Coordinate Systems and Graphs",
+     "link": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.9_1": {
+   "title": "Vectors, dot products and matrices: a first look",
+   "recap": {
+    "p": "A vector is an ordered list of numbers, like (3, 4). You can add vectors by adding matching parts, and scale one by multiplying every part. The length of (3, 4) is √(9 + 16) = 5. Multiply matching parts and add: (a, b) · (c, d) = ac + bd. A big positive result means \"pointing the same way\". Zero means perpendicular. Negative means opposite.",
+    "ex": "(1, 2) + (3, −1) = (4, 1). 2 · (1, 2) = (2, 4)."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "title": "3Blue1Brown · Vectors (Essence of linear algebra)",
+     "link": "https://www.3blue1brown.com/lessons/vectors",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.9_2": {
+   "title": "Functions as models: slope and gradient descent",
+   "recap": {
+    "p": "A loss measures how wrong a model is. Make it a function of one adjustable number w. For example L(w) = (w − 3)², which is smallest at w = 3. Slope is the rate of change. At w = 1 the loss falls as w rises (slope negative), so move right. At w = 5 it rises as w rises (slope positive), so move left. For this loss, calculus (a later course) gives slope = 2(w − 3).",
+    "ex": "L(1) = 4, L(2) = 1, L(3) = 0."
+   },
+   "options": [
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "title": "3Blue1Brown · Gradient descent, how neural networks learn",
+     "link": "https://www.3blue1brown.com/lessons/gradient-descent",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "mac1105.10_1": {
+   "title": "Capstone: your Math-for-ML cheat sheet and checker",
+   "recap": {
+    "p": "A one-page cheat sheet in your own words, and a short Python script that checks your own answers: it solves a quadratic, finds a vertex, solves an exponential equation, and does one gradient descent step. Class grade: aim for an A or B on the real MAC 1105 course. The build: the script runs, prints its answers, and the sheet fits on one page. See CAPSTONE.md for the full spec.",
+    "ex": ""
+   },
+   "options": [
+    {
+     "src": "Miami Dade College",
+     "type": "reading",
+     "mins": null,
+     "title": "Class syllabus and MDC competency sheet",
+     "link": "https://www.mdc.edu/asa/documents/competencies/pdf/MAC1105%20College%20Algebra.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "timeNote": "time varies"
+    }
+   ]
+  },
+  "cai2300c.1_1": {
+   "title": "What NLP is, and where it's used",
+   "recap": {
+    "p": "Classification puts a text in a bucket (spam or not spam, which department). Sentiment analysis is a kind of classification that scores how positive or negative the text is. Named entity recognition pulls out names, places, dates and amounts. Search and retrieval finds the right document for a question. Translation and summarization turn text into other text. Question answering and chat produce replies. Computers do math on numbers, not words. Almost every NLP system follows the same path: text, then cleaning, then numbers, then a model, then an output. Later lessons fill in each step. Today's goal is just to name the task correctly.",
+    "ex": "A client says: 'Tell me which customer emails are angry so we can answer those first.' Name the NLP task. Task: sentiment analysis (a type of classification). Measure it by checking its labels against emails a person has already labeled."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 1: Introduction (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_2": {
+   "title": "Cleaning and tokenizing text",
+   "recap": {
+    "p": "Common cleaning steps: make everything lowercase, remove extra spaces, and decide what to do with punctuation, numbers, emoji and web addresses. There is no single right answer. Removing punctuation helps a topic classifier but can hurt a sentiment tool, because '!!!' carries feeling. Tokenizing means splitting text into tokens. The simplest way in Python is text.split(), which cuts on spaces. It leaves punctuation stuck to words ('food!' stays one token), so real projects use a tokenizer from a library or a regular expression.",
+    "ex": "Turn 'Great Food, Great Vibe!' into clean lowercase tokens. Four tokens: great, food, great, vibe."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 2: Words and Tokens (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/2.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_3": {
+   "title": "Bag-of-words",
+   "recap": {
+    "p": "First build the vocabulary: the list of every different word across all your documents. Then each document becomes a vector (a list of numbers) with one slot per vocabulary word. Each slot holds how many times that word appears. Order is gone, so 'dog bites man' and 'man bites dog' look identical. Meaning that depends on order, like 'not good', is easy to miss. But for sorting by topic, BOW is fast, easy to explain, and a strong baseline you should try first.",
+    "ex": "Build BOW vectors for two documents: A = 'great food great vibe', B = 'slow food'. A = [2,1,1,0], B = [0,1,0,1]."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 6: Learning to Classify Text",
+     "link": "https://www.nltk.org/book/ch06.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.1_4": {
+   "title": "TF-IDF weighting and vectors",
+   "recap": {
+    "p": "TF (term frequency): how often the word appears in this document. A simple version is count divided by document length. High score: the word shows up a lot here and is unusual elsewhere, so it describes this document. Low score: common everywhere. Libraries use slightly different formulas (extra smoothing), so exact numbers differ between tools, but the idea is the same.",
+    "ex": "There are 100 support documents. 'refund' appears in 10 of them. In one document of 60 words, 'refund' appears 3 times. Find its TF-IDF (use log10). TF-IDF = 0.05."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.1_5": {
+   "title": "The NLTK workflow",
+   "recap": {
+    "p": "Install the library once (pip install nltk). Then in Python: import what you need, download any data packages it asks for (tokenizer models, word lists), then call the function. NLTK keeps its data separate from the code, so the first run often says a resource is missing. The error message tells you the exact download line to run. Tokenizers, stop word lists, stemmers and lemmatizers, part-of-speech taggers, example text collections called corpora, and tools to build simple classifiers. Later lessons use these one by one.",
+    "ex": "Tokenize \"Don't panic.\" with NLTK and say why the result isn't a plain split. NLTK handled punctuation and the contraction. split() would give [\"Don't\", 'panic.']."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_1": {
+   "title": "Distance measures",
+   "recap": {
+    "p": "Manhattan distance adds up the absolute differences in each slot, like walking along city blocks. Euclidean distance is the straight-line distance: square each difference, add them, take the square root. Distance is affected by document length. If you paste the same email twice, every count doubles, and the distance to the original gets big even though the content is identical. The next lesson shows a measure that fixes this.",
+    "ex": "Find the Manhattan and Euclidean distance between a = (2,1,0) and b = (0,1,2). Manhattan = 4, Euclidean = about 2.83."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_2": {
+   "title": "Cosine similarity",
+   "recap": {
+    "p": "cosine similarity = (a · b) / (|a| × |b|). The dot product a · b multiplies matching slots and adds them. The length |a| is the square root of the sum of squared slots. For word counts (which are never negative), the result runs from 0 (nothing in common) to 1 (same direction). Doubling every count doesn't change it, which fixes the length problem from the last lesson.",
+    "ex": "Compare a = (1,2) and b = (2,4). Cosine similarity = 1. Same direction, different length."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "lesson page",
+     "title": "Lesson page: Vectors",
+     "link": "https://www.3blue1brown.com/lessons/vectors/",
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_3": {
+   "title": "NLP datasets and sources",
+   "recap": {
+    "p": "Labeled data has the answer attached (each review marked positive or negative). Unlabeled data is raw text. A corpus is a body of text; plural corpora. Labeled data is slower and costlier to create, so you often hand-label a small set and use it to test. Teaching collections that ship with NLTK, good for learning.",
+    "ex": "A client gives you 1,000 labeled reviews. Split them 80% train, 10% validation, 10% test. 800 / 100 / 100."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 2: Accessing Text Corpora and Lexical Resources",
+     "link": "https://www.nltk.org/book/ch02.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.2_4": {
+   "title": "The NLP data pipeline",
+   "recap": {
+    "p": "Collect text and labels. Leakage is when information from the test set sneaks into training, making your score look better than reality. A classic cause: building the vocabulary or IDF values from all the data before splitting. Always split first, then fit on the training set only.",
+    "ex": "Design the pipeline for routing support tickets to 'billing' or 'shipping'. One saved pipeline: clean, tokenize, vectorize, classify."
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 1: Language Processing and Python",
+     "link": "https://www.nltk.org/book/ch01.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_1": {
+   "title": "Text classifiers",
+   "recap": {
+    "p": "Naive Bayes uses word counts and probability: for each class it asks how likely these words are, then picks the likeliest class. It's fast and works with little data. Logistic regression learns a weight for each feature (word) and combines them into a probability. Both are strong baselines on BOW or TF-IDF features. Accuracy alone can mislead: if 95% of emails are not spam, a model that says 'not spam' every time is 95% accurate and useless. Use precision (of the ones the model flagged, how many were truly positive) and recall (of all the true positives, how many it found). F1 is a single score that combines both.",
+    "ex": "100 emails, 20 are truly spam. The model flags 25, of which 15 are truly spam. Find precision and recall. Precision 0.60, recall 0.75."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 4: Logistic Regression and Text Classification (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "StatQuest",
+     "type": "video",
+     "mins": 9,
+     "title": "StatQuest: Logistic Regression",
+     "link": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+     "yt": {
+      "id": "yIYKR4sgzI8",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "scikit-learn docs",
+     "type": "reading",
+     "mins": 10,
+     "title": "Logistic regression",
+     "link": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+     "section": "logistic-regression",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_2": {
+   "title": "Sentiment analysis",
+   "recap": {
+    "p": "A lexicon is a word list where each word has a score: good +1, great +2, bad −1, awful −2. Add up the scores in the text. It needs no training data and is easy to explain, but it misses context. Negation: 'not good' contains 'good'.",
+    "ex": "Lexicon: good = +1, bad = −1, awful = −2. Score 'good food but awful service and bad parking'. Score −2: negative."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 4: Logistic Regression and Text Classification (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 12,
+     "title": "Lecture 6: Naive Bayes (sentiment classification)",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=1149s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 1149
+     },
+     "timestamp": "19:09",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "reading",
+     "mins": 8,
+     "title": "Notes 6: Naive Bayes",
+     "link": "https://cs50.harvard.edu/ai/notes/6/#naive-bayes",
+     "section": "naive-bayes",
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_3": {
+   "title": "n-gram language models",
+   "recap": {
+    "p": "A bigram is a pair of neighboring words. A bigram model says: the probability of a word depends only on the one word before it. P(next | previous) = count(previous next) / count(previous). A trigram uses two previous words, and so on (n-gram). Easy to build and explain. But long contexts need huge tables, and any word pair never seen in training gets probability 0 unless you add smoothing. Neural models later solve both problems.",
+    "ex": "From 'i like tea i like coffee i like tea', find P(tea | like). P(tea | like) = 2/3, about 0.67."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 3: N-gram Language Models (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_4": {
+   "title": "Named entity recognition",
+   "recap": {
+    "p": "Common types: PER (person), ORG (organization), LOC (location), DATE, MONEY. The exact set depends on the tool and the client. To mark where an entity starts and continues, each token gets a tag: B- (begins), I- (inside), O (outside any entity).",
+    "ex": "Tag 'Ana works at Zeta Labs in Tampa'. Ana/B-PER works/O at/O Zeta/B-ORG Labs/I-ORG in/O Tampa/B-LOC"
+   },
+   "options": [
+    {
+     "src": "Bird, Klein and Loper, NLTK Book",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "NLTK Book, Chapter 7: Extracting Information from Text",
+     "link": "https://www.nltk.org/book/ch07.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.3_5": {
+   "title": "Language detection, transliteration, translation",
+   "recap": {
+    "p": "Which language is this? A simple method: look at character n-grams (short letter sequences). Each language has its own common sequences ('th' and 'ing' in English, 'ção' in Portuguese). Short texts are hard: 'No' is both English and Spanish. Writing the sounds of one script in another script, without changing the language or meaning. Example: 'Привет' → 'Privet'. Useful for names and search.",
+    "ex": "Which job is each? (a) 'Hola' → 'Hello'. (b) 'Привет' → 'Privet'. (c) Decide a message is Portuguese. (a) translation, (b) transliteration, (c) detection."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 13: Machine Translation (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_1": {
+   "title": "Neural nets recap",
+   "recap": {
+    "p": "A neuron multiplies each input by a weight, adds them up with a bias, then applies an activation function. ReLU is the simplest: negative becomes 0, positive stays. Layers of neurons feed each other. A loss number measures how wrong the output is. Gradient descent nudges every weight a little in the direction that lowers the loss, over many examples. Backpropagation is the method that works out those nudges efficiently.",
+    "ex": "Compute one neuron: x = (1, 2), w = (0.5, -1), b = 0.5, ReLU activation. Output 0."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 6: Neural Networks (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/6.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 19,
+     "title": "But what is a neural network? (Ch. 1)",
+     "link": "https://www.youtube.com/watch?v=aircAruvnKk",
+     "yt": {
+      "id": "aircAruvnKk",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Neural networks",
+     "link": "https://developers.google.com/machine-learning/crash-course/neural-networks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_2": {
+   "title": "Word embeddings",
+   "recap": {
+    "p": "Words that appear in similar company mean similar things ('You shall know a word by the company it keeps' is the famous slogan). A model reads lots of text and adjusts each word's vector so words in similar contexts end up near each other. Classic embeddings (word2vec, GloVe) give each word one vector, so 'bank' has the same vector in every sentence. Transformers produce contextual embeddings: the vector for 'bank' changes with the sentence around it. You'll see this in Unit 5.",
+    "ex": "With the toy vectors above, which word is closer to 'cat' by cosine similarity: dog or car? dog."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 5: Embeddings (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_3": {
+   "title": "RNNs and sequence models",
+   "recap": {
+    "p": "At each step the RNN combines the new token with the previous hidden state to make a new hidden state. The same weights are used every step. Next-word prediction, tagging each token (like NER), classifying a sentence from its final hidden state. It reads left to right, so it has to be run in order: slow to train compared with transformers, which read all tokens at once.",
+    "ex": "Toy RNN: h(t) = 0.5 × h(t−1) + x(t), h(0) = 0. Inputs 1, 2, 3. h = 1, 2.5, 4.25."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 14: RNNs and LSTMs (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_4": {
+   "title": "LSTMs",
+   "recap": {
+    "p": "Forget gate: how much of the old notebook to keep (0 = erase, 1 = keep). New cell state = forget × old cell + input × new candidate. Because the old cell can pass through mostly unchanged when the forget gate is near 1, information survives many steps.",
+    "ex": "f = 0.5, old cell = 8, input gate = 1, candidate = 2. Find the new cell state. New cell state = 6."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 14: RNNs and LSTMs (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.4_5": {
+   "title": "The vanishing gradient problem",
+   "recap": {
+    "p": "A gradient tells a weight how to change. Going back 10 steps with a factor of 0.5 each time gives 0.5 multiplied by itself 10 times, about 0.001. Early words barely affect learning. The opposite, factors above 1, makes the signal blow up: exploding gradients. LSTM gates give the signal a path that doesn't shrink.",
+    "ex": "A gradient passes backward through 3 steps, shrinking by 0.1 each step. How big is it at the start? 0.001: almost nothing reaches the early steps."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), makemore Part 3: Activations & Gradients, BatchNorm",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 21,
+     "title": "Gradient descent, how neural networks learn (Ch. 2)",
+     "link": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+     "yt": {
+      "id": "IHZwWFHWa-w",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.4_6": {
+   "title": "A character-level model from scratch",
+   "recap": {
+    "p": "Take a list of names. Mark the start and end with a dot '.'. Walking along '.emma.' gives pairs: .e, em, mm, ma, a. . Count every pair across all names into a table: rows = current character, columns = next character. Divide each row by its total so it sums to 1. P(next = 'm' | current = 'e') = count(em) / count of e-followed-by-anything. To sample, start at '.', pick the next character with those probabilities, repeat until you pick '.' again. The output looks name-like but isn't a real name.",
+    "ex": "From ['emma','eva'] find P(m | e) and P(v | e). P(m|e) = 0.5, P(v|e) = 0.5."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), makemore: the spelled-out intro to language modeling",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.5_1": {
+   "title": "Attention in plain words",
+   "recap": {
+    "p": "Attention gives each word a weight (how much to look at it, all weights add up to 1) and then mixes the words' information using those weights. Big weight, big influence. An RNN passes information along a chain, so far-away words get weakened. Attention connects any word to any other directly in one step, and all words can be processed at the same time on modern hardware.",
+    "ex": "Attention weights over three words are (0.5, 0.3, 0.2) and their values are (10, 20, 30). What does the output become? Output = 17."
+   },
+   "options": [
+    {
+     "src": "Jay Alammar",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Illustrated Transformer (Jay Alammar)",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Harvard CS50 AI",
+     "type": "video",
+     "mins": 15,
+     "title": "Lecture 6: Attention and transformers",
+     "link": "https://www.youtube.com/watch?v=QAZc9xsQNjQ&t=2918s",
+     "yt": {
+      "id": "QAZc9xsQNjQ",
+      "start": 2918
+     },
+     "timestamp": "48:38",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_2": {
+   "title": "Self-attention step by step",
+   "recap": {
+    "p": "Turn each word's vector into a query, key and value using three learned weight matrices. Softmax raises e to each score and divides by the total, so bigger scores get bigger shares and everything sums to 1. Two equal scores give 0.5 and 0.5.",
+    "ex": "A word's query is (1,0). Two keys: k1 = (1,0), k2 = (0,1). Key size is 2. Find the attention weights. Weights (0.67, 0.33): the word looks mostly at word 1."
+   },
+   "options": [
+    {
+     "src": "Jay Alammar",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Illustrated Transformer (Jay Alammar)",
+     "link": "https://jalammar.github.io/illustrated-transformer/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 10,
+     "title": "Attention in transformers, step-by-step (Ch. 6)",
+     "link": "https://www.youtube.com/watch?v=eMlx5fFNoYc&t=269s",
+     "yt": {
+      "id": "eMlx5fFNoYc",
+      "start": 269
+     },
+     "timestamp": "4:29",
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_3": {
+   "title": "The transformer block",
+   "recap": {
+    "p": "Self-attention: tokens look at each other. Attention alone doesn't know word order, so models add positional information to each token's vector. Without it, 'dog bites man' and 'man bites dog' would look the same.",
+    "ex": "A sentence has 10 tokens and the model width is 512. What shape goes in and out of one block? 10 × 512 in, 10 × 512 out."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: How do Transformers work?",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "3Blue1Brown",
+     "type": "video",
+     "mins": 27,
+     "title": "Transformers, the tech behind LLMs (Deep Learning Ch. 5)",
+     "link": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+     "yt": {
+      "id": "wjZofJX0v4M",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_4": {
+   "title": "Tokenizers and BPE",
+   "recap": {
+    "p": "Start with single characters. Count every adjacent pair. Merge the most frequent pair into one new token. Repeat until the list reaches a chosen size. Common words become one token; rare words split into pieces. Costs and context limits are counted in tokens, not words.",
+    "ex": "Start from the characters in 'ababab'. Do one BPE merge and count the tokens. 3 tokens."
+   },
+   "options": [
+    {
+     "src": "Andrej Karpathy",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Neural Networks: Zero to Hero (Karpathy), Let's build the GPT Tokenizer",
+     "link": "https://karpathy.ai/zero-to-hero.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Hugging Face NLP Course",
+     "type": "reading",
+     "mins": 15,
+     "title": "Tokenizers",
+     "link": "https://huggingface.co/learn/nlp-course/chapter2/4",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_5": {
+   "title": "BERT and encoders",
+   "recap": {
+    "p": "BERT is trained by hiding some of the words with a [MASK] token and asking it to guess them. To guess well it must use context from both sides. A special start token [CLS] gets a vector that summarizes the sentence; a classifier on top reads it. For per-token tasks (like NER) you read each token's vector. You start from a model pretrained by someone else and fine-tune it on a small labeled dataset.",
+    "ex": "Pick the model type for 'tag each token as person, place or other'. An encoder (BERT-style) model."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 9: Masked Language Models (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/9.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.5_6": {
+   "title": "GPT and decoders",
+   "recap": {
+    "p": "Given the tokens so far, the model outputs a probability for every token in its list. Pick one, add it to the text, repeat. All of the model's writing is this loop. Temperature rescales those probabilities. Low temperature makes the likeliest token win almost every time (predictable, repetitive). High temperature spreads probability out (varied, riskier). Other settings like top-k or top-p limit which tokens may be picked.",
+    "ex": "In a decoder with a causal mask, how many tokens can token 3 look at? 3 tokens."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 7: Transformers and Pretraining (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Andrej Karpathy",
+     "type": "video",
+     "mins": 60,
+     "title": "Intro to Large Language Models (1 hr talk)",
+     "link": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+     "yt": {
+      "id": "zjkBMFhNj_g",
+      "start": 0
+     },
+     "timestamp": null,
+     "section": null,
+     "partway": false,
+     "verified": "2026-12-12",
+     "lectureStart": false
+    }
+   ]
+  },
+  "cai2300c.5_7": {
+   "title": "Pretrained models compared",
+   "recap": {
+    "p": "BERT: encoder, masked-word training. The reference point. Ask three questions: does the task label text (encoder), write text (decoder), or transform text into other text (encoder-decoder)? How fast and cheap must it be? How much labeled data do you have? Then test two or three candidates on the client's own examples.",
+    "ex": "A client needs to compress long support threads into three-sentence summaries. Which family fits? BART-style or a prompted decoder model; compare on real data."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: Transformer Architectures",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/6",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Google ML Crash Course",
+     "type": "reading",
+     "mins": 10,
+     "title": "LLMs: what is a large language model",
+     "link": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_1": {
+   "title": "Zero-shot, one-shot and few-shot prompting",
+   "recap": {
+    "p": "Zero-shot: describe the task only. One-shot: add one worked example. Few-shot: add several. Examples show the format and the boundary cases better than a description can. Put the instruction first and the output format clearly (for example, 'answer with one word').",
+    "ex": "Turn the ticket-sorting job into a few-shot prompt. A prompt with task line, examples, and the new ticket last."
+   },
+   "options": [
+    {
+     "src": "Stanford University",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford CS224N: NLP with Deep Learning (course schedule)",
+     "link": "https://web.stanford.edu/class/cs224n/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 8,
+     "title": "Providing examples",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/providing-examples",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_2": {
+   "title": "Embeddings and semantic search",
+   "recap": {
+    "p": "Embed every document once (and store the vectors). It finds synonyms and paraphrases. But it can miss exact items like product codes or names, which keyword methods catch, so many systems combine both (lesson 30). The quality depends on the embedding model, so test it on the client's own questions.",
+    "ex": "Rank three documents for query (1,0,1) using the toy cosines above. refund policy, then shipping, then hours."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 11: Information Retrieval and RAG (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.6_3": {
+   "title": "RAG: chunking, retrieval, BM25 vs vectors",
+   "recap": {
+    "p": "Chunk: split documents into passages (for example 300 to 500 words, sometimes with overlap). BM25 is a keyword-scoring method that rewards rare matching words (a relative of TF-IDF). It's great for exact terms. Vector search finds paraphrases. Combining both is common (hybrid search).",
+    "ex": "Count chunks for a 2,000-word document with chunk size 500 and no overlap. 4 chunks (no overlap), 5 chunks (overlap 100)."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introducing retrieval augmented generation",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/introducing-retrieval-augmented-generation",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Claude Academy: Building with the Claude API",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.6_4": {
+   "title": "Fine-tuning ideas and LoRA",
+   "recap": {
+    "p": "Full fine-tuning updates every weight, which needs lots of memory and storage per copy. LoRA (low-rank adaptation) freezes the original weights and trains two small matrices per layer whose product is added to the original. Far fewer numbers are trained. Format, tone and fixed style: try prompting and examples first.",
+    "ex": "How many numbers does LoRA train for a 1,000 × 1,000 matrix at rank 8? 16,000 numbers."
+   },
+   "options": [
+    {
+     "src": "Stanford University",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Stanford CME295: Transformers & LLMs (syllabus)",
+     "link": "https://cme295.stanford.edu/syllabus/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.6_5": {
+   "title": "Evaluating LLM output",
+   "recap": {
+    "p": "Collect 20 to 50 real questions with known good answers, covering easy ones, hard ones, and ones the documents can't answer (the system should say 'I don't know'). Keep them fixed so you can compare versions. Exact checks: right label, right number, right source cited.",
+    "ex": "A system answers 17 of 20 test questions correctly. Another try: success chance 0.5 per attempt, 2 attempts. Compute both. 85% accuracy; pass@2 = 0.75."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "A typical eval workflow",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/a-typical-eval-workflow",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Code-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/code-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.7_1": {
+   "title": "Chatbot types and a cosine-similarity chatbot",
+   "recap": {
+    "p": "Rule-based: if the message matches a pattern, give a fixed reply. Predictable, narrow. Store each FAQ question as a vector. When a message arrives, clean it, vectorize it the same way, compute cosine similarity against every FAQ question, and return the answer for the highest score. Add a threshold: if the best score is too low, say 'I'm not sure' and hand off to a person.",
+    "ex": "User asks 'what is your policy for refund'. After removing common words the message is 'policy refund'. Which FAQ wins? Answer with the 'refund policy' entry."
+   },
+   "options": [
+    {
+     "src": "Jurafsky and Martin, Speech and Language Processing",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Speech and Language Processing, Chapter 11: Information Retrieval and RAG (PDF)",
+     "link": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.7_2": {
+   "title": "Deploying a chatbot",
+   "recap": {
+    "p": "Wrap the logic in one function: message in, reply out. Do the math in tokens first, then multiply by the price on the provider's own pricing page the day you quote. Prices change, so never hard-code one in a plan.",
+    "ex": "Estimate monthly tokens: 500 chats a day, 600 tokens per chat, 30 days. 9,000,000 tokens per month before price."
+   },
+   "options": [
+    {
+     "src": "Gradio",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Gradio: Quickstart",
+     "link": "https://gradio.app/guides/quickstart",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making a request",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/making-a-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.7_3": {
+   "title": "Ethics: bias, privacy and hallucination",
+   "recap": {
+    "p": "If the training text treats groups differently, the model can too. Check results across groups on your test set, not only the overall score. Hugging Face's course page on bias and limitations shows examples with real models. Client data may contain names, health, money and other private details. Collect only what you need, remove or mask the rest, keep it out of logs and prompts you don't control, and follow the client's rules and the law that applies to them.",
+    "ex": "A bot tells a customer, 'Our refund window is 90 days.' The policy says 30. Name the problem and a fix. Hallucination; fix with retrieval, citation and a regression test."
+   },
+   "options": [
+    {
+     "src": "Hugging Face",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Hugging Face LLM Course, Chapter 1: Bias and limitations",
+     "link": "https://huggingface.co/learn/llm-course/chapter1/9",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "NIST",
+     "type": "reading",
+     "mins": 60,
+     "title": "AI RMF 1.0 (NIST AI 100-1, PDF)",
+     "link": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    }
+   ]
+  },
+  "cai2300c.8_1": {
+   "title": "Plan the client-document search assistant",
+   "recap": {
+    "p": "Who asks and what they ask (write 10 real example questions). Estimate chunks: total words ÷ chunk size. 40 PDFs averaging 5,000 words is 200,000 words; at 500 words per chunk that's 400 chunks. Small enough to build fast and test by hand.",
+    "ex": "A client has 40 PDFs averaging 5,000 words. Chunk size 500, no overlap. How many chunks? About 400 chunks."
+   },
+   "options": [
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.8_2": {
+   "title": "Build retrieval and answers with citations",
+   "recap": {
+    "p": "Load text from the documents and keep each chunk's source name and page. Write the code in small steps and print what each step returns. Read the retrieved chunks before you read the answer: if the right chunk isn't retrieved, no prompt will fix it.",
+    "ex": "The model's answer says 'Prints ship in 5 days [2].' What do you check? Citations are claims you verify, not proof."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text chunking strategies",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-chunking-strategies",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Text embeddings",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/text-embeddings",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "BM25 lexical search",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/bm25-lexical-search",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Claude Academy: Building with the Claude API",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
+  "cai2300c.8_3": {
+   "title": "Evaluate it with a test set and write the report",
+   "recap": {
+    "p": "Retrieval hit rate: how often the right source was in the top 3. The goal and the 'done means' from lesson 36.",
+    "ex": "On 30 test questions, the right source was in the top 3 for 24. Find the retrieval hit rate. Retrieval hit rate 80%."
+   },
+   "options": [
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Running the eval",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/running-the-eval",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Claude Academy",
+     "type": "reading",
+     "mins": 10,
+     "title": "Model-based grading",
+     "link": "https://academy.claude.com/courses/building-with-the-claude-api/model-based-grading",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12"
+    },
+    {
+     "src": "Chip Huyen",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Huyen, AI Engineering (O'Reilly) (book, may need a subscription)",
+     "link": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-12",
+     "partway": true
+    }
+   ]
+  },
   "cgs1060c.1_1": {
    "title": "Devices, hardware and software",
    "recap": {
