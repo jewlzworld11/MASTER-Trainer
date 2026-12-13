@@ -405,7 +405,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/aristotle-rhetoric/#ThreMeanPers",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "The standard scholarly page on ethos, pathos and logos. Read section 5."
+      "s": "The standard scholarly page on ethos, pathos and logos. Read section 5.",
+      "yt": {
+       "id": "3klMM9BkW5o",
+       "t": "How to use rhetoric to get what you want - Camille Langston",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "en.rhetoric",
      "img": "media/lesson-english-1-1.jpg",
@@ -594,9 +599,9 @@ window.CT = {
       "tag": "Free video",
       "s": "Separating what a text says from what it does: the core of careful reading.",
       "yt": {
-       "id": "v0x9AcrsyOk",
-       "t": "Description Versus Analysis",
-       "by": "York University Writing Centre on YouTube"
+       "id": "J2KHX1Pm5co",
+       "t": "What is Close Reading?",
+       "by": "Oregon State Guide to English Literary Terms"
       }
      },
      "refresh": "en.reading",
@@ -1267,9 +1272,9 @@ window.CT = {
       "tag": "Free video",
       "s": "A short walk through writing and testing a thesis.",
       "yt": {
-       "id": "XPXlBka3OrA",
-       "t": "Writing a Thesis Statement",
-       "by": "York University Writing Centre on YouTube"
+       "id": "DFp1uGTXo4Q",
+       "t": "How to Write a STRONG Thesis Statement",
+       "by": "Scribbr"
       }
      },
      "refresh": "en.thesis",
@@ -1455,7 +1460,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/introductions/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to open a paper and place the thesis."
+      "s": "How to open a paper and place the thesis.",
+      "yt": {
+       "id": "9kPzVRmvJOY",
+       "t": "Writing Essay Introductions",
+       "by": "Writing Center video"
+      }
      },
      "refresh": "en.frame",
      "img": "media/lesson-english-2-3.jpg",
@@ -2097,7 +2107,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/evaluating-print-sources/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Questions that tell a trustworthy source from a weak one."
+      "s": "Questions that tell a trustworthy source from a weak one.",
+      "yt": {
+       "id": "tVqnamWs91I",
+       "t": "How to Use the CRAAP Test",
+       "by": "Hodges University Library"
+      }
      },
      "refresh": "en.sources",
      "img": "media/lesson-english-3-1.jpg",
@@ -2285,7 +2300,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/quotations/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "When to quote, how to fit a quote into your sentence, and how to explain it."
+      "s": "When to quote, how to fit a quote into your sentence, and how to explain it.",
+      "yt": {
+       "id": "zl75r4MJtic",
+       "t": "Making a Quotation Sandwich",
+       "by": "Bethel University Writing Center"
+      }
      },
      "refresh": "en.notes",
      "img": "media/lesson-english-3-2.jpg",
@@ -2634,7 +2654,12 @@ window.CT = {
       "u": "https://style.mla.org/works-cited/works-cited-a-quick-guide/",
       "by": "MLA Style Center",
       "tag": "Official guide",
-      "s": "The Modern Language Association's own quick guide to building a Works Cited entry."
+      "s": "The Modern Language Association's own quick guide to building a Works Cited entry.",
+      "yt": {
+       "id": "sgzscjjMHKM",
+       "t": "MLA Works Cited: References and Formatting",
+       "by": "Scribbr"
+      }
      },
      "refresh": "en.mla",
      "img": "media/lesson-english-3-4.jpg",
@@ -2927,7 +2952,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/fragments-and-run-ons/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "How to spot and fix both errors."
+      "s": "How to spot and fix both errors.",
+      "yt": {
+       "id": "W1xHYkDIWBA",
+       "t": "How to Avoid Run-on Sentences",
+       "by": "The Writing Center"
+      }
      },
      "refresh": "en.fragments",
      "img": "media/lesson-english-4-1.jpg",
@@ -3114,7 +3144,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/parallelism/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "Why parallel structure reads better and how to build it."
+      "s": "Why parallel structure reads better and how to build it.",
+      "yt": {
+       "id": "oSPVUEx25kw",
+       "t": "Parallel Structure",
+       "by": "Writing Beginner"
+      }
      },
      "refresh": "en.modifiers",
      "img": "media/lesson-english-4-2.jpg",
@@ -3305,7 +3340,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/semi-colons-colons-and-dashes/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "What each mark does and when to use it."
+      "s": "What each mark does and when to use it.",
+      "yt": {
+       "id": "th-zyfvwDdI",
+       "t": "How to use a semicolon - Emma Bryce",
+       "by": "TED-Ed"
+      }
      },
      "refresh": "en.punct",
      "img": "media/lesson-english-4-3.jpg",
@@ -3495,7 +3535,12 @@ window.CT = {
       "u": "https://writingcenter.unc.edu/tips-and-tools/revising-drafts/",
       "by": "UNC Writing Center",
       "tag": "Free handout",
-      "s": "A step-by-step revision method for drafts."
+      "s": "A step-by-step revision method for drafts.",
+      "yt": {
+       "id": "H-ghth3nZzM",
+       "t": "Revising, Editing & Proofreading",
+       "by": "Writing Center"
+      }
      },
      "refresh": "en.revise",
      "img": "media/lesson-english-4-4.jpg",
@@ -5444,7 +5489,12 @@ window.CT = {
       "u": "https://developers.google.com/tech-writing/two/llms",
       "by": "Google",
       "tag": "Free course",
-      "s": "Using an LLM as a first-draft helper, reviser, formatter and summarizer, with your own checking."
+      "s": "Using an LLM as a first-draft helper, reviser, formatter and summarizer, with your own checking.",
+      "yt": {
+       "id": "KuCumMLk0lk",
+       "t": "Academic Integrity 3: AI and Academic Integrity",
+       "by": "Yale Poorvu Center"
+      }
      },
      "id": "6-6",
      "img": "media/lesson-english-6-6.jpg",

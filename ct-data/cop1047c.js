@@ -458,8 +458,10 @@ window.CT = {
       "s": "Harvard CS50P Week 0 covers functions, variables, strings and input.",
       "yt": {
        "id": "JP7ITIXGpHk",
+       "start": 24,
+       "end": 1505,
        "t": "CS50P - Lecture 0 - Functions, Variables",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -630,8 +632,10 @@ window.CT = {
       "s": "The Week 0 lecture goes through string methods, casting and f-strings.",
       "yt": {
        "id": "JP7ITIXGpHk",
+       "start": 2448,
+       "end": 3575,
        "t": "CS50P - Lecture 0 - Functions, Variables",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -802,8 +806,10 @@ window.CT = {
       "s": "Week 0 covers integers, floats, operators and round.",
       "yt": {
        "id": "JP7ITIXGpHk",
+       "start": 3575,
+       "end": 5174,
        "t": "CS50P - Lecture 0 - Functions, Variables",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -966,8 +972,10 @@ window.CT = {
       "s": "Week 0 shows the habit of building a program in small pieces. Your FDE twist: do it on paper first.",
       "yt": {
        "id": "JP7ITIXGpHk",
+       "start": 1196,
+       "end": 1505,
        "t": "CS50P - Lecture 0 - Functions, Variables",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.pseudocode"
@@ -1325,8 +1333,10 @@ window.CT = {
       "s": "Week 1 covers if, elif, else, comparisons and Boolean expressions.",
       "yt": {
        "id": "_b6NgY_pMdw",
+       "start": 24,
+       "end": 2895,
        "t": "CS50P - Lecture 1 - Conditionals",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -1492,8 +1502,10 @@ window.CT = {
       "s": "Week 2 covers while loops, for loops and lists.",
       "yt": {
        "id": "-7xg8pGcP6w",
+       "start": 204,
+       "end": 981,
        "t": "CS50P - Lecture 2 - Loops",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -1658,8 +1670,10 @@ window.CT = {
       "s": "Week 2 covers for loops, range and looping over lists.",
       "yt": {
        "id": "-7xg8pGcP6w",
+       "start": 981,
+       "end": 1620,
        "t": "CS50P - Lecture 2 - Loops",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -1828,8 +1842,10 @@ window.CT = {
       "s": "MIT's lecture on print debugging, debuggers and profiling. Read the first half now.",
       "yt": {
        "id": "8VYT9TcUmKs",
+       "start": 11,
+       "end": 478,
        "t": "Lecture 4: Debugging and Profiling",
-       "by": "Missing Semester on YouTube"
+       "by": "Missing Semester"
       }
      },
      "lab": {
@@ -2177,8 +2193,10 @@ window.CT = {
       "s": "Week 0 builds functions with def, parameters and return. Week 4 revisits them as libraries.",
       "yt": {
        "id": "JP7ITIXGpHk",
+       "start": 5174,
+       "end": 6311,
        "t": "CS50P - Lecture 0 - Functions, Variables",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -2354,8 +2372,10 @@ window.CT = {
       "s": "Week 3 covers try, except, else, pass and raise with a validation loop.",
       "yt": {
        "id": "LW7g1169v7w",
+       "start": 52,
+       "end": 2632,
        "t": "CS50P - Lecture 3 - Exceptions",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -2740,8 +2760,10 @@ window.CT = {
       "s": "Week 2 covers lists, len, and looping over lists. Slices appear again in Week 4 with sys.argv.",
       "yt": {
        "id": "-7xg8pGcP6w",
+       "start": 2099,
+       "end": 2747,
        "t": "CS50P - Lecture 2 - Loops",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -2912,8 +2934,10 @@ window.CT = {
       "s": "Week 2 introduces dictionaries. Week 9 (Et Cetera) covers sets.",
       "yt": {
        "id": "-7xg8pGcP6w",
+       "start": 2747,
+       "end": 3902,
        "t": "CS50P - Lecture 2 - Loops",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -3089,8 +3113,10 @@ window.CT = {
       "s": "Week 9 covers list comprehensions, filter, dictionary comprehensions and enumerate.",
       "yt": {
        "id": "6pgodt1mezg",
+       "start": 6397,
+       "end": 7520,
        "t": "CS50P - Lecture 9 - Et Cetera",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -3276,8 +3302,10 @@ window.CT = {
       "s": "Week 4 covers random, statistics, sys.argv, packages, APIs and writing your own libraries.",
       "yt": {
        "id": "MztLZWibctI",
+       "start": 54,
+       "end": 2681,
        "t": "CS50P - Lecture 4 - Libraries",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.modules"
@@ -3648,8 +3676,10 @@ window.CT = {
       "s": "Week 6 covers open, with, write, append and reading files line by line.",
       "yt": {
        "id": "KD-Yoel6EVQ",
+       "start": 354,
+       "end": 1771,
        "t": "CS50P - Lecture 6 - File I/O",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.files"
@@ -3809,8 +3839,10 @@ window.CT = {
       "s": "Week 6 covers reading and writing files, including CSV with DictReader and DictWriter. For the full reference, see the csv page in the Python docs.",
       "yt": {
        "id": "KD-Yoel6EVQ",
+       "start": 1771,
+       "end": 4980,
        "t": "CS50P - Lecture 6 - File I/O",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.csv"
@@ -3972,8 +4004,10 @@ window.CT = {
       "s": "Week 4 covers using APIs and reading their JSON with the json module. For the full reference, see the json page in the Python docs.",
       "yt": {
        "id": "MztLZWibctI",
+       "start": 3206,
+       "end": 4206,
        "t": "CS50P - Lecture 4 - Libraries",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.json"
@@ -4136,8 +4170,10 @@ window.CT = {
       "s": "Week 7 covers re.search, patterns, groups and validating text.",
       "yt": {
        "id": "hy3sd9MOAcc",
+       "start": 645,
+       "end": 3640,
        "t": "CS50P - Lecture 7 - Regular Expressions",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.regex"
@@ -4504,8 +4540,10 @@ window.CT = {
       "s": "Week 5 covers assert, pytest, pytest.raises and organizing tests.",
       "yt": {
        "id": "tIrcxwLqzjQ",
+       "start": 75,
+       "end": 1718,
        "t": "CS50P - Lecture 5 - Unit Tests",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -4680,8 +4718,10 @@ window.CT = {
       "s": "Week 5 covers assert, pytest and pytest.raises. Watch the part on testing for exceptions.",
       "yt": {
        "id": "tIrcxwLqzjQ",
+       "start": 1718,
+       "end": 2874,
        "t": "CS50P - Lecture 5 - Unit Tests",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.testing-errors"
@@ -4847,8 +4887,10 @@ window.CT = {
       "s": "The first lecture of MIT's Missing Semester: the shell, paths, and pipes.",
       "yt": {
        "id": "MSgoeuMqUmU",
+       "start": 426,
+       "end": 3530,
        "t": "Lecture 1: Course Overview + Introduction to the Shell",
-       "by": "Missing Semester on YouTube"
+       "by": "Missing Semester"
       }
      },
      "refresh": "py.shell"
@@ -5015,7 +5057,14 @@ window.CT = {
       "u": "https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository",
       "by": "git-scm.com",
       "tag": "Free book",
-      "s": "The official Git book, free to read online."
+      "s": "The official Git book, free to read online.",
+      "yt": {
+       "id": "9K8lB61dl3Y",
+       "start": 2270,
+       "end": 3994,
+       "t": "Lecture 5: Version Control and Git",
+       "by": "Missing Semester"
+      }
      },
      "refresh": "py.git"
     },
@@ -5177,7 +5226,14 @@ window.CT = {
       "u": "https://docs.python.org/3/tutorial/venv.html",
       "by": "python.org",
       "tag": "Official docs",
-      "s": "The official tutorial chapter on venv, pip and requirements files."
+      "s": "The official tutorial chapter on venv, pip and requirements files.",
+      "yt": {
+       "id": "KBMiB-8P4Ns",
+       "start": 120,
+       "end": 775,
+       "t": "Lecture 6: Packaging and Shipping Code",
+       "by": "Missing Semester"
+      }
      },
      "refresh": "py.venv"
     }
@@ -5546,8 +5602,10 @@ window.CT = {
       "s": "Week 8 covers classes, __init__, __str__, properties and inheritance.",
       "yt": {
        "id": "e4fwY9ZsxPw",
+       "start": 1605,
+       "end": 4273,
        "t": "CS50P - Lecture 8 - Object-Oriented Programming",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.classes"
@@ -5711,8 +5769,10 @@ window.CT = {
       "s": "Week 9 covers type hints, docstrings, argparse, unpacking, *args and **kwargs, and more.",
       "yt": {
        "id": "6pgodt1mezg",
+       "start": 1757,
+       "end": 3294,
        "t": "CS50P - Lecture 9 - Et Cetera",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "refresh": "py.etc"
@@ -5881,8 +5941,10 @@ window.CT = {
       "s": "Week 4 shows calling an API with the requests package and reading the JSON that comes back. For the full reference, see the requests Quickstart.",
       "yt": {
        "id": "MztLZWibctI",
+       "start": 3206,
+       "end": 4206,
        "t": "CS50P - Lecture 4 - Libraries",
-       "by": "CS50 on YouTube"
+       "by": "CS50"
       }
      },
      "lab": {
@@ -6054,7 +6116,13 @@ window.CT = {
       "u": "https://docs.python.org/3/library/json.html",
       "by": "python.org",
       "tag": "Official docs",
-      "s": "Model answers come back as text. This is the official page for parsing it with json.loads."
+      "s": "Model answers come back as text. This is the official page for parsing it with json.loads.",
+      "yt": {
+       "id": "KIGBsQqZcNA",
+       "end": 200,
+       "t": "Evaluate prompts in the Anthropic Console",
+       "by": "Anthropic"
+      }
      },
      "lab": {
       "tool": "Drill lab: Level 35, Test an AI Like a Client Would",
@@ -6542,7 +6610,14 @@ window.CT = {
       "u": "https://docs.pytest.org/en/stable/getting-started.html",
       "by": "pytest.org",
       "tag": "Official docs",
-      "s": "The official pytest start guide: install, first test, run."
+      "s": "The official pytest start guide: install, first test, run.",
+      "yt": {
+       "id": "KBMiB-8P4Ns",
+       "start": 775,
+       "end": 1853,
+       "t": "Lecture 6: Packaging and Shipping Code",
+       "by": "Missing Semester"
+      }
      },
      "lab": {
       "tool": "Your repo Project-1-python",

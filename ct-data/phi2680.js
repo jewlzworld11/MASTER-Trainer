@@ -1316,7 +1316,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/aristotle-ethics/#DoctMean",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "How virtue sits between excess and deficiency."
+      "s": "How virtue sits between excess and deficiency.",
+      "yt": {
+       "id": "VFPBf1AZOQg",
+       "t": "PHILOSOPHY - The Good Life: Aristotle",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.2-3"
     },
@@ -2210,7 +2215,12 @@ window.CT = {
       "u": "https://philosophybites.com/podcast/stephen-darwall-on-moral-accountability/",
       "by": "Philosophy Bites",
       "tag": "Free",
-      "s": "What it means to hold someone accountable."
+      "s": "What it means to hold someone accountable.",
+      "yt": {
+       "id": "HvqJ-s26ol4",
+       "t": "PHILOSOPHY - Ethics: The Problem of Moral Luck",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.3-4"
     },
@@ -4453,7 +4463,12 @@ window.CT = {
       "u": "https://plato.stanford.edu/entries/ethics-ai/#MorStaMacEthRes",
       "by": "Stanford Encyclopedia of Philosophy",
       "tag": "Free",
-      "s": "Whether machines could be moral agents or patients."
+      "s": "Whether machines could be moral agents or patients.",
+      "yt": {
+       "id": "smuhAjyRbw0",
+       "t": "PHILOSOPHY - Ethics: Moral Status",
+       "by": "Wireless Philosophy"
+      }
      },
      "refresh": "eth.5-4"
     },
@@ -5036,7 +5051,12 @@ window.CT = {
       "u": "https://www.nist.gov/itl/ai-risk-management-framework",
       "by": "NIST",
       "tag": "Free",
-      "s": "The official home of the framework, with the PDF, playbook and profiles."
+      "s": "The official home of the framework, with the PDF, playbook and profiles.",
+      "yt": {
+       "id": "0oeD2Wf25wY",
+       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "eth.6-1"
     },

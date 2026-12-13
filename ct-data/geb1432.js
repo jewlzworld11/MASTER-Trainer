@@ -653,7 +653,12 @@ window.CT = {
       "u": "https://course.elementsofai.com/1/1",
       "by": "University of Helsinki and MinnaLearn",
       "tag": "Free",
-      "s": "The University of Helsinki asks the question the class starts with: how do we even define AI? Short and free."
+      "s": "The University of Helsinki asks the question the class starts with: how do we even define AI? Short and free.",
+      "yt": {
+       "id": "9iZvFzaNwwM",
+       "t": "Understanding AI, ML, and generative AI",
+       "by": "Google Cloud"
+      }
      },
      "refresh": "biz.1-2"
     },
@@ -986,7 +991,12 @@ window.CT = {
       "u": "https://www.anthropic.com/research/building-effective-agents",
       "by": "Anthropic (Erik Schluntz and Barry Zhang)",
       "tag": "Free",
-      "s": "Anthropic separates workflows (fixed steps) from agents (the model picks the steps). The first section, \"What are agents?\", is the one for this lesson."
+      "s": "Anthropic separates workflows (fixed steps) from agents (the model picks the steps). The first section, \"What are agents?\", is the one for this lesson.",
+      "yt": {
+       "id": "EDb37y_MhRw",
+       "t": "Generative vs Agentic AI: Shaping the Future of AI",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.1-4"
     }
@@ -2437,7 +2447,12 @@ window.CT = {
       "u": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
       "by": "Google for Developers",
       "tag": "Free",
-      "s": "Google's free course lists the real types of bias in data (reporting, selection, group attribution and more). The Fairness: Types of bias page is the one."
+      "s": "Google's free course lists the real types of bias in data (reporting, selection, group attribution and more). The Fairness: Types of bias page is the one.",
+      "yt": {
+       "id": "ZsjDvyuxxgg",
+       "t": "Unraveling AI Bias: Principles & Practices",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.3-2"
     },
@@ -2825,7 +2840,12 @@ window.CT = {
       "u": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
       "by": "U.S. National Institute of Standards and Technology",
       "tag": "Free",
-      "s": "The framework itself, AI RMF 1.0. Open Part 2, the Core, to see the four functions. About 45 minutes for the whole document, so start with the contents."
+      "s": "The framework itself, AI RMF 1.0. Open Part 2, the Core, to see the four functions. About 45 minutes for the whole document, so start with the contents.",
+      "yt": {
+       "id": "0oeD2Wf25wY",
+       "t": "Mastering AI Risk: NIST's Risk Management Framework",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.3-4"
     }
@@ -3413,7 +3433,12 @@ window.CT = {
       "u": "https://developers.google.com/machine-learning/crash-course/fairness/types-of-bias",
       "by": "Google for Developers",
       "tag": "Free",
-      "s": "A clean list of the kinds of bias that can sneak into data, from Google's free course. Read it with HR examples in mind."
+      "s": "A clean list of the kinds of bias that can sneak into data, from Google's free course. Read it with HR examples in mind.",
+      "yt": {
+       "id": "og67qeTZPYs",
+       "t": "Algorithmic Bias in AI: What It Is and How to Fix It",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.4-2"
     },
@@ -5892,7 +5917,12 @@ window.CT = {
       "u": "https://academy.claude.com/courses/ai-capabilities-and-limitations/intro-to-ai-capabilities-and-limitations",
       "by": "Anthropic",
       "tag": "Free",
-      "s": "Claude Academy's AI capabilities and limitations course: what models can and can't do, and why they can be confidently wrong. About 3.5 hours, so start with the first lesson."
+      "s": "Claude Academy's AI capabilities and limitations course: what models can and can't do, and why they can be confidently wrong. About 3.5 hours, so start with the first lesson.",
+      "yt": {
+       "id": "phOhGqpXss4",
+       "t": "Predictive vs Generative AI: How They Work and When to Use Each",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "biz.6-3"
     },

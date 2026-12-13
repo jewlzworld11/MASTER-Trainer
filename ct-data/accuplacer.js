@@ -493,7 +493,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percent-rational-number-word-problems",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Percent & rational number word problems\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Percent & rational number word problems\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "PWxWFHZikoA",
+       "t": "Negative Numbers",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
@@ -656,7 +661,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:absolute-value-piecewise-functions",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Absolute value & piecewise functions\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Absolute value & piecewise functions\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "zpln5ExhkyI",
+       "t": "Meaning of absolute value",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
@@ -816,7 +826,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:percentages",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Percentages\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Percentages\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "T6-0MwmCpE8",
+       "t": "Percent Increase and Decrease Word Problems",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Rational numbers",
@@ -980,7 +995,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Ratios and rates\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Ratios and rates\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "vWovdihteqs",
+       "t": "Dimensional Analysis",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
@@ -1143,7 +1163,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:proportional-relationships",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Proportional relationships\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Proportional relationships\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "WfqgFBGet7s",
+       "t": "Ratio and Proportion",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Ratio and proportional relationships",
@@ -1479,7 +1504,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "kAOuvdxv7Wg",
+       "t": "Exponent Rules - Formulas and Equations",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
@@ -1642,7 +1672,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "74iuGIaBgRc",
+       "t": "Simplifying radicals examples",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
@@ -1799,7 +1834,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:rational-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Exponents & radicals\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "GipavLCnke0",
+       "t": "Fractional Exponents",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
@@ -1960,7 +2000,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/pre-algebra-exponents-radicals",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Roots, exponents, & scientific notation\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "kSx873lOgIc",
+       "t": "Scientific notation 1",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Exponents",
@@ -2301,7 +2346,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:foundation-algebra",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Algebra foundations\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Algebra foundations\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "kS4H-DOIhAE",
+       "t": "Evaluating Expressions with One Variable",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Algebraic expressions",
@@ -2464,7 +2514,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "Ft2_QtXAnh8",
+       "t": "Linear Equations - Algebra",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
@@ -2621,7 +2676,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:solve-equations-inequalities",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Solving equations & inequalities\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "DrZJKdXlZ3I",
+       "t": "How To Solve Linear Inequalities, Basic Introduction",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
@@ -2784,7 +2844,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:systems-of-equations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Systems of equations\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Systems of equations\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "oKqtgz2eo-Y",
+       "t": "Solving Systems of Equations By Elimination & Substitution",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear equations",
@@ -3130,7 +3195,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Linear equations & graphs\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Linear equations & graphs\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "jvjZ4rnERmM",
+       "t": "The Slope Formula - Algebra",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
@@ -3293,7 +3363,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:forms-of-linear-equations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Forms of linear equations\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Forms of linear equations\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "yoHs1h5qtuQ",
+       "t": "Point Slope Form - Basic Introduction - Algebra",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
@@ -3456,7 +3531,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/pre-algebra/xb4832e56:functions-and-linear-models",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Functions and linear models\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Functions and linear models\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "BtcKotD6Ni8",
+       "t": "Linear Functions",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
@@ -3615,7 +3695,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:inequalities-systems-graphs",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Inequalities (systems & graphs)\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Inequalities (systems & graphs)\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "TqsRlc02rtc",
+       "t": "Graphing systems of inequalities",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Linear applications and graphs",
@@ -3955,7 +4040,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/statistics-probability/probability-library",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "FLgiccWl434",
+       "t": "Set Builder Notation and Roster Method",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
@@ -4118,7 +4208,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/statistics-probability/probability-library",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Probability\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "SkidyDQuupA",
+       "t": "Introduction to Probability, Basic Overview",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Probability and sets",
@@ -4276,7 +4371,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/statistics-probability/summarizing-quantitative-data",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Summarizing quantitative data\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Summarizing quantitative data\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "A1mQ9kD-i9I",
+       "t": "Mean, Median, Mode, and Range - How To Find It",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
@@ -4435,7 +4535,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/statistics-probability/displaying-describing-data",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Displaying and comparing quantitative data\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Displaying and comparing quantitative data\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "mhaGAaL6Abw",
+       "t": "How To Make Box and Whisker Plots",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Descriptive statistics",
@@ -4738,7 +4843,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/geometry-home/geometry-area-perimeter",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Area and perimeter\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Area and perimeter\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "JnLDmw3bbuw",
+       "t": "Area of a Rectangle, Triangle, Circle & Sector",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
@@ -4900,7 +5010,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/geometry-home/geometry-pythagorean-theorem",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Pythagorean theorem\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Pythagorean theorem\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "d8EA5TxGzcY",
+       "t": "Pythagorean Theorem",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
@@ -5059,7 +5174,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/geometry-home/transformations",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Transformations\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Transformations\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "K7QTjFdUIyk",
+       "t": "Examples recognizing transformations",
+       "by": "Khan Academy"
+      }
      },
      "exam": {
       "cert": "ACCUPLACER Next-Gen QAS · Geometry concepts",
@@ -5402,7 +5522,12 @@ window.CT = {
       "u": "https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:quadratics-multiplying-factoring",
       "by": "Khan Academy",
       "tag": "Free",
-      "s": "The official Khan Academy unit \"Quadratics: Multiplying & factoring\" with videos and practice. Use it after this lesson."
+      "s": "The official Khan Academy unit \"Quadratics: Multiplying & factoring\" with videos and practice. Use it after this lesson.",
+      "yt": {
+       "id": "-4jANGlJRSY",
+       "t": "Factoring Trinomials The Easy Fast Way",
+       "by": "The Organic Chemistry Tutor"
+      }
      },
      "exam": {
       "cert": "Beyond the placement test (QAS). This is College Algebra and machine learning prep.",
