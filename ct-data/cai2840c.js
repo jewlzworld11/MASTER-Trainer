@@ -2161,7 +2161,12 @@ window.CT = {
       "u": "https://cs231n.github.io/convolutional-networks/",
       "by": "Stanford CS231n",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "68BZ5f7P94E",
+       "t": "Neural Networks Pt. 3: ReLU In Action!!!",
+       "by": "StatQuest with Josh Starmer"
+      }
      },
      "refresh": "cai2840c.3_3",
      "img": "media/lesson-cai2840c-3-3.jpg",
@@ -2970,7 +2975,12 @@ window.CT = {
       "u": "https://cs231n.github.io/transfer-learning/",
       "by": "Stanford CS231n",
       "tag": "Free",
-      "s": "Exact page for this topic."
+      "s": "Exact page for this topic.",
+      "yt": {
+       "id": "yofjFQddwHE",
+       "t": "Transfer Learning (C3W2L07)",
+       "by": "DeepLearning.AI"
+      }
      },
      "refresh": "cai2840c.4_1",
      "img": "media/lesson-cai2840c-4-1.jpg",
@@ -4184,7 +4194,12 @@ window.CT = {
       "u": "https://course.fast.ai/",
       "by": "fast.ai",
       "tag": "Free",
-      "s": "Official page for this topic (course page, starts partway in)."
+      "s": "Official page for this topic (course page, starts partway in).",
+      "yt": {
+       "id": "x2GRE-RzmD8",
+       "t": "Diffusion Models for AI Image Generation",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai2840c.6_2",
      "img": "media/lesson-cai2840c-6-2.jpg",
@@ -4330,7 +4345,12 @@ window.CT = {
       "by": "Google ML Crash Course",
       "tag": "Free",
       "s": "Exact page for this topic.",
-      "mins": 10
+      "mins": 10,
+      "yt": {
+       "id": "jevuDDjFEsM",
+       "t": "Edge AI vs. Distributed AI",
+       "by": "IBM Technology"
+      }
      },
      "refresh": "cai2840c.6_3",
      "img": "media/lesson-cai2840c-6-3.jpg",

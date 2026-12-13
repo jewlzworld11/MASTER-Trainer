@@ -2,7 +2,7 @@
 
 Generated 2026-12-13 for the nightly build to keep working through.
 
-## Video search: none found yet (94)
+## Video search: none found yet (85)
 - CAI 2300C 1-2 Cleaning and tokenizing text
 - CAI 2300C 1-3 Bag-of-words
 - CAI 2300C 1-4 TF-IDF weighting and vectors
@@ -37,18 +37,14 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CAI 2840C 2-4 Imbalanced data
 - CAI 2840C 2-5 Segmentation: image versus color
 - CAI 2840C 3-1 From pixels to features
-- CAI 2840C 3-3 Activation functions
 - CAI 2840C 3-5 Hyperparameters and training
 - CAI 2840C 3-6 Famous architectures (overview)
 - CAI 2840C 3-7 Reading a confusion matrix
-- CAI 2840C 4-1 What transfer learning is
 - CAI 2840C 4-2 Fine-tuning a pretrained model
 - CAI 2840C 4-3 Small-data tricks
 - CAI 2840C 5-1 OpenCV-style library tour
 - CAI 2840C 5-2 Deep learning libraries
 - CAI 2840C 5-3 Vendor vision APIs and Claude's image input
-- CAI 2840C 6-2 Diffusion models: a first look (Bachelor's+)
-- CAI 2840C 6-3 Edge AI and IoT deployment
 - CAI 2840C 7-2 Where CV is going, and its limits
 - CAI 2840C 8-1 Capstone 1: plan the image tagger
 - CAI 2840C 8-2 Capstone 2: build and train on a small set
@@ -74,11 +70,9 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CTS 1800 1-3 Design basics: audience, usability, accessibility
 - CTS 1800 1-4 Ethics, law and security basics
 - CTS 1800 2-4 Files, folders and paths
-- CTS 1800 3-1 Selectors and rules
 - CTS 1800 3-2 Inline, embedded and external CSS
 - CTS 1800 3-5 Responsive design for phones
 - CTS 1800 3-6 Templates and reuse
-- CTS 1800 4-1 Variables and functions
 - CTS 1800 4-2 The DOM
 - CTS 1800 4-3 Events and dynamic elements
 - CTS 1800 4-5 Calling an API with fetch
@@ -86,19 +80,16 @@ Generated 2026-12-13 for the nightly build to keep working through.
 - CTS 1800 5-2 Testing and broken-link checks
 - CTS 1800 5-3 Analytics and statistics
 - CTS 1800 9-1 Your setup: editor, live preview and DevTools
-- CTS 1800 9-2 Git and GitHub for a site
 - CTS 1800 9-3 Type, color and a little motion
-- CTS 1800 9-5 Speed and Lighthouse
 - CTS 1800 9-6 Saving small data in the browser
 - CTS 1800 6-1 Managing client expectations
 - CTS 1800 6-2 Licensing, IP and accessibility law basics
 - CTS 1800 7-1 React: components, props and state
 - CTS 1800 7-2 Talking to a server
-- CTS 1800 7-3 Next.js overview
 - CTS 1800 8-1 Plan the rebuild of one client site
 - CTS 1800 8-2 Build and deploy it in Next.js
 
-## Video found, no verified start time yet (33)
+## Video found, no verified start time yet (41)
 Short single-topic videos start at 0:00 on purpose. Long lectures here need a chapter or transcript check before a start time is set.
 - CAI 2300C 1-1 What NLP is, and where it's used (What is NLP (Natural Language Processing)?, IBM Technology)
 - CAI 2300C 3-2 Sentiment analysis (What is Sentiment Analysis?, IBM Technology)
@@ -114,8 +105,12 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - CAI 2300C 6-4 Fine-tuning ideas and LoRA (RAG vs. Fine Tuning, IBM Technology)
 - CAI 2840C 1-1 What computer vision is and where it is used (Computer Vision: Crash Course Computer Science #35, CrashCourse)
 - CAI 2840C 3-2 Convolution and pooling (What are Convolutional Neural Networks (CNNs)?, IBM Technology)
+- CAI 2840C 3-3 Activation functions (Neural Networks Pt. 3: ReLU In Action!!!, StatQuest with Josh Starmer)
 - CAI 2840C 3-4 Building a CNN (Neural Networks Part 8: Image Classification with Convolutional Neural Networks, StatQuest with Josh Starmer)
+- CAI 2840C 4-1 What transfer learning is (Transfer Learning (C3W2L07), DeepLearning.AI)
 - CAI 2840C 6-1 GANs: two networks that compete (What are GANs (Generative Adversarial Networks)?, IBM Technology)
+- CAI 2840C 6-2 Diffusion models: a first look (Bachelor's+) (Diffusion Models for AI Image Generation, IBM Technology)
+- CAI 2840C 6-3 Edge AI and IoT deployment (Edge AI vs. Distributed AI, IBM Technology)
 - CAI 2840C 7-1 Face recognition, bias and surveillance (Algorithmic Bias and Fairness: Crash Course AI #18, CrashCourse)
 - STA 2023 2-1 Center: mean, median, mode (Mean, Median, and Mode: Measures of Central Tendency: Crash Course Statistics, CrashCourse)
 - STA 2023 2-2 Spread: range, variance, standard deviation (Calculating the Mean, Variance and Standard Deviation, Clearly Explained, StatQuest with Josh Starmer)
@@ -131,6 +126,10 @@ Short single-topic videos start at 0:00 on purpose. Long lectures here need a ch
 - STA 2023 6-3 p-values: read them correctly (p-values: What they are and how to interpret them, StatQuest with Josh Starmer)
 - STA 2023 7-1 Scatter plots and correlation (Pearson's Correlation, Clearly Explained, StatQuest with Josh Starmer)
 - STA 2023 7-2 Linear regression: a first look (Linear Regression, Clearly Explained, StatQuest with Josh Starmer)
+- CTS 1800 3-1 Selectors and rules (CSS Specificity explained, Kevin Powell)
 - CTS 1800 3-3 The box model (HTML & CSS for Absolute Beginners: The box model, Kevin Powell)
 - CTS 1800 3-4 Layout with flexbox and grid (Learn flexbox the easy way, Kevin Powell)
+- CTS 1800 9-2 Git and GitHub for a site (Git & GitHub Crash Course for Beginners [2026], freeCodeCamp.org)
+- CTS 1800 9-5 Speed and Lighthouse (Use Lighthouse and Chrome UX Report to optimize web performance, Chrome for Developers)
+- CTS 1800 7-3 Next.js overview (Next.js for Beginners - Full Course, freeCodeCamp.org)
 
