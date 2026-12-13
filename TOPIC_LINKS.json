@@ -8479,7 +8479,7 @@
      "src": "Open Yale Courses (PLSC 114)",
      "type": "video",
      "mins": 45,
-     "title": "Lecture 15: Constitutional Government: Locke’s Second Treatise",
+     "title": "Lecture 15: Constitutional Government: Locke\u2019s Second Treatise",
      "link": "https://www.youtube.com/watch?v=5JXgPDgXJC0",
      "section": null,
      "timestamp": null,
@@ -8602,7 +8602,7 @@
   "pos2041.articles": {
    "title": "The Articles of Confederation",
    "recap": {
-    "p": "The first national plan (ratified 1781) kept power with the states. Congress could not tax, regulate trade, or enforce its laws, and changing the Articles needed every state to agree. Shays’ Rebellion in 1786 showed the weakness and pushed leaders toward a convention.",
+    "p": "The first national plan (ratified 1781) kept power with the states. Congress could not tax, regulate trade, or enforce its laws, and changing the Articles needed every state to agree. Shays\u2019 Rebellion in 1786 showed the weakness and pushed leaders toward a convention.",
     "ex": "Weak center, strong states, no power to tax.",
     "exKind": "tip"
    },
@@ -9066,7 +9066,7 @@
   "pos2041.congress": {
    "title": "How Congress works",
    "recap": {
-    "p": "Congress has two chambers: the House (435 voting members, two-year terms) and the Senate (100 members, six-year terms). A bill needs the same text passed by both and the President’s signature, or a two-thirds override of a veto. Most bills die in committee.",
+    "p": "Congress has two chambers: the House (435 voting members, two-year terms) and the Senate (100 members, six-year terms). A bill needs the same text passed by both and the President\u2019s signature, or a two-thirds override of a veto. Most bills die in committee.",
     "ex": "House 435, Senate 100. Same text, both chambers.",
     "exKind": "tip"
    },
@@ -10709,7 +10709,7 @@
   "pos2041.capstone": {
    "title": "Which U.S. rules touch client AI work",
    "recap": {
-    "p": "Rules come from Congress (statutes), agencies (rules and guidance), courts (interpretation) and states (their own laws). For a client AI project name the rule families that might apply, link the official source you opened that day, list what you do not know, and write questions for the client’s lawyer. Not legal advice.",
+    "p": "Rules come from Congress (statutes), agencies (rules and guidance), courts (interpretation) and states (their own laws). For a client AI project name the rule families that might apply, link the official source you opened that day, list what you do not know, and write questions for the client\u2019s lawyer. Not legal advice.",
     "ex": "Statute, agency, court, state.",
     "exKind": "tip"
    },
@@ -10755,6 +10755,1235 @@
      "section": null,
      "timestamp": null,
      "verified": "2026-12-12"
+    }
+   ]
+  },
+  "en.rhetoric": {
+   "title": "Rhetoric: audience, purpose and the 3 appeals",
+   "recap": {
+    "p": "Every piece of writing has a writer, an audience, a purpose and a context. Aristotle named three ways to persuade: ethos (why trust me), pathos (what you feel) and logos (the logic and facts). Strong writing mixes all three on purpose.",
+    "ex": "Ethos: \"I have delivered this kind of project before.\"\nPathos: \"Your team loses every Friday to copying data.\"\nLogos: \"That is 5 hours a week, about 260 a year.\""
+   },
+   "options": [
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "The Rhetorical Situation",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/rhetorical_situation/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Stanford Encyclopedia of Philosophy",
+     "type": "reading",
+     "mins": 25,
+     "title": "Aristotle's Rhetoric: The Three Means of Persuasion",
+     "link": "https://plato.stanford.edu/entries/aristotle-rhetoric/#ThreMeanPers",
+     "section": "ThreMeanPers",
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "MIT Internet Classics Archive",
+     "type": "reading",
+     "mins": 10,
+     "title": "Aristotle, Rhetoric, Book I, Part 1 (public-domain translation)",
+     "link": "https://classics.mit.edu/Aristotle/rhetoric.1.i.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "note": "Public-domain original text"
+    }
+   ]
+  },
+  "en.reading": {
+   "title": "Critical reading: fact, opinion and the main point",
+   "recap": {
+    "p": "Read to find the main point first, then sort what you find: facts you can check, opinions you can argue with, and evidence the writer uses to connect them. Describing what a text says is not the same as analyzing what it does.",
+    "ex": "Fact: \"The report was published in 2025.\"\nOpinion: \"The report is the best on the topic.\""
+   },
+   "options": [
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Description Versus Analysis",
+     "link": "https://www.youtube.com/watch?v=v0x9AcrsyOk",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "v0x9AcrsyOk",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Argument",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/argument/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.audience": {
+   "title": "Writing for your audience",
+   "recap": {
+    "p": "Ask who is reading, what they already know, and what they should do next. Choose words, length and detail to match, and put the answer first for busy readers.",
+    "ex": "To a salon owner: \"The booking page answers slowly.\"\nTo an engineer: \"p95 latency is 3 s.\""
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/audience/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Using Appropriate Language",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/using_appropriate_language/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.plan": {
+   "title": "Pick a topic and plan",
+   "recap": {
+    "p": "Narrow a big subject until it is specific, turn it into a question, then sketch an outline before you draft. Brainstorming first makes the outline easier.",
+    "ex": "Broad: technology\nNarrower: AI booking tools\nQuestion: How do AI booking tools change salon scheduling in Miami?"
+   },
+   "options": [
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Drafting a Research Question",
+     "link": "https://www.youtube.com/watch?v=vd8gGqJnxuM",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "vd8gGqJnxuM",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Brainstorming",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/brainstorming/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Prewriting (Invention)",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Why and How to Create a Useful Outline",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/developing_an_outline/how_to_outline.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.thesis": {
+   "title": "Thesis, evidence and the so-what",
+   "recap": {
+    "p": "A thesis is one arguable sentence with a reason. Each body paragraph makes a claim, backs it with evidence, and explains why it matters. Name the best counterargument and answer it.",
+    "ex": "Thesis: Florida schools should require one shop class, because it teaches life skills a screen cannot."
+   },
+   "options": [
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Writing a Thesis Statement",
+     "link": "https://www.youtube.com/watch?v=XPXlBka3OrA",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "XPXlBka3OrA",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "Indiana University Student Academic Center",
+     "type": "video",
+     "mins": 17,
+     "title": "How to write a thesis statement (Success TV, Episode 7)",
+     "link": "https://www.youtube.com/watch?v=cJKi5VHr9A0",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "cJKi5VHr9A0",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Thesis Statements",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/thesis-statements/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Tips and Examples for Writing Thesis Statements",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/thesis_statement_tips.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.frame": {
+   "title": "Introductions, conclusions and transitions",
+   "recap": {
+    "p": "Open with a hook, add context, and end the intro with your thesis. Close by echoing the thesis and saying why it matters, without repeating the whole essay. Transitions link ideas so the reader never gets lost.",
+    "ex": "Hook > context > thesis\nTransition: \"However,\" \"As a result,\" \"In contrast,\""
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Introductions",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/introductions/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Conclusions",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/conclusions/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Transitions",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/transitions/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Transitions and Transitional Devices",
+     "link": "https://owl.purdue.edu/owl/general_writing/mechanics/transitions_and_transitional_devices/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.patterns": {
+   "title": "Patterns of development",
+   "recap": {
+    "p": "Pick a shape that fits the question: compare and contrast, cause and effect, process, definition, or problem and solution. The shape tells you how to order your points.",
+    "ex": "Question: How is A different from B?\nShape: compare and contrast"
+   },
+   "options": [
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Organizing Your Argument",
+     "link": "https://www.youtube.com/watch?v=zkOgLWT3zbA",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "zkOgLWT3zbA",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Comparing and Contrasting",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/comparing-and-contrasting/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Essay Writing",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/essay_writing/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.sources": {
+   "title": "Finding and judging sources",
+   "recap": {
+    "p": "Check who wrote it, why, when, and whether others back it up. Separate primary sources (original documents or data) from secondary ones (people discussing them). A company praising its own product is not neutral evidence.",
+    "ex": "Primary: the survey data\nSecondary: a news story about the survey"
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Evaluating Print Sources",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/evaluating-print-sources/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Conducting Research",
+     "link": "https://owl.purdue.edu/owl/research_and_citation/conducting_research/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Evidence",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/evidence/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.notes": {
+   "title": "Notes and the quote sandwich",
+   "recap": {
+    "p": "Take notes in your own words and mark direct quotes. When you use a quote, introduce it, show it, then explain what it proves for your point.",
+    "ex": "Intro: Klinkenborg argues that...\nQuote: \"...\"\nExplain: This shows that..."
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Quotations",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/quotations/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Evidence",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/evidence/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Using Research",
+     "link": "https://owl.purdue.edu/owl/research_and_citation/using_research/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.summary": {
+   "title": "Summarizing",
+   "recap": {
+    "p": "A summary gives the main ideas of a source in your own words, much shorter, with no opinion added. Keep the skeleton, drop the decoration, and name the source.",
+    "ex": "Source: 4 paragraphs\nSummary: 2 sentences, same main idea, your words"
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Summary: Using It Wisely",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/summary-using-it-wisely/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Description Versus Analysis",
+     "link": "https://www.youtube.com/watch?v=v0x9AcrsyOk",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "v0x9AcrsyOk",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Paramedic Method: A Lesson in Writing Concisely",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/paramedic_method.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.mla": {
+   "title": "MLA citations and the annotated bibliography",
+   "recap": {
+    "p": "MLA uses a short in-text mark and a Works Cited list at the end, in alphabetical order. An annotated bibliography adds a short note under each entry: what the source says and why it is useful.",
+    "ex": "In text: (Carr 12)\nWorks Cited: Carr, Nicholas. Title. Publisher, Year."
+   },
+   "options": [
+    {
+     "src": "MLA Style Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Works Cited: A Quick Guide",
+     "link": "https://style.mla.org/works-cited/works-cited-a-quick-guide/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "MLA Style Introduction",
+     "link": "https://owl.purdue.edu/owl/research_and_citation/mla_style/mla_style_introduction.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Citation Series",
+     "link": "https://www.youtube.com/watch?v=ohsWIOMOHw8",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "ohsWIOMOHw8",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Annotated Bibliographies",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/annotated-bibliographies/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.fragments": {
+   "title": "Fragments, run-ons and comma splices",
+   "recap": {
+    "p": "A complete sentence has a subject, a verb and a complete thought. A fragment is missing one. A run-on or comma splice jams two complete sentences together. Fix with a period, a semicolon, or a comma plus a joining word.",
+    "ex": "Splice: I like Python, it is useful.\nFix: I like Python, and it is useful."
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Fragments and Run-ons",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/fragments-and-run-ons/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Sentence Fragments",
+     "link": "https://owl.purdue.edu/owl/general_writing/mechanics/sentence_fragments.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.modifiers": {
+   "title": "Parallelism, modifiers and agreement",
+   "recap": {
+    "p": "List items should share the same grammar. A modifier should sit next to the word it describes. A subject and its verb must agree, and a pronoun must point to one clear noun.",
+    "ex": "Not parallel: reading, writing, and to code\nParallel: reading, writing, and coding"
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Parallelism",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/parallelism/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Parallel Structure",
+     "link": "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Dangling Modifiers and How To Correct Them",
+     "link": "https://owl.purdue.edu/owl/general_writing/mechanics/dangling_modifiers_and_how_to_correct_them.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Making Subjects and Verbs Agree",
+     "link": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.punct": {
+   "title": "Punctuation and word choice",
+   "recap": {
+    "p": "Commas separate parts of a sentence, semicolons join two related complete sentences, colons introduce a list or explanation. Choose precise words over vague ones, and match the tone to the reader.",
+    "ex": "The tests passed; we shipped on Friday.\nYou need three things: access, content and time."
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Commas",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/commas/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Semicolons, Colons, and Dashes",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/semi-colons-colons-and-dashes/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Word Choice",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/word-choice/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.revise": {
+   "title": "Revising, editing and peer review",
+   "recap": {
+    "p": "Fix big things first (argument, structure), then paragraphs, then sentences, then typos. Read aloud, step away, and ask a peer for specific feedback. Follow each class's AI policy for graded work.",
+    "ex": "Pass 1: Is the claim clear and proven?\nPass 2: Does each paragraph have one point?\nPass 3: Sentences, commas, typos."
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Revising Drafts",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/revising-drafts/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Editing and Proofreading",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/editing-and-proofreading/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Steps for Revising Your Paper",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/proofreading/steps_for_revising.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "York University Writing Centre",
+     "type": "video",
+     "mins": null,
+     "title": "Steps to Drafting Your Essay",
+     "link": "https://www.youtube.com/watch?v=xmTFl6Nj8M8",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null,
+     "yt": {
+      "id": "xmTFl6Nj8M8",
+      "start": 0
+     },
+     "partway": false,
+     "lectureStart": true
+    }
+   ]
+  },
+  "en.words": {
+   "title": "Precise words: terms, acronyms and pronouns",
+   "recap": {
+    "p": "Define new terms, use one name per idea, spell out an acronym once before using it, and make every pronoun point to one clear noun.",
+    "ex": "Retrieval-augmented generation (RAG) ... later: RAG"
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Words",
+     "link": "https://developers.google.com/tech-writing/one/words",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Word Choice",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/word-choice/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Conciseness",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.active": {
+   "title": "Active voice",
+   "recap": {
+    "p": "In active voice the doer comes first: \"The installer updated the file.\" In passive voice the target comes first and the doer may vanish: \"The file was updated.\" Prefer active unless the actor truly does not matter.",
+    "ex": "Passive: The bug was fixed by Maria.\nActive: Maria fixed the bug."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 15,
+     "title": "Active voice",
+     "link": "https://developers.google.com/tech-writing/one/active-voice",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Active and Passive Voice",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/active_and_passive_voice/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Passive Voice",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/passive-voice/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Grammar Girl",
+     "type": "podcast",
+     "mins": 5,
+     "title": "Passive Voice (episode 302)",
+     "link": "https://www.quickanddirtytips.com/qdtarchive/passive-voice/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.sentences": {
+   "title": "Clear, short sentences",
+   "recap": {
+    "p": "One idea per sentence. Swap weak verbs for strong ones, cut \"there is\" openers and filler, and use measurable facts instead of hype.",
+    "ex": "Weak: There is a risk that the server will crash.\nStrong: The server might crash."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Clear sentences",
+     "link": "https://developers.google.com/tech-writing/one/clear-sentences",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 20,
+     "title": "Short sentences",
+     "link": "https://developers.google.com/tech-writing/one/short-sentences",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Conciseness",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/conciseness-handout/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.lists": {
+   "title": "Lists and tables",
+   "recap": {
+    "p": "Use numbers when order matters and bullets when it does not. Keep items parallel, start steps with a verb, introduce each list, and give table columns clear headers.",
+    "ex": "The following steps configure the server:\n1. Edit the config file.\n2. Restart the server."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 15,
+     "title": "Lists and tables",
+     "link": "https://developers.google.com/tech-writing/one/lists-and-tables",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Parallel Structure",
+     "link": "https://owl.purdue.edu/owl/general_writing/mechanics/parallel_structure.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.paragraphs": {
+   "title": "Paragraphs",
+   "recap": {
+    "p": "Open with the point, keep one topic, aim for about three to five sentences, and answer what, why and how.",
+    "ex": "Opening: Clean data makes every later step easier.\nThen: why, and how to check it."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Paragraphs",
+     "link": "https://developers.google.com/tech-writing/one/paragraphs",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Paragraph Development",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/paragraphs/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Paragraphs and Paragraphing",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/paragraphs_and_paragraphing/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.documents": {
+   "title": "Documents: scope, audience and key points first",
+   "recap": {
+    "p": "Start a document by stating its scope and what it does not cover, name the audience, and put the key points at the top. Then organize around what the reader needs to do.",
+    "ex": "Scope: this note covers the gallery site.\nNot covered: online sales.\nFor: the gallery owner."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Audience",
+     "link": "https://developers.google.com/tech-writing/one/audience",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Professional, Technical Writing",
+     "link": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.scope": {
+   "title": "The one-page scope doc",
+   "recap": {
+    "p": "A scope doc has six parts: goal, in scope, out of scope, what I need from you, done means, and timeline and cost. Put a one-sentence summary at the top and use plain words.",
+    "ex": "Goal: Visitors can see the gallery online.\nOut of scope: online sales.\nDone means: all artworks show on a phone."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 20,
+     "title": "Organizing large docs",
+     "link": "https://developers.google.com/tech-writing/two/large-docs",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Business (writing)",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/business-letters/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.status": {
+   "title": "The status update",
+   "recap": {
+    "p": "Lead with the status (on track, at risk, blocked). Then Done, Next, Risks, and Needs from you. Share bad news early with a plan.",
+    "ex": "Status: At risk. I need the photos by Wednesday.\nDone: ...\nNext: ..."
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Effective E-mail Communication",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/effective-e-mail-communication/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Email Etiquette",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Paramedic Method: A Lesson in Writing Concisely",
+     "link": "https://owl.purdue.edu/owl/general_writing/academic_writing/paramedic_method.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.handoff": {
+   "title": "The handoff README",
+   "recap": {
+    "p": "A README explains what a project does, how to set it up, how to run it, where things live and who to ask. Test it on a stranger and never put secrets in it.",
+    "ex": "What it does: ...\nSetup: 1. ... 2. ...\nRun: python3 app.py"
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 20,
+     "title": "Organizing large docs",
+     "link": "https://developers.google.com/tech-writing/two/large-docs",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 10,
+     "title": "Creating sample code",
+     "link": "https://developers.google.com/tech-writing/two/sample-code",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.postmortem": {
+   "title": "The blameless postmortem",
+   "recap": {
+    "p": "After an incident write a short, blameless page: impact summary, timeline, cause, what went well, and actions with an owner and a date.",
+    "ex": "Summary: The site was down 20 minutes on Tuesday.\nAction: test every change on a copy first (owner: me, Friday)."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 10,
+     "title": "Documents",
+     "link": "https://developers.google.com/tech-writing/one/documents",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Google Technical Writing One",
+     "type": "reading",
+     "mins": 20,
+     "title": "Short sentences",
+     "link": "https://developers.google.com/tech-writing/one/short-sentences",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.ai": {
+   "title": "Writing with AI, honestly",
+   "recap": {
+    "p": "Follow each class's AI policy for graded work (ENC 1101 limited it and is finished). For client work, treat an LLM as a helper: give it source text, verify every fact, protect private data and edit to your voice.",
+    "ex": "Checklist: verify facts, protect client data, edit to my voice, be ready to say how I used it."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 20,
+     "title": "Using LLMs in tech writing",
+     "link": "https://developers.google.com/tech-writing/two/llms",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "AI in Academic Writing",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/generative-ai-in-academic-writing/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.selfedit": {
+   "title": "Self-editing",
+   "recap": {
+    "p": "Follow a style guide, think like the reader, read aloud, wait and reread, change the view, and ask a peer for specific feedback.",
+    "ex": "Wait 10 minutes. Read aloud. Ask a peer: what do you think I am asking for?"
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 10,
+     "title": "Self-editing",
+     "link": "https://developers.google.com/tech-writing/two/editing",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Reading Aloud",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/reading-aloud/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 15,
+     "title": "Editing and Proofreading",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/editing-and-proofreading/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.largedocs": {
+   "title": "Organizing large documents",
+   "recap": {
+    "p": "Outline first, introduce the document, add signposts such as a table of contents, and name headings after tasks the reader wants to do.",
+    "ex": "Heading: Add a new artwork (not: Using the CMS module)"
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 20,
+     "title": "Organizing large docs",
+     "link": "https://developers.google.com/tech-writing/two/large-docs",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Reorganizing Drafts",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/reorganizing-drafts/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Reverse Outlining",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.illus": {
+   "title": "Illustrations and diagrams",
+   "recap": {
+    "p": "Write the caption first, keep one idea per drawing, guide the eye with arrows and callouts, revise for simplicity, and export diagrams as SVG.",
+    "ex": "Caption: A visitor's browser asks the website, which loads artwork from the database."
+   },
+   "options": [
+    {
+     "src": "Google Technical Writing Two",
+     "type": "reading",
+     "mins": 10,
+     "title": "Illustrating",
+     "link": "https://developers.google.com/tech-writing/two/illustrations",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Figures and Charts",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/figures-and-charts/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    }
+   ]
+  },
+  "en.method": {
+   "title": "Your essay method: questions, your own words, assemble",
+   "recap": {
+    "p": "Turn the topic into questions, answer each in your own words, sort the answers into thesis, proof and counterargument, then assemble and read aloud so it sounds like you.",
+    "ex": "Q: What should a salon do first?\nA (own words): Try booking automation on one service.\n> becomes the thesis"
+   },
+   "options": [
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Brainstorming",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/brainstorming/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "UNC Writing Center",
+     "type": "reading",
+     "mins": 10,
+     "title": "Understanding Assignments",
+     "link": "https://writingcenter.unc.edu/tips-and-tools/understanding-assignments/",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Prewriting (Invention)",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/prewriting/index.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
+    },
+    {
+     "src": "Purdue OWL",
+     "type": "reading",
+     "mins": 10,
+     "title": "Reverse Outlining",
+     "link": "https://owl.purdue.edu/owl/general_writing/the_writing_process/reverse_outlining.html",
+     "section": null,
+     "verified": "2026-12-12",
+     "timestamp": null
     }
    ]
   }

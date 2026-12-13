@@ -34,9 +34,9 @@
       blurb: 'Every philosopher as a fighter card: signature move, weak spots, and how they fight over AI. Study, then spar.',
       feeds: 'Judgment on responsible AI for client work',
       old: 'ESwqyLzEaLASGgpW4vKMuu' },
-    { id: 'english', file: 'english-writing.html', title: 'Writing Room', code: 'ENC 1101 · English Comp',
+    { id: 'english', file: 'enc1101.html', title: 'Writing Room', code: 'ENC 1101 · English Comp',
       color: '#B48CFF', icon: 'pen',
-      blurb: 'Thesis, sources, summaries, clean sentences, audience, and MLA. Learn it, drill it, teach it back.',
+      blurb: '32 lessons from thesis, sources and MLA to Google technical writing and client documents, each with a type-in turn and a quiz. The drill lab is inside.',
       feeds: 'Liaison lane: writing clients trust' },
     /* Semesters 2–6 (12/6/2026): class trainers built on ct-engine.js */
     { id: "cai1001c", file: "cai1001c.html", title: "AI Thinking", code: "CAI 1001C", term: "Spring 2027",

@@ -88,24 +88,17 @@ window.JW_CONFIG = {
         { id: "bates", name: "The Bates Reading: A Crisis of Decision" },
         { id: "nietzsche", name: "Friedrich Nietzsche" }
       ] },
-    { id: 'english',  name: 'Writing Room',   code: 'ENC 1101 · English Comp',      semester: 'fa26', color: '#B48CFF', status: 'active',
-      trainer: 'english-writing.html',
+    { id: 'english',  name: 'Writing Room',   code: 'ENC 1101 · English Comp',      semester: 'fa26', color: '#B48CFF', status: 'active', engine: 'ct',
+      trainer: 'enc1101.html',
       units: [
-        { id: "rhetoric", name: "Rhetoric 101" },
-        { id: "plan", name: "Pick and Plan" },
-        { id: "thesis", name: "Claim, Evidence, So What" },
-        { id: "frame", name: "Open, Close, Connect" },
-        { id: "patterns", name: "Shapes of an Essay" },
-        { id: "reading", name: "Read Like an Investigator" },
-        { id: "sources", name: "Source Detective" },
-        { id: "notes", name: "Notes and Quote Sandwich" },
-        { id: "summary", name: "Summary Sprint" },
-        { id: "surgery", name: "Sentence Surgery" },
-        { id: "surgery2", name: "Sentence Surgery 2" },
-        { id: "punct", name: "Punctuation and Word Choice" },
-        { id: "revise", name: "Revise, Edit, Peer-Review" },
-        { id: "audience", name: "Audience Switch" },
-        { id: "mla", name: "MLA + Annotated Bib" }
+        { id: "rhet", name: "Unit 1 \u00b7 Rhetoric and careful reading" },
+        { id: "arg", name: "Unit 2 \u00b7 Plan and build the argument" },
+        { id: "res", name: "Unit 3 \u00b7 Sources, notes, summaries and MLA" },
+        { id: "sent", name: "Unit 4 \u00b7 Sentences and polish" },
+        { id: "tw", name: "Unit 5 \u00b7 Technical writing (Google Technical Writing One)" },
+        { id: "client", name: "Unit 6 \u00b7 Client writing: the FDE unit" },
+        { id: "bplus", name: "Unit 7 \u00b7 Bachelor\u0027s+: Technical Writing Two" },
+        { id: "cap", name: "Unit 8 \u00b7 Capstone: the one-page scope doc for David\u0027s gallery" }
       ] },
 
     /* Semesters 2–6: built on ct-engine.js. Each trainer's content is ct-data/<id>.js (swap in the syllabus there). */

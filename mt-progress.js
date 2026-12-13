@@ -58,7 +58,7 @@
       });
       return { done: done, total: total, unit: 'fight questions right', next: next };
     },
-    english: function () {
+    englishdrill: function () {
       var btns = [].slice.call(document.querySelectorAll('#levels .lv[data-id]')).filter(function (b) { return b.dataset.id !== 'mixed'; });
       if (!btns.length) return null;
       var best = (get('writing-room-v1', {}).best) || {}, done = 0, next = null;
