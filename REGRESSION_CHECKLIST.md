@@ -29,7 +29,7 @@ Automated = `node tools/prerepublish-check.js <publish dir>` (A) or `node tools/
 | 20 | Pinned link broke on the S25 | Candidate is published as a DRAFT first; Jewlz runs the 60-second phone check card; pinned is only replaced after his "swap it in"; the last 3 pinned versions are backed up | Manual (process) |
 | 21 | Side gaps when opening a trainer | Open any trainer at 412x915 and 915x412: the study scene reaches both edges (no empty strips) | S (over) + manual |
 | 22 | Progress wiped by an update | Health check > Progress backup: Copy progress, then Import progress restores it | Manual |
-| 23 | Cannot tell which version is live | Home screen shows "Build n, date, trainers, lessons, videos" | A (build-info.js present) |
+| 23 | Cannot tell which version is live (Jewlz 2026-12-14: the stamp does NOT belong on the home screen) | Build n, date, trainers, lessons, videos show in Health check (MENU > Health check) and build.json. The home screen shows NO build stamp | A (build-info.js present) + manual |
 | 24 | A lesson with no video | Every lesson has a timestamped video or is listed in VIDEO_GAPS.md | S (gap-not-logged) |
 | 25 | Text outside its box | No visible text or control wider than the screen or its card at 360px and 412px | S (over) |
 | 26 | Page flip plays fully when opening a book or lesson, in Safari, Chrome and on the S25 | Run tools/flip-check.js (normal, speed-ignored like Safari, clip-never-starts): the flip clip stays on until it ends or a CSS flip runs; the page never jumps in. Also look at it by hand on the MacBook in Safari | S |
