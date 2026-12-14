@@ -299,6 +299,7 @@ window.JW_CONFIG = {
       { id: 'twin',   name: 'Twin Capture Kit', note: 'My AI-twin capture app · clients, consent, photo/voice/video checks, client packs', color: '#FF6A55', planet: 'media/holo-twin.webp',
         links: [ { t: 'Open in Claude', u: 'https://claude.ai/artifact/2mwDnK3vTQNrqNyw2WfUEa' },
                  { t: 'Live camera', u: 'https://twin-capture-kit.higgsfield.app/kit/index.html' } ] },
+      { id: 'vscode-github', name: 'VS Code + GitHub', note: 'Tools trainer · move around VS Code and GitHub, Practice Lab in Python, SQL, JS, Bash and Swift', file: 'vscode-github.html', color: '#4DA3FF' },
       { id: 'pulse',  name: 'Pulse app',                note: 'Placeholder' }
     ]
   },
