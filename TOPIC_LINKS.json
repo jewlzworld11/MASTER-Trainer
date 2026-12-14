@@ -25351,6 +25351,1260 @@
      "lectureStart": false
     }
    ]
+  },
+  "vsg.1_1": {
+   "title": "The layout: Activity Bar, Explorer, editor, panel, status bar",
+   "recap": {
+    "p": "Activity Bar (the icon strip on the far left) switches what the side shows. Explorer (the file tree) lists your folder. Editor (the big middle area) shows open files as tabs. Panel (the bottom area) holds the terminal and problems. Status bar (the strip at the very bottom) shows your Git branch and Python version. Show or hide the sidebar: Cmd+B. Show or hide the panel: Cmd+J. Jump to Explorer: Cmd+Shift+E.",
+    "ex": "Open VS Code and press Cmd+B twice. The sidebar hides, then comes back."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "Learn Visual Studio Code in 15 minutes: 2026 Official Beginner Tutorial",
+     "link": "https://www.youtube.com/watch?v=f8_uF_IDV50&t=28s",
+     "section": null,
+     "timestamp": 28,
+     "yt": {
+      "id": "f8_uF_IDV50",
+      "start": 28
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · User Interface",
+     "link": "https://code.visualstudio.com/docs/getstarted/userinterface",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.1_2": {
+   "title": "The Command Palette and Quick Open",
+   "recap": {
+    "p": "Cmd+Shift+P opens the Command Palette (a box where you type what you want to do, like \"Format Document\"). Cmd+P opens Quick Open (type part of a file name and jump to it). Type > in Quick Open to turn it into the Command Palette. Type :42 to jump to line 42. The palette also shows the shortcut next to each command, so you learn them as you go.",
+    "ex": "Press Cmd+Shift+P, type \"word wrap\", and pick \"View: Toggle Word Wrap\". Long lines wrap onto the next line."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 1,
+     "title": "Master VS Code's keyboard shortcuts in 13 minutes",
+     "link": "https://www.youtube.com/watch?v=nWIRJBCjls8&t=40s",
+     "section": null,
+     "timestamp": 40,
+     "yt": {
+      "id": "nWIRJBCjls8",
+      "start": 40
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Tips and Tricks",
+     "link": "https://code.visualstudio.com/docs/getstarted/tips-and-tricks",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.1_3": {
+   "title": "Open a folder, workspaces and trust",
+   "recap": {
+    "p": "Use File > Open Folder (Cmd+O) and pick your project folder. The Explorer then shows everything inside. VS Code asks \"Do you trust the authors?\" (Workspace Trust). Say yes only for code you wrote or got from someone you trust. A workspace is a saved setup. A multi-root workspace (one window with two or more folders, saved as a .code-workspace file) is handy when a client project has a front end and a back end.",
+    "ex": "Make a folder on your Mac called vsg-practice. The folder exists on your Mac (Desktop is fine)."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 4,
+     "title": "Learn Visual Studio Code in 15 minutes: 2026 Official Beginner Tutorial",
+     "link": "https://www.youtube.com/watch?v=f8_uF_IDV50&t=218s",
+     "section": null,
+     "timestamp": 218,
+     "yt": {
+      "id": "f8_uF_IDV50",
+      "start": 218
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · What is a VS Code workspace?",
+     "link": "https://code.visualstudio.com/docs/editing/workspaces/workspaces",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.1_4": {
+   "title": "Editing shortcuts and multi-cursor",
+   "recap": {
+    "p": "Option+Up/Down moves the line. Shift+Option+Down copies the line below. Cmd+/ comments a line out. Cmd+D selects the next match of the word. Press it again to add the next one, then type to change all. Option+Click adds a cursor wherever you click. Cmd+Shift+L selects every match in the file.",
+    "ex": "In hello.py type: name = 1, then name2 = name + 1, then print(name). Three lines with the word name."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "Master VS Code's keyboard shortcuts in 13 minutes",
+     "link": "https://www.youtube.com/watch?v=nWIRJBCjls8&t=227s",
+     "section": null,
+     "timestamp": 227,
+     "yt": {
+      "id": "nWIRJBCjls8",
+      "start": 227
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Basic editing",
+     "link": "https://code.visualstudio.com/docs/editing/codebasics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.1_5": {
+   "title": "Search and find across a project",
+   "recap": {
+    "p": "Cmd+F finds in the current file. Cmd+Option+F finds and replaces. Cmd+Shift+F searches the whole folder. Click a result to jump to it. Cmd+Shift+H replaces across files, so check each result first. Cmd+Shift+O lists the functions in a file. Hold Cmd and click a name to jump to where it is defined.",
+    "ex": "Open hello.py and press Cmd+F, type total. The matches highlight."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 2,
+     "title": "Master VS Code's keyboard shortcuts in 13 minutes",
+     "link": "https://www.youtube.com/watch?v=nWIRJBCjls8&t=79s",
+     "section": null,
+     "timestamp": 79,
+     "yt": {
+      "id": "nWIRJBCjls8",
+      "start": 79
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Basic editing (search and replace)",
+     "link": "https://code.visualstudio.com/docs/editing/codebasics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.2_1": {
+   "title": "Pick your interpreter and make a venv",
+   "recap": {
+    "p": "The interpreter is the Python VS Code runs. The status bar shows which one. Pick it with Command Palette > Python: Select Interpreter. In the terminal: python3 -m venv .venv. VS Code usually offers to use it. Then source .venv/bin/activate turns it on and the prompt shows (.venv). Add .venv to .gitignore later so it is never uploaded.",
+    "ex": "Open the terminal with Ctrl+` in vsg-practice and run python3 -m venv .venv. A .venv folder appears in the Explorer."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 2,
+     "title": "Getting Started with Python in VS Code (Official Video)",
+     "link": "https://www.youtube.com/watch?v=D2cwvpJSBX4&t=149s",
+     "section": null,
+     "timestamp": 149,
+     "yt": {
+      "id": "D2cwvpJSBX4",
+      "start": 149
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Python environments",
+     "link": "https://code.visualstudio.com/docs/python/environments",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.2_2": {
+   "title": "Run and debug a Python file",
+   "recap": {
+    "p": "Click the play button at the top right of the editor, or run python3 hello.py in the terminal. Click left of a line number to set a breakpoint (a red dot). Press F5 (on a MacBook you may need fn+F5) to start debugging. Use Step Over (F10) to run one line at a time. The Variables panel shows values.",
+    "ex": "In hello.py write a loop that adds numbers 1 to 5 into total and prints total. The file has a loop and a print."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "Getting Started with Python in VS Code (Official Video)",
+     "link": "https://www.youtube.com/watch?v=D2cwvpJSBX4&t=380s",
+     "section": null,
+     "timestamp": 380,
+     "yt": {
+      "id": "D2cwvpJSBX4",
+      "start": 380
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Python debugging",
+     "link": "https://code.visualstudio.com/docs/python/debugging",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.2_3": {
+   "title": "The built-in terminal",
+   "recap": {
+    "p": "Ctrl+` (the key above Tab) toggles the terminal. The + icon adds a new one, the split icon shows two side by side. pwd shows where you are. ls lists files. cd folder moves in. clear cleans the screen. pip install requests adds a package (with the venv on).",
+    "ex": "Press Ctrl+` and run pwd. It prints the path of vsg-practice."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "Terminal Tips in VS Code",
+     "link": "https://www.youtube.com/watch?v=Yn7JrZ1rb2w",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "Yn7JrZ1rb2w",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Integrated Terminal",
+     "link": "https://code.visualstudio.com/docs/terminal/basics",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.3_1": {
+   "title": "Extensions worth having",
+   "recap": {
+    "p": "Cmd+Shift+X opens Extensions. Search, check the publisher shows a blue verified badge, read the install count, and click Install. Python and Pylance (Microsoft) for Python. GitHub Pull Requests (GitHub) to review PRs inside VS Code. Claude Code (Anthropic). Do not install ten extensions at once. Add one when you feel a need.",
+    "ex": "Press Cmd+Shift+X and search Python. The Microsoft Python extension shows."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 1,
+     "title": "Getting Started with Python in VS Code (Official Video)",
+     "link": "https://www.youtube.com/watch?v=D2cwvpJSBX4&t=91s",
+     "section": null,
+     "timestamp": 91,
+     "yt": {
+      "id": "D2cwvpJSBX4",
+      "start": 91
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Extension Marketplace",
+     "link": "https://code.visualstudio.com/docs/configure/extensions/extension-marketplace",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.3_2": {
+   "title": "Settings, shortcuts and Settings Sync",
+   "recap": {
+    "p": "Cmd+, opens Settings. Search for \"font size\" or \"format on save\". Changes save by themselves. Cmd+K Cmd+S opens the Keyboard Shortcuts editor. Command Palette > Settings Sync: Turn On, then sign in with GitHub. Your settings, shortcuts and extensions follow you.",
+    "ex": "Press Cmd+, and search format on save, turn it on. The checkbox is ticked."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Settings Sync",
+     "link": "https://code.visualstudio.com/docs/configure/settings-sync",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.3_3": {
+   "title": "Claude Code in VS Code",
+   "recap": {
+    "p": "Open Extensions (Cmd+Shift+X), search for Claude Code, check that the publisher is Anthropic, and install. Follow the sign-in it shows. Ask for one small change at a time and read the diff (the before and after) before you accept. Never paste keys or client secrets into a prompt. Commit before a big change so you can undo it.",
+    "ex": "Install the Claude Code extension and sign in. Its icon shows in the editor or sidebar."
+   },
+   "options": [
+    {
+     "src": "Anthropic",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Claude Code docs · Use Claude Code in VS Code",
+     "link": "https://code.claude.com/docs/en/vs-code",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.4_1": {
+   "title": "Your account and the repo page",
+   "recap": {
+    "p": "You see owner/name, then tabs: Code, Issues, Pull requests, Actions, Settings. The green Code button gives the clone link. Below is the file list, and below that the README shows. A commit (a saved snapshot with a message) shows in the history. The branch dropdown (usually main) shows which line of work you are viewing.",
+    "ex": "Go to github.com/jewlzworld11 and open MASTER-Trainer. You see the file list."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 2,
+     "title": "How to create your first GitHub repository: A beginner's guide | Tutorial",
+     "link": "https://www.youtube.com/watch?v=-RZ03WHqkaY&t=56s",
+     "section": null,
+     "timestamp": 56,
+     "yt": {
+      "id": "-RZ03WHqkaY",
+      "start": 56
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About repositories",
+     "link": "https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.4_2": {
+   "title": "Issues, pull requests and Actions tabs",
+   "recap": {
+    "p": "Issues are to-do items and bug reports. Pull requests (a request to merge one branch into another) are where code gets reviewed. Actions run automatic checks, like tests, whenever code is pushed.",
+    "ex": "Open the Pull requests tab on MASTER-Trainer and click Closed. You see your merged PRs."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 2,
+     "title": "How to create your first GitHub repository: A beginner's guide | Tutorial",
+     "link": "https://www.youtube.com/watch?v=-RZ03WHqkaY&t=397s",
+     "section": null,
+     "timestamp": 397,
+     "yt": {
+      "id": "-RZ03WHqkaY",
+      "start": 397
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Quickstart for GitHub Issues",
+     "link": "https://docs.github.com/en/issues/tracking-your-work-with-issues/learning-about-issues/quickstart",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.4_3": {
+   "title": "README, .gitignore, forks and stars",
+   "recap": {
+    "p": "The README.md is written in Markdown (simple text with # for headings). It says what the project is and how to run it. .gitignore lists files Git must never upload: .venv, .env (secrets), .DS_Store (a Mac junk file). A fork is your own copy of someone's repo, so you can change it freely. A star bookmarks a repo.",
+    "ex": "In vsg-practice create README.md with a # heading and one sentence. The file shows in the Explorer."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 3,
+     "title": "How to create your first GitHub repository: A beginner's guide | Tutorial",
+     "link": "https://www.youtube.com/watch?v=-RZ03WHqkaY&t=243s",
+     "section": null,
+     "timestamp": 243,
+     "yt": {
+      "id": "-RZ03WHqkaY",
+      "start": 243
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Ignoring files",
+     "link": "https://docs.github.com/en/get-started/git-basics/ignoring-files",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.5_1": {
+   "title": "Git vs GitHub, and your first commit",
+   "recap": {
+    "p": "Stage (pick which changes go in) then commit (save them with a message). Messages say what and why, like \"Add gradebook totals\". git init starts a repo. git status shows changes. git add . stages. git commit -m \"message\" saves.",
+    "ex": "In vsg-practice terminal run git init. It says Initialized empty Git repository."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 2,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=35s",
+     "section": null,
+     "timestamp": 35,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 35
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About Git",
+     "link": "https://docs.github.com/en/get-started/using-git/about-git",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.5_2": {
+   "title": "Clone, push and pull",
+   "recap": {
+    "p": "clone downloads a repo. push uploads your new commits. pull downloads others' new commits. The link between them is called the remote, usually named origin.",
+    "ex": "Make a new empty public repo on github.com named vsg-practice (no README). The empty repo page shows setup commands."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 1,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=300s",
+     "section": null,
+     "timestamp": 300,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 300
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About remote repositories",
+     "link": "https://docs.github.com/en/get-started/git-basics/about-remote-repositories",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.5_3": {
+   "title": "Branches and merging",
+   "recap": {
+    "p": "git switch -c add-notes makes and enters a branch. Commit there. git switch main goes back. git merge add-notes brings the work in.",
+    "ex": "Run git switch -c add-notes. Status bar shows add-notes."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=130s",
+     "section": null,
+     "timestamp": 130,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 130
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Creating and deleting branches",
+     "link": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.5_4": {
+   "title": "Fix a merge conflict",
+   "recap": {
+    "p": "Git marks the file with <<<<<<< (your version), ======= and >>>>>>> (the other version). VS Code shows buttons above it: Accept Current, Accept Incoming, Accept Both. Pick, save, stage and commit.",
+    "ex": "On branch add-notes edit line 1 of README one way and commit; on main edit the same line another way and commit. Two different versions of line 1."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 3,
+     "title": "The EXTREMELY helpful guide to merge conflicts",
+     "link": "https://www.youtube.com/watch?v=HosPml1qkrg&t=30s",
+     "section": null,
+     "timestamp": 30,
+     "yt": {
+      "id": "HosPml1qkrg",
+      "start": 30
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About merge conflicts",
+     "link": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/about-merge-conflicts",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.6_1": {
+   "title": "The Source Control panel",
+   "recap": {
+    "p": "Cmd+Shift+G opens Source Control. Changed files are listed under Changes. Click one to see a diff. Click + to stage, type a message, click Commit. The colored bars in the margin (the gutter) show added and changed lines.",
+    "ex": "Edit hello.py and open Source Control with Cmd+Shift+G. hello.py shows under Changes."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 2,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=160s",
+     "section": null,
+     "timestamp": 160,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 160
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Source Control",
+     "link": "https://code.visualstudio.com/docs/sourcecontrol/overview",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.6_2": {
+   "title": "Publish a project to GitHub from VS Code",
+   "recap": {
+    "p": "In Source Control click Publish Branch (or Publish to GitHub if the folder has no remote). Sign in, choose public or private, and confirm the files. Check .gitignore first so .venv and .env do not go up.",
+    "ex": "Make a new folder, add a file, open it in VS Code. The folder is open."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 1,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=300s",
+     "section": null,
+     "timestamp": 300,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 300
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "VS Code docs · Working with GitHub",
+     "link": "https://code.visualstudio.com/docs/sourcecontrol/github",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.6_3": {
+   "title": "Review and merge a pull request",
+   "recap": {
+    "p": "Push your branch, open the repo, click Compare & pull request, write a title and description and create it. On the PR open Files changed, read the diff, then Merge pull request and Confirm. Squash turns many commits into one. Delete the branch on GitHub. On your Mac run git switch main and git pull to get the merged result.",
+    "ex": "In vsg-practice make a branch, edit README, commit and push it. The branch is on GitHub."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 3,
+     "title": "How to merge a pull request | Introduction to GitHub",
+     "link": "https://www.youtube.com/watch?v=FDXSgyDGmho",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "FDXSgyDGmho",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Merging a pull request",
+     "link": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/incorporating-changes-from-a-pull-request/merging-a-pull-request",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.7_1": {
+   "title": "GitHub Pages: a live page from a repo",
+   "recap": {
+    "p": "Put an index.html in the repo. In the repo go to Settings > Pages, choose the main branch and Save. In about a minute you get a link.",
+    "ex": "Add index.html with a heading to vsg-practice, commit and push. The file is on GitHub."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 4,
+     "title": "Getting started with GitHub Pages for beginners | Tutorial",
+     "link": "https://www.youtube.com/watch?v=b2r9Cdvssi0",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "b2r9Cdvssi0",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Pages quickstart",
+     "link": "https://docs.github.com/en/pages/quickstart",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.7_2": {
+   "title": "Your profile and README for employers",
+   "recap": {
+    "p": "Create a public repo named exactly your username. Its README.md shows at the top of your profile. Put who you are, what you build and links. Each project: one-line summary, a screenshot, how to run it, what you learned. Pin your best six repos.",
+    "ex": "Create the repo named jewlzworld11 with a README (public). It appears at the top of your profile."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 6,
+     "title": "A complete beginner's guide to mastering GitHub",
+     "link": "https://www.youtube.com/watch?v=zZuqjoLEYzo&t=1449s",
+     "section": null,
+     "timestamp": 1449,
+     "yt": {
+      "id": "zZuqjoLEYzo",
+      "start": 1449
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Managing your profile README",
+     "link": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.7_3": {
+   "title": "Keep secrets out of Git",
+   "recap": {
+    "p": "Put keys in a .env file, add .env to .gitignore before the first commit, and read it in code. Share a .env.example with fake values. If a key leaks, revoke it at the provider first. Deleting the commit is not enough.",
+    "ex": "Create .env with FAKE_KEY=abc123 and add .env to .gitignore. .env is greyed out in Explorer."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 5,
+     "title": "A complete beginner's guide to mastering GitHub",
+     "link": "https://www.youtube.com/watch?v=zZuqjoLEYzo&t=945s",
+     "section": null,
+     "timestamp": 945,
+     "yt": {
+      "id": "zZuqjoLEYzo",
+      "start": 945
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About secret scanning",
+     "link": "https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_1": {
+   "title": "Variables, input and a tip calculator",
+   "recap": {
+    "p": "In your practice repo create tip.py and paste this in: bill = float(input(\"Bill amount: \"))\npercent = float(input(\"Tip percent: \"))\n# TODO: compute the tip and the total\n# TODO: print both with 2 decimals\n Hint 1: tip = bill * percent / 100. Hint 2: an f-string like f\"{total:.2f}\" prints two decimals.",
+    "ex": "Create tip.py with the starter and fill in the two TODO lines. The file has your code."
+   },
+   "options": [
+    {
+     "src": "CS50",
+     "type": "video",
+     "mins": 8,
+     "title": "Variables - CS50P Shorts",
+     "link": "https://www.youtube.com/watch?v=ylhcZZ7O3Tk",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "ylhcZZ7O3Tk",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Python docs · An Informal Introduction",
+     "link": "https://docs.python.org/3/tutorial/introduction.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_2": {
+   "title": "Functions: a letter-grade converter",
+   "recap": {
+    "p": "In your practice repo create grade.py and paste this in: def letter(score):\n    # TODO: return \"A\", \"B\", \"C\", \"D\" or \"F\"\n    pass\n\nfor s in [95, 84, 71, 62, 40]:\n    print(s, letter(s))\n Hint 1: use if, elif and else from the top (90 first). Hint 2: return ends the function with a value.",
+    "ex": "Create grade.py with the starter and finish letter(). Your function returns a letter."
+   },
+   "options": [
+    {
+     "src": "CS50",
+     "type": "video",
+     "mins": 6,
+     "title": "Functions - CS50P Shorts",
+     "link": "https://www.youtube.com/watch?v=lGS6O47debI",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "lGS6O47debI",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Python docs · Defining Functions",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_3": {
+   "title": "Loops: average of a list of scores",
+   "recap": {
+    "p": "In your practice repo create average.py and paste this in: scores = [88, 92, 79, 65, 100]\ntotal = 0\n# TODO: loop through scores and add each to total\n# TODO: print the average and the highest score\n Hint 1: for s in scores: total += s. Hint 2: len(scores) is how many, max(scores) is the highest.",
+    "ex": "Create average.py and fill in the loop. total grows each time."
+   },
+   "options": [
+    {
+     "src": "CS50",
+     "type": "video",
+     "mins": 7,
+     "title": "While Loops - CS50P Shorts",
+     "link": "https://www.youtube.com/watch?v=CYobbeiGgp8",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "CYobbeiGgp8",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Python docs · for Statements",
+     "link": "https://docs.python.org/3/tutorial/controlflow.html#for-statements",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_4": {
+   "title": "Lists and dictionaries: a mini gradebook",
+   "recap": {
+    "p": "In your practice repo create gradebook.py and paste this in: students = {\"Ana\": 91, \"Ben\": 78, \"Cy\": 64}\n# TODO: add one more student\n# TODO: loop with .items() and print name, score\n# TODO: print the class average\n Hint 1: students[\"Dee\"] = 85 adds a key. Hint 2: for name, score in students.items(): ... Hint 3: sum(students.values()) / len(students).",
+    "ex": "Create gradebook.py and fill in the TODOs (use sample names only). Dictionary has four students."
+   },
+   "options": [
+    {
+     "src": "CS50",
+     "type": "video",
+     "mins": 19,
+     "title": "Dictionaries - CS50P Shorts",
+     "link": "https://www.youtube.com/watch?v=yPyFlO8G6rw",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "yPyFlO8G6rw",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Python docs · Data Structures",
+     "link": "https://docs.python.org/3/tutorial/datastructures.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_5": {
+   "title": "Files and errors: read scores from a CSV",
+   "recap": {
+    "p": "In your practice repo create read_scores.py and paste this in: try:\n    with open(\"scores.csv\") as f:\n        # TODO: skip the header, split each line on a comma\n        # TODO: print name and score\n        pass\nexcept FileNotFoundError:\n    print(\"scores.csv not found\")\n Hint 1: next(f) skips the first line. Hint 2: line.strip().split(\",\") gives a list.",
+    "ex": "Create scores.csv with the header name,score and three sample rows. The file exists next to read_scores.py."
+   },
+   "options": [
+    {
+     "src": "CS50",
+     "type": "video",
+     "mins": 10,
+     "title": "Handling Exceptions - CS50P Shorts",
+     "link": "https://www.youtube.com/watch?v=wjWMOYLNK_E",
+     "section": null,
+     "timestamp": 0,
+     "yt": {
+      "id": "wjWMOYLNK_E",
+      "start": 0
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "Python docs · Errors and Exceptions",
+     "link": "https://docs.python.org/3/tutorial/errors.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.8_6": {
+   "title": "Capstone for the lab: one clean practice-lab repo",
+   "recap": {
+    "p": "In your practice repo create README.md and paste this in: # practice-lab\n\nSmall Python scripts I wrote while learning VS Code and GitHub.\n\n| Script | What it does | Run it |\n|---|---|---|\n| tip.py | Tip calculator | python3 tip.py |\n<!-- TODO: add one row for each of the other four scripts -->\n Hint 1: One row per file in the table. Hint 2: Use the PR steps from lesson 6.3.",
+    "ex": "Put all five scripts in one folder, add README.md with a row per script. The README table has five rows."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code",
+     "type": "video",
+     "mins": 1,
+     "title": "Using Git with Visual Studio Code (Official Beginner Tutorial)",
+     "link": "https://www.youtube.com/watch?v=i_23KUAEtUM&t=300s",
+     "section": null,
+     "timestamp": 300,
+     "yt": {
+      "id": "i_23KUAEtUM",
+      "start": 300
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · About READMEs",
+     "link": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.9_1": {
+   "title": "SELECT and WHERE on a students table",
+   "recap": {
+    "p": "In your practice repo create students.sql and paste this in: CREATE TABLE students (name TEXT, score INTEGER);\nINSERT INTO students VALUES ('Ana', 91), ('Ben', 78), ('Cy', 64);\n-- TODO: select everyone with a score of 70 or more, highest first\n Hint 1: SELECT * FROM students WHERE score >= 70. Hint 2: ORDER BY score DESC.",
+    "ex": "Create students.sql with the starter and write the SELECT. The file has a query."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "SQLite docs · SELECT",
+     "link": "https://www.sqlite.org/lang_select.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.9_2": {
+   "title": "GROUP BY: average score per class",
+   "recap": {
+    "p": "In your practice repo create classes.sql and paste this in: CREATE TABLE scores (class TEXT, student TEXT, score INTEGER);\nINSERT INTO scores VALUES ('Math','Ana',90),('Math','Ben',70),('Art','Ana',100),('Art','Cy',80);\n-- TODO: show each class with its student count and average score\n Hint 1: SELECT class, COUNT(*), AVG(score) FROM scores GROUP BY class.",
+    "ex": "Create classes.sql and write the GROUP BY query. The file has the query."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "SQLite docs · Aggregate functions",
+     "link": "https://www.sqlite.org/lang_aggfunc.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.10_1": {
+   "title": "An HTML page about you",
+   "recap": {
+    "p": "In your practice repo create index.html and paste this in: <!DOCTYPE html>\n<html lang=\"en\">\n<head><meta charset=\"utf-8\"><title>About me</title></head>\n<body>\n  <!-- TODO: an h1 with your name, a p about what you build, an a link to your GitHub -->\n</body>\n</html>\n Hint 1: <h1>Your name</h1>. Hint 2: <a href=\"https://github.com/jewlzworld11\">GitHub</a>.",
+    "ex": "Create index.html in a new repo about-me and fill in the TODO. The file has h1, p and a."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Basic HTML syntax",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.10_2": {
+   "title": "JavaScript: a button that counts",
+   "recap": {
+    "p": "In your practice repo create index.html and paste this in: <button id=\"btn\">Clicked 0 times</button>\n<script>\n  let count = 0;\n  const btn = document.getElementById(\"btn\");\n  // TODO: on click, add 1 to count and update btn.textContent\n</script>\n Hint 1: btn.addEventListener(\"click\", () => { ... }). Hint 2: btn.textContent = \"Clicked \" + count + \" times\".",
+    "ex": "Add the starter to index.html and finish the click handler. Button text changes on click."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "MDN · Introduction to events",
+     "link": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.11_1": {
+   "title": "Move around and manage files",
+   "recap": {
+    "p": "In your practice repo create notes.sh and paste this in: # Type these one at a time in the terminal, then save them in notes.sh as your cheat sheet\n# mkdir lab && cd lab\n# touch a.txt b.txt\n# ls\n# echo \"hello\" > a.txt\n# cat a.txt\n# cd ..\n Hint 1: pwd tells you where you are if you get lost. Hint 2: ls -l lists details.",
+    "ex": "Run each command in the terminal and watch what it does. You created lab with two files and \"hello\" inside a.txt."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GNU Bash Reference Manual",
+     "link": "https://www.gnu.org/software/bash/manual/bash.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.11_2": {
+   "title": "A shell script with a loop",
+   "recap": {
+    "p": "In your practice repo create list.sh and paste this in: #!/bin/bash\n# TODO: count from 1 and print \"1 filename\" for each file in the current folder\nn=1\nfor f in *; do\n  echo \"$n $f\"\n  # TODO: add 1 to n\ndone\n Hint 1: n=$((n+1)). Hint 2: chmod +x makes it runnable.",
+    "ex": "Create list.sh and finish the TODO. The loop increases n."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GNU Bash Reference Manual",
+     "link": "https://www.gnu.org/software/bash/manual/bash.html",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.12_1": {
+   "title": "let, var and a function",
+   "recap": {
+    "p": "In your practice repo create hello.swift and paste this in: let name = \"Juelz\"\nvar visits = 1\n// TODO: write func greeting(for person: String, visits: Int) -> String\n// TODO: print the greeting, add 1 to visits, print again\n Hint 1: func greeting(for person: String, visits: Int) -> String { return \"Hi \\(person), visit \\(visits)\" } Hint 2: visits += 1.",
+    "ex": "Create hello.swift and finish the TODOs. File has a function."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Swift Programming Language · A Swift Tour",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.12_2": {
+   "title": "A struct and an array",
+   "recap": {
+    "p": "In your practice repo create students.swift and paste this in: struct Student {\n    let name: String\n    let score: Int\n}\nlet students = [Student(name: \"Ana\", score: 91), Student(name: \"Ben\", score: 78)]\n// TODO: loop and print each name and score\n// TODO: print the average score\n Hint 1: for s in students { print(s.name, s.score) }. Hint 2: Double(total) / Double(students.count).",
+    "ex": "Create students.swift and finish the TODOs. The loop prints both students."
+   },
+   "options": [
+    {
+     "src": "Visual Studio Code docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "The Swift Programming Language · A Swift Tour",
+     "link": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
+  },
+  "vsg.cap": {
+   "title": "Capstone: Gradebook folder to public repo",
+   "recap": {
+    "p": "1) Open the folder. 2) Add .gitignore, README.md and requirements. 3) Commit. 4) Publish public. 5) Branch, improve README, PR. 6) Merge, pull, check the live page. Remove real student names, grades or any personal data. Use sample data only. No keys.",
+    "ex": "Open the Gradebook folder in VS Code and add .gitignore, README.md (what it does, how to run it) and sample data only. The files show in the Explorer."
+   },
+   "options": [
+    {
+     "src": "GitHub",
+     "type": "video",
+     "mins": 9,
+     "title": "A complete beginner's guide to mastering GitHub",
+     "link": "https://www.youtube.com/watch?v=zZuqjoLEYzo&t=2101s",
+     "section": null,
+     "timestamp": 2101,
+     "yt": {
+      "id": "zZuqjoLEYzo",
+      "start": 2101
+     },
+     "verified": "2026-12-13",
+     "partway": false
+    },
+    {
+     "src": "GitHub Docs",
+     "type": "reading",
+     "mins": null,
+     "timeNote": "time varies",
+     "title": "GitHub Docs · Quickstart for repositories",
+     "link": "https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories",
+     "section": null,
+     "timestamp": null,
+     "verified": "2026-12-13",
+     "partway": false
+    }
+   ]
   }
  }
 }
